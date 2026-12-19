@@ -155,7 +155,7 @@ upstream's `expected/` files as upstream's `FileTestCase` does.
 semantics (HALF_EVEN rounding, the JDK's pattern grammar and locale data, its quoting rules). No crate of the
 ecosystem gives those: ICU-based crates follow CLDR/ICU, which differs from the JDK in exactly these details. They come
 from [java-compat-rs](https://github.com/oxidestack/java-compat-rs) (`src/text/decimal.rs`, `src/text/message.rs`),
-through the sibling path `java-compat = { path = "../java-compat-rs" }`. That resolves wherever both repositories sit
+through the sibling path `java-compat = { package = "java-compat-rs", path = "../java-compat-rs" }`. That resolves wherever both repositories sit
 side by side, and as `crates/freemarker-rs` next to a `crates/java-compat-rs` submodule in a superproject (keycloak-rs
 has that layout). A git dependency was rejected: a path keeps the two crates' revisions in step in the superproject.
 

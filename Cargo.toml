@@ -8,7 +8,7 @@ publish = false
 [dependencies]
 encoding_rs = "0.8"
 indexmap = "2"
-java-compat = { path = "../java-compat-rs" }
+java-compat = { package = "java-compat-rs", path = "../java-compat-rs" }
 num-bigint = "0.4"
 num-integer = "0.1"
 num-traits = "0.2"
