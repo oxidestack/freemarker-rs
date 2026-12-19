@@ -1,0 +1,20 @@
+[
+ {
+  "name": "overloaded-methods-2-inc-dow-2.3.20",
+  "template": "overloaded2-inc.txt",
+  "source": "<#macro assertEquals actual expected>A ${actual}\n</#macro><#macro assertFails message><#attempt><#nested>\n<#recover>E ${.error}\n</#attempt></#macro><#assign obj = \"OverloadedMethods2Model\"?new()(\"inc\") dow = true dowPre22 = true><#include \"overloaded-methods-2-inc-bwici-2.3.20.ftl\">",
+  "dir": "upstream/src/test/resources/freemarker/test/templatesuite/templates",
+  "settings": {
+   "object_wrapper": "freemarker.ext.beans.DefaultObjectWrapperInc2003020"
+  }
+ },
+ {
+  "name": "overloaded-methods-2-desc-dow-2.3.20",
+  "template": "overloaded2-desc.txt",
+  "source": "<#macro assertEquals actual expected>A ${actual}\n</#macro><#macro assertFails message><#attempt><#nested>\n<#recover>E ${.error}\n</#attempt></#macro><#assign obj = \"OverloadedMethods2Model\"?new()(\"desc\") dow = true dowPre22 = true><#include \"overloaded-methods-2-desc-bwici-2.3.20.ftl\">",
+  "dir": "upstream/src/test/resources/freemarker/test/templatesuite/templates",
+  "settings": {
+   "object_wrapper": "freemarker.ext.beans.DefaultObjectWrapperDesc2003020"
+  }
+ }
+]

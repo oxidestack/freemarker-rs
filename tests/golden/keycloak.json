@@ -1,0 +1,338 @@
+{
+ "base/account/index.ftl": {
+  "parsed": true
+ },
+ "base/email/html/email-test.ftl": {
+  "parsed": true
+ },
+ "base/email/html/email-update-confirmation.ftl": {
+  "parsed": true
+ },
+ "base/email/html/email-verification-with-code.ftl": {
+  "parsed": true
+ },
+ "base/email/html/email-verification.ftl": {
+  "parsed": true
+ },
+ "base/email/html/event-login_error.ftl": {
+  "parsed": true
+ },
+ "base/email/html/event-remove_credential.ftl": {
+  "parsed": true
+ },
+ "base/email/html/event-remove_totp.ftl": {
+  "parsed": true
+ },
+ "base/email/html/event-update_credential.ftl": {
+  "parsed": true
+ },
+ "base/email/html/event-update_password.ftl": {
+  "parsed": true
+ },
+ "base/email/html/event-update_totp.ftl": {
+  "parsed": true
+ },
+ "base/email/html/event-user_disabled_by_permanent_lockout.ftl": {
+  "parsed": true
+ },
+ "base/email/html/event-user_disabled_by_temporary_lockout.ftl": {
+  "parsed": true
+ },
+ "base/email/html/executeActions.ftl": {
+  "parsed": true
+ },
+ "base/email/html/identity-provider-link.ftl": {
+  "parsed": true
+ },
+ "base/email/html/org-invite.ftl": {
+  "parsed": true
+ },
+ "base/email/html/password-reset.ftl": {
+  "parsed": true
+ },
+ "base/email/html/template.ftl": {
+  "parsed": true
+ },
+ "base/email/html/workflow-notification.ftl": {
+  "parsed": true
+ },
+ "base/email/text/email-test.ftl": {
+  "parsed": true
+ },
+ "base/email/text/email-update-confirmation.ftl": {
+  "parsed": true
+ },
+ "base/email/text/email-verification-with-code.ftl": {
+  "parsed": true
+ },
+ "base/email/text/email-verification.ftl": {
+  "parsed": true
+ },
+ "base/email/text/event-login_error.ftl": {
+  "parsed": true
+ },
+ "base/email/text/event-remove_credential.ftl": {
+  "parsed": true
+ },
+ "base/email/text/event-remove_totp.ftl": {
+  "parsed": true
+ },
+ "base/email/text/event-update_credential.ftl": {
+  "parsed": true
+ },
+ "base/email/text/event-update_password.ftl": {
+  "parsed": true
+ },
+ "base/email/text/event-update_totp.ftl": {
+  "parsed": true
+ },
+ "base/email/text/event-user_disabled_by_permanent_lockout.ftl": {
+  "parsed": true
+ },
+ "base/email/text/event-user_disabled_by_temporary_lockout.ftl": {
+  "parsed": true
+ },
+ "base/email/text/executeActions.ftl": {
+  "parsed": true
+ },
+ "base/email/text/identity-provider-link.ftl": {
+  "parsed": true
+ },
+ "base/email/text/org-invite.ftl": {
+  "parsed": true
+ },
+ "base/email/text/password-reset.ftl": {
+  "parsed": true
+ },
+ "base/email/text/workflow-notification.ftl": {
+  "parsed": true
+ },
+ "base/login/cli_splash.ftl": {
+  "parsed": true
+ },
+ "base/login/code.ftl": {
+  "parsed": true
+ },
+ "base/login/delete-account-confirm.ftl": {
+  "parsed": true
+ },
+ "base/login/delete-credential.ftl": {
+  "parsed": true
+ },
+ "base/login/error.ftl": {
+  "parsed": true
+ },
+ "base/login/footer.ftl": {
+  "parsed": true
+ },
+ "base/login/frontchannel-logout.ftl": {
+  "parsed": true
+ },
+ "base/login/idp-review-user-profile.ftl": {
+  "parsed": true
+ },
+ "base/login/info.ftl": {
+  "parsed": true
+ },
+ "base/login/link-idp-action.ftl": {
+  "parsed": true
+ },
+ "base/login/login-config-totp.ftl": {
+  "parsed": true
+ },
+ "base/login/login-idp-link-confirm-override.ftl": {
+  "parsed": true
+ },
+ "base/login/login-idp-link-confirm.ftl": {
+  "parsed": true
+ },
+ "base/login/login-idp-link-email.ftl": {
+  "parsed": true
+ },
+ "base/login/login-oauth-grant.ftl": {
+  "parsed": true
+ },
+ "base/login/login-oauth2-device-verify-user-code.ftl": {
+  "parsed": true
+ },
+ "base/login/login-otp.ftl": {
+  "parsed": true
+ },
+ "base/login/login-page-expired.ftl": {
+  "parsed": true
+ },
+ "base/login/login-passkeys-conditional-authenticate.ftl": {
+  "parsed": true
+ },
+ "base/login/login-password.ftl": {
+  "parsed": true
+ },
+ "base/login/login-recovery-authn-code-config.ftl": {
+  "parsed": true
+ },
+ "base/login/login-recovery-authn-code-input.ftl": {
+  "parsed": true
+ },
+ "base/login/login-reset-otp.ftl": {
+  "parsed": true
+ },
+ "base/login/login-reset-password.ftl": {
+  "parsed": true
+ },
+ "base/login/login-update-password.ftl": {
+  "parsed": true
+ },
+ "base/login/login-update-profile.ftl": {
+  "parsed": true
+ },
+ "base/login/login-username.ftl": {
+  "parsed": true
+ },
+ "base/login/login-verify-email.ftl": {
+  "parsed": true
+ },
+ "base/login/login-x509-info.ftl": {
+  "parsed": true
+ },
+ "base/login/login.ftl": {
+  "parsed": true
+ },
+ "base/login/logout-confirm.ftl": {
+  "parsed": true
+ },
+ "base/login/passkeys.ftl": {
+  "parsed": true
+ },
+ "base/login/password-commons.ftl": {
+  "parsed": true
+ },
+ "base/login/register-commons.ftl": {
+  "parsed": true
+ },
+ "base/login/register.ftl": {
+  "parsed": true
+ },
+ "base/login/saml-post-form.ftl": {
+  "parsed": true
+ },
+ "base/login/select-authenticator.ftl": {
+  "parsed": true
+ },
+ "base/login/select-organization.ftl": {
+  "parsed": true
+ },
+ "base/login/template.ftl": {
+  "parsed": true
+ },
+ "base/login/terms.ftl": {
+  "parsed": true
+ },
+ "base/login/update-email.ftl": {
+  "parsed": true
+ },
+ "base/login/user-profile-commons.ftl": {
+  "parsed": true
+ },
+ "base/login/webauthn-authenticate.ftl": {
+  "parsed": true
+ },
+ "base/login/webauthn-error.ftl": {
+  "parsed": true
+ },
+ "base/login/webauthn-register.ftl": {
+  "parsed": true
+ },
+ "keycloak.v2/login/buttons.ftl": {
+  "parsed": true
+ },
+ "keycloak.v2/login/code.ftl": {
+  "parsed": true
+ },
+ "keycloak.v2/login/delete-account-confirm.ftl": {
+  "parsed": true
+ },
+ "keycloak.v2/login/delete-credential.ftl": {
+  "parsed": true
+ },
+ "keycloak.v2/login/field.ftl": {
+  "parsed": true
+ },
+ "keycloak.v2/login/footer.ftl": {
+  "parsed": true
+ },
+ "keycloak.v2/login/link-idp-action.ftl": {
+  "parsed": true
+ },
+ "keycloak.v2/login/login-config-totp.ftl": {
+  "parsed": true
+ },
+ "keycloak.v2/login/login-oauth-grant.ftl": {
+  "parsed": true
+ },
+ "keycloak.v2/login/login-otp.ftl": {
+  "parsed": true
+ },
+ "keycloak.v2/login/login-password.ftl": {
+  "parsed": true
+ },
+ "keycloak.v2/login/login-recovery-authn-code-config.ftl": {
+  "parsed": true
+ },
+ "keycloak.v2/login/login-recovery-authn-code-input.ftl": {
+  "parsed": true
+ },
+ "keycloak.v2/login/login-reset-password.ftl": {
+  "parsed": true
+ },
+ "keycloak.v2/login/login-update-password.ftl": {
+  "parsed": true
+ },
+ "keycloak.v2/login/login-username.ftl": {
+  "parsed": true
+ },
+ "keycloak.v2/login/login.ftl": {
+  "parsed": true
+ },
+ "keycloak.v2/login/password-commons.ftl": {
+  "parsed": true
+ },
+ "keycloak.v2/login/password-validation.ftl": {
+  "parsed": true
+ },
+ "keycloak.v2/login/register-commons.ftl": {
+  "parsed": true
+ },
+ "keycloak.v2/login/register.ftl": {
+  "parsed": true
+ },
+ "keycloak.v2/login/select-authenticator.ftl": {
+  "parsed": true
+ },
+ "keycloak.v2/login/social-providers.ftl": {
+  "parsed": true
+ },
+ "keycloak.v2/login/template.ftl": {
+  "parsed": true
+ },
+ "keycloak.v2/login/terms.ftl": {
+  "parsed": true
+ },
+ "keycloak.v2/login/update-email.ftl": {
+  "parsed": true
+ },
+ "keycloak.v2/login/user-profile-commons.ftl": {
+  "parsed": true
+ },
+ "keycloak.v2/login/webauthn-authenticate.ftl": {
+  "parsed": true
+ },
+ "keycloak.v2/login/webauthn-error.ftl": {
+  "parsed": true
+ },
+ "keycloak.v2/login/webauthn-register.ftl": {
+  "parsed": true
+ },
+ "keycloak/welcome/index.ftl": {
+  "parsed": true
+ }
+}

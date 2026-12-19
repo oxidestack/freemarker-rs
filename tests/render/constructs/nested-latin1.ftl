@@ -1,0 +1,1 @@
+<#include "latin1.ftl">|<#include "utf8.ftl">

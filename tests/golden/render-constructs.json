@@ -1,0 +1,626 @@
+{
+ "c-format-camel-case": {
+  "output": "&lt;a&gt; |"
+ },
+ "c-format-custom": {
+  "error": "freemarker.core.Configurable$SettingValueAssignmentException: Failed to set FreeMarker configuration setting \"c_format\" to value \"@nope\"; see cause exception.\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #setting c_format=\"@nope\"  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "c-format-default": {
+  "error": "freemarker.core.Configurable$SettingValueAssignmentException: Failed to set FreeMarker configuration setting \"c_format\" to value \"default\"; see cause exception.\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #setting c_format=\"default\"  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "c-format-default-upper": {
+  "error": "freemarker.template.TemplateException: It's not allowed to set \"c_format\" to \"DEFAULT\" in a template. Use a standard c format name (\"JavaScript or JSON\", \"JSON\", \"JavaScript\", \"Java\", \"XS\", \"legacy\"), or registered custom  c format name after a \"@\".\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #setting c_format=\"DEFAULT\"  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "c-format-in-macro-is-global": {
+  "output": "&quot;x&quot; Infinity"
+ },
+ "c-format-java": {
+  "output": "1 -1.5 0.0000123 12345678.9 1E20 1E-10 100000000000000000000 123456789012345678901234567890 7 12345678901 0.1 3 123456789012345678901234567890 0.000012345 Double.POSITIVE_INFINITY Double.NEGATIVE_INFINITY Double.NaN 1.5E300 0.0000125 12345678.25 0\n&quot;a\\&quot;b&#39;c&lt;/d&gt;\\u0007 &lt;!e]]&gt;&quot; &quot;x&quot; &quot;&quot; true false null|&quot;&quot;\n1.5 Double.POSITIVE_INFINITY 0.1 Double.NaN\nDouble.NEGATIVE_INFINITY -2.5\ntrue false"
+ },
+ "c-format-javascript": {
+  "output": "1 -1.5 0.0000123 12345678.9 1E20 1E-10 100000000000000000000 123456789012345678901234567890 7 12345678901 0.1 3 123456789012345678901234567890 0.000012345 Infinity -Infinity NaN 1.5E300 0.0000125 12345678.25 0\n&quot;a\\&quot;b&#39;c&lt;\\/d&gt;\\x07\\u2028\\x3C!e]]\\&gt;&quot; &quot;x&quot; &quot;&quot; true false null|&quot;&quot;\n1.5 Infinity 0.1 NaN\n-Infinity -2.5\ntrue false"
+ },
+ "c-format-javascript-or-json": {
+  "output": "1 -1.5 0.0000123 12345678.9 1E20 1E-10 100000000000000000000 123456789012345678901234567890 7 12345678901 0.1 3 123456789012345678901234567890 0.000012345 Infinity -Infinity NaN 1.5E300 0.0000125 12345678.25 0\n&quot;a\\&quot;b&#39;c&lt;\\/d&gt;\\u0007\\u2028\\u003C!e]]\\u003E&quot; &quot;x&quot; &quot;&quot; true false null|&quot;&quot;\n1.5 Infinity 0.1 NaN\n-Infinity -2.5\ntrue false"
+ },
+ "c-format-json": {
+  "output": "1 -1.5 0.0000123 12345678.9 1E20 1E-10 100000000000000000000 123456789012345678901234567890 7 12345678901 0.1 3 123456789012345678901234567890 0.000012345 Infinity -Infinity NaN 1.5E300 0.0000125 12345678.25 0\n&quot;a\\&quot;b&#39;c&lt;\\/d&gt;\\u0007\\u2028\\u003C!e]]\\u003E&quot; &quot;x&quot; &quot;&quot; true false null|&quot;&quot;\n1.5 Infinity 0.1 NaN\n-Infinity -2.5\ntrue false"
+ },
+ "c-format-legacy": {
+  "output": "1 -1.5 0.0000123 12345678.9 100000000000000000000 0.0000000001 100000000000000000000 123456789012345678901234567890 7 12345678901 0.1 3 123456789012345678901234567890 0.000012345 ∞ -∞ NaN 1500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 0.0000125 12345678.25 -0\n&quot;a\\&quot;b&#39;c&lt;\\/d&gt;\\u0007\\u2028\\u003C!e]]\\u003E&quot; &quot;x&quot; &quot;&quot; true false null|&quot;&quot;\n1.5 ∞ 0.1 NaN\n-∞ -2.5\ntrue false"
+ },
+ "c-format-lowercase-json": {
+  "error": "freemarker.template.TemplateException: It's not allowed to set \"c_format\" to \"json\" in a template. Use a standard c format name (\"JavaScript or JSON\", \"JSON\", \"JavaScript\", \"Java\", \"XS\", \"legacy\"), or registered custom  c format name after a \"@\".\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #setting c_format=\"json\"  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "c-format-non-string-target": {
+  "error": "freemarker.core.UnexpectedTypeException: For \"?c\" left-hand operand: Expected a number, boolean, or string, but this has evaluated to a sequence (wrapper: f.t.SimpleSequence):\n==> [1]  [in template \"t.ftl\" at line 1, column 29]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${[1]?c}  [in template \"t.ftl\" at line 1, column 27]\n----"
+ },
+ "c-format-string-escapes": {
+  "output": "JavaScript or JSON: &quot;\\u0000\\u001F\\u007F  \\\\ &#39;q&#39; \\&quot;q\\&quot; &lt;\\/ \\u003C? ]]\\u003E --\\u003E ퟿&quot;\nJSON: &quot;\\u0000\\u001F\\u007F  \\\\ &#39;q&#39; \\&quot;q\\&quot; &lt;\\/ \\u003C? ]]\\u003E --\\u003E ퟿&quot;\nJavaScript: &quot;\\x00\\x1F\\x7F  \\\\ &#39;q&#39; \\&quot;q\\&quot; &lt;\\/ \\x3C? ]]\\&gt; --\\&gt; ퟿&quot;\nJava: &quot;\\u0000\\u001f  \\\\ &#39;q&#39; \\&quot;q\\&quot; &lt;/ &lt;? ]]&gt; --&gt; ퟿&quot;\nXS: \u0000\u001f  \\ &#39;q&#39; &quot;q&quot; &lt;/ &lt;? ]]&gt; --&gt; ퟿\nlegacy: &quot;\\u0000\\u001F\\u007F  \\\\ &#39;q&#39; \\&quot;q\\&quot; &lt;\\/ \\u003C? ]]\\u003E --\\u003E ퟿&quot;\n"
+ },
+ "c-format-switch-back": {
+  "output": "Double.NaN Double.NaN NaN Double.NaN NaN Double.NaN"
+ },
+ "c-format-unknown": {
+  "error": "freemarker.template.TemplateException: It's not allowed to set \"c_format\" to \"nope\" in a template. Use a standard c format name (\"JavaScript or JSON\", \"JSON\", \"JavaScript\", \"Java\", \"XS\", \"legacy\"), or registered custom  c format name after a \"@\".\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #setting c_format=\"nope\"  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "c-format-unset": {
+  "output": "1 -1.5 0.0000123 12345678.9 100000000000000000000 0.0000000001 100000000000000000000 123456789012345678901234567890 7 12345678901 0.1 3 123456789012345678901234567890 0.000012345 ∞ -∞ NaN 1500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 0.0000125 12345678.25 -0\n&quot;a\\&quot;b&#39;c&lt;\\/d&gt;\\u0007\\u2028\\u003C!e]]\\u003E&quot; &quot;x&quot; &quot;&quot; true false null|&quot;&quot;\n1.5 ∞ 0.1 NaN\n-∞ -2.5\ntrue false"
+ },
+ "c-format-xs": {
+  "output": "1 -1.5 0.0000123 12345678.9 1E20 1E-10 100000000000000000000 123456789012345678901234567890 7 12345678901 0.1 3 123456789012345678901234567890 0.000012345 INF -INF NaN 1.5E300 0.0000125 12345678.25 0\na&quot;b&#39;c&lt;/d&gt;\u0007 &lt;!e]]&gt; x  true false |\n1.5 INF 0.1 NaN\n-INF -2.5\ntrue false"
+ },
+ "classic-arithmetic": {
+  "error": "freemarker.core.InvalidReferenceException: The following has evaluated to null or missing:\n==> x  [in template \"t.ftl\" at line 1, column 37]\n\n----\nTip: If the failing expression is known to legally refer to something that's sometimes null or missing, either specify a default value like myOptionalVar!myDefault, or use <#if myOptionalVar??>when-present<#else>when-missing</#if>. (These only cover the last step of the expression; to cover the whole expression, use parenthesis: (myOptionalVar.foo)!myDefault, (myOptionalVar.foo)??\n----\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${x - 1}  [in template \"t.ftl\" at line 1, column 35]\n----"
+ },
+ "classic-assignment": {
+  "output": "[] true[1][1][q]"
+ },
+ "classic-assignment-increment": {
+  "error": "freemarker.core.InvalidReferenceException: The target variable of the assignment, \"x\", was null or missing in the template namespace, and the \"++\" operator must get its value from there before assigning to it.\n\n----\nTip: If the target variable is known to be legally null or missing sometimes, instead of something like <#assign x += 1>, you could write <#if x??><#assign x += 1></#if> or <#assign x = (x!0) + 1>\n----\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #assign x++  [in template \"t.ftl\" at line 1, column 35]\n----"
+ },
+ "classic-assignment-numeric": {
+  "error": "freemarker.core.InvalidReferenceException: The target variable of the assignment, \"x\", was null or missing in the template namespace, and the \"-=\" operator must get its value from there before assigning to it.\n\n----\nTip: If the target variable is known to be legally null or missing sometimes, instead of something like <#assign x += 1>, you could write <#if x??><#assign x += 1></#if> or <#assign x = (x!0) + 1>\n----\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #assign x -= 1  [in template \"t.ftl\" at line 1, column 35]\n----"
+ },
+ "classic-booleans": {
+  "output": "[true] [] [] [true] [false] []"
+ },
+ "classic-comparisons": {
+  "output": "true true false true true false true"
+ },
+ "classic-conditions": {
+  "output": "f f t f t t f false true false"
+ },
+ "classic-escaped": {
+  "output": "[] [&lt;b&gt;] [] [&lt;]"
+ },
+ "classic-hash-key-null": {
+  "output": ""
+ },
+ "classic-list": {
+  "output": "|s|3false|a|[a]|empty"
+ },
+ "classic-literals": {
+  "output": "3 1 n 2 2 n a,b"
+ },
+ "classic-macro-default-null": {
+  "output": "[n]"
+ },
+ "classic-macro-params": {
+  "output": "1 22 C|1 22 C|1Q"
+ },
+ "classic-method-arg": {
+  "error": "freemarker.core._TemplateModelException: ?substring(...) expects a number as argument #1, but received a Null.\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"abc\"?substring(x)}  [in template \"t.ftl\" at line 1, column 35]\n----"
+ },
+ "classic-mode2-booleans": {
+  "output": "[true] [] []"
+ },
+ "classic-null-interpolation": {
+  "output": "[] [] [] [empty-key] [a] [b]"
+ },
+ "classic-null-off": {
+  "error": "freemarker.core.InvalidReferenceException: The following has evaluated to null or missing:\n==> x  [in template \"t.ftl\" at line 1, column 38]\n\n----\nTip: If the failing expression is known to legally refer to something that's sometimes null or missing, either specify a default value like myOptionalVar!myDefault, or use <#if myOptionalVar??>when-present<#else>when-missing</#if>. (These only cover the last step of the expression; to cover the whole expression, use parenthesis: (myOptionalVar.foo)!myDefault, (myOptionalVar.foo)??\n----\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${x}  [in template \"t.ftl\" at line 1, column 36]\n----"
+ },
+ "classic-root-based-include": {
+  "output": "root-inc"
+ },
+ "classic-setting--1": {
+  "error": "freemarker.core.Configurable$SettingValueAssignmentException: Failed to set FreeMarker configuration setting \"classic_compatible\" to value \"-1\"; see cause exception.\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #setting classic_compatible=\"-1\"  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "classic-setting-0": {
+  "error": "freemarker.core.InvalidReferenceException: The following has evaluated to null or missing:\n==> x  [in template \"t.ftl\" at line 1, column 37]\n\n----\nTip: If the failing expression is known to legally refer to something that's sometimes null or missing, either specify a default value like myOptionalVar!myDefault, or use <#if myOptionalVar??>when-present<#else>when-missing</#if>. (These only cover the last step of the expression; to cover the whole expression, use parenthesis: (myOptionalVar.foo)!myDefault, (myOptionalVar.foo)??\n----\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${x}  [in template \"t.ftl\" at line 1, column 35]\n----"
+ },
+ "classic-setting-1": {
+  "output": "[]"
+ },
+ "classic-setting-3": {
+  "error": "freemarker.core.Configurable$SettingValueAssignmentException: Failed to set FreeMarker configuration setting \"classic_compatible\" to value \"3\"; see cause exception.\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #setting classic_compatible=\"3\"  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "classic-setting-Y": {
+  "output": "[]"
+ },
+ "classic-setting-f": {
+  "error": "freemarker.core.InvalidReferenceException: The following has evaluated to null or missing:\n==> x  [in template \"t.ftl\" at line 1, column 37]\n\n----\nTip: If the failing expression is known to legally refer to something that's sometimes null or missing, either specify a default value like myOptionalVar!myDefault, or use <#if myOptionalVar??>when-present<#else>when-missing</#if>. (These only cover the last step of the expression; to cover the whole expression, use parenthesis: (myOptionalVar.foo)!myDefault, (myOptionalVar.foo)??\n----\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${x}  [in template \"t.ftl\" at line 1, column 35]\n----"
+ },
+ "classic-setting-maybe": {
+  "error": "freemarker.core.Configurable$SettingValueAssignmentException: Failed to set FreeMarker configuration setting \"classic_compatible\" to value \"maybe\"; see cause exception.\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #setting classic_compatible=\"maybe\"  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "classic-setting-plus2": {
+  "output": "[]"
+ },
+ "classic-setting-qtrueq": {
+  "output": "[]"
+ },
+ "classic-setting-yes": {
+  "output": "[]"
+ },
+ "cn-unset": {
+  "output": "null 1"
+ },
+ "drop-while": {
+  "output": "3,2,4"
+ },
+ "drop-while-all": {
+  "output": "1,5,3,2,4"
+ },
+ "drop-while-camel": {
+  "output": "[]"
+ },
+ "drop-while-string-target": {
+  "error": "freemarker.core.NonSequenceOrCollectionException: For \"?drop_while(...)\" left-hand operand: Expected a sequence or collection, but this has evaluated to a string (wrapper: f.t.SimpleScalar):\n==> 'abc'  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"abc\"?drop_while(c -> true)}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "eager-errors-unwrapped": {
+  "error": "freemarker.core._TemplateModelException: The element mapper function has returned no return value (has returned null).\nThe blamed expression:\n==> x -> missing  [in template \"t.ftl\" at line 1, column 21]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #assign x = xs?map(x -> missing)  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "eager-hash-keys": {
+  "output": "a,b"
+ },
+ "eager-of-lazy": {
+  "output": ""
+ },
+ "eager-type": {
+  "output": "true false"
+ },
+ "fallback-in-macro": {
+  "error": "java.lang.NullPointerException: Cannot invoke \"freemarker.template.TemplateSequenceModel.size()\" because \"this.nodeNamespaces\" is null"
+ },
+ "fallback-in-uncalled-macro": {
+  "output": "ok"
+ },
+ "fallback-outside-macro": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"t.ftl\" in line 1, column 2:\nCannot fall back outside a macro."
+ },
+ "filter-assign": {
+  "output": "3 1 1,5,3"
+ },
+ "filter-chain": {
+  "output": "30,20,40"
+ },
+ "filter-empty": {
+  "output": "[]"
+ },
+ "filter-function": {
+  "output": "5,3,4"
+ },
+ "filter-function-no-params": {
+  "error": "freemarker.core._MiscTemplateException: Function \"f\" only accepts 0 parameters, but got 1.\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #function f()  [in template \"t.ftl\" in function \"f\" at line 1, column 1]\n\t- Reached through: ${[\"x\"]?filter(f)}  [in template \"t.ftl\" at line 1, column 26]\n----"
+ },
+ "filter-function-returns-nothing": {
+  "error": "freemarker.core._TemplateModelException: The filter expression has returned no value (has returned null), rather than a boolean.\nThe blamed expression:\n==> f  [in template \"t.ftl\" at line 1, column 43]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${[\"x\"]?filter(f)}  [in template \"t.ftl\" at line 1, column 28]\n----"
+ },
+ "filter-function-three-params": {
+  "error": "freemarker.core._MiscTemplateException: When calling function \"f\", required parameter \"y\" (parameter #2) was not specified.\n\n----\nTip: If the omission was deliberate, you may consider making the parameter optional in the macro by specifying a default value for it, like <#macro macroName paramName=defaultExpr>)\n----\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #function f(x, y, z)  [in template \"t.ftl\" in function \"f\" at line 1, column 1]\n\t- Reached through: ${[\"x\"]?filter(f)}  [in template \"t.ftl\" at line 1, column 32]\n----"
+ },
+ "filter-hash": {
+  "error": "freemarker.core.NonSequenceOrCollectionException: For \"?filter(...)\" left-hand operand: Expected a sequence or collection, but this has evaluated to an extended_hash (wrapper: f.t.SimpleHash):\n==> hash  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${hash?filter(x -> true)?join(\",\")}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "filter-index": {
+  "output": "3"
+ },
+ "filter-lambda": {
+  "output": "b,bb"
+ },
+ "filter-lambda-error": {
+  "error": "freemarker.core._TemplateModelException: Failed to transform element\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${ns?filter(n -> n?upper_case)?join(\"...  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "filter-lambda-outside-builtin": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"t.ftl\" in line 1, column 16:\nEncountered \"->\", but was expecting one of these patterns:\n    \".\"\n    \"..\"\n    <DOT_DOT_LESS>\n    \"..*\"\n    \"?\"\n    \"??\"\n    \"!\"\n    \"[\"\n    \"(\"\n    \"in\"\n    \">\"\n    <EMPTY_DIRECTIVE_END>\n    <TERMINATING_EXCLAM>"
+ },
+ "filter-lambda-returns-number": {
+  "error": "freemarker.core._TemplateModelException: The filter expression had to return a boolean value, but it returned a number (wrapper: f.t.SimpleNumber) instead.\nThe blamed expression:\n==> it -> 1  [in template \"t.ftl\" at line 1, column 16]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${[\"x\"]?filter(it -> 1)}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "filter-lambda-scope": {
+  "output": "a outer"
+ },
+ "filter-list": {
+  "output": "1,5,3"
+ },
+ "filter-list-else": {
+  "output": "none"
+ },
+ "filter-macro": {
+  "error": "freemarker.core._MiscTemplateException: A macro cannot be called in an expression. (Functions can be.)\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${[\"x\"]?filter(m)}  [in template \"t.ftl\" at line 1, column 22]\n----"
+ },
+ "filter-method": {
+  "output": "a,c"
+ },
+ "filter-no-args": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"t.ftl\" in line 1, column 12:\n?filter(...) requires exactly 1 parameters"
+ },
+ "filter-no-params": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"t.ftl\" in line 1, column 13:\n?filter(...) parameter lambda expression must declare exactly 1 parameter, but it declared 0."
+ },
+ "filter-non-callable": {
+  "error": "freemarker.core.NonMethodException: For \"?filter(...)\" argument value: Expected a method or function or lambda expression, but this has evaluated to a number (wrapper: f.t.SimpleNumber):\n==> 1  [in template \"t.ftl\" at line 1, column 13]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${[]?filter(1)}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "filter-null-elements": {
+  "output": "a,b 1"
+ },
+ "filter-number-target": {
+  "error": "freemarker.core.NonSequenceOrCollectionException: For \"?filter(...)\" left-hand operand: Expected a sequence or collection, but this has evaluated to a number (wrapper: f.t.SimpleNumber):\n==> 1  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${1?filter(it -> true)}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "filter-parenthesized": {
+  "output": "5,3,4"
+ },
+ "filter-range": {
+  "output": "3,6,9"
+ },
+ "filter-string-literal-seq": {
+  "output": "x,xz"
+ },
+ "filter-two-args": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"t.ftl\" in line 1, column 12:\n?filter(...) requires exactly 1 parameters"
+ },
+ "filter-two-params": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"t.ftl\" in line 1, column 13:\n?filter(...) parameter lambda expression must declare exactly 1 parameter, but it declared 2."
+ },
+ "import-latin1-with-include": {
+  "output": "[true]"
+ },
+ "include-cp1251": {
+  "output": "Привет\n"
+ },
+ "include-cp1251-lowercase": {
+  "output": "Привет\n"
+ },
+ "include-declares-latin1": {
+  "output": "café\n"
+ },
+ "include-declares-latin1-read-as-latin1": {
+  "output": "café\n"
+ },
+ "include-declares-utf8-read-as-latin1": {
+  "output": "café\n"
+ },
+ "include-default-utf8": {
+  "output": "café €\n"
+ },
+ "include-encoding-and-parse": {
+  "output": "café árvíztûrõ ${x!\"-\"}\n"
+ },
+ "include-encoding-expression": {
+  "output": "café árvíztûrõ -\n"
+ },
+ "include-encoding-number": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"t.ftl\" in line 1, column 33:\nExpected a string as the value of the \"encoding\" argument"
+ },
+ "include-inherits-encoding": {
+  "output": "café árvíztûrõ -\n|cafÃ© â¬\n"
+ },
+ "include-latin1": {
+  "output": "café árvíztûrõ y\n"
+ },
+ "include-latin1-alias": {
+  "output": "café árvíztûrõ -\n"
+ },
+ "include-latin1-as-utf8": {
+  "output": "caf� �rv�zt�r� -\n"
+ },
+ "include-unknown-encoding": {
+  "error": "freemarker.core._MiscTemplateException: Template inclusion failed (for parameter value \"latin1.ftl\"):\nno-such-charset\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #include \"latin1.ftl\" encoding=\"no-su...  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "include-utf16": {
+  "output": "café\n"
+ },
+ "include-utf8-as-latin1": {
+  "output": "cafÃ© â¬\n"
+ },
+ "lambda-escape": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"t.ftl\" in line 1, column 1:\nUsing the \"escape\" directive (legacy escaping) is not allowed when auto-escaping is on with a markup output format (HTML), to avoid confusion and double-escaping mistakes."
+ },
+ "lambda-in-macro": {
+  "output": "54"
+ },
+ "lambda-null-hides-outer": {
+  "output": "a,n,b"
+ },
+ "lazy-first-filter": {
+  "output": "5 1"
+ },
+ "lazy-function-output": {
+  "output": "(1)(5)(3)(2)(4)"
+ },
+ "lazy-has-next-filter": {
+  "output": "1,5,3,2"
+ },
+ "lazy-hash-keys": {
+  "output": "a,b 2"
+ },
+ "lazy-index": {
+  "output": "50 [none]"
+ },
+ "lazy-list-break": {
+  "output": "15"
+ },
+ "lazy-list-break-filter": {
+  "output": "1"
+ },
+ "lazy-list-hash-vars": {
+  "error": "freemarker.core.NonSequenceOrCollectionException: The value you try to list is a sequence+collection (wrapper: f.c.LazilyGeneratedCollectionModelWithUnknownSize), thus you must specify only one loop variable after the \"as\" (there's no separate key and value).\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #list ns?filter(n -> n > 2) as k, v  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "lazy-list-items": {
+  "output": "[5 3 4]"
+ },
+ "lazy-parenthesized": {
+  "output": "5,3,4 5"
+ },
+ "lazy-seq-contains-early": {
+  "output": "true"
+ },
+ "lazy-sequence": {
+  "output": "3 3 true"
+ },
+ "lazy-size-filter-transforms": {
+  "error": "freemarker.core._TemplateModelException: Failed to transform element\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${xs?filter(x -> missing)?size}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "lazy-size-limit": {
+  "error": "freemarker.core._TemplateModelException: Failed to transform element\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${(ns?filter(n -> (n == 5)?then(true,...  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "lazy-size-limit-reversed": {
+  "output": "true"
+ },
+ "lazy-size-map-no-transform": {
+  "output": "4"
+ },
+ "lazy-size-no-limit": {
+  "error": "freemarker.core._TemplateModelException: Failed to transform element\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${(ns?filter(n -> (n == 1)?then(true,...  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "lazy-take-while-stops": {
+  "output": "1 2"
+ },
+ "localized-import": {
+  "output": "lib|lib"
+ },
+ "localized-include": {
+  "output": "en|de_AT|de|bare|en"
+ },
+ "localized-main": {
+  "output": "en"
+ },
+ "localized-missing": {
+  "error": "freemarker.core._MiscTemplateException: Template inclusion failed (for parameter value \"localized-none.ftl\"):\nTemplate not found for name \"localized-none.ftl\".\nThe name was interpreted by this TemplateLoader: MultiTemplateLoader(loader1 = Reference$DirectoryTemplateLoader@126253fd, loader2 = Reference$DirectoryTemplateLoader@57db2b13).\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #include \"localized-none.ftl\"  [in template \"t.ftl\" at line 1, column 26]\n----"
+ },
+ "localized-names-and-error": {
+  "error": "freemarker.core.InvalidReferenceException: The following has evaluated to null or missing:\n==> missing  [in template \"localized-err_de.ftl\" at line 1, column 52]\n\n----\nTip: If the failing expression is known to legally refer to something that's sometimes null or missing, either specify a default value like myOptionalVar!myDefault, or use <#if myOptionalVar??>when-present<#else>when-missing</#if>. (These only cover the last step of the expression; to cover the whole expression, use parenthesis: (myOptionalVar.foo)!myDefault, (myOptionalVar.foo)??\n----\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${missing}  [in template \"localized-err_de.ftl\" at line 1, column 50]\n\t- Reached through: #include \"localized-err.ftl\"  [in template \"t.ftl\" at line 1, column 26]\n----"
+ },
+ "localized-no-extension": {
+  "output": "en-noext"
+ },
+ "map-error": {
+  "error": "freemarker.core._TemplateModelException: Failed to transform element\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${xs?map(x -> x + 1 - 1)?join(\",\")}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "map-function": {
+  "output": "1,25,9,4,16"
+ },
+ "map-function-two-params": {
+  "error": "freemarker.core._TemplateModelException: Failed to transform element\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${[\"x\"]?map(f)?join(\",\")}  [in template \"t.ftl\" at line 1, column 41]\n----"
+ },
+ "map-index": {
+  "output": "4 5"
+ },
+ "map-lambda": {
+  "output": "A,B,C,BB"
+ },
+ "map-method": {
+  "output": "[a],[b],[c],[bb]"
+ },
+ "map-number-target": {
+  "error": "freemarker.core.NonSequenceOrCollectionException: For \"?map(...)\" left-hand operand: Expected a sequence or collection, but this has evaluated to a number (wrapper: f.t.SimpleNumber):\n==> 1  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${1?map(x -> x)}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "map-numbers-format": {
+  "output": "1.5 0.75 1"
+ },
+ "map-sequence-builtins": {
+  "output": "8,4,6,10,2 1,2,3,4,5"
+ },
+ "map-to-null": {
+  "error": "freemarker.core._TemplateModelException: Failed to transform element\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #list xs?map(x -> missing) as y  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "map-to-null-join": {
+  "error": "freemarker.core._TemplateModelException: Failed to transform element\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${xs?map(x -> missing)?join(\",\")}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "map-to-sequences": {
+  "output": "11"
+ },
+ "min-max": {
+  "output": "1 5 1.5 3"
+ },
+ "min-max-all-null": {
+  "error": "freemarker.core._TemplateModelException: Failed to transform element\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${seqWithNull?map(x -> missing)?max!\"...  [in template \"t.ftl\" at line 1, column 2]\n----"
+ },
+ "min-max-booleans": {
+  "error": "freemarker.core._MiscTemplateException: Can't use operator \"less-than\" on boolean values.\nThe blamed expression:\n==> [true, false]?min  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${[true, false]?min}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "min-max-dates": {
+  "output": "2020"
+ },
+ "min-max-empty": {
+  "output": "[none] [none]"
+ },
+ "min-max-empty-error": {
+  "error": "freemarker.core.InvalidReferenceException: The following has evaluated to null or missing:\n==> empty?min  [in template \"t.ftl\" at line 1, column 3]\n\n----\nTip: If the failing expression is known to legally refer to something that's sometimes null or missing, either specify a default value like myOptionalVar!myDefault, or use <#if myOptionalVar??>when-present<#else>when-missing</#if>. (These only cover the last step of the expression; to cover the whole expression, use parenthesis: (myOptionalVar.foo)!myDefault, (myOptionalVar.foo)??\n----\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${empty?min}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "min-max-equal": {
+  "output": "2 2"
+ },
+ "min-max-hash-target": {
+  "error": "freemarker.core.NonSequenceOrCollectionException: For \"?max\" left-hand operand: Expected a sequence or collection, but this has evaluated to an extended_hash (wrapper: f.t.SimpleHash):\n==> hash  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${hash?max}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "min-max-lambda-chain": {
+  "output": "2 -1"
+ },
+ "min-max-mixed-types": {
+  "error": "freemarker.core._MiscTemplateException: Can't compare values of these types. Allowed comparisons are between two numbers, two strings, two dates, or two booleans.\nLeft hand operand is a string (wrapper: f.t.SimpleScalar).\nRight hand operand is a number (wrapper: f.t.SimpleNumber).\nThe blamed expression:\n==> [1, 'a']?max  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${[1, \"a\"]?max}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "min-max-nulls": {
+  "error": "freemarker.core._MiscTemplateException: Can't compare values of these types. Allowed comparisons are between two numbers, two strings, two dates, or two booleans.\nLeft hand operand is a number (wrapper: f.t.SimpleNumber).\nRight hand operand is a sequence+extended_hash+string (wrapper: f.c.DefaultToExpression$EmptyStringAndSequenceAndHash).\nThe blamed expression:\n==> [missing!, 2, missing!, 1]?min  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${[missing!, 2, missing!, 1]?min}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "min-max-number-target": {
+  "error": "freemarker.core.NonSequenceOrCollectionException: For \"?min\" left-hand operand: Expected a sequence or collection, but this has evaluated to a number (wrapper: f.t.SimpleNumber):\n==> 1  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${1?min}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "min-max-range": {
+  "output": "3 7"
+ },
+ "min-max-strings": {
+  "error": "freemarker.core._MiscTemplateException: Can't use operator \"less-than\" on string values.\nThe blamed expression:\n==> xs?min  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${xs?min}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "node-missing": {
+  "output": "none false"
+ },
+ "node-missing-error": {
+  "error": "freemarker.core.InvalidReferenceException: The following has evaluated to null or missing:\n==> .node  [in template \"t.ftl\" at line 1, column 3]\n\n----\nTip: If the failing expression is known to legally refer to something that's sometimes null or missing, either specify a default value like myOptionalVar!myDefault, or use <#if myOptionalVar??>when-present<#else>when-missing</#if>. (These only cover the last step of the expression; to cover the whole expression, use parenthesis: (myOptionalVar.foo)!myDefault, (myOptionalVar.foo)??\n----\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${.node}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "recurse-hash-using-number": {
+  "error": "freemarker.core.NonNodeException: For \"#recurse\" node: Expected a node, but this has evaluated to an extended_hash (wrapper: f.t.SimpleHash):\n==> x  [in template \"t.ftl\" at line 1, column 11]\n\n----\nTip: node\n----\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #recurse x using 3  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "recurse-missing": {
+  "error": "freemarker.core._TemplateModelException: The target node of recursion is missing or null.\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #recurse x  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "recurse-outside-visit": {
+  "error": "freemarker.core._TemplateModelException: The target node of recursion is missing or null.\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #recurse  [in template \"t.ftl\" at line 1, column 2]\n----"
+ },
+ "recurse-string": {
+  "error": "freemarker.core.NonNodeException: For \"#recurse\" node: Expected a node, but this has evaluated to a string (wrapper: f.t.SimpleScalar):\n==> x  [in template \"t.ftl\" at line 1, column 11]\n\n----\nTip: node\n----\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #recurse x  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "recurse-using-existing-lib": {
+  "error": "freemarker.core._TemplateModelException: The target node of recursion is missing or null.\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #recurse using \"latin1.ftl\"  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "recurse-using-missing-lib": {
+  "error": "freemarker.template.TemplateNotFoundException: Template not found for name \"nope.ftl\".\nThe name was interpreted by this TemplateLoader: Reference$DirectoryTemplateLoader@d29f28."
+ },
+ "recurse-using-missing-lib-list": {
+  "error": "freemarker.core._MiscTemplateException: Couldn't import library \"nope.ftl\": Template not found for name \"nope.ftl\".\nThe name was interpreted by this TemplateLoader: Reference$DirectoryTemplateLoader@3514a4c0.\nThe blamed expression:\n==> 'nope.ftl'  [in template \"t.ftl\" at line 1, column 18]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #recurse using [\"nope.ftl\"]  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "recurse-using-number": {
+  "error": "freemarker.core.NonSequenceException: For \"#recurse\" namespace: Expected a sequence, but this has evaluated to a number (wrapper: f.t.SimpleNumber):\n==> 3  [in template \"t.ftl\" at line 1, column 17]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #recurse using 3  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "relative-include": {
+  "output": "classic/inc"
+ },
+ "take-drop-list": {
+  "output": "bcbb ab"
+ },
+ "take-while": {
+  "output": "1,5"
+ },
+ "take-while-camel": {
+  "output": "1,5,3,2,4"
+ },
+ "take-while-error": {
+  "error": "freemarker.core._TemplateModelException: Failed to transform element\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${ns?take_while(n -> \"x\")?join(\",\")}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "take-while-function": {
+  "output": "a,b,c"
+ },
+ "take-while-none": {
+  "output": "[]"
+ },
+ "visit-expression": {
+  "error": "freemarker.core.NonNodeException: For \"#visit\" node: Expected a node, but this has evaluated to a string (wrapper: f.t.SimpleScalar):\n==> x?is_node?string('y','n')  [in template \"t.ftl\" at line 1, column 9]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #visit x?is_node?string(\"y\", \"n\")  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "visit-hash": {
+  "error": "freemarker.core.NonNodeException: For \"#visit\" node: Expected a node, but this has evaluated to an extended_hash (wrapper: f.t.SimpleHash):\n==> x  [in template \"t.ftl\" at line 1, column 9]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #visit x  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "visit-missing": {
+  "error": "freemarker.core.InvalidReferenceException: The following has evaluated to null or missing:\n==> x  [in template \"t.ftl\" at line 1, column 9]\n\n----\nTip: If the failing expression is known to legally refer to something that's sometimes null or missing, either specify a default value like myOptionalVar!myDefault, or use <#if myOptionalVar??>when-present<#else>when-missing</#if>. (These only cover the last step of the expression; to cover the whole expression, use parenthesis: (myOptionalVar.foo)!myDefault, (myOptionalVar.foo)??\n----\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #visit x  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "visit-number-using": {
+  "error": "freemarker.core.NonNodeException: For \"#visit\" node: Expected a node, but this has evaluated to a number (wrapper: f.t.SimpleNumber):\n==> 1  [in template \"t.ftl\" at line 1, column 9]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #visit 1 using \"nope.ftl\"  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "visit-recovered": {
+  "output": "For &quot;#visit&quot; node: Expected a node, but this has evaluated to a number (wrapper: f.t.SimpleNumber):\n==&gt; x  [in template &quot;t.ftl&quot; at line 1, column 19]\n\n----\nFTL stack trace (&quot;~&quot; means nesting-related):\n\t- Failed at: #visit x  [in template &quot;t.ftl&quot; at line 1, column 11]\n----"
+ },
+ "visit-sequence-using-number": {
+  "error": "freemarker.core.NonNodeException: For \"#visit\" node: Expected a node, but this has evaluated to a sequence (wrapper: f.t.SimpleSequence):\n==> x  [in template \"t.ftl\" at line 1, column 9]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #visit x using 3  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "visit-string": {
+  "error": "freemarker.core.NonNodeException: For \"#visit\" node: Expected a node, but this has evaluated to a string (wrapper: f.t.SimpleScalar):\n==> x  [in template \"t.ftl\" at line 1, column 9]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #visit x  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "with-args-args-var": {
+  "output": "12"
+ },
+ "with-args-args-var-function": {
+  "output": "3"
+ },
+ "with-args-args-var-positional": {
+  "error": "freemarker.core._MiscTemplateException: The macro can only by called with named arguments, because it uses both .args and a non-empty catch-all parameter.\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #macro w others...  [in template \"t.ftl\" in macro \"w\" at line 1, column 32]\n\t- Reached through: @w 1, 2  [in template \"t.ftl\" at line 1, column 84]\n----"
+ },
+ "with-args-catch-all-collision": {
+  "output": "1b=3"
+ },
+ "with-args-chained": {
+  "output": "(a=2 b=2)"
+ },
+ "with-args-end-tag": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"t.ftl\" in line 1, column 76:\nUnexpected end of file reached. You have an unclosed @.... Check if the FreeMarker end-tags are present, and aren't malformed. (Note that FreeMarker end-tags must have # or @ after the / character.)"
+ },
+ "with-args-function": {
+  "output": "a=1 b=2 n=0 a=1 b=2 n=3 a=9 b=1 n=0"
+ },
+ "with-args-function-as-directive": {
+  "error": "freemarker.core._MiscTemplateException: Routine \"f\" is a function, not a directive. Functions can only be called from expressions, like in ${f()}, ${x + f()} or <@someDirective someParam=f() />.\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: @f?with_args([1])  [in template \"t.ftl\" at line 1, column 256]\n----"
+ },
+ "with-args-function-named": {
+  "error": "freemarker.core._TemplateModelException: When applied on a function, ?with_args can't have a hash argument. Use a sequence argument.\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${f?with_args({\"a\": 1})()}  [in template \"t.ftl\" at line 1, column 256]\n----"
+ },
+ "with-args-hash-non-string-keys": {
+  "output": "[a=1 b=2]"
+ },
+ "with-args-is-method": {
+  "output": "false true true false"
+ },
+ "with-args-last-macro-named": {
+  "output": "[a=1 b=2 d=4 c=3] [a=1 b=2 c=3 d=4]"
+ },
+ "with-args-last-macro-positional": {
+  "output": "(a=7 b=8 1 2) (a=7 b=3)"
+ },
+ "with-args-macro-as-function": {
+  "error": "freemarker.core._MiscTemplateException: A macro cannot be called in an expression. (Functions can be.)\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${m?with_args([1])()}  [in template \"t.ftl\" at line 1, column 256]\n----"
+ },
+ "with-args-macro-call-positional-into-named": {
+  "error": "freemarker.core.NonSequenceOrCollectionException: The value you try to list is a sequence (wrapper: f.t.SimpleSequence), thus you must specify only one loop variable after the \"as\" (there's no separate key and value).\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #list others as k, v  [in template \"t.ftl\" in macro \"m\" at line 1, column 41]\n\t- Reached through: @m?with_args({\"a\": 1}) 5  [in template \"t.ftl\" at line 1, column 256]\n----"
+ },
+ "with-args-macro-named": {
+  "output": "[a=1 b=2 c=3] [a=1 b=5]"
+ },
+ "with-args-macro-named-override": {
+  "output": "[a=1 b=9]"
+ },
+ "with-args-macro-positional": {
+  "output": "(a=1 b=2 3) (a=1 b=2 7 8)"
+ },
+ "with-args-macro-positional-into-no-catch-all": {
+  "error": "freemarker.core._MiscTemplateException: Macro \"q\" only accepts 1 parameters, but got 2.\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #macro?with_args(...) q a  [in template \"t.ftl\" in macro \"q\" at line 1, column 1]\n\t- Reached through: @q?with_args([1, 2])  [in template \"t.ftl\" at line 1, column 26]\n----"
+ },
+ "with-args-macro-unknown-named": {
+  "error": "freemarker.core._MiscTemplateException: Macro \"q\" has no parameter with name \"z\". Valid parameter names are: a\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #macro?with_args(...) q a  [in template \"t.ftl\" in macro \"q\" at line 1, column 1]\n\t- Reached through: @q?with_args({\"a\": 1, \"z\": 2})  [in template \"t.ftl\" at line 1, column 26]\n----"
+ },
+ "with-args-method": {
+  "output": "[x,y,z] [z,x]"
+ },
+ "with-args-method-named": {
+  "error": "freemarker.core._TemplateModelException: When applied on a method, ?with_args can't have a hash argument. Use a sequence argument.\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${m?with_args({\"a\": 1})()}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "with-args-named-into-positional-call": {
+  "error": "freemarker.core._TemplateModelException: When applied on a function, ?with_args can't have a hash argument. Use a sequence argument.\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${q?with_args({\"a\": 1})(2)}  [in template \"t.ftl\" at line 1, column 45]\n----"
+ },
+ "with-args-nested": {
+  "output": "[36]"
+ },
+ "with-args-no-arg": {
+  "error": "freemarker.core._TemplateModelException: ?with_args(...) expects 1 argument but has received none.\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: @m?with_args()  [in template \"t.ftl\" at line 1, column 256]\n----"
+ },
+ "with-args-sequence-into-named-only": {
+  "output": "12"
+ },
+ "with-args-two-args": {
+  "error": "freemarker.core._TemplateModelException: ?with_args(...) expects 1 argument but has received 2.\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: @m?with_args([1], [2])  [in template \"t.ftl\" at line 1, column 256]\n----"
+ },
+ "with-args-wrong-arg": {
+  "error": "freemarker.core._TemplateModelException: ?with_args(...) expects an extended hash or sequence as argument #1, but received a number (wrapper: f.t.SimpleNumber).\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: @m?with_args(1)  [in template \"t.ftl\" at line 1, column 256]\n----"
+ },
+ "with-args-wrong-type-target": {
+  "error": "freemarker.core.UnexpectedTypeException: For \"?with_args\" left-hand operand: Expected a macro, function, directive, or method, but this has evaluated to a string (wrapper: f.t.SimpleScalar):\n==> 'x'  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"x\"?with_args([1])}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ }
+}

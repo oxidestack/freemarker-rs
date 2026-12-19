@@ -1,0 +1,1129 @@
+[
+ {
+  "name": "unclosed-if.ftl",
+  "source": "<#if x>a"
+ },
+ {
+  "name": "unclosed-list.ftl",
+  "source": "<#list xs as x>${x}"
+ },
+ {
+  "name": "unclosed-if-in-list.ftl",
+  "source": "<#list xs as x><#if x>a</#list>"
+ },
+ {
+  "name": "unclosed-macro.ftl",
+  "source": "<#macro m>a"
+ },
+ {
+  "name": "unclosed-assign-block.ftl",
+  "source": "<#assign x>a"
+ },
+ {
+  "name": "unclosed-interpolation.ftl",
+  "source": "a ${x"
+ },
+ {
+  "name": "unclosed-interpolation-eof-space.ftl",
+  "source": "a ${x "
+ },
+ {
+  "name": "unclosed-paren.ftl",
+  "source": "${(x}"
+ },
+ {
+  "name": "unclosed-bracket.ftl",
+  "source": "${x[1}"
+ },
+ {
+  "name": "unclosed-hash.ftl",
+  "source": "${{'a':1}"
+ },
+ {
+  "name": "unclosed-tag.ftl",
+  "source": "<#if x"
+ },
+ {
+  "name": "unclosed-user-directive.ftl",
+  "source": "<@m>a"
+ },
+ {
+  "name": "unclosed-comment.ftl",
+  "source": "<#-- a"
+ },
+ {
+  "name": "unclosed-noparse.ftl",
+  "source": "<#noparse>a"
+ },
+ {
+  "name": "unclosed-switch.ftl",
+  "source": "<#switch x><#case 1>a"
+ },
+ {
+  "name": "unclosed-attempt.ftl",
+  "source": "<#attempt>a<#recover>b"
+ },
+ {
+  "name": "unclosed-escape.ftl",
+  "source": "<#escape x as x?html>a"
+ },
+ {
+  "name": "unclosed-compress.ftl",
+  "source": "<#compress>a"
+ },
+ {
+  "name": "eof-in-expression.ftl",
+  "source": "${"
+ },
+ {
+  "name": "eof-after-dot.ftl",
+  "source": "${a."
+ },
+ {
+  "name": "empty.ftl",
+  "source": ""
+ },
+ {
+  "name": "only-text.ftl",
+  "source": "hello"
+ },
+ {
+  "name": "end-if-without-if.ftl",
+  "source": "a</#if>"
+ },
+ {
+  "name": "end-list-in-if.ftl",
+  "source": "<#if x>a</#list>"
+ },
+ {
+  "name": "end-macro-for-function.ftl",
+  "source": "<#function f>a</#macro>"
+ },
+ {
+  "name": "end-function-for-macro.ftl",
+  "source": "<#macro m>a</#function>"
+ },
+ {
+  "name": "end-local-for-assign.ftl",
+  "source": "<#assign x>a</#local>"
+ },
+ {
+  "name": "end-global-for-assign.ftl",
+  "source": "<#assign x>a</#global>"
+ },
+ {
+  "name": "user-directive-end-mismatch.ftl",
+  "source": "<@foo>a</@bar>"
+ },
+ {
+  "name": "user-directive-end-for-expression.ftl",
+  "source": "<@foo[0]>a</@foo>"
+ },
+ {
+  "name": "user-directive-end-ok.ftl",
+  "source": "<@foo.bar>a</@foo.bar>"
+ },
+ {
+  "name": "else-outside-if.ftl",
+  "source": "a<#else>b"
+ },
+ {
+  "name": "elseif-outside-if.ftl",
+  "source": "a<#elseif x>b"
+ },
+ {
+  "name": "else-in-list-in-if.ftl",
+  "source": "<#if x><#list xs as y>a<#else>b<#else>c</#list></#if>"
+ },
+ {
+  "name": "elseif-after-else.ftl",
+  "source": "<#if x>a<#else>b<#elseif y>c</#if>"
+ },
+ {
+  "name": "recover-without-attempt.ftl",
+  "source": "a<#recover>b"
+ },
+ {
+  "name": "case-outside-switch.ftl",
+  "source": "<#case 1>a"
+ },
+ {
+  "name": "end-tag-in-expression.ftl",
+  "source": "<#if x </#if>"
+ },
+ {
+  "name": "unknown-directive.ftl",
+  "source": "<#foo>"
+ },
+ {
+  "name": "unknown-directive-set.ftl",
+  "source": "<#set x = 1>"
+ },
+ {
+  "name": "unknown-directive-elif.ftl",
+  "source": "<#elif x>"
+ },
+ {
+  "name": "unknown-directive-for.ftl",
+  "source": "<#for x in xs>"
+ },
+ {
+  "name": "unknown-directive-end.ftl",
+  "source": "</#foo>"
+ },
+ {
+  "name": "malformed-list.ftl",
+  "source": "<#list>"
+ },
+ {
+  "name": "malformed-if.ftl",
+  "source": "<#if>"
+ },
+ {
+  "name": "malformed-assign.ftl",
+  "source": "<#assign>"
+ },
+ {
+  "name": "unknown-directive-square.ftl",
+  "source": "[#foo]"
+ },
+ {
+  "name": "unknown-after-square-established.ftl",
+  "source": "[#if x][/#if]<#foo>"
+ },
+ {
+  "name": "square-tags.ftl",
+  "source": "[#if x]a[#else]b[/#if]"
+ },
+ {
+  "name": "square-tag-angle-end.ftl",
+  "source": "[#if x>a[/#if]"
+ },
+ {
+  "name": "angle-tag-square-end.ftl",
+  "source": "<#if x]a</#if>"
+ },
+ {
+  "name": "square-end-tag-angle.ftl",
+  "source": "[#if x]a[/#if>"
+ },
+ {
+  "name": "ftl-header-square.ftl",
+  "source": "[#ftl]\n[#if x]a[/#if]"
+ },
+ {
+  "name": "non-strict-tag-text.ftl",
+  "source": "<if x>a</if>"
+ },
+ {
+  "name": "bad-expression-start.ftl",
+  "source": "${*x}"
+ },
+ {
+  "name": "bad-operator.ftl",
+  "source": "${a %% b}"
+ },
+ {
+  "name": "missing-operand.ftl",
+  "source": "${a +}"
+ },
+ {
+  "name": "double-comma.ftl",
+  "source": "${f(a,,b)}"
+ },
+ {
+  "name": "bad-dot.ftl",
+  "source": "${a.1}"
+ },
+ {
+  "name": "dot-keyword-ok.ftl",
+  "source": "${a.in} ${a.as} ${a.true}"
+ },
+ {
+  "name": "dot-lt.ftl",
+  "source": "${a.\\lt}"
+ },
+ {
+  "name": "number-literal-hash.ftl",
+  "source": "${1.a}"
+ },
+ {
+  "name": "string-literal-dot.ftl",
+  "source": "${'a'.b}"
+ },
+ {
+  "name": "boolean-literal-arith.ftl",
+  "source": "${true + 1} ${true * 2}"
+ },
+ {
+  "name": "string-arith.ftl",
+  "source": "${'a' * 2}"
+ },
+ {
+  "name": "list-equality.ftl",
+  "source": "${[1] == [1]}"
+ },
+ {
+  "name": "hash-key-number.ftl",
+  "source": "${{1: 2}}"
+ },
+ {
+  "name": "and-string.ftl",
+  "source": "${'a' && true}"
+ },
+ {
+  "name": "not-number.ftl",
+  "source": "${!1}"
+ },
+ {
+  "name": "range-string.ftl",
+  "source": "${('a'..'b')?size}"
+ },
+ {
+  "name": "range-ok.ftl",
+  "source": "${(1..3)?size} ${(1..<3)?size} ${(1..*3)?size} ${(1..)?is_sequence?c}"
+ },
+ {
+  "name": "hash-in-interpolation.ftl",
+  "source": "${{'a': 1}}"
+ },
+ {
+  "name": "list-in-interpolation.ftl",
+  "source": "${[1, 2]}"
+ },
+ {
+  "name": "numerical-interpolation-string.ftl",
+  "source": "#{'a'}"
+ },
+ {
+  "name": "numerical-interpolation-format.ftl",
+  "source": "#{1; m2M1}"
+ },
+ {
+  "name": "numerical-interpolation-format-bad.ftl",
+  "source": "#{1; x2}"
+ },
+ {
+  "name": "numerical-interpolation-format-ok.ftl",
+  "source": "#{1.5; m1M2}"
+ },
+ {
+  "name": "numerical-interpolation-too-many.ftl",
+  "source": "#{1; m51}"
+ },
+ {
+  "name": "misplaced-interpolation.ftl",
+  "source": "${${x}}"
+ },
+ {
+  "name": "misplaced-interpolation-in-tag.ftl",
+  "source": "<#if ${x}>a</#if>"
+ },
+ {
+  "name": "misplaced-square-interpolation.ftl",
+  "source": "${[=x]}"
+ },
+ {
+  "name": "unexpected-closing-curly.ftl",
+  "source": "<#if x}>a</#if>"
+ },
+ {
+  "name": "unexpected-closing-paren.ftl",
+  "source": "${a)}"
+ },
+ {
+  "name": "lexical-error-hash.ftl",
+  "source": "${a # b}"
+ },
+ {
+  "name": "lexical-error-backtick.ftl",
+  "source": "${a ` b}"
+ },
+ {
+  "name": "lexical-error-at-eof.ftl",
+  "source": "${a\n#"
+ },
+ {
+  "name": "lexical-error-emoji.ftl",
+  "source": "${a 😀}"
+ },
+ {
+  "name": "lexical-error-tab-column.ftl",
+  "source": "\t\t${a ~ b}"
+ },
+ {
+  "name": "lexical-error-crlf-line.ftl",
+  "source": "a\r\nb\r\n${a ~ b}"
+ },
+ {
+  "name": "unclosed-string.ftl",
+  "source": "${'abc}"
+ },
+ {
+  "name": "unclosed-string-double.ftl",
+  "source": "<#assign x = \"abc>\n"
+ },
+ {
+  "name": "unclosed-raw-string.ftl",
+  "source": "${r'abc}"
+ },
+ {
+  "name": "string-bad-escape.ftl",
+  "source": "${'a\\qb'}"
+ },
+ {
+  "name": "string-bad-hex-escape.ftl",
+  "source": "${'a\\xg'}"
+ },
+ {
+  "name": "string-trailing-backslash.ftl",
+  "source": "${'a\\\\'}"
+ },
+ {
+  "name": "string-escapes-ok.ftl",
+  "source": "${'\\n\\t\\x41\\l\\g\\a\\{\\=\\''}"
+ },
+ {
+  "name": "string-interpolation-error.ftl",
+  "source": "${'a ${b +} c'}"
+ },
+ {
+  "name": "string-interpolation-lexical.ftl",
+  "source": "${'a ${b # c} d'}"
+ },
+ {
+  "name": "string-interpolation-ok.ftl",
+  "source": "${'a ${b} #{c} d'}"
+ },
+ {
+  "name": "string-interpolation-unclosed.ftl",
+  "source": "${'a ${b'}"
+ },
+ {
+  "name": "expression-comment.ftl",
+  "source": "${a <#-- c --> + b}"
+ },
+ {
+  "name": "expression-comment-square.ftl",
+  "source": "${a [#-- c --] + b}"
+ },
+ {
+  "name": "default-to.ftl",
+  "source": "${a!} ${a!'x'} ${(a.b)!} ${a??}"
+ },
+ {
+  "name": "lambda-outside.ftl",
+  "source": "${x -> x}"
+ },
+ {
+  "name": "lambda-filter.ftl",
+  "source": "${xs?filter(x -> x > 1)?size}"
+ },
+ {
+  "name": "lambda-two-params.ftl",
+  "source": "${xs?filter((x, y) -> x)?size}"
+ },
+ {
+  "name": "map-two-args.ftl",
+  "source": "${xs?map(a, b)?size}"
+ },
+ {
+  "name": "unknown-builtin.ftl",
+  "source": "${x?foo}"
+ },
+ {
+  "name": "unknown-builtin-camel.ftl",
+  "source": "${x?isString} ${x?fooBar}"
+ },
+ {
+  "name": "builtin-html-autoesc.ftl",
+  "source": "${x?html}"
+ },
+ {
+  "name": "builtin-html-plain.txt",
+  "source": "${x?html}"
+ },
+ {
+  "name": "builtin-no-esc-plain.txt",
+  "source": "${x?no_esc}"
+ },
+ {
+  "name": "builtin-esc-ok.ftl",
+  "source": "${x?esc} ${x?no_esc}"
+ },
+ {
+  "name": "then-one-arg.ftl",
+  "source": "${x?then(1)}"
+ },
+ {
+  "name": "then-ok.ftl",
+  "source": "${x?then(1, 2)}"
+ },
+ {
+  "name": "switch-one-arg.ftl",
+  "source": "${x?switch(1)}"
+ },
+ {
+  "name": "loop-var-builtin-outside.ftl",
+  "source": "${x?index}"
+ },
+ {
+  "name": "loop-var-builtin-expression.ftl",
+  "source": "<#list xs as x>${(x)?index}</#list>"
+ },
+ {
+  "name": "loop-var-builtin-ok.ftl",
+  "source": "<#list xs as x>${x?index} ${x?has_next?c}</#list>"
+ },
+ {
+  "name": "loop-var-builtin-user-directive.ftl",
+  "source": "<#list xs as x><@m ; x>${x?index}</@m></#list>"
+ },
+ {
+  "name": "join-direct-call.ftl",
+  "source": "${xs?join(', ')}"
+ },
+ {
+  "name": "unknown-special-var.ftl",
+  "source": "${.foo}"
+ },
+ {
+  "name": "special-var-ok.ftl",
+  "source": "${.now} ${.output_format} ${.auto_esc?c}"
+ },
+ {
+  "name": "special-var-autoescape.ftl",
+  "source": "${.auto_escape}"
+ },
+ {
+  "name": "args-outside-macro.ftl",
+  "source": "${.args}"
+ },
+ {
+  "name": "naming-convention-mismatch.ftl",
+  "source": "<#if x?is_string>${x?upperCase}</#if>"
+ },
+ {
+  "name": "naming-convention-mismatch-tag.ftl",
+  "source": "<#noParse>a</#noParse><#noparse>b</#noparse>"
+ },
+ {
+  "name": "naming-convention-mismatch-special.ftl",
+  "source": "${.dataModel} ${.data_model}"
+ },
+ {
+  "name": "naming-convention-camel-ok.ftl",
+  "source": "<#outputFormat 'XML'>${x?upperCase}</#outputFormat>"
+ },
+ {
+  "name": "list-without-as.ftl",
+  "source": "<#list xs>a</#list>"
+ },
+ {
+  "name": "list-items-ok.ftl",
+  "source": "<#list xs><#items as x>${x}<#sep>, </#items></#list>"
+ },
+ {
+  "name": "items-outside-list.ftl",
+  "source": "<#items as x>${x}</#items>"
+ },
+ {
+  "name": "items-in-list-as.ftl",
+  "source": "<#list xs as y><#items as x>${x}</#items></#list>"
+ },
+ {
+  "name": "list-same-loop-vars.ftl",
+  "source": "<#list h as k, k>${k}</#list>"
+ },
+ {
+  "name": "sep-outside-list.ftl",
+  "source": "<#sep>,"
+ },
+ {
+  "name": "break-outside.ftl",
+  "source": "<#break>"
+ },
+ {
+  "name": "continue-outside.ftl",
+  "source": "<#continue>"
+ },
+ {
+  "name": "break-in-switch-ok.ftl",
+  "source": "<#switch x><#case 1>a<#break></#switch>"
+ },
+ {
+  "name": "two-defaults.ftl",
+  "source": "<#switch x><#default>a<#default>b</#switch>"
+ },
+ {
+  "name": "switch-text-before-case.ftl",
+  "source": "<#switch x>a<#case 1>b</#switch>"
+ },
+ {
+  "name": "switch-comment-before-case.ftl",
+  "source": "<#switch x> <#-- c --> <#case 1>b</#switch>"
+ },
+ {
+  "name": "return-outside.ftl",
+  "source": "<#return>"
+ },
+ {
+  "name": "return-value-in-macro.ftl",
+  "source": "<#macro m><#return 1></#macro>"
+ },
+ {
+  "name": "return-without-value-in-function.ftl",
+  "source": "<#function f><#return></#function>"
+ },
+ {
+  "name": "nested-outside-macro.ftl",
+  "source": "<#nested>"
+ },
+ {
+  "name": "fallback-outside-macro.ftl",
+  "source": "<#fallback>"
+ },
+ {
+  "name": "local-outside-macro.ftl",
+  "source": "<#local x = 1>"
+ },
+ {
+  "name": "nested-macros.ftl",
+  "source": "<#macro a><#macro b></#macro></#macro>"
+ },
+ {
+  "name": "macro-param-order.ftl",
+  "source": "<#macro m a=1 b></#macro>"
+ },
+ {
+  "name": "macro-catch-all-default.ftl",
+  "source": "<#macro m a...=1></#macro>"
+ },
+ {
+  "name": "macro-catch-all-not-last.ftl",
+  "source": "<#macro m a... b></#macro>"
+ },
+ {
+  "name": "macro-ok.ftl",
+  "source": "<#macro m a b=1 c...>${a}</#macro><@m a=1/>"
+ },
+ {
+  "name": "assign-namespace-global.ftl",
+  "source": "<#global x = 1 in ns>"
+ },
+ {
+  "name": "assign-multi-ok.ftl",
+  "source": "<#assign x = 1, y = 2 z++ w += 3>"
+ },
+ {
+  "name": "assign-in-ok.ftl",
+  "source": "<#assign x = 1 in ns>"
+ },
+ {
+  "name": "include-bad-param.ftl",
+  "source": "<#include 'a.ftl' foo=1>"
+ },
+ {
+  "name": "include-ok.ftl",
+  "source": "<#include 'a.ftl' parse=false ignore_missing=true>"
+ },
+ {
+  "name": "import-no-as.ftl",
+  "source": "<#import 'a.ftl'>"
+ },
+ {
+  "name": "noescape-without-escape.ftl",
+  "source": "<#noescape>a</#noescape>"
+ },
+ {
+  "name": "escape-plain.txt",
+  "source": "<#escape x as x?html>${a}<#noescape>${b}</#noescape></#escape>"
+ },
+ {
+  "name": "escape-lambda-placeholder.txt",
+  "source": "<#escape x as xs?filter(x -> x)>${a}</#escape>"
+ },
+ {
+  "name": "autoesc-plain.txt",
+  "source": "<#autoesc>${a}</#autoesc>"
+ },
+ {
+  "name": "outputformat-unknown.ftl",
+  "source": "<#outputformat 'foo'>a</#outputformat>"
+ },
+ {
+  "name": "outputformat-not-literal.ftl",
+  "source": "<#outputformat x>a</#outputformat>"
+ },
+ {
+  "name": "outputformat-number.ftl",
+  "source": "<#outputformat 1>a</#outputformat>"
+ },
+ {
+  "name": "outputformat-combined.ftl",
+  "source": "<#outputformat '{RTF}'>${x}</#outputformat>"
+ },
+ {
+  "name": "outputformat-combined-bad.ftl",
+  "source": "<#outputformat '{RTF'>${x}</#outputformat>"
+ },
+ {
+  "name": "outputformat-combined-nonmarkup.ftl",
+  "source": "<#outputformat '{plainText}'>${x}</#outputformat>"
+ },
+ {
+  "name": "setting-unknown.ftl",
+  "source": "<#setting foo = 1>"
+ },
+ {
+  "name": "setting-not-allowed.ftl",
+  "source": "<#setting template_loader = 1>"
+ },
+ {
+  "name": "setting-ok.ftl",
+  "source": "<#setting locale = 'en_US'>"
+ },
+ {
+  "name": "call-legacy.ftl",
+  "source": "<#call m 1 2>"
+ },
+ {
+  "name": "transform-ok.ftl",
+  "source": "<#transform t a=1>x</#transform>"
+ },
+ {
+  "name": "visit-recurse-ok.ftl",
+  "source": "<#visit n using ns><#recurse><#recurse n>"
+ },
+ {
+  "name": "trim-directives.ftl",
+  "source": "a  <#t>\n  b <#lt>\n<#rt>  c\n<#nt>d"
+ },
+ {
+  "name": "comment-nested.ftl",
+  "source": "<#comment>a<#if</#comment>"
+ },
+ {
+  "name": "noparse-content.ftl",
+  "source": "<#noparse><#if x>${y}</#noparse>"
+ },
+ {
+  "name": "terse-comment-square-in-angle.ftl",
+  "source": "<#-- a --]--> b"
+ },
+ {
+  "name": "sep-tag-as-text.ftl",
+  "source": "<sep>"
+ },
+ {
+  "name": "ftl-header-unknown-param.ftl",
+  "source": "<#ftl foo=1>"
+ },
+ {
+  "name": "ftl-header-charset.ftl",
+  "source": "<#ftl charset='UTF-8'>"
+ },
+ {
+  "name": "ftl-header-strip-whitespace-bad.ftl",
+  "source": "<#ftl strip_whitespace='maybe'>"
+ },
+ {
+  "name": "ftl-header-strip-whitespace-number.ftl",
+  "source": "<#ftl strip_whitespace=1>"
+ },
+ {
+  "name": "ftl-header-strip-whitespace-identifier.ftl",
+  "source": "<#ftl strip_whitespace=x>"
+ },
+ {
+  "name": "ftl-header-output-format-bad.ftl",
+  "source": "<#ftl output_format='foo'>"
+ },
+ {
+  "name": "ftl-header-output-format-number.ftl",
+  "source": "<#ftl output_format=1>"
+ },
+ {
+  "name": "ftl-header-auto-esc-plain.txt",
+  "source": "<#ftl auto_esc=true>"
+ },
+ {
+  "name": "ftl-header-ns-prefixes-bad.ftl",
+  "source": "<#ftl ns_prefixes=1>"
+ },
+ {
+  "name": "ftl-header-ns-prefixes-ok.ftl",
+  "source": "<#ftl ns_prefixes={'e': 'http://example.com'}>"
+ },
+ {
+  "name": "ftl-header-ns-prefixes-N.ftl",
+  "source": "<#ftl ns_prefixes={'N': 'http://example.com'}>"
+ },
+ {
+  "name": "ftl-header-attributes-ok.ftl",
+  "source": "<#ftl attributes={'a': 1}>"
+ },
+ {
+  "name": "ftl-header-after-text.ftl",
+  "source": "a<#ftl>"
+ },
+ {
+  "name": "ftl-header-encoding-ok.ftl",
+  "source": "<#ftl encoding='UTF-8'>a"
+ },
+ {
+  "name": "ftl-header-strip-text.ftl",
+  "source": "<#ftl strip_text=true>a<#if x>b</#if>"
+ },
+ {
+  "name": "ftl-header-strict-syntax-off.ftl",
+  "source": "<#ftl strict_syntax=false><if x>a</if>"
+ },
+ {
+  "name": "ftl-header-whitespace-first.ftl",
+  "source": "  <#ftl>a"
+ },
+ {
+  "name": "unified-call-body-params.ftl",
+  "source": "<@m a=1; x, y>${x}</@m>"
+ },
+ {
+  "name": "unified-call-positional.ftl",
+  "source": "<@m 1 2 3/>"
+ },
+ {
+  "name": "unified-call-named-then-positional.ftl",
+  "source": "<@m a=1 2/>"
+ },
+ {
+  "name": "unified-call-bad-end.ftl",
+  "source": "<@m a=1>"
+ },
+ {
+  "name": "hash-literal-ok.ftl",
+  "source": "${{'a': 1, 'b': 2}['a']}"
+ },
+ {
+  "name": "method-call-ok.ftl",
+  "source": "${f(1, 2)(3)}"
+ },
+ {
+  "name": "relational-in-tag.ftl",
+  "source": "<#if a > b>x</#if>"
+ },
+ {
+  "name": "relational-in-paren.ftl",
+  "source": "<#if (a > b)>x</#if>"
+ },
+ {
+  "name": "gt-escaped.ftl",
+  "source": "<#if a gt b && c lte d>x</#if>"
+ },
+ {
+  "name": "interpolation-dollar-in-text.ftl",
+  "source": "a $ b # c { d"
+ },
+ {
+  "name": "square-interpolation-legacy.ftl",
+  "source": "a [=x] b"
+ },
+ {
+  "name": "empty-directive-end.ftl",
+  "source": "<#if x/>a</#if>"
+ },
+ {
+  "name": "ws-stripping-ok.ftl",
+  "source": "<#if x>\n  a\n</#if>\n  <#list xs as x>\n${x}\n</#list>\n"
+ },
+ {
+  "name": "outputformat-boolean.ftl",
+  "source": "<#outputformat true>a</#outputformat>"
+ },
+ {
+  "name": "outputformat-list.ftl",
+  "source": "<#outputformat [1]>a</#outputformat>"
+ },
+ {
+  "name": "outputformat-hash.ftl",
+  "source": "<#outputformat {'a': 1}>a</#outputformat>"
+ },
+ {
+  "name": "outputformat-range.ftl",
+  "source": "<#outputformat 1..3>a</#outputformat>"
+ },
+ {
+  "name": "outputformat-concat-ok.ftl",
+  "source": "<#outputformat 'X' + 'ML'>${x}</#outputformat>"
+ },
+ {
+  "name": "ftl-header-output-format-identifier.ftl",
+  "source": "<#ftl output_format=x>"
+ },
+ {
+  "name": "ftl-header-strip-whitespace-dot.ftl",
+  "source": "<#ftl strip_whitespace=a.b>"
+ },
+ {
+  "name": "ftl-header-strip-whitespace-special.ftl",
+  "source": "<#ftl strip_whitespace=.now>"
+ },
+ {
+  "name": "ftl-header-strip-whitespace-builtin.ftl",
+  "source": "<#ftl strip_whitespace=x?c>"
+ },
+ {
+  "name": "ftl-header-strip-whitespace-yes.ftl",
+  "source": "<#ftl strip_whitespace='yes'>"
+ },
+ {
+  "name": "ftl-header-auto-esc-string.ftl",
+  "source": "<#ftl auto_esc='yes'>"
+ },
+ {
+  "name": "ftl-header-ns-prefixes-default.ftl",
+  "source": "<#ftl ns_prefixes={'D': 'http://a', 'x': 'http://b'}>"
+ },
+ {
+  "name": "ftl-header-ns-prefixes-same-uri.ftl",
+  "source": "<#ftl ns_prefixes={'a': 'http://a', 'b': 'http://a'}>"
+ },
+ {
+  "name": "ftl-header-ns-prefixes-number.ftl",
+  "source": "<#ftl ns_prefixes={'a': 1}>"
+ },
+ {
+  "name": "ftl-header-encoding-number.ftl",
+  "source": "<#ftl encoding=1>"
+ },
+ {
+  "name": "auto-square-tags.ftl",
+  "source": "[#if x]a[#else]b[/#if]",
+  "settings": {
+   "tag_syntax": "auto_detect"
+  }
+ },
+ {
+  "name": "auto-square-angle-end.ftl",
+  "source": "[#if x>a[/#if]",
+  "settings": {
+   "tag_syntax": "auto_detect"
+  }
+ },
+ {
+  "name": "auto-square-then-angle.ftl",
+  "source": "[#if x]a</#if>",
+  "settings": {
+   "tag_syntax": "auto_detect"
+  }
+ },
+ {
+  "name": "auto-unknown-square.ftl",
+  "source": "[#foo]",
+  "settings": {
+   "tag_syntax": "auto_detect"
+  }
+ },
+ {
+  "name": "auto-angle-square-end.ftl",
+  "source": "<#if x]a</#if>",
+  "settings": {
+   "tag_syntax": "auto_detect"
+  }
+ },
+ {
+  "name": "auto-square-list.ftl",
+  "source": "[#list xs as x]${x}[#sep], [/#list]<#if>",
+  "settings": {
+   "tag_syntax": "auto_detect"
+  }
+ },
+ {
+  "name": "auto-square-user-directive.ftl",
+  "source": "[@m a=1; x]${x}[/@m]",
+  "settings": {
+   "tag_syntax": "auto_detect"
+  }
+ },
+ {
+  "name": "auto-square-comment.ftl",
+  "source": "[#-- c --]<#if>",
+  "settings": {
+   "tag_syntax": "auto_detect"
+  }
+ },
+ {
+  "name": "auto-square-unclosed.ftl",
+  "source": "[#if x]a",
+  "settings": {
+   "tag_syntax": "auto_detect"
+  }
+ },
+ {
+  "name": "auto-ftl-header-square.ftl",
+  "source": "[#ftl]\n[#if x]a[/#if]<#if>",
+  "settings": {
+   "tag_syntax": "auto_detect"
+  }
+ },
+ {
+  "name": "square-syntax-tags.ftl",
+  "source": "[#if x]a[/#if]<#if x>b</#if>",
+  "settings": {
+   "tag_syntax": "square_bracket"
+  }
+ },
+ {
+  "name": "square-syntax-error.ftl",
+  "source": "[#if x]a[/#list]",
+  "settings": {
+   "tag_syntax": "square_bracket"
+  }
+ },
+ {
+  "name": "square-syntax-gt.ftl",
+  "source": "[#if x > 1]a[/#if]",
+  "settings": {
+   "tag_syntax": "square_bracket"
+  }
+ },
+ {
+  "name": "square-interp-ok.ftl",
+  "source": "a [=x] ${y} #{z}",
+  "settings": {
+   "interpolation_syntax": "square_bracket"
+  }
+ },
+ {
+  "name": "square-interp-error.ftl",
+  "source": "a [=x}",
+  "settings": {
+   "interpolation_syntax": "square_bracket"
+  }
+ },
+ {
+  "name": "square-interp-unclosed.ftl",
+  "source": "a [=x + ",
+  "settings": {
+   "interpolation_syntax": "square_bracket"
+  }
+ },
+ {
+  "name": "square-interp-in-string.ftl",
+  "source": "${'[=x]'}[='a[=x]b']",
+  "settings": {
+   "interpolation_syntax": "square_bracket"
+  }
+ },
+ {
+  "name": "square-interp-tag-end.ftl",
+  "source": "<#if x]a</#if>",
+  "settings": {
+   "interpolation_syntax": "square_bracket"
+  }
+ },
+ {
+  "name": "dollar-interp.ftl",
+  "source": "${x} #{y} [=z]",
+  "settings": {
+   "interpolation_syntax": "dollar"
+  }
+ },
+ {
+  "name": "camel-config-legacy-name.ftl",
+  "source": "${x?is_string}",
+  "settings": {
+   "naming_convention": "camel_case"
+  }
+ },
+ {
+  "name": "legacy-config-camel-name.ftl",
+  "source": "${x?isString}",
+  "settings": {
+   "naming_convention": "legacy"
+  }
+ },
+ {
+  "name": "camel-config-tag.ftl",
+  "source": "<#noparse>a</#noparse>",
+  "settings": {
+   "naming_convention": "camel_case"
+  }
+ },
+ {
+  "name": "ici-2332-unclosed-comment.ftl",
+  "source": "<#-- a",
+  "settings": {
+   "incompatible_improvements": "2.3.32"
+  }
+ },
+ {
+  "name": "ici-2332-unclosed-noparse.ftl",
+  "source": "<#noparse>a",
+  "settings": {
+   "incompatible_improvements": "2.3.32"
+  }
+ },
+ {
+  "name": "ici-2332-tag-end.ftl",
+  "source": "<#if x]a</#if>",
+  "settings": {
+   "incompatible_improvements": "2.3.32"
+  }
+ },
+ {
+  "name": "ici-2332-end-tag-end.ftl",
+  "source": "<#if x>a</#if]",
+  "settings": {
+   "incompatible_improvements": "2.3.32"
+  }
+ },
+ {
+  "name": "ici-2332-empty-end.ftl",
+  "source": "<@m/]",
+  "settings": {
+   "incompatible_improvements": "2.3.32"
+  }
+ },
+ {
+  "name": "ici-2332-unknown-directive-text.ftl",
+  "source": "a<#foo>",
+  "settings": {
+   "incompatible_improvements": "2.3.32"
+  }
+ },
+ {
+  "name": "ici-2332-ftlh.ftlh",
+  "source": "${x?html}",
+  "settings": {
+   "incompatible_improvements": "2.3.32"
+  }
+ },
+ {
+  "name": "ici-2332-macro-break.ftl",
+  "source": "<#list xs as x><#macro m><#break></#macro></#list>",
+  "settings": {
+   "incompatible_improvements": "2.3.32"
+  }
+ },
+ {
+  "name": "non-strict.ftl",
+  "source": "<if x>a</if><#if y>b</#if>",
+  "settings": {
+   "strict_syntax": "false"
+  }
+ },
+ {
+  "name": "non-strict-camel.ftl",
+  "source": "<noParse>a</noParse>",
+  "settings": {
+   "strict_syntax": "false"
+  }
+ },
+ {
+  "name": "no-ws-stripping.ftl",
+  "source": "<#if x>\n  a\n</#if>\n",
+  "settings": {
+   "whitespace_stripping": "false"
+  }
+ }
+]

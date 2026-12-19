@@ -1,0 +1,773 @@
+{
+ "and-string.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"and-string.ftl\" in line 1, column 3:\nFound string literal: \"a\". Expecting: boolean (true/false)"
+ },
+ "angle-tag-square-end.ftl": {
+  "parsed": true
+ },
+ "args-outside-macro.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"args-outside-macro.ftl\" in line 1, column 4:\nThe \"args\" special variable must be inside a macro or function in the template source code."
+ },
+ "assign-in-ok.ftl": {
+  "parsed": true
+ },
+ "assign-multi-ok.ftl": {
+  "parsed": true
+ },
+ "assign-namespace-global.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"assign-namespace-global.ftl\" in line 1, column 16:\nCannot assign to namespace here."
+ },
+ "auto-angle-square-end.ftl": {
+  "parsed": true
+ },
+ "auto-ftl-header-square.ftl": {
+  "parsed": true
+ },
+ "auto-square-angle-end.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"auto-square-angle-end.ftl\" in line 1, column 10:\nEncountered \"/\", but was expecting one of these patterns:\n    <STRING_LITERAL>\n    <RAW_STRING>\n    \"false\"\n    \"true\"\n    <INTEGER>\n    <DECIMAL>\n    \".\"\n    \"+\"\n    \"-\"\n    \"!\"\n    \"[\"\n    \"(\"\n    \"{\"\n    <ID>"
+ },
+ "auto-square-comment.ftl": {
+  "parsed": true
+ },
+ "auto-square-list.ftl": {
+  "parsed": true
+ },
+ "auto-square-tags.ftl": {
+  "parsed": true
+ },
+ "auto-square-then-angle.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"auto-square-then-angle.ftl\" in line 1, column 14:\nUnexpected end of file reached. You have an unclosed #if. Check if the FreeMarker end-tags are present, and aren't malformed. (Note that FreeMarker end-tags must have # or @ after the / character.)"
+ },
+ "auto-square-unclosed.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"auto-square-unclosed.ftl\" in line 1, column 8:\nUnexpected end of file reached. You have an unclosed #if. Check if the FreeMarker end-tags are present, and aren't malformed. (Note that FreeMarker end-tags must have # or @ after the / character.)"
+ },
+ "auto-square-user-directive.ftl": {
+  "parsed": true
+ },
+ "auto-unknown-square.ftl": {
+  "parsed": true
+ },
+ "autoesc-plain.txt": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"autoesc-plain.txt\" in line 1, column 1:\nThe current output format can't do escaping: undefined(mimeType=null, class=f.c.UndefinedOutputFormat)"
+ },
+ "bad-dot.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"bad-dot.ftl\" in line 1, column 5:\nEncountered \"1\", but was expecting one of these patterns:\n    \"false\"\n    \"true\"\n    <LESS_THAN>\n    <LESS_THAN_EQUALS>\n    <ESCAPED_GT>\n    <ESCAPED_GTE>\n    \"*\"\n    \"**\"\n    \"in\"\n    \"as\"\n    \"using\"\n    <ID>"
+ },
+ "bad-expression-start.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"bad-expression-start.ftl\" in line 1, column 3:\nEncountered \"*\", but was expecting one of these patterns:\n    <STRING_LITERAL>\n    <RAW_STRING>\n    \"false\"\n    \"true\"\n    <INTEGER>\n    <DECIMAL>\n    \".\"\n    \"+\"\n    \"-\"\n    \"!\"\n    \"[\"\n    \"(\"\n    \"{\"\n    <ID>"
+ },
+ "bad-operator.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"bad-operator.ftl\" in line 1, column 6:\nEncountered \"%\", but was expecting one of these patterns:\n    <STRING_LITERAL>\n    <RAW_STRING>\n    \"false\"\n    \"true\"\n    <INTEGER>\n    <DECIMAL>\n    \".\"\n    \"+\"\n    \"-\"\n    \"!\"\n    \"[\"\n    \"(\"\n    \"{\"\n    <ID>"
+ },
+ "boolean-literal-arith.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"boolean-literal-arith.ftl\" in line 1, column 15:\nFound: true literal. Expecting number"
+ },
+ "break-in-switch-ok.ftl": {
+  "parsed": true
+ },
+ "break-outside.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"break-outside.ftl\" in line 1, column 1:\n<#break> must be nested inside a directive that supports it:  #list with \"as\", #items, #switch (or the deprecated #foreach)"
+ },
+ "builtin-esc-ok.ftl": {
+  "parsed": true
+ },
+ "builtin-html-autoesc.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"builtin-html-autoesc.ftl\" in line 1, column 5:\nUsing ?html (legacy escaping) is not allowed when auto-escaping is on with a markup output format (HTML), to avoid double-escaping mistakes."
+ },
+ "builtin-html-plain.txt": {
+  "parsed": true
+ },
+ "builtin-no-esc-plain.txt": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"builtin-no-esc-plain.txt\" in line 1, column 5:\n?no_esc can't be used here, as the current output format isn't a markup (escaping) format: undefined(mimeType=null, class=f.c.UndefinedOutputFormat)"
+ },
+ "call-legacy.ftl": {
+  "parsed": true
+ },
+ "camel-config-legacy-name.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"camel-config-legacy-name.ftl\" in line 1, column 5:\nNaming convention mismatch. Identifiers that are part of the template language (not the user specified ones) must use the configured naming convention, which is the camel case naming convention (like: exampleName) , but the problematic token, \"is_string\", uses a different convention."
+ },
+ "camel-config-tag.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"camel-config-tag.ftl\" in line 1, column 1:\nNaming convention mismatch. Identifiers that are part of the template language (not the user specified ones) must use the configured naming convention, which is the camel case naming convention (like: exampleName) , but the problematic token, \"<#noparse>\", uses a different convention."
+ },
+ "case-outside-switch.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"case-outside-switch.ftl\" in line 1, column 1:\nEncountered \"<#case \", but was expecting one of these patterns:\n    <EOF>\n    <ATTEMPT>\n    <IF>\n    <LIST>\n    <ITEMS>\n    <SEP>\n    <FOREACH>\n    <SWITCH>\n    <ASSIGN>\n    <GLOBALASSIGN>\n    <LOCALASSIGN>\n    <_INCLUDE>\n    <IMPORT>\n    <FUNCTION>\n    <MACRO>\n    <TRANSFORM>\n    <VISIT>\n    <STOP>\n    <RETURN>\n    <CALL>\n    <SETTING>\n    <OUTPUTFORMAT>\n    <AUTOESC>\n    <NOAUTOESC>\n    <COMPRESS>\n    <COMMENT>\n    <TERSE_COMMENT>\n    <NOPARSE>\n    <BREAK>\n    <CONTINUE>\n    <SIMPLE_RETURN>\n    <HALT>\n    <FLUSH>\n    <TRIM>\n    <LTRIM>\n    <RTRIM>\n    <NOTRIM>\n    <SIMPLE_NESTED>\n    <NESTED>\n    <SIMPLE_RECURSE>\n    <RECURSE>\n    <FALLBACK>\n    <ESCAPE>\n    <NOESCAPE>\n    <UNIFIED_CALL>\n    <STATIC_TEXT_WS>\n    <STATIC_TEXT_NON_WS>\n    <STATIC_TEXT_FALSE_ALARM>\n    \"${\"\n    \"#{\"\n    \"[=\"\n    <STATIC_TEXT_WS>"
+ },
+ "comment-nested.ftl": {
+  "parsed": true
+ },
+ "continue-outside.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"continue-outside.ftl\" in line 1, column 1:\n<#continue> must be nested inside a directive that supports it:  #list with \"as\", #items (or the deprecated #foreach)"
+ },
+ "default-to.ftl": {
+  "parsed": true
+ },
+ "dollar-interp.ftl": {
+  "parsed": true
+ },
+ "dot-keyword-ok.ftl": {
+  "parsed": true
+ },
+ "dot-lt.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"dot-lt.ftl\" in line 1, column 5:\n\\lt is not a valid identifier."
+ },
+ "double-comma.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"double-comma.ftl\" in line 1, column 7:\nEncountered \",\", but was expecting one of these patterns:\n    <STRING_LITERAL>\n    <RAW_STRING>\n    \"false\"\n    \"true\"\n    <INTEGER>\n    <DECIMAL>\n    \".\"\n    \"+\"\n    \"-\"\n    \"!\"\n    \"[\"\n    \"(\"\n    \"{\"\n    <ID>"
+ },
+ "else-in-list-in-if.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"else-in-list-in-if.ftl\" in line 1, column 32:\nEncountered \"<#else>\", which can only be used where an #if or #list could be closed, but at this place only this can be closed: \"#list\".\nWas expecting one of these patterns:\n    <ATTEMPT>\n    <IF>\n    <LIST>\n    <ITEMS>\n    <SEP>\n    <FOREACH>\n    <SWITCH>\n    <ASSIGN>\n    <GLOBALASSIGN>\n    <LOCALASSIGN>\n    <_INCLUDE>\n    <IMPORT>\n    <FUNCTION>\n    <MACRO>\n    <TRANSFORM>\n    <VISIT>\n    <STOP>\n    <RETURN>\n    <CALL>\n    <SETTING>\n    <OUTPUTFORMAT>\n    <AUTOESC>\n    <NOAUTOESC>\n    <COMPRESS>\n    <COMMENT>\n    <TERSE_COMMENT>\n    <NOPARSE>\n    <END_LIST>\n    <BREAK>\n    <CONTINUE>\n    <SIMPLE_RETURN>\n    <HALT>\n    <FLUSH>\n    <TRIM>\n    <LTRIM>\n    <RTRIM>\n    <NOTRIM>\n    <SIMPLE_NESTED>\n    <NESTED>\n    <SIMPLE_RECURSE>\n    <RECURSE>\n    <FALLBACK>\n    <ESCAPE>\n    <NOESCAPE>\n    <UNIFIED_CALL>\n    <STATIC_TEXT_WS>\n    <STATIC_TEXT_NON_WS>\n    <STATIC_TEXT_FALSE_ALARM>\n    \"${\"\n    \"#{\"\n    \"[=\""
+ },
+ "else-outside-if.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"else-outside-if.ftl\" in line 1, column 2:\nEncountered \"<#else>\", but was expecting one of these patterns:\n    <EOF>\n    <ATTEMPT>\n    <IF>\n    <LIST>\n    <ITEMS>\n    <SEP>\n    <FOREACH>\n    <SWITCH>\n    <ASSIGN>\n    <GLOBALASSIGN>\n    <LOCALASSIGN>\n    <_INCLUDE>\n    <IMPORT>\n    <FUNCTION>\n    <MACRO>\n    <TRANSFORM>\n    <VISIT>\n    <STOP>\n    <RETURN>\n    <CALL>\n    <SETTING>\n    <OUTPUTFORMAT>\n    <AUTOESC>\n    <NOAUTOESC>\n    <COMPRESS>\n    <COMMENT>\n    <TERSE_COMMENT>\n    <NOPARSE>\n    <BREAK>\n    <CONTINUE>\n    <SIMPLE_RETURN>\n    <HALT>\n    <FLUSH>\n    <TRIM>\n    <LTRIM>\n    <RTRIM>\n    <NOTRIM>\n    <SIMPLE_NESTED>\n    <NESTED>\n    <SIMPLE_RECURSE>\n    <RECURSE>\n    <FALLBACK>\n    <ESCAPE>\n    <NOESCAPE>\n    <UNIFIED_CALL>\n    <STATIC_TEXT_WS>\n    <STATIC_TEXT_NON_WS>\n    <STATIC_TEXT_FALSE_ALARM>\n    \"${\"\n    \"#{\"\n    \"[=\""
+ },
+ "elseif-after-else.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"elseif-after-else.ftl\" in line 1, column 17:\nEncountered \"<#elseif \", but was expecting one of these patterns:\n    <ATTEMPT>\n    <IF>\n    <LIST>\n    <ITEMS>\n    <SEP>\n    <FOREACH>\n    <SWITCH>\n    <ASSIGN>\n    <GLOBALASSIGN>\n    <LOCALASSIGN>\n    <_INCLUDE>\n    <IMPORT>\n    <FUNCTION>\n    <MACRO>\n    <TRANSFORM>\n    <VISIT>\n    <STOP>\n    <RETURN>\n    <CALL>\n    <SETTING>\n    <OUTPUTFORMAT>\n    <AUTOESC>\n    <NOAUTOESC>\n    <COMPRESS>\n    <COMMENT>\n    <TERSE_COMMENT>\n    <NOPARSE>\n    <END_IF>\n    <BREAK>\n    <CONTINUE>\n    <SIMPLE_RETURN>\n    <HALT>\n    <FLUSH>\n    <TRIM>\n    <LTRIM>\n    <RTRIM>\n    <NOTRIM>\n    <SIMPLE_NESTED>\n    <NESTED>\n    <SIMPLE_RECURSE>\n    <RECURSE>\n    <FALLBACK>\n    <ESCAPE>\n    <NOESCAPE>\n    <UNIFIED_CALL>\n    <STATIC_TEXT_WS>\n    <STATIC_TEXT_NON_WS>\n    <STATIC_TEXT_FALSE_ALARM>\n    \"${\"\n    \"#{\"\n    \"[=\""
+ },
+ "elseif-outside-if.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"elseif-outside-if.ftl\" in line 1, column 2:\nEncountered \"<#elseif \", but was expecting one of these patterns:\n    <EOF>\n    <ATTEMPT>\n    <IF>\n    <LIST>\n    <ITEMS>\n    <SEP>\n    <FOREACH>\n    <SWITCH>\n    <ASSIGN>\n    <GLOBALASSIGN>\n    <LOCALASSIGN>\n    <_INCLUDE>\n    <IMPORT>\n    <FUNCTION>\n    <MACRO>\n    <TRANSFORM>\n    <VISIT>\n    <STOP>\n    <RETURN>\n    <CALL>\n    <SETTING>\n    <OUTPUTFORMAT>\n    <AUTOESC>\n    <NOAUTOESC>\n    <COMPRESS>\n    <COMMENT>\n    <TERSE_COMMENT>\n    <NOPARSE>\n    <BREAK>\n    <CONTINUE>\n    <SIMPLE_RETURN>\n    <HALT>\n    <FLUSH>\n    <TRIM>\n    <LTRIM>\n    <RTRIM>\n    <NOTRIM>\n    <SIMPLE_NESTED>\n    <NESTED>\n    <SIMPLE_RECURSE>\n    <RECURSE>\n    <FALLBACK>\n    <ESCAPE>\n    <NOESCAPE>\n    <UNIFIED_CALL>\n    <STATIC_TEXT_WS>\n    <STATIC_TEXT_NON_WS>\n    <STATIC_TEXT_FALSE_ALARM>\n    \"${\"\n    \"#{\"\n    \"[=\""
+ },
+ "empty-directive-end.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"empty-directive-end.ftl\" in line 1, column 7:\nEncountered \"/>\", but was expecting one of these patterns:\n    \".\"\n    \"..\"\n    <DOT_DOT_LESS>\n    \"..*\"\n    \"?\"\n    \"??\"\n    \"!\"\n    \"[\"\n    \"(\"\n    \">\"\n    <TERMINATING_EXCLAM>"
+ },
+ "empty.ftl": {
+  "parsed": true
+ },
+ "end-function-for-macro.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"end-function-for-macro.ftl\" in line 1, column 12:\nExpected macro end tag here."
+ },
+ "end-global-for-assign.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"end-global-for-assign.ftl\" in line 1, column 13:\nMismatched assignment tags"
+ },
+ "end-if-without-if.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"end-if-without-if.ftl\" in line 1, column 2:\nEncountered \"</#if>\", but was expecting one of these patterns:\n    <EOF>\n    <ATTEMPT>\n    <IF>\n    <LIST>\n    <ITEMS>\n    <SEP>\n    <FOREACH>\n    <SWITCH>\n    <ASSIGN>\n    <GLOBALASSIGN>\n    <LOCALASSIGN>\n    <_INCLUDE>\n    <IMPORT>\n    <FUNCTION>\n    <MACRO>\n    <TRANSFORM>\n    <VISIT>\n    <STOP>\n    <RETURN>\n    <CALL>\n    <SETTING>\n    <OUTPUTFORMAT>\n    <AUTOESC>\n    <NOAUTOESC>\n    <COMPRESS>\n    <COMMENT>\n    <TERSE_COMMENT>\n    <NOPARSE>\n    <BREAK>\n    <CONTINUE>\n    <SIMPLE_RETURN>\n    <HALT>\n    <FLUSH>\n    <TRIM>\n    <LTRIM>\n    <RTRIM>\n    <NOTRIM>\n    <SIMPLE_NESTED>\n    <NESTED>\n    <SIMPLE_RECURSE>\n    <RECURSE>\n    <FALLBACK>\n    <ESCAPE>\n    <NOESCAPE>\n    <UNIFIED_CALL>\n    <STATIC_TEXT_WS>\n    <STATIC_TEXT_NON_WS>\n    <STATIC_TEXT_FALSE_ALARM>\n    \"${\"\n    \"#{\"\n    \"[=\""
+ },
+ "end-list-in-if.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"end-list-in-if.ftl\" in line 1, column 9:\nEncountered \"</#list>\", but at this place only this can be closed: \"#if\". This usually because of wrong nesting of FreeMarker directives, like a missed or malformed end-tag somewhere. (Note that FreeMarker end-tags must have # or @ after the / character.)\nWas expecting one of these patterns:\n    <ATTEMPT>\n    <IF>\n    <ELSE_IF>\n    <LIST>\n    <ITEMS>\n    <SEP>\n    <FOREACH>\n    <SWITCH>\n    <ASSIGN>\n    <GLOBALASSIGN>\n    <LOCALASSIGN>\n    <_INCLUDE>\n    <IMPORT>\n    <FUNCTION>\n    <MACRO>\n    <TRANSFORM>\n    <VISIT>\n    <STOP>\n    <RETURN>\n    <CALL>\n    <SETTING>\n    <OUTPUTFORMAT>\n    <AUTOESC>\n    <NOAUTOESC>\n    <COMPRESS>\n    <COMMENT>\n    <TERSE_COMMENT>\n    <NOPARSE>\n    <END_IF>\n    <ELSE>\n    <BREAK>\n    <CONTINUE>\n    <SIMPLE_RETURN>\n    <HALT>\n    <FLUSH>\n    <TRIM>\n    <LTRIM>\n    <RTRIM>\n    <NOTRIM>\n    <SIMPLE_NESTED>\n    <NESTED>\n    <SIMPLE_RECURSE>\n    <RECURSE>\n    <FALLBACK>\n    <ESCAPE>\n    <NOESCAPE>\n    <UNIFIED_CALL>\n    <STATIC_TEXT_WS>\n    <STATIC_TEXT_NON_WS>\n    <STATIC_TEXT_FALSE_ALARM>\n    \"${\"\n    \"#{\"\n    \"[=\""
+ },
+ "end-local-for-assign.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"end-local-for-assign.ftl\" in line 1, column 13:\nMismatched assignment tags."
+ },
+ "end-macro-for-function.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"end-macro-for-function.ftl\" in line 1, column 15:\nExpected function end tag here."
+ },
+ "end-tag-in-expression.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"end-tag-in-expression.ftl\" in line 1, column 9:\nEncountered \"/\", but was expecting one of these patterns:\n    <STRING_LITERAL>\n    <RAW_STRING>\n    \"false\"\n    \"true\"\n    <INTEGER>\n    <DECIMAL>\n    \".\"\n    \"+\"\n    \"-\"\n    \"!\"\n    \"[\"\n    \"(\"\n    \"{\"\n    <ID>"
+ },
+ "eof-after-dot.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"eof-after-dot.ftl\" in line 1, column 4:\nUnexpected end of file reached."
+ },
+ "eof-in-expression.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"eof-in-expression.ftl\" in line 1, column 2:\nUnexpected end of file reached."
+ },
+ "escape-lambda-placeholder.txt": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"escape-lambda-placeholder.txt\" in line 1, column 25:\nEscape placeholder (x) can't be used in the parameter list of a lambda expressions."
+ },
+ "escape-plain.txt": {
+  "parsed": true
+ },
+ "expression-comment-square.ftl": {
+  "parsed": true
+ },
+ "expression-comment.ftl": {
+  "parsed": true
+ },
+ "fallback-outside-macro.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"fallback-outside-macro.ftl\" in line 1, column 1:\nCannot fall back outside a macro."
+ },
+ "ftl-header-after-text.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"ftl-header-after-text.ftl\" in line 1, column 2:\nEncountered \"<#ftl>\", but was expecting one of these patterns:\n    <EOF>\n    <ATTEMPT>\n    <IF>\n    <LIST>\n    <ITEMS>\n    <SEP>\n    <FOREACH>\n    <SWITCH>\n    <ASSIGN>\n    <GLOBALASSIGN>\n    <LOCALASSIGN>\n    <_INCLUDE>\n    <IMPORT>\n    <FUNCTION>\n    <MACRO>\n    <TRANSFORM>\n    <VISIT>\n    <STOP>\n    <RETURN>\n    <CALL>\n    <SETTING>\n    <OUTPUTFORMAT>\n    <AUTOESC>\n    <NOAUTOESC>\n    <COMPRESS>\n    <COMMENT>\n    <TERSE_COMMENT>\n    <NOPARSE>\n    <BREAK>\n    <CONTINUE>\n    <SIMPLE_RETURN>\n    <HALT>\n    <FLUSH>\n    <TRIM>\n    <LTRIM>\n    <RTRIM>\n    <NOTRIM>\n    <SIMPLE_NESTED>\n    <NESTED>\n    <SIMPLE_RECURSE>\n    <RECURSE>\n    <FALLBACK>\n    <ESCAPE>\n    <NOESCAPE>\n    <UNIFIED_CALL>\n    <STATIC_TEXT_WS>\n    <STATIC_TEXT_NON_WS>\n    <STATIC_TEXT_FALSE_ALARM>\n    \"${\"\n    \"#{\"\n    \"[=\""
+ },
+ "ftl-header-attributes-ok.ftl": {
+  "parsed": true
+ },
+ "ftl-header-auto-esc-plain.txt": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"ftl-header-auto-esc-plain.txt\" in line 1, column 7:\nThe current output format can't do escaping: undefined(mimeType=null, class=f.c.UndefinedOutputFormat)"
+ },
+ "ftl-header-auto-esc-string.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"ftl-header-auto-esc-string.ftl\" in line 1, column 16:\nExpecting boolean (true/false) parameter"
+ },
+ "ftl-header-charset.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"ftl-header-charset.ftl\" in line 1, column 7:\nUnknown FTL header parameter: charset. You may meant: encoding"
+ },
+ "ftl-header-encoding-number.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"ftl-header-encoding-number.ftl\" in line 1, column 16:\nExpected a string constant for \"encoding\"."
+ },
+ "ftl-header-encoding-ok.ftl": {
+  "parsed": true
+ },
+ "ftl-header-ns-prefixes-N.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"ftl-header-ns-prefixes-N.ftl\" in line 1, column 19:\nThe prefix: N cannot be registered, it's reserved for special internal use."
+ },
+ "ftl-header-ns-prefixes-bad.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"ftl-header-ns-prefixes-bad.ftl\" in line 1, column 19:\nExpecting a hash of prefixes to namespace URI's."
+ },
+ "ftl-header-ns-prefixes-default.ftl": {
+  "parsed": true
+ },
+ "ftl-header-ns-prefixes-number.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"ftl-header-ns-prefixes-number.ftl\" in line 1, column 19:\nNon-string value in prefix to namespace hash."
+ },
+ "ftl-header-ns-prefixes-ok.ftl": {
+  "parsed": true
+ },
+ "ftl-header-ns-prefixes-same-uri.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"ftl-header-ns-prefixes-same-uri.ftl\" in line 1, column 19:\nThe namespace URI: http://a cannot be mapped to 2 different prefixes."
+ },
+ "ftl-header-output-format-bad.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"ftl-header-output-format-bad.ftl\" in line 1, column 21:\nUnregistered output format name, \"foo\". The output formats registered in the Configuration are: \"CSS\", \"HTML\", \"JSON\", \"JavaScript\", \"RTF\", \"XHTML\", \"XML\", \"plainText\", \"undefined\""
+ },
+ "ftl-header-output-format-identifier.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"ftl-header-output-format-identifier.ftl\" in line 1, column 21:\nCould not evaluate expression (on parse-time): x \nUnderlying cause: freemarker.core._MiscTemplateException: Variables are not available (certainly you are in a parse-time executed directive). The name of the variable you tried to read: x"
+ },
+ "ftl-header-output-format-number.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"ftl-header-output-format-number.ftl\" in line 1, column 21:\nExpected a string constant for \"output_format\"."
+ },
+ "ftl-header-square.ftl": {
+  "parsed": true
+ },
+ "ftl-header-strict-syntax-off.ftl": {
+  "parsed": true
+ },
+ "ftl-header-strip-text.ftl": {
+  "parsed": true
+ },
+ "ftl-header-strip-whitespace-bad.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"ftl-header-strip-whitespace-bad.ftl\" in line 1, column 24:\nIllegal boolean value: maybe\nExpecting boolean (true/false), found: \"maybe\""
+ },
+ "ftl-header-strip-whitespace-builtin.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"ftl-header-strip-whitespace-builtin.ftl\" in line 1, column 24:\nCould not evaluate expression (on parse-time): x?c \nUnderlying cause: freemarker.core._MiscTemplateException: Variables are not available (certainly you are in a parse-time executed directive). The name of the variable you tried to read: x"
+ },
+ "ftl-header-strip-whitespace-dot.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"ftl-header-strip-whitespace-dot.ftl\" in line 1, column 24:\nCould not evaluate expression (on parse-time): a.b \nUnderlying cause: freemarker.core._MiscTemplateException: Variables are not available (certainly you are in a parse-time executed directive). The name of the variable you tried to read: a"
+ },
+ "ftl-header-strip-whitespace-identifier.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"ftl-header-strip-whitespace-identifier.ftl\" in line 1, column 24:\nCould not evaluate expression (on parse-time): x \nUnderlying cause: freemarker.core._MiscTemplateException: Variables are not available (certainly you are in a parse-time executed directive). The name of the variable you tried to read: x"
+ },
+ "ftl-header-strip-whitespace-number.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"ftl-header-strip-whitespace-number.ftl\" in line 1, column 24:\nExpecting boolean (true/false) parameter"
+ },
+ "ftl-header-strip-whitespace-special.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"ftl-header-strip-whitespace-special.ftl\" in line 1, column 24:\nExpecting boolean (true/false) parameter"
+ },
+ "ftl-header-strip-whitespace-yes.ftl": {
+  "parsed": true
+ },
+ "ftl-header-unknown-param.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"ftl-header-unknown-param.ftl\" in line 1, column 7:\nUnknown FTL header parameter: foo"
+ },
+ "ftl-header-whitespace-first.ftl": {
+  "parsed": true
+ },
+ "gt-escaped.ftl": {
+  "parsed": true
+ },
+ "hash-in-interpolation.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"hash-in-interpolation.ftl\" in line 1, column 3:\nFound hash literal: {\"a\": 1}. Expecting string or something automatically convertible to string (number, date or boolean)"
+ },
+ "hash-key-number.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"hash-key-number.ftl\" in line 1, column 4:\nFound number literal: 1. Expecting string"
+ },
+ "hash-literal-ok.ftl": {
+  "parsed": true
+ },
+ "ici-2332-empty-end.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"ici-2332-empty-end.ftl\" in line 1, column 4:\nThe tag shouldn't end with \"]\"."
+ },
+ "ici-2332-end-tag-end.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"ici-2332-end-tag-end.ftl\" in line 1, column 9:\nThe tag shouldn't end with \"]\"."
+ },
+ "ici-2332-ftlh.ftlh": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"ici-2332-ftlh.ftlh\" in line 1, column 5:\nUsing ?html (legacy escaping) is not allowed when auto-escaping is on with a markup output format (HTML), to avoid double-escaping mistakes."
+ },
+ "ici-2332-macro-break.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"ici-2332-macro-break.ftl\" in line 1, column 26:\n<#break> must be nested inside a directive that supports it:  #list with \"as\", #items, #switch (or the deprecated #foreach)"
+ },
+ "ici-2332-tag-end.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"ici-2332-tag-end.ftl\" in line 1, column 7:\nYou can't have an \"]\" here, as there's nothing open that it could close."
+ },
+ "ici-2332-unclosed-comment.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"ici-2332-unclosed-comment.ftl\" in line 1, column 1:\nUnclosed \"<#--\""
+ },
+ "ici-2332-unclosed-noparse.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"ici-2332-unclosed-noparse.ftl\" in line 1, column 1:\nUnclosed \"<#noparse>\""
+ },
+ "ici-2332-unknown-directive-text.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"ici-2332-unknown-directive-text.ftl\" in line 1, column 3:\nUnknown directive: #foo. Help (latest version): http://freemarker.org/docs/ref_directive_alphaidx.html; you're using FreeMarker 2.3.32."
+ },
+ "import-no-as.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"import-no-as.ftl\" in line 1, column 17:\nEncountered \">\", but was expecting one of these patterns:\n    \".\"\n    \"..\"\n    <DOT_DOT_LESS>\n    \"..*\"\n    \"?\"\n    \"??\"\n    \"!\"\n    \"[\"\n    \"(\"\n    \"as\"\n    <TERMINATING_EXCLAM>"
+ },
+ "include-bad-param.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"include-bad-param.ftl\" in line 1, column 19:\nUnsupported named #include parameter: \"foo\". Supported parameters are: \"parse\", \"encoding\", \"ignore_missing\"."
+ },
+ "include-ok.ftl": {
+  "parsed": true
+ },
+ "interpolation-dollar-in-text.ftl": {
+  "parsed": true
+ },
+ "items-in-list-as.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"items-in-list-as.ftl\" in line 1, column 16:\nThe parent #list of the #items must not have \"as loopVar\" parameter."
+ },
+ "items-outside-list.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"items-outside-list.ftl\" in line 1, column 1:\n#items must be inside a #list block."
+ },
+ "join-direct-call.ftl": {
+  "parsed": true
+ },
+ "lambda-filter.ftl": {
+  "parsed": true
+ },
+ "lambda-outside.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"lambda-outside.ftl\" in line 1, column 5:\nEncountered \"->\", but was expecting one of these patterns:\n    \".\"\n    \"..\"\n    <DOT_DOT_LESS>\n    \"..*\"\n    \"?\"\n    \"??\"\n    \"!\"\n    \"[\"\n    \"(\"\n    \"}\"\n    <TERMINATING_EXCLAM>"
+ },
+ "lambda-two-params.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"lambda-two-params.ftl\" in line 1, column 13:\n?filter(...) parameter lambda expression must declare exactly 1 parameter, but it declared 2."
+ },
+ "legacy-config-camel-name.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"legacy-config-camel-name.ftl\" in line 1, column 5:\nNaming convention mismatch. Identifiers that are part of the template language (not the user specified ones) must use the configured naming convention, which is the legacy naming convention (directive (tag) names are like examplename, everything else is like example_name) , but the problematic token, \"isString\", uses a different convention."
+ },
+ "lexical-error-at-eof.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"lexical-error-at-eof.ftl\" in line 2, column 2:\nLexical error: encountered <EOF> after \"\"."
+ },
+ "lexical-error-backtick.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"lexical-error-backtick.ftl\" in line 1, column 5:\nLexical error: encountered \"`\" (96), after \"\"."
+ },
+ "lexical-error-crlf-line.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"lexical-error-crlf-line.ftl\" in line 3, column 5:\nLexical error: encountered \"~\" (126), after \"\"."
+ },
+ "lexical-error-emoji.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"lexical-error-emoji.ftl\" in line 1, column 5:\nLexical error: encountered \"\\ud83d\" (55357), after \"\"."
+ },
+ "lexical-error-hash.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"lexical-error-hash.ftl\" in line 1, column 6:\nLexical error: encountered \" \" (32), after \"#\"."
+ },
+ "lexical-error-tab-column.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"lexical-error-tab-column.ftl\" in line 1, column 21:\nLexical error: encountered \"~\" (126), after \"\"."
+ },
+ "list-equality.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"list-equality.ftl\" in line 1, column 3:\nFound list literal: [1]. Expecting different type for equality check"
+ },
+ "list-in-interpolation.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"list-in-interpolation.ftl\" in line 1, column 3:\nFound list literal: [1, 2]. Expecting string or something automatically convertible to string (number, date or boolean)"
+ },
+ "list-items-ok.ftl": {
+  "parsed": true
+ },
+ "list-same-loop-vars.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"list-same-loop-vars.ftl\" in line 1, column 1:\nThe key and value loop variable names must differ, but both were: k"
+ },
+ "list-without-as.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"list-without-as.ftl\" in line 1, column 1:\n#list must have either \"as loopVar\" parameter or nested #items that belongs to it."
+ },
+ "local-outside-macro.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"local-outside-macro.ftl\" in line 1, column 1:\nLocal variable assigned outside a macro."
+ },
+ "loop-var-builtin-expression.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"loop-var-builtin-expression.ftl\" in line 1, column 18:\nExpression used as the left hand operand of ?index must be a simple loop variable name."
+ },
+ "loop-var-builtin-ok.ftl": {
+  "parsed": true
+ },
+ "loop-var-builtin-outside.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"loop-var-builtin-outside.ftl\" in line 1, column 3:\nThe left hand operand of ?index must be a loop variable, but there's no loop variable in scope with this name: x"
+ },
+ "loop-var-builtin-user-directive.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"loop-var-builtin-user-directive.ftl\" in line 1, column 26:\nThe left hand operand of ?index can't be the loop variable of an user defined directive: x"
+ },
+ "macro-catch-all-default.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"macro-catch-all-default.ftl\" in line 1, column 11:\n\"Catch-all\" macro parameter may not have a default value."
+ },
+ "macro-catch-all-not-last.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"macro-catch-all-not-last.ftl\" in line 1, column 16:\nThere may only be one \"catch-all\" parameter in a macro declaration, and it must be the last parameter."
+ },
+ "macro-ok.ftl": {
+  "parsed": true
+ },
+ "macro-param-order.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"macro-param-order.ftl\" in line 1, column 15:\nIn a macro declaration, parameters without a default value must all occur before the parameters with default values."
+ },
+ "malformed-assign.ftl": {
+  "parsed": true
+ },
+ "malformed-if.ftl": {
+  "parsed": true
+ },
+ "malformed-list.ftl": {
+  "parsed": true
+ },
+ "map-two-args.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"map-two-args.ftl\" in line 1, column 9:\n?map(...) requires exactly 1 parameters"
+ },
+ "method-call-ok.ftl": {
+  "parsed": true
+ },
+ "misplaced-interpolation-in-tag.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"misplaced-interpolation-in-tag.ftl\" in line 1, column 6:\nYou can't use ${...} (an interpolation) here as you are already in FreeMarker-expression-mode. Thus, instead of ${myExpression}, just write myExpression. (${...} is only used where otherwise static text is expected, i.e., outside FreeMarker tags and interpolations, or inside string literals.)"
+ },
+ "misplaced-interpolation.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"misplaced-interpolation.ftl\" in line 1, column 3:\nYou can't use ${...} (an interpolation) here as you are already in FreeMarker-expression-mode. Thus, instead of ${myExpression}, just write myExpression. (${...} is only used where otherwise static text is expected, i.e., outside FreeMarker tags and interpolations, or inside string literals.)"
+ },
+ "misplaced-square-interpolation.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"misplaced-square-interpolation.ftl\" in line 1, column 3:\nYou can't use [=...] (an interpolation) here as you are already in FreeMarker-expression-mode. Thus, instead of [=myExpression], just write myExpression. ([=...] is only used where otherwise static text is expected, i.e., outside FreeMarker tags and interpolations, or inside string literals.)"
+ },
+ "missing-operand.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"missing-operand.ftl\" in line 1, column 6:\nEncountered \"}\", but was expecting one of these patterns:\n    <STRING_LITERAL>\n    <RAW_STRING>\n    \"false\"\n    \"true\"\n    <INTEGER>\n    <DECIMAL>\n    \".\"\n    \"+\"\n    \"-\"\n    \"!\"\n    \"[\"\n    \"(\"\n    \"{\"\n    <ID>"
+ },
+ "naming-convention-camel-ok.ftl": {
+  "parsed": true
+ },
+ "naming-convention-mismatch-special.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"naming-convention-mismatch-special.ftl\" in line 1, column 18:\nNaming convention mismatch. Identifiers that are part of the template language (not the user specified ones) must consistently use the same naming convention within the same template. This template uses camel case naming convention (like: exampleName) estabilished by auto-detection at line 1, column 4 by token \"dataModel\", but the problematic token, \"data_model\", uses a different convention."
+ },
+ "naming-convention-mismatch-tag.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"naming-convention-mismatch-tag.ftl\" in line 1, column 23:\nNaming convention mismatch. Identifiers that are part of the template language (not the user specified ones) must consistently use the same naming convention within the same template. This template uses camel case naming convention (like: exampleName) estabilished by auto-detection at line 1, column 1 by token \"<#noParse>\", but the problematic token, \"<#noparse>\", uses a different convention."
+ },
+ "naming-convention-mismatch.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"naming-convention-mismatch.ftl\" in line 1, column 22:\nNaming convention mismatch. Identifiers that are part of the template language (not the user specified ones) must consistently use the same naming convention within the same template. This template uses legacy naming convention (directive (tag) names are like examplename, everything else is like example_name) estabilished by auto-detection at line 1, column 8 by token \"is_string\", but the problematic token, \"upperCase\", uses a different convention."
+ },
+ "nested-macros.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"nested-macros.ftl\" in line 1, column 11:\nMacro or function definitions can't be nested into each other."
+ },
+ "nested-outside-macro.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"nested-outside-macro.ftl\" in line 1, column 1:\nCannot use a <#nested> instruction outside a macro."
+ },
+ "no-ws-stripping.ftl": {
+  "parsed": true
+ },
+ "noescape-without-escape.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"noescape-without-escape.ftl\" in line 1, column 1:\n#noescape with no matching #escape encountered."
+ },
+ "non-strict-camel.ftl": {
+  "parsed": true
+ },
+ "non-strict-tag-text.ftl": {
+  "parsed": true
+ },
+ "non-strict.ftl": {
+  "parsed": true
+ },
+ "noparse-content.ftl": {
+  "parsed": true
+ },
+ "not-number.ftl": {
+  "parsed": true
+ },
+ "number-literal-hash.ftl": {
+  "parsed": true
+ },
+ "numerical-interpolation-format-bad.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"numerical-interpolation-format-bad.ftl\" in line 1, column 6:\nInvalid format specifier x2"
+ },
+ "numerical-interpolation-format-ok.ftl": {
+  "parsed": true
+ },
+ "numerical-interpolation-format.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"numerical-interpolation-format.ftl\" in line 1, column 6:\nInvalid format specification, min cannot be greater than max!"
+ },
+ "numerical-interpolation-string.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"numerical-interpolation-string.ftl\" in line 1, column 3:\nFound string literal: \"a\". Expecting: number"
+ },
+ "numerical-interpolation-too-many.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"numerical-interpolation-too-many.ftl\" in line 1, column 6:\nCannot specify more than 50 fraction digits"
+ },
+ "only-text.ftl": {
+  "parsed": true
+ },
+ "outputformat-boolean.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"outputformat-boolean.ftl\" in line 1, column 16:\nParameter must be a string, but was: boolean (wrapper: f.t.TrueTemplateBooleanModel)"
+ },
+ "outputformat-combined-bad.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"outputformat-combined-bad.ftl\" in line 1, column 1:\nOutput format name that starts with '{' must end with '}': {RTF"
+ },
+ "outputformat-combined-nonmarkup.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"outputformat-combined-nonmarkup.ftl\" in line 1, column 1:\nThe output format inside the {...} must be a markup format, but was: plainText(mimeType=\"text/plain\", class=f.c.PlainTextOutputFormat)"
+ },
+ "outputformat-combined.ftl": {
+  "parsed": true
+ },
+ "outputformat-concat-ok.ftl": {
+  "parsed": true
+ },
+ "outputformat-hash.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"outputformat-hash.ftl\" in line 1, column 16:\nParameter must be a string, but was: extended_hash (wrapper: f.c.HashLiteral$SequenceHash)"
+ },
+ "outputformat-list.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"outputformat-list.ftl\" in line 1, column 16:\nParameter must be a string, but was: sequence (wrapper: f.t.SimpleSequence)"
+ },
+ "outputformat-not-literal.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"outputformat-not-literal.ftl\" in line 1, column 16:\nParameter expression must be parse-time evaluable (constant): x"
+ },
+ "outputformat-number.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"outputformat-number.ftl\" in line 1, column 16:\nParameter must be a string, but was: number (wrapper: f.t.SimpleNumber)"
+ },
+ "outputformat-range.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"outputformat-range.ftl\" in line 1, column 16:\nParameter must be a string, but was: sequence (wrapper: f.c.BoundedRangeModel)"
+ },
+ "outputformat-unknown.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"outputformat-unknown.ftl\" in line 1, column 1:\nUnregistered output format name, \"foo\". The output formats registered in the Configuration are: \"CSS\", \"HTML\", \"JSON\", \"JavaScript\", \"RTF\", \"XHTML\", \"XML\", \"plainText\", \"undefined\""
+ },
+ "range-ok.ftl": {
+  "parsed": true
+ },
+ "range-string.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"range-string.ftl\" in line 1, column 4:\nFound string literal: \"a\". Expecting: number"
+ },
+ "recover-without-attempt.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"recover-without-attempt.ftl\" in line 1, column 2:\nEncountered \"<#recover>\", but was expecting one of these patterns:\n    <EOF>\n    <ATTEMPT>\n    <IF>\n    <LIST>\n    <ITEMS>\n    <SEP>\n    <FOREACH>\n    <SWITCH>\n    <ASSIGN>\n    <GLOBALASSIGN>\n    <LOCALASSIGN>\n    <_INCLUDE>\n    <IMPORT>\n    <FUNCTION>\n    <MACRO>\n    <TRANSFORM>\n    <VISIT>\n    <STOP>\n    <RETURN>\n    <CALL>\n    <SETTING>\n    <OUTPUTFORMAT>\n    <AUTOESC>\n    <NOAUTOESC>\n    <COMPRESS>\n    <COMMENT>\n    <TERSE_COMMENT>\n    <NOPARSE>\n    <BREAK>\n    <CONTINUE>\n    <SIMPLE_RETURN>\n    <HALT>\n    <FLUSH>\n    <TRIM>\n    <LTRIM>\n    <RTRIM>\n    <NOTRIM>\n    <SIMPLE_NESTED>\n    <NESTED>\n    <SIMPLE_RECURSE>\n    <RECURSE>\n    <FALLBACK>\n    <ESCAPE>\n    <NOESCAPE>\n    <UNIFIED_CALL>\n    <STATIC_TEXT_WS>\n    <STATIC_TEXT_NON_WS>\n    <STATIC_TEXT_FALSE_ALARM>\n    \"${\"\n    \"#{\"\n    \"[=\""
+ },
+ "relational-in-paren.ftl": {
+  "parsed": true
+ },
+ "relational-in-tag.ftl": {
+  "parsed": true
+ },
+ "return-outside.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"return-outside.ftl\" in line 1, column 1:\nA return instruction can only occur inside a macro or function"
+ },
+ "return-value-in-macro.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"return-value-in-macro.ftl\" in line 1, column 11:\nA macro cannot return a value"
+ },
+ "return-without-value-in-function.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"return-without-value-in-function.ftl\" in line 1, column 14:\nA function must return a value"
+ },
+ "sep-outside-list.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"sep-outside-list.ftl\" in line 1, column 1:\n#sep must be inside a #list (or #foreach) block."
+ },
+ "sep-tag-as-text.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"sep-tag-as-text.ftl\" in line 1, column 1:\n#sep must be inside a #list (or #foreach) block."
+ },
+ "setting-not-allowed.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"setting-not-allowed.ftl\" in line 1, column 11:\nThe setting name is recognized, but changing this setting from inside a template isn't supported."
+ },
+ "setting-ok.ftl": {
+  "parsed": true
+ },
+ "setting-unknown.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"setting-unknown.ftl\" in line 1, column 11:\nUnknown setting name: \"foo\". The allowed setting names are: boolean_format, c_format, classic_compatible, date_format, datetime_format, locale, number_format, output_encoding, sql_date_and_time_time_zone, time_format, time_zone, url_escaping_charset"
+ },
+ "special-var-autoescape.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"special-var-autoescape.ftl\" in line 1, column 4:\nUnknown special variable name: \"auto_escape\". You may meant: \"auto_esc\".\nThe allowed special variable names are: args, auto_esc, caller_template_name, current_node, current_template_name, data_model, error, get_optional_template, globals, incompatible_improvements, lang, locale, locale_object, locals, main, main_template_name, namespace, node, now, output_encoding, output_format, pass, template_name, time_zone, url_escaping_charset, vars, version"
+ },
+ "special-var-ok.ftl": {
+  "parsed": true
+ },
+ "square-end-tag-angle.ftl": {
+  "parsed": true
+ },
+ "square-interp-error.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"square-interp-error.ftl\" in line 1, column 6:\nYou can't have an \"}\" here, as there's nothing open that it could close."
+ },
+ "square-interp-in-string.ftl": {
+  "parsed": true
+ },
+ "square-interp-ok.ftl": {
+  "parsed": true
+ },
+ "square-interp-tag-end.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"square-interp-tag-end.ftl\" in line 1, column 7:\nYou can't have an \"]\" here, as there's nothing open that it could close."
+ },
+ "square-interp-unclosed.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"square-interp-unclosed.ftl\" in line 1, column 8:\nUnexpected end of file reached."
+ },
+ "square-interpolation-legacy.ftl": {
+  "parsed": true
+ },
+ "square-syntax-error.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"square-syntax-error.ftl\" in line 1, column 9:\nEncountered \"[/#list]\", but at this place only this can be closed: \"#if\". This usually because of wrong nesting of FreeMarker directives, like a missed or malformed end-tag somewhere. (Note that FreeMarker end-tags must have # or @ after the / character.)\nWas expecting one of these patterns:\n    <ATTEMPT>\n    <IF>\n    <ELSE_IF>\n    <LIST>\n    <ITEMS>\n    <SEP>\n    <FOREACH>\n    <SWITCH>\n    <ASSIGN>\n    <GLOBALASSIGN>\n    <LOCALASSIGN>\n    <_INCLUDE>\n    <IMPORT>\n    <FUNCTION>\n    <MACRO>\n    <TRANSFORM>\n    <VISIT>\n    <STOP>\n    <RETURN>\n    <CALL>\n    <SETTING>\n    <OUTPUTFORMAT>\n    <AUTOESC>\n    <NOAUTOESC>\n    <COMPRESS>\n    <COMMENT>\n    <TERSE_COMMENT>\n    <NOPARSE>\n    <END_IF>\n    <ELSE>\n    <BREAK>\n    <CONTINUE>\n    <SIMPLE_RETURN>\n    <HALT>\n    <FLUSH>\n    <TRIM>\n    <LTRIM>\n    <RTRIM>\n    <NOTRIM>\n    <SIMPLE_NESTED>\n    <NESTED>\n    <SIMPLE_RECURSE>\n    <RECURSE>\n    <FALLBACK>\n    <ESCAPE>\n    <NOESCAPE>\n    <UNIFIED_CALL>\n    <STATIC_TEXT_WS>\n    <STATIC_TEXT_NON_WS>\n    <STATIC_TEXT_FALSE_ALARM>\n    \"${\"\n    \"#{\"\n    \"[=\""
+ },
+ "square-syntax-gt.ftl": {
+  "parsed": true
+ },
+ "square-syntax-tags.ftl": {
+  "parsed": true
+ },
+ "square-tag-angle-end.ftl": {
+  "parsed": true
+ },
+ "square-tags.ftl": {
+  "parsed": true
+ },
+ "string-arith.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"string-arith.ftl\" in line 1, column 3:\nFound string literal: \"a\". Expecting: number"
+ },
+ "string-bad-escape.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"string-bad-escape.ftl\" in line 1, column 6:\nLexical error: encountered \"q\" (113), after \"\\'a\\\\\"."
+ },
+ "string-bad-hex-escape.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"string-bad-hex-escape.ftl\" in line 1, column 7:\nLexical error: encountered \"g\" (103), after \"\\'a\\\\x\"."
+ },
+ "string-escapes-ok.ftl": {
+  "parsed": true
+ },
+ "string-interpolation-error.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"string-interpolation-error.ftl\" in line 1, column 11:\nEncountered \"}\", but was expecting one of these patterns:\n    <STRING_LITERAL>\n    <RAW_STRING>\n    \"false\"\n    \"true\"\n    <INTEGER>\n    <DECIMAL>\n    \".\"\n    \"+\"\n    \"-\"\n    \"!\"\n    \"[\"\n    \"(\"\n    \"{\"\n    <ID>"
+ },
+ "string-interpolation-lexical.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"string-interpolation-lexical.ftl\" in line 1, column 11:\nLexical error: encountered \" \" (32), after \"#\"."
+ },
+ "string-interpolation-ok.ftl": {
+  "parsed": true
+ },
+ "string-interpolation-unclosed.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"string-interpolation-unclosed.ftl\" in line 1, column 8:\nUnexpected end of file reached. You have an unclosed \"{\". Check if the FreeMarker end-tags are present, and aren't malformed. (Note that FreeMarker end-tags must have # or @ after the / character.)"
+ },
+ "string-literal-dot.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"string-literal-dot.ftl\" in line 1, column 3:\nFound string literal: \"a\". Expecting: hash"
+ },
+ "string-trailing-backslash.ftl": {
+  "parsed": true
+ },
+ "switch-comment-before-case.ftl": {
+  "parsed": true
+ },
+ "switch-one-arg.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"switch-one-arg.ftl\" in line 1, column 11:\n?switch(...) must have at least 2 parameters"
+ },
+ "switch-text-before-case.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"switch-text-before-case.ftl\" in line 1, column 12:\nEncountered \"a\", but was expecting one of these patterns:\n    <CASE>\n    <COMMENT>\n    <TERSE_COMMENT>\n    <END_SWITCH>\n    <DEFAUL>\n    <STATIC_TEXT_WS>"
+ },
+ "terse-comment-square-in-angle.ftl": {
+  "parsed": true
+ },
+ "then-ok.ftl": {
+  "parsed": true
+ },
+ "then-one-arg.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"then-one-arg.ftl\" in line 1, column 9:\n?then(...) requires exactly 2 parameters"
+ },
+ "transform-ok.ftl": {
+  "parsed": true
+ },
+ "trim-directives.ftl": {
+  "parsed": true
+ },
+ "two-defaults.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"two-defaults.ftl\" in line 1, column 1:\nYou can only have one default case in a switch statement"
+ },
+ "unclosed-assign-block.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"unclosed-assign-block.ftl\" in line 1, column 12:\nUnexpected end of file reached. You have an unclosed #assign or #local or #global. Check if the FreeMarker end-tags are present, and aren't malformed. (Note that FreeMarker end-tags must have # or @ after the / character.)"
+ },
+ "unclosed-attempt.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"unclosed-attempt.ftl\" in line 1, column 22:\nUnexpected end of file reached. You have an unclosed #attempt. Check if the FreeMarker end-tags are present, and aren't malformed. (Note that FreeMarker end-tags must have # or @ after the / character.)"
+ },
+ "unclosed-bracket.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"unclosed-bracket.ftl\" in line 1, column 6:\nEncountered \"}\", but at this place only this can be closed: \"[\".\nWas expecting one of these patterns:\n    \".\"\n    \"..\"\n    <DOT_DOT_LESS>\n    \"..*\"\n    \"?\"\n    \"??\"\n    \"!\"\n    \"[\"\n    \"]\"\n    \"(\"\n    <TERMINATING_EXCLAM>"
+ },
+ "unclosed-comment.ftl": {
+  "parsed": true
+ },
+ "unclosed-compress.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"unclosed-compress.ftl\" in line 1, column 12:\nUnexpected end of file reached. You have an unclosed #compress. Check if the FreeMarker end-tags are present, and aren't malformed. (Note that FreeMarker end-tags must have # or @ after the / character.)"
+ },
+ "unclosed-escape.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"unclosed-escape.ftl\" in line 1, column 1:\nUsing the \"escape\" directive (legacy escaping) is not allowed when auto-escaping is on with a markup output format (HTML), to avoid confusion and double-escaping mistakes."
+ },
+ "unclosed-hash.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"unclosed-hash.ftl\" in line 1, column 9:\nUnexpected end of file reached. You have an unclosed \"{\". Check if the FreeMarker end-tags are present, and aren't malformed. (Note that FreeMarker end-tags must have # or @ after the / character.)"
+ },
+ "unclosed-if-in-list.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"unclosed-if-in-list.ftl\" in line 1, column 24:\nEncountered \"</#list>\", but at this place only this can be closed: \"#if\". This usually because of wrong nesting of FreeMarker directives, like a missed or malformed end-tag somewhere. (Note that FreeMarker end-tags must have # or @ after the / character.)\nWas expecting one of these patterns:\n    <ATTEMPT>\n    <IF>\n    <ELSE_IF>\n    <LIST>\n    <ITEMS>\n    <SEP>\n    <FOREACH>\n    <SWITCH>\n    <ASSIGN>\n    <GLOBALASSIGN>\n    <LOCALASSIGN>\n    <_INCLUDE>\n    <IMPORT>\n    <FUNCTION>\n    <MACRO>\n    <TRANSFORM>\n    <VISIT>\n    <STOP>\n    <RETURN>\n    <CALL>\n    <SETTING>\n    <OUTPUTFORMAT>\n    <AUTOESC>\n    <NOAUTOESC>\n    <COMPRESS>\n    <COMMENT>\n    <TERSE_COMMENT>\n    <NOPARSE>\n    <END_IF>\n    <ELSE>\n    <BREAK>\n    <CONTINUE>\n    <SIMPLE_RETURN>\n    <HALT>\n    <FLUSH>\n    <TRIM>\n    <LTRIM>\n    <RTRIM>\n    <NOTRIM>\n    <SIMPLE_NESTED>\n    <NESTED>\n    <SIMPLE_RECURSE>\n    <RECURSE>\n    <FALLBACK>\n    <ESCAPE>\n    <NOESCAPE>\n    <UNIFIED_CALL>\n    <STATIC_TEXT_WS>\n    <STATIC_TEXT_NON_WS>\n    <STATIC_TEXT_FALSE_ALARM>\n    \"${\"\n    \"#{\"\n    \"[=\""
+ },
+ "unclosed-if.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"unclosed-if.ftl\" in line 1, column 8:\nUnexpected end of file reached. You have an unclosed #if. Check if the FreeMarker end-tags are present, and aren't malformed. (Note that FreeMarker end-tags must have # or @ after the / character.)"
+ },
+ "unclosed-interpolation-eof-space.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"unclosed-interpolation-eof-space.ftl\" in line 1, column 6:\nUnexpected end of file reached. You have an unclosed \"{\". Check if the FreeMarker end-tags are present, and aren't malformed. (Note that FreeMarker end-tags must have # or @ after the / character.)"
+ },
+ "unclosed-interpolation.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"unclosed-interpolation.ftl\" in line 1, column 5:\nUnexpected end of file reached. You have an unclosed \"{\". Check if the FreeMarker end-tags are present, and aren't malformed. (Note that FreeMarker end-tags must have # or @ after the / character.)"
+ },
+ "unclosed-list.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"unclosed-list.ftl\" in line 1, column 19:\nUnexpected end of file reached. You have an unclosed #list. Check if the FreeMarker end-tags are present, and aren't malformed. (Note that FreeMarker end-tags must have # or @ after the / character.)"
+ },
+ "unclosed-macro.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"unclosed-macro.ftl\" in line 1, column 11:\nUnexpected end of file reached. You have an unclosed #macro or #function. Check if the FreeMarker end-tags are present, and aren't malformed. (Note that FreeMarker end-tags must have # or @ after the / character.)"
+ },
+ "unclosed-noparse.ftl": {
+  "parsed": true
+ },
+ "unclosed-paren.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"unclosed-paren.ftl\" in line 1, column 5:\nEncountered \"}\", but at this place only this can be closed: \"(\".\nWas expecting one of these patterns:\n    \".\"\n    \"..\"\n    <DOT_DOT_LESS>\n    \"..*\"\n    \"?\"\n    \"??\"\n    \"!\"\n    \"[\"\n    \"(\"\n    \")\"\n    <TERMINATING_EXCLAM>"
+ },
+ "unclosed-raw-string.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"unclosed-raw-string.ftl\" in line 1, column 9:\nLexical error: encountered <EOF> after \"\\'abc}\"."
+ },
+ "unclosed-string-double.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"unclosed-string-double.ftl\" in line 2, column 0:\nLexical error: encountered <EOF> after \"\\\"abc>\\n\"."
+ },
+ "unclosed-string.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"unclosed-string.ftl\" in line 1, column 8:\nLexical error: encountered <EOF> after \"\\'abc}\"."
+ },
+ "unclosed-switch.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"unclosed-switch.ftl\" in line 1, column 21:\nUnexpected end of file reached. You have an unclosed #switch. Check if the FreeMarker end-tags are present, and aren't malformed. (Note that FreeMarker end-tags must have # or @ after the / character.)"
+ },
+ "unclosed-tag.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"unclosed-tag.ftl\" in line 1, column 6:\nUnexpected end of file reached."
+ },
+ "unclosed-user-directive.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"unclosed-user-directive.ftl\" in line 1, column 5:\nUnexpected end of file reached. You have an unclosed @.... Check if the FreeMarker end-tags are present, and aren't malformed. (Note that FreeMarker end-tags must have # or @ after the / character.)"
+ },
+ "unexpected-closing-curly.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"unexpected-closing-curly.ftl\" in line 1, column 7:\nYou can't have an \"}\" here, as there's nothing open that it could close."
+ },
+ "unexpected-closing-paren.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"unexpected-closing-paren.ftl\" in line 1, column 4:\nEncountered \")\", but at this place only this can be closed: \"{\".\nWas expecting one of these patterns:\n    \".\"\n    \"..\"\n    <DOT_DOT_LESS>\n    \"..*\"\n    \"?\"\n    \"??\"\n    \"!\"\n    \"[\"\n    \"(\"\n    \"}\"\n    <TERMINATING_EXCLAM>"
+ },
+ "unified-call-bad-end.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"unified-call-bad-end.ftl\" in line 1, column 8:\nUnexpected end of file reached. You have an unclosed @.... Check if the FreeMarker end-tags are present, and aren't malformed. (Note that FreeMarker end-tags must have # or @ after the / character.)"
+ },
+ "unified-call-body-params.ftl": {
+  "parsed": true
+ },
+ "unified-call-named-then-positional.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"unified-call-named-then-positional.ftl\" in line 1, column 9:\nEncountered \"2\", but was expecting one of these patterns:\n    \".\"\n    \"..\"\n    <DOT_DOT_LESS>\n    \"..*\"\n    \"?\"\n    \"??\"\n    \"!\"\n    \";\"\n    \"[\"\n    \"(\"\n    <ID>\n    \">\"\n    <EMPTY_DIRECTIVE_END>\n    <TERMINATING_EXCLAM>"
+ },
+ "unified-call-positional.ftl": {
+  "parsed": true
+ },
+ "unknown-after-square-established.ftl": {
+  "parsed": true
+ },
+ "unknown-builtin-camel.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"unknown-builtin-camel.ftl\" in line 1, column 19:\nUnknown built-in: \"fooBar\". Help (latest version): https://freemarker.apache.org/docs/ref_builtins.html; you're using FreeMarker 2.3.32.\nThe alphabetical list of built-ins:\nabs, absoluteTemplateName, ancestors, api, \nboolean, byte, \nc, cLowerCase, cUpperCase, capFirst, capitalize, ceiling, children, chopLinebreak, chunk, cn, contains, counter, \ndate, dateIfUnknown, datetime, datetimeIfUnknown, default, double, dropWhile, \nendsWith, ensureEndsWith, ensureStartsWith, esc, eval, evalJson, exists, \nfilter, first, float, floor, \ngroups, \nhasApi, hasContent, hasNext, html, \nifExists, index, indexOf, int, interpret, isBoolean, isCollection, isCollectionEx, isDate, isDateLike, isDateOnly, isDatetime, isDirective, isEnumerable, isEvenItem, isFirst, isHash, isHashEx, isIndexable, isInfinite, isLast, isMacro, isMarkupOutput, isMethod, isNan, isNode, isNumber, isOddItem, isSequence, isString, isTime, isTransform, isUnknownDateLike, iso, isoH, isoHNZ, isoLocal, isoLocalH, isoLocalHNZ, isoLocalM, isoLocalMNZ, isoLocalMs, isoLocalMsNZ, isoLocalNZ, isoM, isoMNZ, isoMs, isoMsNZ, isoNZ, isoUtc, isoUtcFZ, isoUtcH, isoUtcHNZ, isoUtcM, isoUtcMNZ, isoUtcMs, isoUtcMsNZ, isoUtcNZ, itemCycle, itemParity, itemParityCap, \njString, join, jsString, jsonString, \nkeepAfter, keepAfterLast, keepBefore, keepBeforeLast, keys, \nlast, lastIndexOf, leftPad, length, long, lowerAbc, lowerCase, \nmap, markupString, matches, max, min, \nnamespace, new, nextSibling, noEsc, nodeName, nodeNamespace, nodeType, number, numberToDate, numberToDatetime, numberToTime, \nparent, previousSibling, \nremoveBeginning, removeEnding, replace, reverse, rightPad, root, round, rtf, \nseqContains, seqIndexOf, seqLastIndexOf, sequence, short, size, sort, sortBy, split, startsWith, string, substring, switch, \ntakeWhile, then, time, timeIfUnknown, trim, truncate, truncateC, truncateCM, truncateM, truncateW, truncateWM, \nuncapFirst, upperAbc, upperCase, url, urlPath, \nvalues, \nwebSafe, withArgs, withArgsLast, wordList, \nxhtml, xml"
+ },
+ "unknown-builtin.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"unknown-builtin.ftl\" in line 1, column 5:\nUnknown built-in: \"foo\". Help (latest version): https://freemarker.apache.org/docs/ref_builtins.html; you're using FreeMarker 2.3.32.\nThe alphabetical list of built-ins:\nabs, absolute_template_name, ancestors, api, \nboolean, byte, \nc, c_lower_case, c_upper_case, cap_first, capitalize, ceiling, children, chop_linebreak, chunk, cn, contains, counter, \ndate, date_if_unknown, datetime, datetime_if_unknown, default, double, drop_while, \nends_with, ensure_ends_with, ensure_starts_with, esc, eval, eval_json, exists, \nfilter, first, float, floor, \ngroups, \nhas_api, has_content, has_next, html, \nif_exists, index, index_of, int, interpret, is_boolean, is_collection, is_collection_ex, is_date, is_date_like, is_date_only, is_datetime, is_directive, is_enumerable, is_even_item, is_first, is_hash, is_hash_ex, is_indexable, is_infinite, is_last, is_macro, is_markup_output, is_method, is_nan, is_node, is_number, is_odd_item, is_sequence, is_string, is_time, is_transform, is_unknown_date_like, iso, iso_h, iso_h_nz, iso_local, iso_local_h, iso_local_h_nz, iso_local_m, iso_local_m_nz, iso_local_ms, iso_local_ms_nz, iso_local_nz, iso_m, iso_m_nz, iso_ms, iso_ms_nz, iso_nz, iso_utc, iso_utc_fz, iso_utc_h, iso_utc_h_nz, iso_utc_m, iso_utc_m_nz, iso_utc_ms, iso_utc_ms_nz, iso_utc_nz, item_cycle, item_parity, item_parity_cap, \nj_string, join, js_string, json_string, \nkeep_after, keep_after_last, keep_before, keep_before_last, keys, \nlast, last_index_of, left_pad, length, long, lower_abc, lower_case, \nmap, markup_string, matches, max, min, \nnamespace, new, next_sibling, no_esc, node_name, node_namespace, node_type, number, number_to_date, number_to_datetime, number_to_time, \nparent, previous_sibling, \nremove_beginning, remove_ending, replace, reverse, right_pad, root, round, rtf, \nseq_contains, seq_index_of, seq_last_index_of, sequence, short, size, sort, sort_by, split, starts_with, string, substring, switch, \ntake_while, then, time, time_if_unknown, trim, truncate, truncate_c, truncate_c_m, truncate_m, truncate_w, truncate_w_m, \nuncap_first, upper_abc, upper_case, url, url_path, \nvalues, \nweb_safe, with_args, with_args_last, word_list, \nxhtml, xml"
+ },
+ "unknown-directive-elif.ftl": {
+  "parsed": true
+ },
+ "unknown-directive-end.ftl": {
+  "parsed": true
+ },
+ "unknown-directive-for.ftl": {
+  "parsed": true
+ },
+ "unknown-directive-set.ftl": {
+  "parsed": true
+ },
+ "unknown-directive-square.ftl": {
+  "parsed": true
+ },
+ "unknown-directive.ftl": {
+  "parsed": true
+ },
+ "unknown-special-var.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"unknown-special-var.ftl\" in line 1, column 4:\nUnknown special variable name: \"foo\".\nThe allowed special variable names are: args, auto_esc, caller_template_name, current_node, current_template_name, data_model, error, get_optional_template, globals, incompatible_improvements, lang, locale, locale_object, locals, main, main_template_name, namespace, node, now, output_encoding, output_format, pass, template_name, time_zone, url_escaping_charset, vars, version"
+ },
+ "user-directive-end-for-expression.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"user-directive-end-for-expression.ftl\" in line 1, column 11:\nExpecting </@>"
+ },
+ "user-directive-end-mismatch.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"user-directive-end-mismatch.ftl\" in line 1, column 8:\nExpecting </@> or </@foo>"
+ },
+ "user-directive-end-ok.ftl": {
+  "parsed": true
+ },
+ "visit-recurse-ok.ftl": {
+  "parsed": true
+ },
+ "ws-stripping-ok.ftl": {
+  "parsed": true
+ }
+}

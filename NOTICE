@@ -1,0 +1,3 @@
+This crate is a Rust port of Apache FreeMarker 2.3.32 (https://github.com/apache/freemarker),
+Copyright The Apache Software Foundation, Apache-2.0.
+The ported behaviour and any test inputs taken from it remain under that license.

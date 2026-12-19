@@ -1,0 +1,191 @@
+{
+ "arith": {
+  "output": "3|-3|12|2.5|1|-1,234,567|20"
+ },
+ "assign": {
+  "output": "1x3cap <b>&lt;a&amp;&#39;&quot;&gt;</b>"
+ },
+ "attempt": {
+  "output": "recovered"
+ },
+ "boolean_bi": {
+  "output": "truefalse"
+ },
+ "builtins_c": {
+  "output": "1234567|1234.5678|true|&quot;&lt;a&amp;&#39;\\&quot;&gt;&quot;|0.333333333333|0.1"
+ },
+ "builtins_hash": {
+  "output": "x,y,z|3"
+ },
+ "builtins_num": {
+  "output": "1,2351,2341,2351,234|1,234.568|cAB"
+ },
+ "builtins_seq": {
+  "output": "3|a,b,C|alphaBetaZed|123|truefalse|13|321|1"
+ },
+ "builtins_str": {
+  "output": "ABCabcAbcx|a|b||c|truefalsetrue|3|25|a-b-|bc|  x|x..|Hello World"
+ },
+ "builtins_string": {
+  "output": "1,234,567|a|b|1234.57|1234567"
+ },
+ "builtins_then": {
+  "output": "YN"
+ },
+ "callable_ns": {
+  "output": "M|true|true"
+ },
+ "chunk": {
+  "output": "12;34;5;"
+ },
+ "cmp": {
+  "output": "truetruefalsetruetruetruetrue"
+ },
+ "comment": {
+  "output": "ab"
+ },
+ "compress": {
+  "output": "a b\nc|"
+ },
+ "concat": {
+  "output": "a1|1a|1,2,3,4|x,y,z,w|91"
+ },
+ "default": {
+  "output": "d|d2||false|true|false"
+ },
+ "dyn_key": {
+  "output": "two|1|b"
+ },
+ "exists_parens": {
+  "output": "zn|deep"
+ },
+ "ftl_header": {
+  "output": "\n x\n\n"
+ },
+ "function": {
+  "output": "42"
+ },
+ "global_local": {
+  "output": "LGnone"
+ },
+ "has_content": {
+  "output": "falsefalsefalsetruefalsetrue"
+ },
+ "hash_keys_lit": {
+  "output": "z,y,x|1,2,3|k=v;k2=v2;"
+ },
+ "html_plain": {
+  "output": "&lt;a href=&quot;x&quot;&gt;&amp;'&lt;/a&gt;|&lt;&amp;&gt;&quot;&apos;|&lt;&amp;&gt;&quot;&#39;|\\{\\\\\\}"
+ },
+ "if": {
+  "output": "yes|2|y"
+ },
+ "interp": {
+  "output": "&lt;a&amp;&#39;&quot;&gt;|1,234,567|1,234.568||two"
+ },
+ "interp_markup_html": {
+  "output": "&lt;b&gt;|true|&lt;i&gt;|&amp;lt;i&amp;gt;"
+ },
+ "interp_plain": {
+  "output": "<a&'\">|1,234,567"
+ },
+ "item_cycle": {
+  "output": "aoddtruefalse bevenfalsefalse coddfalsefalse aevenfalsetrue "
+ },
+ "js_enc": {
+  "output": "a\\\"b\\'c<\\/d>--\\>]]\\>\\x3C!x\\x01\\x7F\\u2028é\\x3C?|a\\\"b'c<\\/d>--\\u003E]]\\u003E\\u003C!x\\u0001\\u007F\\u2028é\\u003C?|\"a\\\"b'c<\\/d>--\\u003E]]\\u003E\\u003C!x\\u0001\\u007F\\u2028é\\u003C?\"|\"a\\\"b<\\/>\\n\\t\"|\\x3C|\\/x|\\>|-\\u003E"
+ },
+ "js_string": {
+  "output": "a\\&quot;b\\&#39;c&lt;\\/d|a\\&quot;b&#39;c"
+ },
+ "keep": {
+  "output": "a|b.c|a.b|c|bc|abc/"
+ },
+ "list": {
+  "output": "1, 2, 3|0:1:true;1:2:true;2:3:false;"
+ },
+ "list_break": {
+  "output": "1"
+ },
+ "list_hash": {
+  "output": "x=1;y=two;z=null;"
+ },
+ "list_items": {
+  "output": "<ul><li>1</li><li>2</li><li>3</li></ul>|empty"
+ },
+ "list_legacy": {
+  "output": "0true1true2false"
+ },
+ "loop_parity": {
+  "output": "OddtruefalseEvenfalsetrueOddtruefalse."
+ },
+ "macro": {
+  "output": "[1B][12x=3]"
+ },
+ "macro_nested": {
+  "output": "12 34 "
+ },
+ "macro_positional": {
+  "output": "1-2"
+ },
+ "method": {
+  "output": "Message A|B with 1|?"
+ },
+ "nested_loop_vars": {
+  "output": "1:2 2:4 3:6 "
+ },
+ "nested_macro_ns": {
+  "output": "in"
+ },
+ "no_esc": {
+  "output": "<b>|&lt;b&gt;|<i>&lt;a&amp;&#39;&quot;&gt;"
+ },
+ "noparse": {
+  "output": "${x}<#if>"
+ },
+ "num_format": {
+  "output": "1|1|1.5|1,000|0|0.002|-0.5"
+ },
+ "num_more": {
+  "output": "100,000,000,000,000,000,000|100000000000000000000|0|0.00001|0.12|123,456|12,345,678,901,234,567,890|12345678901234567890|-7|1.000|2|4|0.3|0.3|1.1|100.00|1234|0.5"
+ },
+ "num_ops": {
+  "output": "2.5|2|-2|3|1|1|0.2|9.5|1,234.567|411522.333333333333"
+ },
+ "outputformat": {
+  "output": "<a&'\">|\"<a&'\\\">\"|<a&'\">"
+ },
+ "range": {
+  "output": "123|321|012|bcd|2,3"
+ },
+ "seq_literal": {
+  "output": "a-b|v|b,a"
+ },
+ "seq_ops": {
+  "output": "1,2,3|b,a|1|2|empty|1,2.|5,0|a"
+ },
+ "sort_punct": {
+  "output": "_x|~|1|a|A|B|b_c|bc|b c|b-c|e|é"
+ },
+ "string_interp": {
+  "output": "avb|q1,234,567"
+ },
+ "string_ops": {
+  "output": "hello World|/x|/x|ab|2|AxC|baa|2|abax|xbab|true"
+ },
+ "switch": {
+  "output": "bigfall|d"
+ },
+ "text": {
+  "output": "Hello"
+ },
+ "trim": {
+  "output": "line\nx\n"
+ },
+ "word_list": {
+  "output": "3"
+ },
+ "ws_strip": {
+  "output": "  a\n  1\n  2\n"
+ }
+}

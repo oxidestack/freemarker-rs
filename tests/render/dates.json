@@ -1,0 +1,337 @@
+[
+ {
+  "name": "interp-datetime",
+  "template": "t.ftl",
+  "source": "<#assign d = '2002-11-15T14:54:13.023Z'?datetime.xs><#assign s = '2021-07-04T23:05:09Z'?datetime.xs>${d}|${s}"
+ },
+ {
+  "name": "interp-date-time",
+  "template": "t.ftl",
+  "source": "<#assign d = '2002-11-15T14:54:13.023Z'?datetime.xs><#assign s = '2021-07-04T23:05:09Z'?datetime.xs>${d?date}|${d?time}|${s?date}|${s?time}"
+ },
+ {
+  "name": "interp-in-ftl-escaping",
+  "template": "t.ftl",
+  "source": "<#assign d = '2002-11-15T14:54:13.023Z'?datetime.xs><#assign s = '2021-07-04T23:05:09Z'?datetime.xs><#setting datetime_format=\"'<'yyyy'&'\">${d}"
+ },
+ {
+  "name": "concat",
+  "template": "t.ftl",
+  "source": "<#assign d = '2002-11-15T14:54:13.023Z'?datetime.xs><#assign s = '2021-07-04T23:05:09Z'?datetime.xs>${'at ' + d + '.'}|${d?date + ''}"
+ },
+ {
+  "name": "styles-datetime",
+  "template": "t.ftl",
+  "source": "<#assign d = '2002-11-15T14:54:13.023Z'?datetime.xs><#assign s = '2021-07-04T23:05:09Z'?datetime.xs><#list ['short', 'medium', 'long', 'full'] as a><#list ['short', 'medium', 'long', 'full'] as b>${a}_${b}=${d?string[a + '_' + b]}\n</#list></#list>"
+ },
+ {
+  "name": "styles-single",
+  "template": "t.ftl",
+  "source": "<#assign d = '2002-11-15T14:54:13.023Z'?datetime.xs><#assign s = '2021-07-04T23:05:09Z'?datetime.xs>${d?string.short}|${d?string.medium}|${d?string.long}|${d?string.full}"
+ },
+ {
+  "name": "styles-date",
+  "template": "t.ftl",
+  "source": "<#assign d = '2002-11-15T14:54:13.023Z'?datetime.xs><#assign s = '2021-07-04T23:05:09Z'?datetime.xs>${d?date?string.short}|${d?date?string.medium}|${d?date?string.long}|${d?date?string.full}"
+ },
+ {
+  "name": "styles-time",
+  "template": "t.ftl",
+  "source": "<#assign d = '2002-11-15T14:54:13.023Z'?datetime.xs><#assign s = '2021-07-04T23:05:09Z'?datetime.xs>${d?time?string.short}|${d?time?string.medium}|${d?time?string.long}|${d?time?string.full}"
+ },
+ {
+  "name": "styles-empty-and-underscores",
+  "template": "t.ftl",
+  "source": "<#assign d = '2002-11-15T14:54:13.023Z'?datetime.xs><#assign s = '2021-07-04T23:05:09Z'?datetime.xs>[${d?string['']}] [${d?string['short__long']}] [${d?date?string['long_short']}]"
+ },
+ {
+  "name": "patterns",
+  "template": "t.ftl",
+  "source": "<#assign d = '2002-11-15T14:54:13.023Z'?datetime.xs><#assign s = '2021-07-04T23:05:09Z'?datetime.xs>${d?string('yyyy-MM-dd HH:mm:ss.SSS')}|${d?string('EEE, d MMM yyyy HH:mm:ss Z')}|${d?string(\"h:mm a, EEEE, MMMM d, ''yy\")}|${d?string('G yyyyy.MMMMM.dd GGG hh:mm aaa')}|${d?string('K:mm a, z')}|${d?string('zzzz XXX X Z')}|${d?string('D w W F E u k H')}"
+ },
+ {
+  "name": "patterns-literal-quotes",
+  "template": "t.ftl",
+  "source": "<#assign d = '2002-11-15T14:54:13.023Z'?datetime.xs><#assign s = '2021-07-04T23:05:09Z'?datetime.xs>${d?string(\"'Today is' EEEE 'o''clock'\")}"
+ },
+ {
+  "name": "pattern-bracket-and-call",
+  "template": "t.ftl",
+  "source": "<#assign d = '2002-11-15T14:54:13.023Z'?datetime.xs><#assign s = '2021-07-04T23:05:09Z'?datetime.xs>${d?string['dd/MM/yyyy']}=${d?string('dd/MM/yyyy')}"
+ },
+ {
+  "name": "settings-patterns",
+  "template": "t.ftl",
+  "source": "<#assign d = '2002-11-15T14:54:13.023Z'?datetime.xs><#assign s = '2021-07-04T23:05:09Z'?datetime.xs><#setting date_format='dd.MM.yyyy'><#setting time_format='HH:mm'><#setting datetime_format='dd.MM.yyyy HH:mm:ss'>${d}|${d?date}|${d?time}"
+ },
+ {
+  "name": "settings-styles",
+  "template": "t.ftl",
+  "source": "<#assign d = '2002-11-15T14:54:13.023Z'?datetime.xs><#assign s = '2021-07-04T23:05:09Z'?datetime.xs><#setting date_format='long'><#setting time_format='short'><#setting datetime_format='full_short'>${d}|${d?date}|${d?time}"
+ },
+ {
+  "name": "settings-iso-xs",
+  "template": "t.ftl",
+  "source": "<#assign d = '2002-11-15T14:54:13.023Z'?datetime.xs><#assign s = '2021-07-04T23:05:09Z'?datetime.xs><#setting datetime_format='iso'><#setting date_format='xs'><#setting time_format='iso m'>${d}|${d?date}|${d?time}"
+ },
+ {
+  "name": "string-default-is-captured",
+  "template": "t.ftl",
+  "source": "<#assign d = '2002-11-15T14:54:13.023Z'?datetime.xs><#assign s = '2021-07-04T23:05:09Z'?datetime.xs><#setting datetime_format='yyyy'><#assign x = d?string><#setting datetime_format='MM'>${x}|${d?string}"
+ },
+ {
+  "name": "iso-formats",
+  "template": "t.ftl",
+  "source": "<#assign d = '2002-11-15T14:54:13.023Z'?datetime.xs><#assign s = '2021-07-04T23:05:09Z'?datetime.xs><#list ['iso', 'iso_nz', 'iso_fz', 'iso_u', 'iso_s', 'iso_m', 'iso_h', 'iso_ms', 'iso_s_u', 'xs', 'xs_nz', 'xs_fz', 'xs_u', 'xs_ms', 'xs_s'] as f>${f}=${d?string[f]}|${d?date?string[f]}|${d?time?string[f]}\n</#list>"
+ },
+ {
+  "name": "iso-builtins",
+  "template": "t.ftl",
+  "source": "<#assign d = '2002-11-15T14:54:13.023Z'?datetime.xs><#assign s = '2021-07-04T23:05:09Z'?datetime.xs>${d?iso_utc}|${d?iso_utc_ms}|${d?iso_utc_m}|${d?iso_utc_h}|${d?iso_utc_nz}|${d?iso_utc_fz}|${d?iso_local}|${d?iso_local_ms_nz}|${d?date?iso_utc}|${d?time?iso_local}"
+ },
+ {
+  "name": "iso-builtins-camel-case",
+  "template": "t.ftl",
+  "source": "<#assign d = '2002-11-15T14:54:13.023Z'?datetime.xs>${d?isoUtcMsNZ}|${d?isoUtcFZ}|${d?isoLocalHNZ}|${d?isoMNZ('UTC')}|${d?isoMs('GMT+02')}"
+ },
+ {
+  "name": "iso-zone-arg",
+  "template": "t.ftl",
+  "source": "<#assign d = '2002-11-15T14:54:13.023Z'?datetime.xs><#assign s = '2021-07-04T23:05:09Z'?datetime.xs>${d?iso('UTC')}|${d?iso_ms('Europe/Berlin')}|${d?iso_m('GMT+05:30')}|${d?iso_h_nz('America/New_York')}|${s?iso('America/New_York')}|${s?time?iso('Asia/Tokyo')}"
+ },
+ {
+  "name": "time-zones",
+  "template": "t.ftl",
+  "source": "<#assign d = '2002-11-15T14:54:13.023Z'?datetime.xs><#assign s = '2021-07-04T23:05:09Z'?datetime.xs><#list ['GMT', 'UTC', 'GMT+01', 'GMT-05:30', 'Europe/Berlin', 'America/New_York', 'Asia/Kolkata', 'JVM default', 'default', 'No/Such'] as z><#setting time_zone=z>${z}: ${d} ${d?string('z Z XXX')} ${s?iso_local} ${s?string('zzzz')}\n</#list>"
+ },
+ {
+  "name": "dst-transition",
+  "template": "t.ftl",
+  "source": "<#setting time_zone='America/New_York'>${'2021-03-14T06:59:59Z'?datetime.xs?iso_local} ${'2021-03-14T07:00:00Z'?datetime.xs?iso_local} ${'2021-03-14 02:30'?datetime('yyyy-MM-dd HH:mm')?iso_local} ${'2021-11-07 01:30'?datetime('yyyy-MM-dd HH:mm')?iso_utc}"
+ },
+ {
+  "name": "parse-patterns",
+  "template": "t.ftl",
+  "source": "${'2010-05-15 22:38:05:23 +0200'?datetime('yyyy-MM-dd HH:mm:ss:S Z')?iso_utc_ms}|${'10/30/1998 GMT+04:00'?date('MM/dd/yyyy z')?iso_utc}|${'19:30'?time('HH:mm')?iso_utc}|${'Fri, 15 Nov 2002 14:54:13 GMT'?datetime('EEE, dd MMM yyyy HH:mm:ss z')?long}"
+ },
+ {
+  "name": "parse-default-formats",
+  "template": "t.ftl",
+  "source": "${'Nov 15, 2002'?date?iso_utc}|${'2:54:13 PM'?time?iso_utc}|<#setting datetime_format='yyyy-MM-dd HH:mm'>${'2002-11-15 14:54'?datetime?iso_utc}"
+ },
+ {
+  "name": "parse-iso-xs",
+  "template": "t.ftl",
+  "source": "${'2002-11-15'?date.iso?iso_utc}|${'20021115'?date.iso?iso_utc}|${'14:54:13.5Z'?time.xs?iso_utc_ms}|${'2002-11-15T14:54:13+02:00'?datetime.xs?iso_utc}|${'2002-11-15T14'?datetime.iso?iso_utc}|${'2002-11-15T24:00:00'?datetime.xs?iso_utc}|${'-0001-01-01'?date.xs?iso_utc}"
+ },
+ {
+  "name": "parse-call-forms",
+  "template": "t.ftl",
+  "source": "${'2002-11-15'?date('yyyy-MM-dd')?iso_utc}|${'2002-11-15'?date['yyyy-MM-dd']?iso_utc}|${'2002-11-15'?date.xs?iso_utc}|${'2002-11-15'?date('xs')?iso_utc}|${'Nov 15, 2002'?date()?is_date_only?c}"
+ },
+ {
+  "name": "err-parse-no-arg-call",
+  "template": "t.ftl",
+  "source": "${'2002-11-15'?date()?is_date_only?c}"
+ },
+ {
+  "name": "type-builtins",
+  "template": "t.ftl",
+  "source": "<#assign d = '2002-11-15T14:54:13.023Z'?datetime.xs><#assign s = '2021-07-04T23:05:09Z'?datetime.xs>${d?is_datetime?c} ${d?date?is_date_only?c} ${d?time?is_time?c} ${d?is_unknown_date_like?c} ${d?is_date?c} ${d?is_date_like?c} ${d?date_if_unknown?is_datetime?c} ${.now?is_datetime?c} ${'x'?is_date?c}"
+ },
+ {
+  "name": "number-to-date",
+  "template": "t.ftl",
+  "source": "${1305575275540?number_to_datetime?iso_utc_ms}|${1305575275540?number_to_date?iso_utc}|${1305575275540?number_to_time?iso_utc_ms}|${0?number_to_datetime}|${(-1)?number_to_datetime?iso_utc_ms}|${1.5?number_to_datetime?long}|${2.5?number_to_datetime?long}"
+ },
+ {
+  "name": "long-of-date",
+  "template": "t.ftl",
+  "source": "<#assign d = '2002-11-15T14:54:13.023Z'?datetime.xs><#assign s = '2021-07-04T23:05:09Z'?datetime.xs>${d?long}|${d?date?long}|${d?long?c}"
+ },
+ {
+  "name": "compare-and-sort",
+  "template": "t.ftl",
+  "source": "<#assign d = '2002-11-15T14:54:13.023Z'?datetime.xs><#assign s = '2021-07-04T23:05:09Z'?datetime.xs>${(d < s)?c} ${(d == d?datetime)?c} ${(d?date == d?date)?c} <#list [s, d, '1999-01-01T00:00:00Z'?datetime.xs]?sort as x>${x?iso_utc} </#list><#list [{'w': s}, {'w': d}]?sort_by('w') as x>${x.w?iso_utc} </#list>${[d, s]?seq_contains(s)?c} ${[d, s]?seq_index_of(s)}"
+ },
+ {
+  "name": "date-of-date",
+  "template": "t.ftl",
+  "source": "<#assign d = '2002-11-15T14:54:13.023Z'?datetime.xs><#assign s = '2021-07-04T23:05:09Z'?datetime.xs>${d?datetime?iso_utc}|${d?date?date?iso_utc}|${d?time?time?iso_utc}"
+ },
+ {
+  "name": "join-and-string-builtins",
+  "template": "t.ftl",
+  "source": "<#assign d = '2002-11-15T14:54:13.023Z'?datetime.xs><#assign s = '2021-07-04T23:05:09Z'?datetime.xs><#setting datetime_format='yyyy'>${[d, s]?join(', ')}|${d?string?length}|${'x' + d?date?string('MM')}"
+ },
+ {
+  "name": "dateformat-java-en",
+  "template": "t.ftl",
+  "source": "<#assign d = '2002-11-15T14:54:13.023Z'?datetime.xs><#assign s = '2021-07-04T23:05:09Z'?datetime.xs><#setting time_zone='GMT'><#setting datetime_format=''>${d}\n${d?string}\n${d?string['']}\n${d?date?string['']}\n${d?time?string['']}\n<#setting datetime_format='EEE, dd MMM yyyyy HH:mm:ss z'>${d}\n${d?string['EEE, dd MMM yyyy HH:mm:ss z']}\n${d?string.yyyy}\n<#setting datetime_format='yyyy'><#assign x = d?string><#setting datetime_format='MM'>${x}"
+ },
+ {
+  "name": "camel-case-settings",
+  "template": "t.ftl",
+  "source": "<#assign d = '2002-11-15T14:54:13.023Z'?datetime.xs><#assign s = '2021-07-04T23:05:09Z'?datetime.xs><#setting timeZone='GMT+03'><#setting dateFormat='yyyy'><#setting timeFormat='HH'><#setting datetimeFormat='iso'>${d}|${d?date}|${d?time}"
+ },
+ {
+  "name": "sql-time-zone-setting",
+  "template": "t.ftl",
+  "source": "<#assign d = '2002-11-15T14:54:13.023Z'?datetime.xs><#assign s = '2021-07-04T23:05:09Z'?datetime.xs><#setting sql_date_and_time_time_zone='GMT+05'>${d?iso_local}|${d?date?string.xs}|<#setting sql_date_and_time_time_zone='null'>${d?time?iso_local}"
+ },
+ {
+  "name": "err-cannot-convert",
+  "template": "t.ftl",
+  "source": "<#assign d = '2002-11-15T14:54:13.023Z'?datetime.xs><#assign s = '2021-07-04T23:05:09Z'?datetime.xs>${d?date?time}"
+ },
+ {
+  "name": "err-cannot-convert-time",
+  "template": "t.ftl",
+  "source": "<#assign d = '2002-11-15T14:54:13.023Z'?datetime.xs><#assign s = '2021-07-04T23:05:09Z'?datetime.xs>${d?time?datetime}"
+ },
+ {
+  "name": "err-unparsable",
+  "template": "t.ftl",
+  "source": "${'x'?date}"
+ },
+ {
+  "name": "err-unparsable-ascii-space-time",
+  "template": "t.ftl",
+  "source": "${'2:54:13 PM'?time}"
+ },
+ {
+  "name": "err-unparsable-pattern",
+  "template": "t.ftl",
+  "source": "${'2002-11-15'?datetime('yyyy-MM-dd HH:mm')}"
+ },
+ {
+  "name": "err-unparsable-xs",
+  "template": "t.ftl",
+  "source": "${'2002-11-15 14:54'?datetime.xs}"
+ },
+ {
+  "name": "err-unparsable-iso",
+  "template": "t.ftl",
+  "source": "${'2002-11-15X'?datetime.iso}"
+ },
+ {
+  "name": "err-iso-feb-30",
+  "template": "t.ftl",
+  "source": "${'2002-02-30'?date.iso}"
+ },
+ {
+  "name": "err-xs-year-0",
+  "template": "t.ftl",
+  "source": "${'0000-01-01'?date.xs}"
+ },
+ {
+  "name": "err-bad-pattern",
+  "template": "t.ftl",
+  "source": "<#assign d = '2002-11-15T14:54:13.023Z'?datetime.xs><#assign s = '2021-07-04T23:05:09Z'?datetime.xs>${d?string('qqq')}"
+ },
+ {
+  "name": "err-bad-pattern-parse",
+  "template": "t.ftl",
+  "source": "${'2002'?date('qqq')}"
+ },
+ {
+  "name": "err-bad-setting",
+  "template": "t.ftl",
+  "source": "<#assign d = '2002-11-15T14:54:13.023Z'?datetime.xs><#assign s = '2021-07-04T23:05:09Z'?datetime.xs><#setting date_format='qqq'>${d?date}"
+ },
+ {
+  "name": "err-bad-setting-string",
+  "template": "t.ftl",
+  "source": "<#assign d = '2002-11-15T14:54:13.023Z'?datetime.xs><#assign s = '2021-07-04T23:05:09Z'?datetime.xs><#setting datetime_format='qqq'>${d?string}"
+ },
+ {
+  "name": "err-bad-setting-parse",
+  "template": "t.ftl",
+  "source": "<#setting time_format='qqq'>${'x'?time}"
+ },
+ {
+  "name": "err-bad-iso-format",
+  "template": "t.ftl",
+  "source": "<#assign d = '2002-11-15T14:54:13.023Z'?datetime.xs><#assign s = '2021-07-04T23:05:09Z'?datetime.xs>${d?string.xs_q}"
+ },
+ {
+  "name": "err-iso-format-options",
+  "template": "t.ftl",
+  "source": "<#assign d = '2002-11-15T14:54:13.023Z'?datetime.xs><#assign s = '2021-07-04T23:05:09Z'?datetime.xs><#list ['xs_fz_nz', 'xs_u_fu', 'xs_s_ms', 'xss', 'iso h', 'xs h', 'iso_n', 'iso_fz_fu'] as f><#attempt>${d?string[f]}<#recover>${f}: ${.error?keep_before('\n')}\n</#attempt></#list>"
+ },
+ {
+  "name": "err-iso-no-such-zone",
+  "template": "t.ftl",
+  "source": "<#assign d = '2002-11-15T14:54:13.023Z'?datetime.xs><#assign s = '2021-07-04T23:05:09Z'?datetime.xs>${d?iso('no such zone')}"
+ },
+ {
+  "name": "err-iso-arg-type",
+  "template": "t.ftl",
+  "source": "<#assign d = '2002-11-15T14:54:13.023Z'?datetime.xs><#assign s = '2021-07-04T23:05:09Z'?datetime.xs>${d?iso(1)}"
+ },
+ {
+  "name": "err-iso-arg-count",
+  "template": "t.ftl",
+  "source": "<#assign d = '2002-11-15T14:54:13.023Z'?datetime.xs><#assign s = '2021-07-04T23:05:09Z'?datetime.xs>${d?iso()}"
+ },
+ {
+  "name": "err-iso-non-date",
+  "template": "t.ftl",
+  "source": "${'x'?iso_utc}"
+ },
+ {
+  "name": "err-iso-null",
+  "template": "t.ftl",
+  "source": "${nothing?iso_utc}"
+ },
+ {
+  "name": "err-number-to-date-overflow",
+  "template": "t.ftl",
+  "source": "${9999991305575275540?number_to_datetime}"
+ },
+ {
+  "name": "err-number-to-date-non-number",
+  "template": "t.ftl",
+  "source": "${'x'?number_to_date}"
+ },
+ {
+  "name": "err-date-null",
+  "template": "t.ftl",
+  "source": "${nothing?date}"
+ },
+ {
+  "name": "err-date-of-list",
+  "template": "t.ftl",
+  "source": "${[1]?date}"
+ },
+ {
+  "name": "err-string-arg-count",
+  "template": "t.ftl",
+  "source": "<#assign d = '2002-11-15T14:54:13.023Z'?datetime.xs><#assign s = '2021-07-04T23:05:09Z'?datetime.xs>${d?string('a', 'b')}"
+ },
+ {
+  "name": "err-date-arg-count",
+  "template": "t.ftl",
+  "source": "${'x'?date('a', 'b')}"
+ },
+ {
+  "name": "err-compare-types",
+  "template": "t.ftl",
+  "source": "<#assign d = '2002-11-15T14:54:13.023Z'?datetime.xs><#assign s = '2021-07-04T23:05:09Z'?datetime.xs>${(d == d?date)?c}"
+ },
+ {
+  "name": "err-seq-index-of-types",
+  "template": "t.ftl",
+  "source": "<#assign d = '2002-11-15T14:54:13.023Z'?datetime.xs><#assign s = '2021-07-04T23:05:09Z'?datetime.xs>${[d?date]?seq_index_of(d)}"
+ },
+ {
+  "name": "err-sort-mixed",
+  "template": "t.ftl",
+  "source": "<#assign d = '2002-11-15T14:54:13.023Z'?datetime.xs><#assign s = '2021-07-04T23:05:09Z'?datetime.xs>${[d, 1]?sort?size}"
+ },
+ {
+  "name": "err-plus-date",
+  "template": "t.ftl",
+  "source": "<#assign d = '2002-11-15T14:54:13.023Z'?datetime.xs><#assign s = '2021-07-04T23:05:09Z'?datetime.xs>${d + 1}"
+ }
+]

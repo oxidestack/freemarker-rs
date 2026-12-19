@@ -1,0 +1,176 @@
+{
+ "assign_null": {
+  "error": "freemarker.core.InvalidReferenceException: The following has evaluated to null or missing:\n==> nope  [in template \"t.ftl\" at line 1, column 14]\n\n----\nTip: If the failing expression is known to legally refer to something that's sometimes null or missing, either specify a default value like myOptionalVar!myDefault, or use <#if myOptionalVar??>when-present<#else>when-missing</#if>. (These only cover the last step of the expression; to cover the whole expression, use parenthesis: (myOptionalVar.foo)!myDefault, (myOptionalVar.foo)??\n----\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #assign x = nope  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "bool_format": {
+  "error": "freemarker.core._MiscTemplateException: Can't convert boolean to string automatically, because the \"boolean_format\" setting was \"true,false\", which is the legacy deprecated default, and we treat it as if no format was set. This is the default configuration; you should provide the format explicitly for each place where you print a boolean.\n\n----\nTip: Write something like myBool?string('yes', 'no') to specify boolean formatting in place.\n----\nTip: If you want \"true\"/\"false\" result as you are generating computer-language output (not for direct human consumption), then use \"?c\", like ${myBool?c}. (If you always generate computer-language output, then it's might be reasonable to set the \"boolean_format\" setting to \"c\" instead.)\n----\nTip: If you need the same two values on most places, the programmers can set the \"boolean_format\" setting to something like \"yes,no\". However, then it will be easy to unwillingly format booleans like that.\n----\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${b}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "bool_in_concat": {
+  "error": "freemarker.core._MiscTemplateException: Can't convert boolean to string automatically, because the \"boolean_format\" setting was \"true,false\", which is the legacy deprecated default, and we treat it as if no format was set. This is the default configuration; you should provide the format explicitly for each place where you print a boolean.\n\n----\nTip: Write something like myBool?string('yes', 'no') to specify boolean formatting in place.\n----\nTip: If you want \"true\"/\"false\" result as you are generating computer-language output (not for direct human consumption), then use \"?c\", like ${myBool?c}. (If you always generate computer-language output, then it's might be reasonable to set the \"boolean_format\" setting to \"c\" instead.)\n----\nTip: If you need the same two values on most places, the programmers can set the \"boolean_format\" setting to something like \"yes,no\". However, then it will be easy to unwillingly format booleans like that.\n----\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"x\" + b}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "boolean_bad": {
+  "error": "freemarker.core._MiscTemplateException: Can't convert this string to boolean: \"yes\"\nThe blamed expression:\n==> 'yes'?boolean  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"yes\"?boolean?c}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "c_on_hash": {
+  "error": "freemarker.core.UnexpectedTypeException: For \"?c\" left-hand operand: Expected a number, boolean, or string, but this has evaluated to an extended_hash (wrapper: f.t.SimpleHash):\n==> h  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${h?c}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "cmp_string_lt": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"t.ftl\" in line 1, column 8:\nFound string literal: \"a\". Expecting: number"
+ },
+ "cmp_types": {
+  "error": "freemarker.core._MiscTemplateException: Can't compare values of these types. Allowed comparisons are between two numbers, two strings, two dates, or two booleans.\nLeft hand operand is a string (wrapper: f.t.SimpleScalar).\nRight hand operand is a number (wrapper: f.t.SimpleNumber).\nThe blamed expression:\n==> s == 1  [in template \"t.ftl\" at line 1, column 4]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${(s == 1)?c}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "deep_stack": {
+  "error": "freemarker.core.InvalidReferenceException: The following has evaluated to null or missing:\n==> nope  [in template \"t.ftl\" at line 1, column 278]\n\n----\nTip: If the failing expression is known to legally refer to something that's sometimes null or missing, either specify a default value like myOptionalVar!myDefault, or use <#if myOptionalVar??>when-present<#else>when-missing</#if>. (These only cover the last step of the expression; to cover the whole expression, use parenthesis: (myOptionalVar.foo)!myDefault, (myOptionalVar.foo)??\n----\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${nope}  [in template \"t.ftl\" in macro \"m11\" at line 1, column 276]\n\t- Reached through: @m11  [in template \"t.ftl\" in macro \"m10\" at line 1, column 248]\n\t- Reached through: @m10  [in template \"t.ftl\" in macro \"m9\" at line 1, column 220]\n\t- Reached through: @m9  [in template \"t.ftl\" in macro \"m8\" at line 1, column 194]\n\t- Reached through: @m8  [in template \"t.ftl\" in macro \"m7\" at line 1, column 168]\n\t- Reached through: @m7  [in template \"t.ftl\" in macro \"m6\" at line 1, column 142]\n\t- Reached through: @m6  [in template \"t.ftl\" in macro \"m5\" at line 1, column 116]\n\t- Reached through: @m5  [in template \"t.ftl\" in macro \"m4\" at line 1, column 90]\n\t- Reached through: @m4  [in template \"t.ftl\" in macro \"m3\" at line 1, column 64]\n\t... (Had 3 more, hidden for tersenes)\n----"
+ },
+ "default_param_missing": {
+  "error": "freemarker.core.InvalidReferenceException: The following has evaluated to null or missing:\n==> nope  [in template \"t.ftl\" at line 1, column 13]\n\n----\nTip: If the failing expression is known to legally refer to something that's sometimes null or missing, either specify a default value like myOptionalVar!myDefault, or use <#if myOptionalVar??>when-present<#else>when-missing</#if>. (These only cover the last step of the expression; to cover the whole expression, use parenthesis: (myOptionalVar.foo)!myDefault, (myOptionalVar.foo)??\n----\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #macro m a=nope  [in template \"t.ftl\" in macro \"m\" at line 1, column 1]\n\t- Reached through: @m  [in template \"t.ftl\" at line 1, column 31]\n----"
+ },
+ "hash_value_null": {
+  "error": "freemarker.core.InvalidReferenceException: The following has evaluated to null or missing:\n==> nope  [in template \"t.ftl\" at line 1, column 9]\n\n----\nTip: If the failing expression is known to legally refer to something that's sometimes null or missing, either specify a default value like myOptionalVar!myDefault, or use <#if myOptionalVar??>when-present<#else>when-missing</#if>. (These only cover the last step of the expression; to cover the whole expression, use parenthesis: (myOptionalVar.foo)!myDefault, (myOptionalVar.foo)??\n----\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${{\"a\": nope}?size}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "import_missing": {
+  "error": "freemarker.core._MiscTemplateException: Template importing failed (for parameter value \"nope.ftl\"):\nTemplate not found for name \"nope.ftl\".\nThe name was interpreted by this TemplateLoader: Reference$DirectoryTemplateLoader@32502377.\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #import \"nope.ftl\" as x  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "in_function": {
+  "error": "freemarker.core.InvalidReferenceException: The following has evaluated to null or missing:\n==> f()  [in template \"t.ftl\" at line 1, column 42]\n\n----\nTip: If the failing expression is known to legally refer to something that's sometimes null or missing, either specify a default value like myOptionalVar!myDefault, or use <#if myOptionalVar??>when-present<#else>when-missing</#if>. (These only cover the last step of the expression; to cover the whole expression, use parenthesis: (myOptionalVar.foo)!myDefault, (myOptionalVar.foo)??\n----\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${f()}  [in template \"t.ftl\" at line 1, column 40]\n----"
+ },
+ "in_list": {
+  "error": "freemarker.core.InvalidReferenceException: The following has evaluated to null or missing:\n==> nope  [in template \"t.ftl\" at line 1, column 21]\n\n----\nTip: If the failing expression is known to legally refer to something that's sometimes null or missing, either specify a default value like myOptionalVar!myDefault, or use <#if myOptionalVar??>when-present<#else>when-missing</#if>. (These only cover the last step of the expression; to cover the whole expression, use parenthesis: (myOptionalVar.foo)!myDefault, (myOptionalVar.foo)??\n----\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${nope}  [in template \"t.ftl\" at line 1, column 19]\n----"
+ },
+ "in_macro": {
+  "error": "freemarker.core.InvalidReferenceException: The following has evaluated to null or missing:\n==> nope  [in template \"t.ftl\" at line 2, column 5]\n\n----\nTip: If the failing expression is known to legally refer to something that's sometimes null or missing, either specify a default value like myOptionalVar!myDefault, or use <#if myOptionalVar??>when-present<#else>when-missing</#if>. (These only cover the last step of the expression; to cover the whole expression, use parenthesis: (myOptionalVar.foo)!myDefault, (myOptionalVar.foo)??\n----\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${nope}  [in template \"t.ftl\" in macro \"m\" at line 2, column 3]\n\t- Reached through: @m  [in template \"t.ftl\" at line 4, column 1]\n----"
+ },
+ "in_nested": {
+  "error": "freemarker.core.InvalidReferenceException: The following has evaluated to null or missing:\n==> nope  [in template \"t.ftl\" at line 1, column 35]\n\n----\nTip: If the failing expression is known to legally refer to something that's sometimes null or missing, either specify a default value like myOptionalVar!myDefault, or use <#if myOptionalVar??>when-present<#else>when-missing</#if>. (These only cover the last step of the expression; to cover the whole expression, use parenthesis: (myOptionalVar.foo)!myDefault, (myOptionalVar.foo)??\n----\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${nope}  [in template \"t.ftl\" at line 1, column 33]\n\t~ Reached through: #nested  [in template \"t.ftl\" in macro \"m\" at line 1, column 11]\n\t~ Reached through: @m  [in template \"t.ftl\" at line 1, column 29]\n----"
+ },
+ "in_nested_deep": {
+  "error": "freemarker.core.InvalidReferenceException: The following has evaluated to null or missing:\n==> nope  [in template \"t.ftl\" at line 1, column 72]\n\n----\nTip: If the failing expression is known to legally refer to something that's sometimes null or missing, either specify a default value like myOptionalVar!myDefault, or use <#if myOptionalVar??>when-present<#else>when-missing</#if>. (These only cover the last step of the expression; to cover the whole expression, use parenthesis: (myOptionalVar.foo)!myDefault, (myOptionalVar.foo)??\n----\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${nope}  [in template \"t.ftl\" at line 1, column 70]\n\t~ Reached through: #nested  [in template \"t.ftl\" in macro \"a\" at line 1, column 15]\n\t~ Reached through: #nested  [in template \"t.ftl\" in macro \"b\" at line 1, column 48]\n\t~ Reached through: @b  [in template \"t.ftl\" in macro \"a\" at line 1, column 11]\n\t- Reached through: @a  [in template \"t.ftl\" at line 1, column 66]\n----"
+ },
+ "include_missing": {
+  "error": "freemarker.core._MiscTemplateException: Template inclusion failed (for parameter value \"nope.ftl\"):\nTemplate not found for name \"nope.ftl\".\nThe name was interpreted by this TemplateLoader: Reference$DirectoryTemplateLoader@23c30a20.\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #include \"nope.ftl\"  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "join_type": {
+  "error": "freemarker.core._TemplateModelException: \"?join\" failed at index 0 with this error:\n\n---begin-message---\nExpected a string or something automatically convertible to string (number, date or boolean), but the expression has evaluated to an extended_hash (wrapper: f.t.SimpleHash).\n---end-message---\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${[h]?join(\",\")}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "keys_on_seq": {
+  "error": "freemarker.core.NonExtendedHashException: For \"?keys\" left-hand operand: Expected an extended hash, but this has evaluated to a sequence (wrapper: f.t.SimpleSequence):\n==> l  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${l?keys?size}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "list_value_null": {
+  "error": "freemarker.core.InvalidReferenceException: The following has evaluated to null or missing:\n==> nope  [in template \"t.ftl\" at line 1, column 4]\n\n----\nTip: If the failing expression is known to legally refer to something that's sometimes null or missing, either specify a default value like myOptionalVar!myDefault, or use <#if myOptionalVar??>when-present<#else>when-missing</#if>. (These only cover the last step of the expression; to cover the whole expression, use parenthesis: (myOptionalVar.foo)!myDefault, (myOptionalVar.foo)??\n----\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${[nope]?size}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "long_desc": {
+  "error": "freemarker.core.InvalidReferenceException: The following has evaluated to null or missing:\n==> aVeryLongVariableNameThatExceedsTheFortyCharacterLimitForSure  [in template \"t.ftl\" at line 1, column 3]\n\n----\nTip: If the failing expression is known to legally refer to something that's sometimes null or missing, either specify a default value like myOptionalVar!myDefault, or use <#if myOptionalVar??>when-present<#else>when-missing</#if>. (These only cover the last step of the expression; to cover the whole expression, use parenthesis: (myOptionalVar.foo)!myDefault, (myOptionalVar.foo)??\n----\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${aVeryLongVariableNameThatExceedsThe...  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "loopvar_bi": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"t.ftl\" in line 1, column 25:\nExpression used as the left hand operand of ?index must be a simple loop variable name."
+ },
+ "macro_missing_param": {
+  "error": "freemarker.core._MiscTemplateException: When calling macro \"m\", required parameter \"a\" (parameter #1) was not specified.\n\n----\nTip: If the omission was deliberate, you may consider making the parameter optional in the macro by specifying a default value for it, like <#macro macroName paramName=defaultExpr>)\n----\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #macro m a  [in template \"t.ftl\" in macro \"m\" at line 1, column 1]\n\t- Reached through: @m  [in template \"t.ftl\" at line 1, column 26]\n----"
+ },
+ "macro_null_param": {
+  "error": "freemarker.core._MiscTemplateException: When calling macro \"m\", required parameter \"a\" (parameter #1) was specified, but had null/missing value.\n\n----\nTip: If the parameter value expression on the caller side is known to be legally null/missing, you may want to specify a default value for it with the \"!\" operator, like paramValue!defaultValue.\n----\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #macro m a  [in template \"t.ftl\" in macro \"m\" at line 1, column 1]\n\t- Reached through: @m a=nope  [in template \"t.ftl\" at line 1, column 26]\n----"
+ },
+ "macro_too_many": {
+  "error": "freemarker.core._MiscTemplateException: Macro \"m\" only accepts 1 parameters, but got 2.\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #macro m a  [in template \"t.ftl\" in macro \"m\" at line 1, column 1]\n\t- Reached through: @m 1, 2  [in template \"t.ftl\" at line 1, column 26]\n----"
+ },
+ "macro_unknown_param": {
+  "error": "freemarker.core._MiscTemplateException: Macro \"m\" has no parameter with name \"b\". Valid parameter names are: a\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #macro m a  [in template \"t.ftl\" in macro \"m\" at line 1, column 1]\n\t- Reached through: @m a=1 b=2  [in template \"t.ftl\" at line 1, column 26]\n----"
+ },
+ "method_nested_bean": {
+  "error": "freemarker.core.NonHashException: For \".\" left-hand operand: Expected a hash, but this has evaluated to a string (wrapper: f.t.SimpleScalar):\n==> user.name  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${user.name.first}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "no_esc_seq": {
+  "error": "freemarker.core.NonStringOrTemplateOutputException: For \"?no_esc\" left-hand operand: Expected a string or something automatically convertible to string (number, date or boolean), or \"template output\" , but this has evaluated to a sequence (wrapper: f.t.SimpleSequence):\n==> l  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${l?no_esc}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "nonbool_and": {
+  "error": "freemarker.core.NonBooleanException: For \"&&\" right-hand operand: Expected a boolean, but this has evaluated to a string (wrapper: f.t.SimpleScalar):\n==> s  [in template \"t.ftl\" at line 1, column 9]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${(b && s)?c}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "nonbool_elseif": {
+  "error": "freemarker.core.NonBooleanException: For \"#elseif\" condition: Expected a boolean, but this has evaluated to a number (wrapper: f.t.SimpleNumber):\n==> n  [in template \"t.ftl\" at line 1, column 22]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #elseif n  [in template \"t.ftl\" at line 1, column 13]\n----"
+ },
+ "nonbool_if": {
+  "error": "freemarker.core.NonBooleanException: For \"#if\" condition: Expected a boolean, but this has evaluated to a string (wrapper: f.t.SimpleScalar):\n==> s  [in template \"t.ftl\" at line 1, column 6]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #if s  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "nonbool_not": {
+  "error": "freemarker.core.NonBooleanException: For \"!\" right-hand operand: Expected a boolean, but this has evaluated to a string (wrapper: f.t.SimpleScalar):\n==> s  [in template \"t.ftl\" at line 1, column 5]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${(!s)?c}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "noncoll_list": {
+  "error": "freemarker.core.NonSequenceOrCollectionException: For \"#list\" list source: Expected a sequence or collection, but this has evaluated to a string (wrapper: f.t.SimpleScalar):\n==> s  [in template \"t.ftl\" at line 1, column 8]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #list s as x  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "nondirective": {
+  "error": "freemarker.core.NonUserDefinedDirectiveLikeException: For \"@\" callee: Expected a(n) user-defined directive, transform or macro, but this has evaluated to a string (wrapper: f.t.SimpleScalar):\n==> s  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: @s  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "nonhash_dot": {
+  "error": "freemarker.core.NonHashException: For \".\" left-hand operand: Expected a hash, but this has evaluated to a string (wrapper: f.t.SimpleScalar):\n==> s  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${s.x}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "nonmethod": {
+  "error": "freemarker.core.NonMethodException: For \"...(...)\" callee: Expected a method or function, but this has evaluated to a string (wrapper: f.t.SimpleScalar):\n==> s  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${s()}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "nonnum_arith": {
+  "error": "freemarker.core.NonNumericalException: For \"-\" left-hand operand: Expected a number, but this has evaluated to a string (wrapper: f.t.SimpleScalar):\n==> s  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${s - 1}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "nonnum_minus": {
+  "error": "freemarker.core.NonNumericalException: For \"-...\" right-hand operand: Expected a number, but this has evaluated to a string (wrapper: f.t.SimpleScalar):\n==> s  [in template \"t.ftl\" at line 1, column 4]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${-s}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "nonstr_hash": {
+  "error": "freemarker.core.NonStringOrTemplateOutputException: For \"${...}\" content: Expected a string or something automatically convertible to string (number, date or boolean), or \"template output\" , but this has evaluated to an extended_hash (wrapper: f.t.SimpleHash):\n==> h  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${h}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "nonstr_in_attr": {
+  "error": "freemarker.core.NonStringOrTemplateOutputException: For \"${...}\" content: Expected a string or something automatically convertible to string (number, date or boolean), or \"template output\" , but this has evaluated to an extended_hash (wrapper: f.t.SimpleHash):\n==> h  [in template \"t.ftl\" at line 1, column 12]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${h}  [in template \"t.ftl\" at line 1, column 10]\n----"
+ },
+ "nonstr_seq": {
+  "error": "freemarker.core.NonStringOrTemplateOutputException: For \"${...}\" content: Expected a string or something automatically convertible to string (number, date or boolean), or \"template output\" , but this has evaluated to a sequence (wrapper: f.t.SimpleSequence):\n==> l  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${l}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "number_div_zero": {
+  "error": "freemarker.core._MiscTemplateException: Arithmetic operation failed: / by zero\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${1 / 0}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "plus_assign_missing": {
+  "error": "freemarker.core.InvalidReferenceException: The target variable of the assignment, \"q\", was null or missing in the template namespace, and the \"+=\" operator must get its value from there before assigning to it.\n\n----\nTip: If the target variable is known to be legally null or missing sometimes, instead of something like <#assign x += 1>, you could write <#if x??><#assign x += 1></#if> or <#assign x = (x!0) + 1>\n----\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #assign q += 1  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "sep_outside": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"t.ftl\" in line 1, column 1:\n#sep must be inside a #list (or #foreach) block."
+ },
+ "size_on_string": {
+  "error": "freemarker.core.UnexpectedTypeException: For \"?size\" left-hand operand: Expected an extended-hash or sequence or extended collection, but this has evaluated to a string (wrapper: f.t.SimpleScalar):\n==> s  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${s?size}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "sort_by_missing": {
+  "error": "freemarker.core._TemplateModelException: ?sort_by(...) failed at sequence index 1 (0-based): The \"a\" subvariable was null or missing.\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${[{\"a\": 1}, {\"b\": 2}]?sort_by(\"a\")?s...  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "sort_mixed": {
+  "error": "freemarker.core._TemplateModelException: ?sort failed at sequence index 1 (0-based): All values in the sequence must be numbers, because the first value was that. However, the value of the current item isn't a number but a string (wrapper: f.t.SimpleScalar).\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${[1, \"a\"]?sort?size}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "split_args": {
+  "error": "freemarker.core._TemplateModelException: ?split(...) expects 1 or 2 arguments but has received none.\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${s?split()?size}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "stop": {
+  "error": "freemarker.core.StopException: stopped here\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #stop \"stopped here\"  [in template \"t.ftl\" at line 1, column 2]\n----"
+ },
+ "string_index_oob": {
+  "error": "freemarker.core._MiscTemplateException: String index out of range: The index was 10 (0-based), but the length of the string is only 3.\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${s[10]}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "then_nonbool": {
+  "error": "freemarker.core.NonBooleanException: For \"?then(...)\" left-hand operand: Expected a boolean, but this has evaluated to a string (wrapper: f.t.SimpleScalar):\n==> s  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${s?then(1, 2)}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "undef_dollar": {
+  "error": "freemarker.core.InvalidReferenceException: The following has evaluated to null or missing:\n==> $x  [in template \"t.ftl\" at line 1, column 3]\n\n----\nTip: Variable references must not start with \"$\", unless the \"$\" is really part of the variable name.\n----\nTip: If the failing expression is known to legally refer to something that's sometimes null or missing, either specify a default value like myOptionalVar!myDefault, or use <#if myOptionalVar??>when-present<#else>when-missing</#if>. (These only cover the last step of the expression; to cover the whole expression, use parenthesis: (myOptionalVar.foo)!myDefault, (myOptionalVar.foo)??\n----\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${$x}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "undef_dot": {
+  "error": "freemarker.core.InvalidReferenceException: The following has evaluated to null or missing:\n==> h.nope  [in template \"t.ftl\" at line 1, column 3]\n\n----\nTip: It's the step after the last dot that caused this error, not those before it.\n----\nTip: If the failing expression is known to legally refer to something that's sometimes null or missing, either specify a default value like myOptionalVar!myDefault, or use <#if myOptionalVar??>when-present<#else>when-missing</#if>. (These only cover the last step of the expression; to cover the whole expression, use parenthesis: (myOptionalVar.foo)!myDefault, (myOptionalVar.foo)??\n----\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${h.nope}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "undef_dot_chain": {
+  "error": "freemarker.core.InvalidReferenceException: The following has evaluated to null or missing:\n==> nope  [in template \"t.ftl\" at line 1, column 3]\n\n----\nTip: If the failing expression is known to legally refer to something that's sometimes null or missing, either specify a default value like myOptionalVar!myDefault, or use <#if myOptionalVar??>when-present<#else>when-missing</#if>. (These only cover the last step of the expression; to cover the whole expression, use parenthesis: (myOptionalVar.foo)!myDefault, (myOptionalVar.foo)??\n----\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${nope.x}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "undef_dyn": {
+  "error": "freemarker.core.InvalidReferenceException: The following has evaluated to null or missing:\n==> h['q']  [in template \"t.ftl\" at line 1, column 3]\n\n----\nTip: It's the final [] step that caused this error, not those before it.\n----\nTip: If the failing expression is known to legally refer to something that's sometimes null or missing, either specify a default value like myOptionalVar!myDefault, or use <#if myOptionalVar??>when-present<#else>when-missing</#if>. (These only cover the last step of the expression; to cover the whole expression, use parenthesis: (myOptionalVar.foo)!myDefault, (myOptionalVar.foo)??\n----\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${h[\"q\"]}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "undef_if": {
+  "error": "freemarker.core.InvalidReferenceException: The following has evaluated to null or missing:\n==> nope  [in template \"t.ftl\" at line 1, column 6]\n\n----\nTip: If the failing expression is known to legally refer to something that's sometimes null or missing, either specify a default value like myOptionalVar!myDefault, or use <#if myOptionalVar??>when-present<#else>when-missing</#if>. (These only cover the last step of the expression; to cover the whole expression, use parenthesis: (myOptionalVar.foo)!myDefault, (myOptionalVar.foo)??\n----\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #if nope  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "undef_interp": {
+  "error": "freemarker.core.InvalidReferenceException: The following has evaluated to null or missing:\n==> nope  [in template \"t.ftl\" at line 1, column 3]\n\n----\nTip: If the failing expression is known to legally refer to something that's sometimes null or missing, either specify a default value like myOptionalVar!myDefault, or use <#if myOptionalVar??>when-present<#else>when-missing</#if>. (These only cover the last step of the expression; to cover the whole expression, use parenthesis: (myOptionalVar.foo)!myDefault, (myOptionalVar.foo)??\n----\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${nope}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "undef_size_dot": {
+  "error": "freemarker.core.NonHashException: For \".\" left-hand operand: Expected a hash, but this has evaluated to a sequence (wrapper: f.t.SimpleSequence):\n==> l  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${l.size}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ }
+}

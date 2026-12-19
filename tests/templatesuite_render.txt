@@ -1,0 +1,130 @@
+# Upstream template-suite cases run at incompatible_improvements 2.3.0 (tests/templatesuite_render.rs):
+# pass, fail, or exclude (out of scope for Keycloak, with the reason; docs/upstream-tests.md).
+api-builtins exclude api_builtin_enabled=true: Keycloak leaves it false (Configurable.java:485) and #setting cannot set it (PropertySetting.java:43-67); also a DOW 2.3.22 wrapper
+api-builtins[#endTN]-bw exclude api_builtin_enabled=true with BeansWrapper(2.3.0): neither reachable (Configurable.java:485, PropertySetting.java:43-67)
+arithmetic pass
+assignments pass
+bean-maps exclude its data model is built by seven Java7MembersOnlyBeansWrappers with non-default exposure levels and simpleMapWrapper (TemplateTestCase.java:210-247); Keycloak's DefaultObjectWrapper 2.3.0 copies every Map into a SimpleHash (DefaultObjectWrapper.java:235-238)
+beans exclude plain BeansWrapper with static/enum models and a ResourceBundleModel (TemplateTestCase.java:249-262); Keycloak wraps with DefaultObjectWrapper 2.3.0, which copies Maps into SimpleHash (DefaultObjectWrapper.java:235-238) and exposes no statics
+boolean pass
+charset-in-header pass
+comment pass
+comparisons pass
+compress pass
+then-builtin pass
+dateformat-java exclude the real 2.3.32 on Keycloak's JDK 21 differs from upstream's Java 8 expected output: CLDR 42's en_US time patterns put U+202F before AM/PM where expected/dateformat-java.txt has a space; its styles are render vectors (tests/render/dates.json styles-*), its hu_HU line too (tests/render/locales.json dateformat-java-hu)
+dateformat-iso-like pass
+dateformat-iso-bi pass
+dateformat-iso-bi-ici-2.3.21 exclude incompatible_improvements 2.3.21, max only; Keycloak runs 2.3.0 (Configuration.java:486); dateformat-iso-bi covers 2.3.0
+dateparsing pass
+default pass
+default-xmlns exclude XML: a DOM NodeModel (TemplateTestCase.java:325-328); Keycloak never puts a DOM node in a data model and a template cannot make one
+encoding-builtins pass
+encoding-builtins[#endTN]-ici-2.3.20 exclude ici 2.3.20, max only; encoding-builtins covers 2.3.0
+escapes pass
+hashliteral pass
+non-strict-syntax pass
+identifier-non-ascii pass
+identifier-escaping pass
+import pass
+include pass
+include2 pass
+interpret pass
+iterators pass
+lastcharacter pass
+list pass
+list[#endTN]-collectionAdapter exclude DefaultObjectWrapper 2.3.22 container adapters; Keycloak's 2.3.0 wrapper copies (DefaultObjectWrapper.java:222-238); the base case list runs
+list2 pass
+list2[#endTN]-collectionAdapter exclude DOW 2.3.22 adapters (as above); list2 runs
+list3 pass
+list3[#endTN]-collectionAdapter exclude DOW 2.3.22 adapters (as above); list3 runs
+list-bis pass
+list-bis[#endTN]-collectionAdapter exclude DOW 2.3.22 adapters (as above); list-bis runs
+listhash pass
+listhashliteral[#endTN]-ici-2.3.20 pass
+listhashliteral[#endTN]-ici-2.3.21 exclude ici 2.3.21, max only; the -ici-2.3.20 variant covers 2.3.0
+listliteral pass
+localization pass
+loopvariable pass
+macros pass
+macros2 pass
+macros-return pass
+multimodels pass
+nested pass
+newlines1 pass
+newlines2 pass
+noparse pass
+number-format exclude the real 2.3.32 on Keycloak's JDK 21 differs from upstream's Java 8 expected output: CLDR's fr_FR groups with U+202F where expected/number-format.txt has U+00A0, and the c format's NaN is "NaN" where the 2.3.0 branch asserts U+FFFD; the template, its assertions printing both sides, is a render vector (tests/render/locales.json upstream-number-format)
+number-literal pass
+numerical-cast pass
+output-encoding1 pass
+output-encoding2 pass
+output-encoding3 pass
+precedence pass
+range-ici-2.3.20 pass
+range-ici-2.3.21 exclude ici 2.3.21, max only; range-ici-2.3.20 covers 2.3.0
+range-lazy exclude ici 2.3.22 only (lazy evaluation)
+recover pass
+root pass
+setting pass
+sequence-builtins[#endTN]-with-BeansWrapper exclude plain BeansWrapper; the DefaultObjectWrapper variant (Keycloak's) runs
+sequence-builtins[#endTN]-with-DefaultObjectWrapper pass
+sequence-builtins[#endTN]-with-DefaultObjectWrapper-collAdapters exclude DOW 2.3.22 adapters; the DefaultObjectWrapper variant runs
+sequence-builtins[#endTN]-with-SimpleObjectWrapper exclude SimpleObjectWrapper; the DefaultObjectWrapper variant runs
+simplehash-char-key pass
+strictinheader pass
+existence-operators pass
+string-builtins1 pass
+string-builtins2 pass
+string-builtins3 pass
+string-builtins-regexps pass
+string-builtins-regexps-matches pass
+stringbimethods pass
+stringliteral pass
+if pass
+switch pass
+switch-builtin pass
+transforms exclude its expected output includes Jython output (JythonRuntime?new, transforms.ftl:104); the HtmlEscape, StandardCompress and TransformHashWrapper parts are render vectors (tests/render/dynamic.json)
+type-builtins pass
+type-builtins[#endTN]-ici-2.3.21 exclude ici 2.3.21, 2.3.23 only; type-builtins covers 2.3.0
+type-builtins[#endTN]-ici-2.3.24 exclude ici 2.3.24, max only
+date-type-builtins pass
+url pass
+var-layers pass
+variables pass
+whitespace-trim pass
+wstrip-in-header pass
+xml-fragment exclude XML: a DOM NodeModel (TemplateTestCase.java:354-360), unreachable from Keycloak
+xmlns1 exclude XML: a DOM NodeModel (TemplateTestCase.java:361-364), unreachable from Keycloak
+xmlns2 exclude XML, a DOM NodeModel (TemplateTestCase.java:365-368), unreachable from Keycloak; it runs at the default wrapper but still needs W3C DOM and XPath
+xmlns3 exclude XML: a DOM NodeModel (TemplateTestCase.java:369-372), unreachable from Keycloak
+xmlns4 exclude XML: a DOM NodeModel (TemplateTestCase.java:369-372), unreachable from Keycloak
+xmlns5 exclude XML: a DOM NodeModel (TemplateTestCase.java:373-376), unreachable from Keycloak
+xml-ns_prefix-scope exclude XML, a DOM NodeModel (TemplateTestCase.java:377-380), unreachable from Keycloak
+hashconcat pass
+new-defaultresolver exclude its output comes from ObjectConstructor building java.lang.String (new-defaultresolver.ftl:21), an arbitrary JVM class
+new-unrestricted exclude ObjectConstructor?new instantiates an arbitrary Java class (ObjectConstructor.java:41-50); no JVM in a Rust engine
+new-safer exclude new_builtin_class_resolver=safer: Keycloak keeps UNRESTRICTED (Configurable.java:477) and templates cannot set it
+new-allowsnothing exclude new_builtin_class_resolver=allows_nothing, unreachable as new-safer
+new-optin exclude opt-in class resolver with trusted templates, unreachable as new-safer
+specialvars pass
+number-to-date pass
+varargs pass
+classic-compatible pass
+classic-compatible-mode2 pass
+boolean-formatting pass
+number-math-builtins pass
+string-builtin-coercion pass
+string-builtins-ici-2.3.20 exclude ici 2.3.20 only (template language 2.3.20, Template.java:345-354)
+string-builtins-ici-2.3.19 exclude ici 2.3.19 only: 2.3.19 is its own template language version, not 2.3.0 (Template.java:348-353)
+overloaded-methods-23bc pass
+overloaded-methods-2-inc-bwici-2.3.20 exclude plain BeansWrapper (2.3.20, sorted methods): the template's dow=false branches (overloaded-methods-2-common.ftl:21) are unreachable; the -dow variants cover Keycloak's wrapper
+overloaded-methods-2-desc-bwici-2.3.20 exclude plain BeansWrapper, as the -inc- case
+overloaded-methods-2-bwici-2.3.21[#endTN]-inc exclude BeansWrapper at 2.3.21: post-2.3.21 overload resolution (BeansWrapper.java:888-895); Keycloak resolves in 2.3.0 mode
+overloaded-methods-2-bwici-2.3.21[#endTN]-desc exclude as -inc (2.3.21 overload resolution)
+overloaded-methods-2-inc-bwici-2.3.20[#endTN]-dow pass
+overloaded-methods-2-desc-bwici-2.3.20[#endTN]-dow pass
+overloaded-methods-2-bwici-2.3.21[#endTN]-inc-dow exclude DOW at 2.3.21 overload resolution (BeansWrapper.java:888-895)
+overloaded-methods-2-bwici-2.3.21[#endTN]-desc-dow exclude DOW at 2.3.21 overload resolution
+overloaded-methods-2-bwici-2.3.21[#endTN]-inc-dow-2.3.22 exclude DOW at 2.3.22 (adapters + 2.3.21 overloads)
+overloaded-methods-2-bwici-2.3.21[#endTN]-desc-dow-2.3.22 exclude DOW at 2.3.22 (adapters + 2.3.21 overloads)

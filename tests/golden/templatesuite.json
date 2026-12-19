@@ -1,0 +1,416 @@
+{
+ "api-builtins.ftl": {
+  "parsed": true
+ },
+ "arithmetic.ftl": {
+  "parsed": true
+ },
+ "assignments.ftl": {
+  "parsed": true
+ },
+ "bean-maps.ftl": {
+  "parsed": true
+ },
+ "beans.ftl": {
+  "parsed": true
+ },
+ "boolean-formatting.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"boolean-formatting.ftl\" in line 67, column 1:\nUsing the \"escape\" directive (legacy escaping) is not allowed when auto-escaping is on with a markup output format (HTML), to avoid confusion and double-escaping mistakes."
+ },
+ "boolean.ftl": {
+  "parsed": true
+ },
+ "charset-in-header.ftl": {
+  "parsed": true
+ },
+ "charset-in-header_inc1.ftl": {
+  "parsed": true
+ },
+ "charset-in-header_inc2.ftl": {
+  "parsed": true
+ },
+ "classic-compatible-mode2.ftl": {
+  "parsed": true
+ },
+ "classic-compatible.ftl": {
+  "parsed": true
+ },
+ "comment.ftl": {
+  "parsed": true
+ },
+ "comparisons.ftl": {
+  "parsed": true
+ },
+ "compress.ftl": {
+  "parsed": true
+ },
+ "date-type-builtins.ftl": {
+  "parsed": true
+ },
+ "dateformat-iso-bi-common.ftl": {
+  "parsed": true
+ },
+ "dateformat-iso-bi-ici-2.3.21.ftl": {
+  "parsed": true
+ },
+ "dateformat-iso-bi.ftl": {
+  "parsed": true
+ },
+ "dateformat-iso-like.ftl": {
+  "parsed": true
+ },
+ "dateformat-java.ftl": {
+  "parsed": true
+ },
+ "dateparsing.ftl": {
+  "parsed": true
+ },
+ "default-xmlns.ftl": {
+  "parsed": true
+ },
+ "default.ftl": {
+  "parsed": true
+ },
+ "encoding-builtins.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"encoding-builtins.ftl\" in line 22, column 12:\nUsing ?html (legacy escaping) is not allowed when auto-escaping is on with a markup output format (HTML), to avoid double-escaping mistakes."
+ },
+ "escapes.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"escapes.ftl\" in line 21, column 1:\nUsing the \"escape\" directive (legacy escaping) is not allowed when auto-escaping is on with a markup output format (HTML), to avoid confusion and double-escaping mistakes."
+ },
+ "exception.ftl": {
+  "parsed": true
+ },
+ "exception2.ftl": {
+  "parsed": true
+ },
+ "exception3.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"exception3.ftl\" in line 28, column 3:\nEncountered \"%\", but was expecting one of these patterns:\n    <STRING_LITERAL>\n    <RAW_STRING>\n    \"false\"\n    \"true\"\n    <INTEGER>\n    <DECIMAL>\n    \".\"\n    \"+\"\n    \"-\"\n    \"!\"\n    \"[\"\n    \"(\"\n    \"{\"\n    <ID>"
+ },
+ "existence-operators.ftl": {
+  "parsed": true
+ },
+ "hashconcat.ftl": {
+  "parsed": true
+ },
+ "hashliteral.ftl": {
+  "parsed": true
+ },
+ "helloworld.ftl": {
+  "parsed": true
+ },
+ "identifier-escaping.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"identifier-escaping.ftl\" in line 49, column 1:\nUsing the \"escape\" directive (legacy escaping) is not allowed when auto-escaping is on with a markup output format (HTML), to avoid confusion and double-escaping mistakes."
+ },
+ "identifier-non-ascii.ftl": {
+  "parsed": true
+ },
+ "if.ftl": {
+  "parsed": true
+ },
+ "import.ftl": {
+  "parsed": true
+ },
+ "import_lib.ftl": {
+  "parsed": true
+ },
+ "include.ftl": {
+  "parsed": true
+ },
+ "include2-included-encoding.ftl": {
+  "parsed": true
+ },
+ "include2-included.ftl": {
+  "parsed": true
+ },
+ "include2.ftl": {
+  "parsed": true
+ },
+ "included.ftl": {
+  "parsed": true
+ },
+ "interpret.ftl": {
+  "parsed": true
+ },
+ "iterators.ftl": {
+  "parsed": true
+ },
+ "lastcharacter.ftl": {
+  "parsed": true
+ },
+ "list-bis.ftl": {
+  "parsed": true
+ },
+ "list.ftl": {
+  "parsed": true
+ },
+ "list2.ftl": {
+  "parsed": true
+ },
+ "list3.ftl": {
+  "parsed": true
+ },
+ "listhash.ftl": {
+  "parsed": true
+ },
+ "listhashliteral.ftl": {
+  "parsed": true
+ },
+ "listliteral.ftl": {
+  "parsed": true
+ },
+ "localization.ftl": {
+  "parsed": true
+ },
+ "localization_en.ftl": {
+  "parsed": true
+ },
+ "localization_en_AU.ftl": {
+  "parsed": true
+ },
+ "logging.ftl": {
+  "parsed": true
+ },
+ "loopvariable.ftl": {
+  "parsed": true
+ },
+ "macros-return.ftl": {
+  "parsed": true
+ },
+ "macros.ftl": {
+  "parsed": true
+ },
+ "macros2.ftl": {
+  "parsed": true
+ },
+ "multimodels.ftl": {
+  "parsed": true
+ },
+ "nested.ftl": {
+  "parsed": true
+ },
+ "nestedinclude.ftl": {
+  "parsed": true
+ },
+ "new-allowsnothing.ftl": {
+  "parsed": true
+ },
+ "new-defaultresolver.ftl": {
+  "parsed": true
+ },
+ "new-optin.ftl": {
+  "parsed": true
+ },
+ "new-safer.ftl": {
+  "parsed": true
+ },
+ "new-unrestricted.ftl": {
+  "parsed": true
+ },
+ "newlines1.ftl": {
+  "parsed": true
+ },
+ "newlines2.ftl": {
+  "parsed": true
+ },
+ "non-strict-syntax.ftl": {
+  "parsed": true
+ },
+ "noparse.ftl": {
+  "parsed": true
+ },
+ "number-format.ftl": {
+  "parsed": true
+ },
+ "number-literal.ftl": {
+  "parsed": true
+ },
+ "number-math-builtins.ftl": {
+  "parsed": true
+ },
+ "number-to-date.ftl": {
+  "parsed": true
+ },
+ "numerical-cast.ftl": {
+  "parsed": true
+ },
+ "output-encoding1.ftl": {
+  "parsed": true
+ },
+ "output-encoding2.ftl": {
+  "parsed": true
+ },
+ "output-encoding3.ftl": {
+  "parsed": true
+ },
+ "overloaded-methods-2-bwici-2.3.20.ftl": {
+  "parsed": true
+ },
+ "overloaded-methods-2-bwici-2.3.21.ftl": {
+  "parsed": true
+ },
+ "overloaded-methods-2-common.ftl": {
+  "parsed": true
+ },
+ "overloaded-methods-2-desc-bwici-2.3.20.ftl": {
+  "parsed": true
+ },
+ "overloaded-methods-2-inc-bwici-2.3.20.ftl": {
+  "parsed": true
+ },
+ "overloaded-methods-23bc.ftl": {
+  "parsed": true
+ },
+ "precedence.ftl": {
+  "parsed": true
+ },
+ "range-common.ftl": {
+  "parsed": true
+ },
+ "range-ici-2.3.20.ftl": {
+  "parsed": true
+ },
+ "range-ici-2.3.21.ftl": {
+  "parsed": true
+ },
+ "range-lazy.ftl": {
+  "parsed": true
+ },
+ "recover.ftl": {
+  "parsed": true
+ },
+ "root.ftl": {
+  "parsed": true
+ },
+ "sequence-builtins.ftl": {
+  "parsed": true
+ },
+ "setting.ftl": {
+  "parsed": true
+ },
+ "simplehash-char-key.ftl": {
+  "parsed": true
+ },
+ "specialvars.ftl": {
+  "parsed": true
+ },
+ "strictinheader.ftl": {
+  "parsed": true
+ },
+ "strictinheader_inc1.ftl": {
+  "parsed": true
+ },
+ "strictinheader_inc2.ftl": {
+  "parsed": true
+ },
+ "string-builtin-coercion.ftl": {
+  "parsed": true
+ },
+ "string-builtins-ici-2.3.19.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"string-builtins-ici-2.3.19.ftl\" in line 20, column 27:\nUsing ?html (legacy escaping) is not allowed when auto-escaping is on with a markup output format (HTML), to avoid double-escaping mistakes."
+ },
+ "string-builtins-ici-2.3.20.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"string-builtins-ici-2.3.20.ftl\" in line 19, column 27:\nUsing ?html (legacy escaping) is not allowed when auto-escaping is on with a markup output format (HTML), to avoid double-escaping mistakes."
+ },
+ "string-builtins-regexps-matches.ftl": {
+  "parsed": true
+ },
+ "string-builtins-regexps.ftl": {
+  "parsed": true
+ },
+ "string-builtins1.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"string-builtins1.ftl\" in line 27, column 17:\nUsing ?html (legacy escaping) is not allowed when auto-escaping is on with a markup output format (HTML), to avoid double-escaping mistakes."
+ },
+ "string-builtins2.ftl": {
+  "parsed": true
+ },
+ "string-builtins3.ftl": {
+  "parsed": true
+ },
+ "stringbimethods.ftl": {
+  "parsed": true
+ },
+ "stringliteral.ftl": {
+  "parsed": true
+ },
+ "subdir/include-subdir.ftl": {
+  "parsed": true
+ },
+ "subdir/include-subdir2.ftl": {
+  "parsed": true
+ },
+ "subdir/new-optin-2.ftl": {
+  "parsed": true
+ },
+ "subdir/new-optin.ftl": {
+  "parsed": true
+ },
+ "subdir/subsub/new-optin.ftl": {
+  "parsed": true
+ },
+ "switch-builtin.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"switch-builtin.ftl\" in line 53, column 14:\nUsing the \"escape\" directive (legacy escaping) is not allowed when auto-escaping is on with a markup output format (HTML), to avoid confusion and double-escaping mistakes."
+ },
+ "switch.ftl": {
+  "parsed": true
+ },
+ "then-builtin.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"then-builtin.ftl\" in line 49, column 14:\nUsing the \"escape\" directive (legacy escaping) is not allowed when auto-escaping is on with a markup output format (HTML), to avoid confusion and double-escaping mistakes."
+ },
+ "transforms.ftl": {
+  "parsed": true
+ },
+ "type-builtins.ftl": {
+  "parsed": true
+ },
+ "undefined.ftl": {
+  "parsed": true
+ },
+ "url.ftl": {
+  "parsed": true
+ },
+ "var-layers.ftl": {
+  "parsed": true
+ },
+ "varargs.ftl": {
+  "parsed": true
+ },
+ "variables.ftl": {
+  "parsed": true
+ },
+ "varlayers_lib.ftl": {
+  "parsed": true
+ },
+ "whitespace-trim.ftl": {
+  "parsed": true
+ },
+ "wsstripinheader_inc.ftl": {
+  "parsed": true
+ },
+ "wstrip-in-header.ftl": {
+  "parsed": true
+ },
+ "xml-fragment.ftl": {
+  "parsed": true
+ },
+ "xml-ns_prefix-scope-lib.ftl": {
+  "parsed": true
+ },
+ "xml-ns_prefix-scope-main.ftl": {
+  "parsed": true
+ },
+ "xml.ftl": {
+  "parsed": true
+ },
+ "xmlns1.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"xmlns1.ftl\" in line 53, column 23:\nUsing ?html (legacy escaping) is not allowed when auto-escaping is on with a markup output format (HTML), to avoid double-escaping mistakes."
+ },
+ "xmlns3.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"xmlns3.ftl\" in line 70, column 23:\nUsing ?html (legacy escaping) is not allowed when auto-escaping is on with a markup output format (HTML), to avoid double-escaping mistakes."
+ },
+ "xmlns4.ftl": {
+  "error": "freemarker.core.ParseException: Syntax error in template \"xmlns4.ftl\" in line 70, column 23:\nUsing ?html (legacy escaping) is not allowed when auto-escaping is on with a markup output format (HTML), to avoid double-escaping mistakes."
+ },
+ "xmlns5.ftl": {
+  "parsed": true
+ }
+}

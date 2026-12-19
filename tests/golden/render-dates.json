@@ -1,0 +1,203 @@
+{
+ "camel-case-settings": {
+  "output": "2002-11-15T17:54:13.023+03:00|2002|17"
+ },
+ "compare-and-sort": {
+  "output": "true true true 1999-01-01T00:00:00Z 2002-11-15T14:54:13Z 2021-07-04T23:05:09Z 2002-11-15T14:54:13Z 2021-07-04T23:05:09Z true 1"
+ },
+ "concat": {
+  "output": "at Nov 15, 2002, 2:54:13 PM.|Nov 15, 2002"
+ },
+ "date-of-date": {
+  "output": "2002-11-15T14:54:13Z|2002-11-15|14:54:13Z"
+ },
+ "dateformat-java-en": {
+  "output": "Nov 15, 2002, 2:54:13 PM\nNov 15, 2002, 2:54:13 PM\nNov 15, 2002, 2:54:13 PM\nNov 15, 2002\n2:54:13 PM\nFri, 15 Nov 02002 14:54:13 GMT\nFri, 15 Nov 2002 14:54:13 GMT\n2002\n2002"
+ },
+ "dst-transition": {
+  "output": "2021-03-14T01:59:59-05:00 2021-03-14T03:00:00-04:00 2021-03-14T03:30:00-04:00 2021-11-07T06:30:00Z"
+ },
+ "err-bad-iso-format": {
+  "error": "freemarker.core._TemplateModelException: Can't create date/time/datetime format based on format string \"xs_q\". Reason given: Unexpected character, \"q\". Expected the beginning of one of: h, m, s, ms, nz, fz, u (at char pos. 4).\nThe blamed expression:\n==> d?string  [in template \"t.ftl\" at line 1, column 103]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${d?string.xs_q}  [in template \"t.ftl\" at line 1, column 101]\n----"
+ },
+ "err-bad-pattern": {
+  "error": "freemarker.core._TemplateModelException: Can't create date/time/datetime format based on format string \"qqq\". Reason given: Illegal pattern character 'q'\nThe blamed expression:\n==> d?string  [in template \"t.ftl\" at line 1, column 103]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${d?string(\"qqq\")}  [in template \"t.ftl\" at line 1, column 101]\n----"
+ },
+ "err-bad-pattern-parse": {
+  "error": "freemarker.core._TemplateModelException: Can't create date/time/datetime format based on format string \"qqq\". Reason given: Illegal pattern character 'q'\nThe blamed expression:\n==> '2002'?date  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"2002\"?date(\"qqq\")}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-bad-setting": {
+  "error": "freemarker.core._MiscTemplateException: The value of the \"date_format\" FreeMarker configuration setting is a malformed date/time/datetime format string: \"qqq\". Reason given: Illegal pattern character 'q'\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${d?date}  [in template \"t.ftl\" at line 1, column 129]\n----"
+ },
+ "err-bad-setting-parse": {
+  "error": "freemarker.core._MiscTemplateException: The value of the \"time_format\" FreeMarker configuration setting is a malformed date/time/datetime format string: \"qqq\". Reason given: Illegal pattern character 'q'\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"x\"?time}  [in template \"t.ftl\" at line 1, column 29]\n----"
+ },
+ "err-bad-setting-string": {
+  "error": "freemarker.core._TemplateModelException: The value of the \"datetime_format\" FreeMarker configuration setting is a malformed date/time/datetime format string: \"qqq\". Reason given: Illegal pattern character 'q'\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${d?string}  [in template \"t.ftl\" at line 1, column 133]\n----"
+ },
+ "err-cannot-convert": {
+  "error": "freemarker.core._MiscTemplateException: Cannot convert DATE to TIME\nThe blamed expression:\n==> d?date?time  [in template \"t.ftl\" at line 1, column 103]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${d?date?time}  [in template \"t.ftl\" at line 1, column 101]\n----"
+ },
+ "err-cannot-convert-time": {
+  "error": "freemarker.core._MiscTemplateException: Cannot convert TIME to DATETIME\nThe blamed expression:\n==> d?time?datetime  [in template \"t.ftl\" at line 1, column 103]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${d?time?datetime}  [in template \"t.ftl\" at line 1, column 101]\n----"
+ },
+ "err-compare-types": {
+  "error": "freemarker.core._MiscTemplateException: Can't compare dates of different types. Left date type is DATETIME, right date type is DATE.\nThe blamed expression:\n==> d == d?date  [in template \"t.ftl\" at line 1, column 104]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${(d == d?date)?c}  [in template \"t.ftl\" at line 1, column 101]\n----"
+ },
+ "err-date-arg-count": {
+  "error": "freemarker.core._TemplateModelException: ?date(...) expects 0 or 1 argument but has received 2.\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"x\"?date(\"a\", \"b\")}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-date-null": {
+  "error": "freemarker.core.InvalidReferenceException: The following has evaluated to null or missing:\n==> nothing  [in template \"t.ftl\" at line 1, column 3]\n\n----\nTip: If the failing expression is known to legally refer to something that's sometimes null or missing, either specify a default value like myOptionalVar!myDefault, or use <#if myOptionalVar??>when-present<#else>when-missing</#if>. (These only cover the last step of the expression; to cover the whole expression, use parenthesis: (myOptionalVar.foo)!myDefault, (myOptionalVar.foo)??\n----\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${nothing?date}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-date-of-list": {
+  "error": "freemarker.core.NonStringException: For \"?date\" left-hand operand: Expected a string or something automatically convertible to string (number, date or boolean), but this has evaluated to a sequence (wrapper: f.t.SimpleSequence):\n==> [1]  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${[1]?date}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-iso-arg-count": {
+  "error": "freemarker.core._TemplateModelException: ?iso(...) expects 1 argument but has received none.\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${d?iso()}  [in template \"t.ftl\" at line 1, column 101]\n----"
+ },
+ "err-iso-arg-type": {
+  "error": "freemarker.core._TemplateModelException: ?iso(...) expects a string or java.util.TimeZone as argument #1, but received a number (wrapper: f.t.SimpleNumber).\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${d?iso(1)}  [in template \"t.ftl\" at line 1, column 101]\n----"
+ },
+ "err-iso-feb-30": {
+  "error": "freemarker.core._TemplateModelException: The string doesn't match the expected date/time/date-time format. The string to parse was: \"2002-02-30\". The expected format was: \"ISO 8601 (subset) date\".\nThe nested reason given follows:\nDate calculation faliure. Probably the date is formally correct, but refers to an unexistent date (like February 30).\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"2002-02-30\"?date.iso}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-iso-format-options": {
+  "output": "xs_fz_nz: Can&#39;t create date/time/datetime format based on format string &quot;xs_fz_nz&quot;. Reason given: Character &quot;n&quot; is unexpected as zone offset visibility was already specified earlier. (at char pos. 7).\nxs_u_fu: Can&#39;t create date/time/datetime format based on format string &quot;xs_u_fu&quot;. Reason given: The UTC usage option was already set earlier.\nxs_s_ms: Can&#39;t create date/time/datetime format based on format string &quot;xs_s_ms&quot;. Reason given: Character &quot;m&quot; is unexpected as accuracy was already specified earlier (at char pos. 6).\nxss: Can&#39;t create date/time/datetime format based on format string &quot;xss&quot;. Reason given: Missing space or &quot;_&quot; before &quot;s&quot; (at char pos. 3).\n2002-11-15T14Zxs h: Can&#39;t create date/time/datetime format based on format string &quot;xs h&quot;. Reason given: Less than seconds accuracy isn&#39;t allowed by the XML Schema format\niso_n: Can&#39;t create date/time/datetime format based on format string &quot;iso_n&quot;. Reason given: &quot;n&quot; must be followed by &quot;z&quot; (at char pos. 5).\n2002-11-15T14:54:13.023Z"
+ },
+ "err-iso-no-such-zone": {
+  "error": "freemarker.core._TemplateModelException: The time zone string specified for ?iso(...) is not recognized as a valid time zone name: \"no such zone\"\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${d?iso(\"no such zone\")}  [in template \"t.ftl\" at line 1, column 101]\n----"
+ },
+ "err-iso-non-date": {
+  "error": "freemarker.core.NonDateException: For \"?iso_utc\" left-hand operand: Expected a date/time, but this has evaluated to a string (wrapper: f.t.SimpleScalar):\n==> 'x'  [in template \"t.ftl\" at line 1, column 3]\n\n----\nTip: date\n----\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"x\"?iso_utc}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-iso-null": {
+  "error": "freemarker.core.InvalidReferenceException: The following has evaluated to null or missing:\n==> nothing  [in template \"t.ftl\" at line 1, column 3]\n\n----\nTip: If the failing expression is known to legally refer to something that's sometimes null or missing, either specify a default value like myOptionalVar!myDefault, or use <#if myOptionalVar??>when-present<#else>when-missing</#if>. (These only cover the last step of the expression; to cover the whole expression, use parenthesis: (myOptionalVar.foo)!myDefault, (myOptionalVar.foo)??\n----\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${nothing?iso_utc}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-number-to-date-non-number": {
+  "error": "freemarker.core.NonNumericalException: For \"?number_to_date\" left-hand operand: Expected a number, but this has evaluated to a string (wrapper: f.t.SimpleScalar):\n==> 'x'  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"x\"?number_to_date}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-number-to-date-overflow": {
+  "error": "freemarker.core._TemplateModelException: Number doesn't fit into a 64 bit signed integer (long): 9999991305575275540\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${9999991305575275540?number_to_datet...  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-parse-no-arg-call": {
+  "error": "freemarker.core._TemplateModelException: The string doesn't match the expected date/time/date-time format. The string to parse was: \"2002-11-15\". The expected format was: \"MMM d, y\".\nThe nested reason given follows:\nUnparseable date: \"2002-11-15\"\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"2002-11-15\"?date()?is_date_only?c}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-plus-date": {
+  "output": "Nov 15, 2002, 2:54:13 PM1"
+ },
+ "err-seq-index-of-types": {
+  "error": "freemarker.core._TemplateModelException: This error has occurred when comparing sequence item at 0-based index 0 to the searched item:\nCan't compare dates of different types. Left date type is DATE, right date type is DATETIME.\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${[d?date]?seq_index_of(d)}  [in template \"t.ftl\" at line 1, column 101]\n----\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${[d?date]?seq_index_of(d)}  [in template \"t.ftl\" at line 1, column 101]\n----"
+ },
+ "err-sort-mixed": {
+  "error": "freemarker.core._TemplateModelException: ?sort failed at sequence index 1 (0-based): All values in the sequence must be date/times, because the first value was that. However, the value of the current item isn't a date/time but a number (wrapper: f.t.SimpleNumber).\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${[d, 1]?sort?size}  [in template \"t.ftl\" at line 1, column 101]\n----"
+ },
+ "err-string-arg-count": {
+  "error": "freemarker.core._TemplateModelException: ?string(...) expects 1 argument but has received 2.\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${d?string(\"a\", \"b\")}  [in template \"t.ftl\" at line 1, column 101]\n----"
+ },
+ "err-unparsable": {
+  "error": "freemarker.core._TemplateModelException: The string doesn't match the expected date/time/date-time format. The string to parse was: \"x\". The expected format was: \"MMM d, y\".\nThe nested reason given follows:\nUnparseable date: \"x\"\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"x\"?date}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-unparsable-ascii-space-time": {
+  "error": "freemarker.core._TemplateModelException: The string doesn't match the expected date/time/date-time format. The string to parse was: \"2:54:13 PM\". The expected format was: \"h:mm:ss a\".\nThe nested reason given follows:\nUnparseable date: \"2:54:13 PM\"\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"2:54:13 PM\"?time}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-unparsable-iso": {
+  "error": "freemarker.core._TemplateModelException: The string doesn't match the expected date/time/date-time format. The string to parse was: \"2002-11-15X\". The expected format was: \"ISO 8601 (subset) date-time\".\nThe nested reason given follows:\nThe value (2002-11-15X) didn't match the expected pattern: (-?[0-9]{4,})-([0-9]{2})-([0-9]{2})T([0-9]{2})(?::([0-9]{2})(?::([0-9]{2})(?:[\\.,]([0-9]+))?)?)?(Z|(?:[-+][0-9]{2}(?::[0-9]{2})?))? or (-?[0-9]{4,}?)([0-9]{2})([0-9]{2})T([0-9]{2})(?:([0-9]{2})(?:([0-9]{2})(?:[\\.,]([0-9]+))?)?)?(Z|(?:[-+][0-9]{2}(?:[0-9]{2})?))?\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"2002-11-15X\"?datetime.iso}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-unparsable-pattern": {
+  "error": "freemarker.core._TemplateModelException: The string doesn't match the expected date/time/date-time format. The string to parse was: \"2002-11-15\". The expected format was: \"yyyy-MM-dd HH:mm\".\nThe nested reason given follows:\nUnparseable date: \"2002-11-15\"\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"2002-11-15\"?datetime(\"yyyy-MM-dd H...  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-unparsable-xs": {
+  "error": "freemarker.core._TemplateModelException: The string doesn't match the expected date/time/date-time format. The string to parse was: \"2002-11-15 14:54\". The expected format was: \"W3C XML Schema dateTime\".\nThe nested reason given follows:\nThe value didn't match the expected pattern: (-?[0-9]+)-([0-9]{2})-([0-9]{2})T([0-9]{2}):([0-9]{2}):([0-9]{2})(?:\\.([0-9]+))?(Z|(?:[-+][0-9]{2}:[0-9]{2}))?\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"2002-11-15 14:54\"?datetime.xs}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-xs-year-0": {
+  "error": "freemarker.core._TemplateModelException: The string doesn't match the expected date/time/date-time format. The string to parse was: \"0000-01-01\". The expected format was: \"W3C XML Schema date\".\nThe nested reason given follows:\nYear 0 is not allowed in XML schema dates. BC 1 is -1, AD 1 is 1.\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"0000-01-01\"?date.xs}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "interp-date-time": {
+  "output": "Nov 15, 2002|2:54:13 PM|Jul 4, 2021|11:05:09 PM"
+ },
+ "interp-datetime": {
+  "output": "Nov 15, 2002, 2:54:13 PM|Jul 4, 2021, 11:05:09 PM"
+ },
+ "interp-in-ftl-escaping": {
+  "output": "&lt;2002&amp;"
+ },
+ "iso-builtins": {
+  "output": "2002-11-15T14:54:13Z|2002-11-15T14:54:13.023Z|2002-11-15T14:54Z|2002-11-15T14Z|2002-11-15T14:54:13|2002-11-15T14:54:13Z|2002-11-15T14:54:13Z|2002-11-15T14:54:13.023|2002-11-15|14:54:13Z"
+ },
+ "iso-builtins-camel-case": {
+  "output": "2002-11-15T14:54:13.023|2002-11-15T14:54:13Z|2002-11-15T14|2002-11-15T14:54|2002-11-15T16:54:13.023+02:00"
+ },
+ "iso-formats": {
+  "output": "iso=2002-11-15T14:54:13.023Z|2002-11-15|14:54:13.023Z\niso_nz=2002-11-15T14:54:13.023|2002-11-15|14:54:13.023\niso_fz=2002-11-15T14:54:13.023Z|2002-11-15|14:54:13.023Z\niso_u=2002-11-15T14:54:13.023Z|2002-11-15|14:54:13.023Z\niso_s=2002-11-15T14:54:13Z|2002-11-15|14:54:13Z\niso_m=2002-11-15T14:54Z|2002-11-15|14:54Z\niso_h=2002-11-15T14Z|2002-11-15|14Z\niso_ms=2002-11-15T14:54:13.023Z|2002-11-15|14:54:13.023Z\niso_s_u=2002-11-15T14:54:13Z|2002-11-15|14:54:13Z\nxs=2002-11-15T14:54:13.023Z|2002-11-15Z|14:54:13.023Z\nxs_nz=2002-11-15T14:54:13.023|2002-11-15|14:54:13.023\nxs_fz=2002-11-15T14:54:13.023Z|2002-11-15Z|14:54:13.023Z\nxs_u=2002-11-15T14:54:13.023Z|2002-11-15Z|14:54:13.023Z\nxs_ms=2002-11-15T14:54:13.023Z|2002-11-15Z|14:54:13.023Z\nxs_s=2002-11-15T14:54:13Z|2002-11-15Z|14:54:13Z\n"
+ },
+ "iso-zone-arg": {
+  "output": "2002-11-15T14:54:13Z|2002-11-15T15:54:13.023+01:00|2002-11-15T20:24+05:30|2002-11-15T09|2021-07-04T19:05:09-04:00|08:05:09+09:00"
+ },
+ "join-and-string-builtins": {
+  "output": "2002, 2021|4|x11"
+ },
+ "long-of-date": {
+  "output": "1,037,372,053,023|1,037,372,053,023|1037372053023"
+ },
+ "number-to-date": {
+  "output": "2011-05-16T19:47:55.54Z|2011-05-16|19:47:55.54Z|Jan 1, 1970, 12:00:00 AM|1969-12-31T23:59:59.999Z|2|3"
+ },
+ "parse-call-forms": {
+  "output": "2002-11-15|2002-11-15|2002-11-15|2002-11-15|true"
+ },
+ "parse-default-formats": {
+  "output": "2002-11-15|14:54:13Z|2002-11-15T14:54:00Z"
+ },
+ "parse-iso-xs": {
+  "output": "2002-11-15|2002-11-15|14:54:13.5Z|2002-11-15T12:54:13Z|2002-11-15T14:00:00Z|2002-11-16T00:00:00Z|0000-01-01"
+ },
+ "parse-patterns": {
+  "output": "2010-05-15T20:38:05.023Z|1998-10-29|19:30:00Z|1,037,372,053,000"
+ },
+ "pattern-bracket-and-call": {
+  "output": "15/11/2002=15/11/2002"
+ },
+ "patterns": {
+  "output": "2002-11-15 14:54:13.023|Fri, 15 Nov 2002 14:54:13 +0000|2:54 PM, Friday, November 15, &#39;02|AD 02002.November.15 AD 02:54 PM|2:54 PM, GMT|Greenwich Mean Time Z Z +0000|319 46 3 3 Fri 5 14 14"
+ },
+ "patterns-literal-quotes": {
+  "output": "Today is Friday o&#39;clock"
+ },
+ "settings-iso-xs": {
+  "output": "2002-11-15T14:54:13.023Z|2002-11-15Z|14:54Z"
+ },
+ "settings-patterns": {
+  "output": "15.11.2002 14:54:13|15.11.2002|14:54"
+ },
+ "settings-styles": {
+  "output": "Friday, November 15, 2002, 2:54 PM|November 15, 2002|2:54 PM"
+ },
+ "sql-time-zone-setting": {
+  "output": "2002-11-15T14:54:13Z|2002-11-15Z|14:54:13Z"
+ },
+ "string-default-is-captured": {
+  "output": "2002|11"
+ },
+ "styles-date": {
+  "output": "11/15/02|Nov 15, 2002|November 15, 2002|Friday, November 15, 2002"
+ },
+ "styles-datetime": {
+  "output": "short_short=11/15/02, 2:54 PM\nshort_medium=11/15/02, 2:54:13 PM\nshort_long=11/15/02, 2:54:13 PM GMT\nshort_full=11/15/02, 2:54:13 PM Greenwich Mean Time\nmedium_short=Nov 15, 2002, 2:54 PM\nmedium_medium=Nov 15, 2002, 2:54:13 PM\nmedium_long=Nov 15, 2002, 2:54:13 PM GMT\nmedium_full=Nov 15, 2002, 2:54:13 PM Greenwich Mean Time\nlong_short=November 15, 2002, 2:54 PM\nlong_medium=November 15, 2002, 2:54:13 PM\nlong_long=November 15, 2002, 2:54:13 PM GMT\nlong_full=November 15, 2002, 2:54:13 PM Greenwich Mean Time\nfull_short=Friday, November 15, 2002, 2:54 PM\nfull_medium=Friday, November 15, 2002, 2:54:13 PM\nfull_long=Friday, November 15, 2002, 2:54:13 PM GMT\nfull_full=Friday, November 15, 2002, 2:54:13 PM Greenwich Mean Time\n"
+ },
+ "styles-empty-and-underscores": {
+  "output": "[Nov 15, 2002, 2:54:13 PM] [11/15/02, 2:54:13 PM GMT] [November 15, 2002]"
+ },
+ "styles-single": {
+  "output": "11/15/02, 2:54 PM|Nov 15, 2002, 2:54:13 PM|November 15, 2002, 2:54:13 PM GMT|Friday, November 15, 2002, 2:54:13 PM Greenwich Mean Time"
+ },
+ "styles-time": {
+  "output": "2:54 PM|2:54:13 PM|2:54:13 PM GMT|2:54:13 PM Greenwich Mean Time"
+ },
+ "time-zones": {
+  "output": "GMT: Nov 15, 2002, 2:54:13 PM GMT +0000 Z 2021-07-04T23:05:09Z Greenwich Mean Time\nUTC: Nov 15, 2002, 2:54:13 PM UTC +0000 Z 2021-07-04T23:05:09Z Coordinated Universal Time\nGMT+01: Nov 15, 2002, 3:54:13 PM GMT+01:00 +0100 +01:00 2021-07-05T00:05:09+01:00 GMT+01:00\nGMT-05:30: Nov 15, 2002, 9:24:13 AM GMT-05:30 -0530 -05:30 2021-07-04T17:35:09-05:30 GMT-05:30\nEurope/Berlin: Nov 15, 2002, 3:54:13 PM CET +0100 +01:00 2021-07-05T01:05:09+02:00 Central European Summer Time\nAmerica/New_York: Nov 15, 2002, 9:54:13 AM EST -0500 -05:00 2021-07-04T19:05:09-04:00 Eastern Daylight Time\nAsia/Kolkata: Nov 15, 2002, 8:24:13 PM IST +0530 +05:30 2021-07-05T04:35:09+05:30 India Standard Time\nJVM default: Nov 15, 2002, 2:54:13 PM GMT +0000 Z 2021-07-04T23:05:09Z Greenwich Mean Time\ndefault: Nov 15, 2002, 2:54:13 PM GMT +0000 Z 2021-07-04T23:05:09Z Greenwich Mean Time\nNo/Such: Nov 15, 2002, 2:54:13 PM GMT +0000 Z 2021-07-04T23:05:09Z Greenwich Mean Time\n"
+ },
+ "type-builtins": {
+  "output": "true true true false true true true true false"
+ }
+}

@@ -1,0 +1,188 @@
+{
+ "abc": {
+  "output": "a AA cv a C"
+ },
+ "anchors": {
+  "output": "2|2|3|2|3|1|2|3|3|2|0|1|2|false|true||a| |b||é |b||a|b"
+ },
+ "case-insensitive-ascii-only": {
+  "output": "false\nfalse\ntrue\nfalse\nfalse\ntrue\ntrue\nfalse\nfalse\nfalse\ntrue\ntrue\n"
+ },
+ "dot-and-line-terminators": {
+  "output": "false\nfalse\nfalse\nfalse\ntrue\ntrue\ntrue\ntrue\nfalse\n"
+ },
+ "ensure-starts-with": {
+  "output": "bacdef|abcacdef|ab!ABcdef|ABcdef|abABcdef|ABcdef|http://example.com|HTTP://x|!xab|x|!x|ab|!ab|.b"
+ },
+ "err-abc-double-fraction": {
+  "error": "freemarker.core._TemplateModelException: The left side operand value isn't compatible with ?upper_abc: Can't convert 1.5 to type Integer without loss.\nThe blamed expression:\n==> 1.5?double  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${1.5?double?upper_abc}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-abc-fraction": {
+  "error": "freemarker.core._TemplateModelException: The left side operand value isn't compatible with ?lower_abc: Can't convert 1.00001 to type Integer without loss.\nThe blamed expression:\n==> 1.00001  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${1.00001?lower_abc}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-abc-long-too-big": {
+  "error": "freemarker.core._TemplateModelException: The left side operand value isn't compatible with ?lower_abc: Can't convert 2147483648 to type Integer without loss.\nThe blamed expression:\n==> 2147483648?long  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${2147483648?long?lower_abc}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-abc-negative": {
+  "error": "freemarker.core._TemplateModelException: The left side operand of to ?upper_abc must be at least 1, but was -1.\nThe blamed expression:\n==> (-1)  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${(-1)?upper_abc}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-abc-too-big": {
+  "error": "freemarker.core._TemplateModelException: The left side operand value isn't compatible with ?lower_abc: Can't convert 2147483648 to type Integer without loss.\nThe blamed expression:\n==> 2147483648  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${2147483648?lower_abc}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-abc-zero": {
+  "error": "freemarker.core._TemplateModelException: The left side operand of to ?lower_abc must be at least 1, but was 0.\nThe blamed expression:\n==> 0  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${0?lower_abc}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-ensure-starts-with-arg-count": {
+  "error": "freemarker.core._TemplateModelException: ?ensure_starts_with(...) expects 1 to 3 arguments but has received 4.\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"x\"?ensure_starts_with(\"x\", \"x\", \"x...  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-ensure-starts-with-m-flag": {
+  "error": "freemarker.core._TemplateModelException: ?ensure_starts_with doesn't support the \"m\" flag without the \"r\" flag.\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"x\"?ensure_starts_with(\"x\", \"y\", \"m\")}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-groups-of-failed-match": {
+  "error": "freemarker.core._TemplateModelException: Failed to read regular expression match group\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"x\"?matches(\"(y)\")?groups[1]}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-groups-of-failed-match-0": {
+  "error": "freemarker.core._TemplateModelException: Failed to read regular expression match group\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"x\"?matches(\"y\")?groups[0]}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-groups-of-null": {
+  "error": "freemarker.core.InvalidReferenceException: The following has evaluated to null or missing:\n==> nothing?groups  [in template \"t.ftl\" at line 1, column 3]\n\n----\nTip: If the failing expression is known to legally refer to something that's sometimes null or missing, either specify a default value like myOptionalVar!myDefault, or use <#if myOptionalVar??>when-present<#else>when-missing</#if>. (These only cover the last step of the expression; to cover the whole expression, use parenthesis: (myOptionalVar.foo)!myDefault, (myOptionalVar.foo)??\n----\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${nothing?groups}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-groups-of-string": {
+  "error": "freemarker.core.UnexpectedTypeException: For \"?groups\" left-hand operand: Expected a regular expression matcher, but this has evaluated to a string (wrapper: f.t.SimpleScalar):\n==> 'x'  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"x\"?groups}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-keep-after-last-c-flag": {
+  "error": "freemarker.core._TemplateModelException: ?keep_after_last doesn't support the \"c\" flag without the \"r\" flag.\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"x\"?keep_after_last(\"x\", \"c\")}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-keep-after-last-empty-match-at-end": {
+  "error": "java.lang.IndexOutOfBoundsException: Illegal start index"
+ },
+ "err-keep-after-s-flag": {
+  "error": "freemarker.core._TemplateModelException: ?keep_after doesn't support the \"s\" flag without the \"r\" flag.\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"x\"?keep_after(\"x\", \"s\")}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-keep-before-last-flags-order": {
+  "error": "freemarker.core._TemplateModelException: ?keep_before_last doesn't support the \"m\" flag without the \"r\" flag.\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"x\"?keep_before_last(\"x\", \"csm\")}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-keep-before-m-flag": {
+  "error": "freemarker.core._TemplateModelException: ?keep_before doesn't support the \"m\" flag without the \"r\" flag.\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"x\"?keep_before(\"x\", \"m\")}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-malformed-backref-name": {
+  "error": "freemarker.core._TemplateModelException: Malformed regular expression: named capturing group <n> does not exist near index 4\n\\k<n>\n    ^\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"x\"?matches(\"\\\\k\\ln\\g\")?c}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-malformed-bad-escape": {
+  "error": "freemarker.core._TemplateModelException: Malformed regular expression: Illegal/unsupported escape sequence near index 1\n\\y\n ^\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"x\"?matches(\"\\\\y\")?c}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-malformed-brace": {
+  "error": "freemarker.core._TemplateModelException: Malformed regular expression: Illegal repetition near index 1\n{\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"{\"?matches(\"{\")?c}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-malformed-brace-after": {
+  "error": "freemarker.core._TemplateModelException: Malformed regular expression: Illegal repetition near index 2\na{\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"a{\"?matches(\"a{\")?c}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-malformed-brace-no-min": {
+  "error": "freemarker.core._TemplateModelException: Malformed regular expression: Illegal repetition near index 2\nx{,2}\n  ^\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"x\"?matches(\"x{,2}\")?c}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-malformed-class": {
+  "error": "freemarker.core._TemplateModelException: Malformed regular expression: Unclosed character class near index 1\n[x\n ^\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"x\"?replace(\"[x\", \"\", \"r\")}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-malformed-dangling": {
+  "error": "freemarker.core._TemplateModelException: Malformed regular expression: Dangling meta character '*' near index 0\n*x\n^\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"x\"?matches(\"*x\")?c}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-malformed-escape": {
+  "error": "freemarker.core._TemplateModelException: Malformed regular expression: Unescaped trailing backslash near index 1\n\\\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"x\"?split(\"\\\\\", \"r\")?size}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-malformed-keep": {
+  "error": "freemarker.core._TemplateModelException: Malformed regular expression: Unclosed group near index 1\n(\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"x\"?keep_after(\"(\", \"r\")}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-malformed-unclosed-group": {
+  "error": "freemarker.core._TemplateModelException: Malformed regular expression: Unclosed group near index 2\n(x\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"x\"?matches(\"(x\")?c}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-malformed-unmatched-paren": {
+  "error": "freemarker.core._TemplateModelException: Malformed regular expression: Unmatched closing ')' near index 0\nx)\n^\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"x\"?matches(\"x)\")?c}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-match-index": {
+  "error": "freemarker.core.InvalidReferenceException: The following has evaluated to null or missing:\n==> 'x'?matches('x')[1]  [in template \"t.ftl\" at line 1, column 3]\n\n----\nTip: It's the final [] step that caused this error, not those before it.\n----\nTip: If the failing expression is known to legally refer to something that's sometimes null or missing, either specify a default value like myOptionalVar!myDefault, or use <#if myOptionalVar??>when-present<#else>when-missing</#if>. (These only cover the last step of the expression; to cover the whole expression, use parenthesis: (myOptionalVar.foo)!myDefault, (myOptionalVar.foo)??\n----\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"x\"?matches(\"x\")[1]}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-matches-no-args": {
+  "error": "freemarker.core._TemplateModelException: ?matches(...) expects 1 or 2 arguments but has received none.\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"x\"?matches()}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-matches-null-target": {
+  "error": "freemarker.core.InvalidReferenceException: The following has evaluated to null or missing:\n==> nothing  [in template \"t.ftl\" at line 1, column 3]\n\n----\nTip: If the failing expression is known to legally refer to something that's sometimes null or missing, either specify a default value like myOptionalVar!myDefault, or use <#if myOptionalVar??>when-present<#else>when-missing</#if>. (These only cover the last step of the expression; to cover the whole expression, use parenthesis: (myOptionalVar.foo)!myDefault, (myOptionalVar.foo)??\n----\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${nothing?matches(\"x\")}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-matches-print": {
+  "error": "freemarker.core._MiscTemplateException: Can't convert boolean to string automatically, because the \"boolean_format\" setting was \"true,false\", which is the legacy deprecated default, and we treat it as if no format was set. This is the default configuration; you should provide the format explicitly for each place where you print a boolean.\n\n----\nTip: Write something like myBool?string('yes', 'no') to specify boolean formatting in place.\n----\nTip: If you want \"true\"/\"false\" result as you are generating computer-language output (not for direct human consumption), then use \"?c\", like ${myBool?c}. (If you always generate computer-language output, then it's might be reasonable to set the \"boolean_format\" setting to \"c\" instead.)\n----\nTip: If you need the same two values on most places, the programmers can set the \"boolean_format\" setting to something like \"yes,no\". However, then it will be easy to unwillingly format booleans like that.\n----\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"x\"?matches(\"x\")}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-matches-three-args": {
+  "error": "freemarker.core._TemplateModelException: ?matches(...) expects 1 or 2 arguments but has received 3.\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"x\"?matches(\"x\", \"\", \"\")}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-replace-arg-count": {
+  "error": "freemarker.core._TemplateModelException: ?replace(...) expects 2 or 3 arguments but has received 1.\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"ab\"?replace(\"a\")}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-replace-bad-group-name": {
+  "error": "java.lang.IllegalArgumentException: No group with name {n}"
+ },
+ "err-replace-dollar-alone": {
+  "error": "java.lang.IllegalArgumentException: Illegal group reference: group index is missing"
+ },
+ "err-replace-no-group": {
+  "error": "java.lang.IndexOutOfBoundsException: No group 2"
+ },
+ "err-replace-trailing-backslash": {
+  "error": "java.lang.IllegalArgumentException: character to be escaped is missing"
+ },
+ "err-split-arg-count": {
+  "error": "freemarker.core._TemplateModelException: ?split(...) expects 1 or 2 arguments but has received 3.\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"ab\"?split(\"a\", \"r\", \"x\")}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "find-all": {
+  "output": "[coverage, considered]|[Code, coverage, considered]|[coverage]|[coverage, BROKEN]|[BROKEN]|[Code without, coverage\nis, considered to]|[, , , ]|[, , , ]|[, , , ]|[aa]"
+ },
+ "find-groups": {
+  "output": "a1:a1;a;1; b2:b2;b;2; c:c;c;null; |true 1 3 x12,1,2 x12 x12,1,2|[] 2 [null]|false 2 0|123,123|123|ab,a,b"
+ },
+ "keep": {
+  "output": "FOOb|F|bar||o.o||foobar|1a2|aaabbx|e|xxxaa|yyy|foobar||a|||b|ab||c|c|.b||c|abca"
+ },
+ "keep-before-last-empty-match-at-end": {
+  "error": "java.lang.IndexOutOfBoundsException: Illegal start index"
+ },
+ "lenient-replace-split-flags": {
+  "output": "a-a|a,a"
+ },
+ "matches-as-values": {
+  "output": "2 L2 L1/L2 truefalse2truefalse2 true true true true false true false L1 L2 L2,L1 true else false true"
+ },
+ "matches-coercion": {
+  "output": "true\ntrue\ntrue\ntrue\n"
+ },
+ "matches-flags": {
+  "output": "true\ntrue\nfalse\ntrue\nfalse\ntrue\nfalse\ntrue\nfalse\ntrue\nfalse\ntrue\n"
+ },
+ "matches-inline-flags": {
+  "output": "true\ntrue\ntrue\nfalse\nfalse\ntrue\ntrue\ntrue\ntrue\nfalse\ntrue\n"
+ },
+ "matches-number-arg": {
+  "output": "true"
+ },
+ "matches-unknown-and-f-flags": {
+  "output": "true\nfalse\ntrue\ntrue\n"
+ },
+ "posix-and-unicode-classes": {
+  "output": "false\ntrue\nfalse\ntrue\nfalse\ntrue\ntrue\ntrue\ntrue\ntrue\ntrue\ntrue\ntrue\ntrue\nfalse\nfalse\ntrue\n"
+ },
+ "predefined-classes": {
+  "output": "false\ntrue\ntrue\nfalse\ntrue\nfalse\ntrue\ntrue\nfalse\ntrue\ntrue\nfalse\n"
+ },
+ "replace": {
+  "output": "foobar|Xbar|XbarX|XbarfOo|XbarX|XbarfOO|a-b-c|-----|-.b.c|-a-b-c-|-a-b-c-|-a-b-c-|-a--c-|&gt;a\n&gt;b|a&lt;\nb&lt;\n&lt;|ÄxA|xxA|FAlse|1,z3z|XX"
+ },
+ "replace-replacement-syntax": {
+  "output": "smith, john|abab|$1|\\a|[a]b|a0b|k-j-a|$b|xb"
+ },
+ "replace-supplementary": {
+  "output": "[a][😀][b]|😀y|x😀y|"
+ },
+ "split": {
+  "output": "[foo, barxbaaz]|[foo, bar, baaz]|[fooXXbarxxbaaz]|[foo, bar, baaz]|[a, b]|[a, b, , ]|[, a]|[a, b, c]|[a, b, c]|[]|[]|[]|[a]|[a, b, , c]|[a, b, c]|[aXb]|[F, ls]|[a, \nb]|[a\n, b]|[a, b]|[x]|2"
+ },
+ "syntax": {
+  "output": "true\nfalse\ntrue\nfalse\nfalse\ntrue\ntrue\ntrue\ntrue\ntrue\ntrue\ntrue\nfalse\ntrue\ntrue\ntrue\ntrue\ntrue\ntrue\ntrue\ntrue\nfalse\ntrue\ntrue\ntrue\ntrue\ntrue\ntrue\ntrue\ntrue\ntrue\n"
+ }
+}

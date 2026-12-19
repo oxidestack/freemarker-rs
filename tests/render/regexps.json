@@ -1,0 +1,312 @@
+[
+ {
+  "name": "matches-flags",
+  "template": "t.ftl",
+  "source": "${(\"test\"?matches(\"test\"))?c}\n${(\"test\"?matches(\"test\", \"\"))?c}\n${(\"TEST\"?matches(\"test\"))?c}\n${(\"TEST\"?matches(\"test\", \"i\"))?c}\n${(\"a\\nb\"?matches(\"a.b\"))?c}\n${(\"a\\nb\"?matches(\"a.b\", \"s\"))?c}\n${(\"a\\nb\"?matches(r\".*\\n^b\"))?c}\n${(\"a\\nb\"?matches(r\".*\\n^b\", \"m\"))?c}\n${(\"aB\"?matches(\"a b\", \"c\"))?c}\n${(\"ab\"?matches(\"a b # comment\", \"c\"))?c}\n${(\"ab\"?matches(\"a\\\\ b\", \"c\"))?c}\n${(\"A b\"?matches(\"a\\\\ B\", \"ci\"))?c}\n"
+ },
+ {
+  "name": "matches-unknown-and-f-flags",
+  "template": "t.ftl",
+  "source": "${(\"ab\"?matches(\"ab\", \"f\"))?c}\n${(\"ab\"?matches(\"AB\", \"I\"))?c}\n${(\"ab\"?matches(\"AB\", \"xi\"))?c}\n${(\"ab\"?matches(\"ab\", \"r\"))?c}\n"
+ },
+ {
+  "name": "matches-inline-flags",
+  "template": "t.ftl",
+  "source": "${(\"AB\"?matches(\"(?i)ab\"))?c}\n${(\"aB\"?matches(\"a(?i)b\"))?c}\n${(\"Ab\"?matches(\"(?i:a)b\"))?c}\n${(\"AB\"?matches(\"(?i:a)b\"))?c}\n${(\"AB\"?matches(\"(?i)a(?-i)b\"))?c}\n${(\"a\\nb\"?matches(\"(?s)a.b\"))?c}\n${(\"a\\nb\"?matches(\"a(?s:.)b\"))?c}\n${(\"ab\"?matches(\"(?x) a b \"))?c}\n${(\"x\\ny\"?matches(\"(?m)x$\\n^y\"))?c}\n${(\"AB\"?matches(\"((?i)a)b\"))?c}\n${(\"Ab\"?matches(\"((?i)a)b\"))?c}\n"
+ },
+ {
+  "name": "case-insensitive-ascii-only",
+  "template": "t.ftl",
+  "source": "${(\"Ä\"?matches(\"ä\", \"i\"))?c}\n${(\"ä\"?matches(\"Ä\", \"i\"))?c}\n${(\"A\"?matches(\"a\", \"i\"))?c}\n${(\"K\"?matches(\"k\", \"i\"))?c}\n${(\"ſ\"?matches(\"s\", \"i\"))?c}\n${(\"Q\"?matches(\"[a-z]\", \"i\"))?c}\n${(\"q\"?matches(\"[A-Z]\", \"i\"))?c}\n${(\"É\"?matches(\"[à-ÿ]\", \"i\"))?c}\n${(\"x\"?matches(\"[^X]\", \"i\"))?c}\n${(\"Σ\"?matches(\"σ\", \"i\"))?c}\n${(\"_\"?matches(\"[A-z]\", \"i\"))?c}\n${(\"aA\"?matches(r\"(a)\\1\", \"i\"))?c}\n"
+ },
+ {
+  "name": "predefined-classes",
+  "template": "t.ftl",
+  "source": "${(\"é\"?matches(r\"\\w\"))?c}\n${(\"_\"?matches(r\"\\w\"))?c}\n${(\"é\"?matches(r\"\\W\"))?c}\n${(\"٣\"?matches(r\"\\d\"))?c}\n${(\"٣\"?matches(r\"\\D\"))?c}\n${(\" \"?matches(r\"\\s\"))?c}\n${(\"\u000b\"?matches(r\"\\s\"))?c}\n${(\" \"?matches(r\"\\S\"))?c}\n${(\"é\"?matches(r\"[\\w]\"))?c}\n${(\"é\"?matches(r\"[^\\w]\"))?c}\n${(\"é\"?matches(r\"[\\W\\d]\"))?c}\n${(\"a\"?matches(r\"[\\W\\d]\"))?c}\n"
+ },
+ {
+  "name": "dot-and-line-terminators",
+  "template": "t.ftl",
+  "source": "${(\"a\\rb\"?matches(\"a.b\"))?c}\n${(\"ab\"?matches(\"a.b\"))?c}\n${(\"a b\"?matches(\"a.b\"))?c}\n${(\"a b\"?matches(\"a.b\"))?c}\n${(\"a\\rb\"?matches(\"a.b\", \"s\"))?c}\n${(\"ab\"?matches(\"a.b\", \"s\"))?c}\n${(\"a\\tb\"?matches(\"a.b\"))?c}\n${(\"a😀b\"?matches(\"a.b\"))?c}\n${(\"😀\"?matches(\"..\"))?c}\n"
+ },
+ {
+  "name": "posix-and-unicode-classes",
+  "template": "t.ftl",
+  "source": "${(\"é\"?matches(r\"\\p{Lower}\"))?c}\n${(\"a\"?matches(r\"\\p{Lower}\"))?c}\n${(\"é\"?matches(r\"\\p{Alpha}\"))?c}\n${(\"!\"?matches(r\"\\p{Punct}\"))?c}\n${(\"«\"?matches(r\"\\p{Punct}\"))?c}\n${(\"é\"?matches(r\"\\p{L}\"))?c}\n${(\"é\"?matches(r\"\\p{IsLatin}\"))?c}\n${(\"é\"?matches(r\"\\p{javaLowerCase}\"))?c}\n${(\"É\"?matches(r\"\\p{Lu}\"))?c}\n${(\"é\"?matches(r\"\\P{Alnum}\"))?c}\n${(\"7\"?matches(r\"\\p{XDigit}\"))?c}\n${(\" \"?matches(r\"\\p{Blank}\"))?c}\n${(\"é\"?matches(r\"\\p{IsAlphabetic}\"))?c}\n${(\"x\"?matches(r\"\\p{ASCII}\"))?c}\n${(\"x\"?matches(r\"[\\p{Upper}\\p{Digit}]\"))?c}\n${(\"Ä\"?matches(r\"\\p{Upper}\", \"i\"))?c}\n${(\"a\"?matches(r\"\\p{Upper}\", \"i\"))?c}\n"
+ },
+ {
+  "name": "anchors",
+  "template": "t.ftl",
+  "source": "${'ab\\n'?keep_before('$', 'r')?length}|${'ab\\n'?keep_before(r'\\Z', 'r')?length}|${'ab\\n'?keep_before(r'\\z', 'r')?length}|${'ab\\r\\n'?keep_before('$', 'r')?length}|${'ab\\n\\n'?keep_before('$', 'r')?length}|${'a\\n'?matches('^', 'm')?size}|${'a\\nb'?matches('^', 'm')?size}|${'a\\rb\\r\\nc'?matches('^', 'm')?size}|${'a\\rb\\r\\nc'?matches('$', 'm')?size}|${'a\\x2028b'?matches('^.', 'm')?size}|${'xa'?matches(r'\\Aa')?size}|${'ab'?matches(r'\\Ga')?size}|${'aab'?matches(r'\\Ga')?size}|${'a\\n'?matches('a$')?c}|${'a\\n'?matches('a$\\n')?c}|${'a b'?replace(r'\\b', '|', 'r')}|${'é b'?replace(r'\\b', '|', 'r')}|${'ab'?replace(r'\\B', '|', 'r')}"
+ },
+ {
+  "name": "syntax",
+  "template": "t.ftl",
+  "source": "${(\"a.b\"?matches(r\"a\\Q.\\Eb\"))?c}\n${(\"axb\"?matches(r\"a\\Q.\\Eb\"))?c}\n${(\"a.*\"?matches(r\"a\\Q.*\"))?c}\n${(\"aaa\"?matches(\"a*+a\"))?c}\n${(\"aaa\"?matches(\"(?>a*)a\"))?c}\n${(\"aaab\"?matches(\"a++b\"))?c}\n${(\"abab\"?matches(r\"(ab)\\1\"))?c}\n${(\"abab\"?matches(r\"(?<x>ab)\\k<x>\"))?c}\n${(\"A\"?matches(r\"\\u0041\"))?c}\n${(\"A\"?matches(r\"\\x41\"))?c}\n${(\"A\"?matches(r\"\\x{41}\"))?c}\n${(\"A\"?matches(r\"\\0101\"))?c}\n${(\"A\"?matches(r\"\\101\"))?c}\n${(\"\u001b\"?matches(r\"\\e\"))?c}\n${(\"\u0007\"?matches(r\"\\a\"))?c}\n${(\"\\t\"?matches(r\"\\h\"))?c}\n${(\"\u000b\"?matches(r\"\\v\"))?c}\n${(\"\n\"?matches(r\"\\v\"))?c}\n${(\"a\\r\\nb\"?matches(r\"a\\Rb\"))?c}\n${(\"a\\nb\"?matches(r\"a\\Rb\"))?c}\n${(\"b\"?matches(\"[a-z&&[^aeiou]]\"))?c}\n${(\"e\"?matches(\"[a-z&&[^aeiou]]\"))?c}\n${(\"y\"?matches(\"[a-c[x-z]]\"))?c}\n${(\"-\"?matches(\"[a-]\"))?c}\n${(\"]\"?matches(\"[]a]\"))?c}\n${(\"[\"?matches(r\"[\\[]\"))?c}\n${(\"ab\"?matches(\"a(?=b)b\"))?c}\n${(\"ab\"?matches(\"(?<=a)b|ab\"))?c}\n${(\"aa\"?matches(\"a{2}\"))?c}\n${(\"aaa\"?matches(\"a{2,}?\"))?c}\n${(\"\u0001\"?matches(r\"\\cA\"))?c}\n"
+ },
+ {
+  "name": "find-all",
+  "template": "t.ftl",
+  "source": "<#macro l xs>[<#list xs as x>${x!'null'}<#if x_has_next>, </#if></#list>]</#macro><#macro m s p f=''><@l s?matches(p, f) /></#macro><#assign s = 'Code without test coverage\\nis considered to be BROKEN'><@m s 'c[a-z]*'/>|<@m s 'c[a-z]*' 'i'/>|<@m s '[a-z]+$' 'm'/>|<@m s '[a-z]+$' 'mi'/>|<@m s '[a-z]+$' 'i'/>|<@m s r'(c[a-z]*+).([a-z]++)' 'is'/>|<@m 'aaa' ''/>|<@m 'abc' 'x*'/>|<@m 'aaa' 'a*?'/>|<@m 'aaa' 'aa'/>"
+ },
+ {
+  "name": "find-groups",
+  "template": "t.ftl",
+  "source": "<#list 'a1b2c'?matches(r'([a-z])(\\d)?') as m>${m}:<#list m?groups as g>${g!'null'};</#list> </#list>|<#assign e = 'x12'?matches(r'x(\\d)(\\d)')>${e?c} ${e?size} ${e?groups?size} ${e?groups?join(',')} ${e[0]} ${e[0]?groups?join(',')}|<#assign n = 'b'?matches('(a)?b')>[${n?groups[1]}] ${n?groups?size} <#list n as m>[${m?groups[1]!'null'}]</#list>|<#assign f = 'x12'?matches(r'y(\\d)')>${f?c} ${f?groups?size} ${f?size}|${'123'?matches(r'(\\d+?)')?groups?join(',')}|<#list '123'?matches(r'(\\d+?)') as m>${m}</#list>|${'ab'?matches('(?<first>a)(b)')?groups?join(',')}"
+ },
+ {
+  "name": "matches-as-values",
+  "template": "t.ftl",
+  "source": "<#assign r = 'L1\\nL2'?matches('.+')>${r?size} ${r[1]} ${r?join('/')} <#list r as m>${m?is_string?c}${m?is_sequence?c}${m?length}</#list> ${r?is_boolean?c} ${r?is_sequence?c} ${r?is_collection?c} ${r?is_enumerable?c} ${r?is_string?c} ${r?has_content?c} ${''?matches('x')?has_content?c} ${r?first} ${r?last} ${r?reverse?join(',')} ${r?seq_contains('L2')?c}<#if r> then</#if><#if 'a'?matches('b')><#else> else</#if> ${(r && true)?c} ${('x'?matches('x') == true)?c}"
+ },
+ {
+  "name": "matches-coercion",
+  "template": "t.ftl",
+  "source": "<#setting boolean_format='True,False'><#setting number_format='0.#'>${(false?matches('[eslaF]+'))?c}\n${(1232?matches('[1-3]+'))?c}\n${(1.5?matches(r'1\\.5'))?c}\n${('x'?matches('x', 'i'))?c}\n"
+ },
+ {
+  "name": "replace",
+  "template": "t.ftl",
+  "source": "<#setting boolean_format='True,False'>${'foobar'?replace('fo+', 'X')}|${'foobar'?replace('fo+', 'X', 'r')}|${'foobarfOo'?replace('fo+', 'X', 'ri')}|${'foobarfOo'?replace('fo+', 'X', 'rif')}|${'FoobarfOO'?replace('foo', 'X', 'i')}|${'FoobarfOO'?replace('foo', 'X', 'if')}|${'a.b.c'?replace('.', '-')}|${'a.b.c'?replace('.', '-', 'r')}|${'a.b.c'?replace('.', '-', 'rf')}|${'abc'?replace('', '-', 'r')}|${'abc'?replace('', '-')}|${'abc'?replace('x*', '-', 'r')}|${'abc'?replace('b*', '-', 'r')}|${'a\\nb'?replace('^', '>', 'rm')}|${'a\\nb\\n'?replace('$', '<', 'rm')}|${'ÄäA'?replace('ä', 'x', 'ri')}|${'ÄäA'?replace('ä', 'x', 'i')}|${false?replace('[abc]', 'A', 'r')}|${1232?replace('2', 'z', 'r')}|${'aaa'?replace('a*+', 'X', 'r')}"
+ },
+ {
+  "name": "replace-replacement-syntax",
+  "template": "t.ftl",
+  "source": "${'john smith'?replace(r'(\\w+) (\\w+)', '$2, $1', 'r')}|${'ab'?replace('(a)(b)', '$0$0', 'r')}|${'ab'?replace('(a)(b)', r'\\$1', 'r')}|${'ab'?replace('(a)(b)', r'\\\\$1', 'r')}|${'ab'?replace('(?<x>a)', r'[${x}]', 'r')}|${'ab'?replace('(a)', '$10', 'r')}|${'abcdefghijk'?replace('(a)(b)(c)(d)(e)(f)(g)(h)(i)(j)(k)', '$11-$10-$1', 'r')}|${'ab'?replace('a', '$', 'f')}|${'ab'?replace('a', r'\\x', 'r')}"
+ },
+ {
+  "name": "replace-supplementary",
+  "template": "t.ftl",
+  "source": "${'a😀b'?replace('.', '[$0]', 'r')}|${'x😀y'?keep_after('.', 'r')}|${'x😀y😀'?keep_before_last('😀', 'r')}|${'😀😀'?keep_after_last('.', 'r')}"
+ },
+ {
+  "name": "split",
+  "template": "t.ftl",
+  "source": "<#macro l xs>[<#list xs as x>${x!'null'}<#if x_has_next>, </#if></#list>]</#macro><#setting boolean_format='True,False'><@l 'fooXbarxbaaz'?split('X', 'r')/>|<@l 'fooXbarxbaaz'?split('X', 'ri')/>|<@l 'fooXXbarxxbaaz'?split('X+', 'i')/>|<@l 'fooXXbarxxbaaz'?split('X+', 'ri')/>|<@l 'a,b,,'?split(',', 'r')/>|<@l 'a,b,,'?split(',')/>|<@l ',a'?split(',', 'r')/>|<@l 'abc'?split('', 'r')/>|<@l 'abc'?split('')/>|<@l ''?split(',', 'r')/>|<@l ','?split(',', 'r')/>|<@l ',,'?split(',', 'r')/>|<@l 'a'?split('x', 'r')/>|<@l 'a1b22c'?split(r'\\d', 'r')/>|<@l 'a b  c'?split(' +', 'r')/>|<@l 'aXb'?split('x', 'rf')/>|<@l false?split('[ae]', 'r')/>|<@l 'a\\nb'?split('$', 'rm')/>|<@l 'a\\nb'?split('^', 'rm')/>|<@l 'a,b'?split(',', 'm')/>|<@l 'x'?split('(?=x)', 'r')/>|${'a,b'?split(',', 'r')?size}"
+ },
+ {
+  "name": "keep",
+  "template": "t.ftl",
+  "source": "${'FOObaar'?keep_before(r'([a-z])\\1', 'r')}|${'FOObaar'?keep_before(r'([a-z])\\1', 'ri')}|${'foo : bar'?keep_after(r'\\s*:\\s*', 'r')}|${'fo.o'?keep_before('.', 'r')}|${'fo.o'?keep_after('.', 'r')}|${'foobar'?keep_before('', 'r')}|${'foobar'?keep_after('', 'r')}|${'1a2b3'?keep_before_last('[ab]', 'r')}|${'aaabbxbabe'?keep_before_last('[ab]{3}', 'r')}|${'aaabbxbabe'?keep_after_last('[ab]{3}', 'r')}|${'xxxaaayyy'?keep_before_last('a+', 'r')}|${'xxxaaayyy'?keep_after_last('a+', 'r')}|${'foobar'?keep_before_last('', 'r')}|${'foobar'?keep_after_last('', 'r')}|${'aaa'?keep_before_last('aa', 'r')}|${'aaa'?keep_after_last('aa', 'r')}|${'ab'?keep_before_last('^', 'r')}|${'a\\nb'?keep_after_last('^', 'rm')}|${'ab'?keep_before('x', 'r')}|${'ab'?keep_after('x', 'r')}|${'aBc'?keep_after('b', 'i')}|${'aBc'?keep_after('b', 'ir')}|${'a.b'?keep_after('.', 'rs')}|${'a b'?keep_after(' b # x', 'rc')}|${'abcabc'?keep_after_last('(?<=a)b', 'r')}|${'abcabc'?keep_before_last('b(?=c)', 'r')}"
+ },
+ {
+  "name": "ensure-starts-with",
+  "template": "t.ftl",
+  "source": "${'bacdef'?ensure_starts_with('[ab]{2}', 'ab')}|${'cacdef'?ensure_starts_with('[ab]{2}', 'ab')}|${'ABcdef'?ensure_starts_with('ab', 'ab!')}|${'ABcdef'?ensure_starts_with('ab', 'ab!', 'i')}|${'ABcdef'?ensure_starts_with('.b', 'ab', 'i')}|${'ABcdef'?ensure_starts_with('.b', 'ab', 'ri')}|${'example.com'?ensure_starts_with('[a-z]+://', 'http://')}|${'HTTP://x'?ensure_starts_with('[a-z]+://', 'http://', 'ir')}|${'xab'?ensure_starts_with('ab', '!')}|${'x'?ensure_starts_with('', '!')}|${'x'?ensure_starts_with('$', '!')}|${'ab'?ensure_starts_with('a', '!', '')}|${'ab'?ensure_starts_with('.', '!', 'f')}|${'.b'?ensure_starts_with('.', '!', 'if')}"
+ },
+ {
+  "name": "err-keep-before-m-flag",
+  "template": "t.ftl",
+  "source": "${'x'?keep_before('x', 'm')}"
+ },
+ {
+  "name": "err-keep-after-s-flag",
+  "template": "t.ftl",
+  "source": "${'x'?keep_after('x', 's')}"
+ },
+ {
+  "name": "err-keep-after-last-c-flag",
+  "template": "t.ftl",
+  "source": "${'x'?keep_after_last('x', 'c')}"
+ },
+ {
+  "name": "err-keep-before-last-flags-order",
+  "template": "t.ftl",
+  "source": "${'x'?keep_before_last('x', 'csm')}"
+ },
+ {
+  "name": "err-ensure-starts-with-m-flag",
+  "template": "t.ftl",
+  "source": "${'x'?ensure_starts_with('x', 'y', 'm')}"
+ },
+ {
+  "name": "err-ensure-starts-with-arg-count",
+  "template": "t.ftl",
+  "source": "${'x'?ensure_starts_with('x', 'x', 'x', 'x')}"
+ },
+ {
+  "name": "lenient-replace-split-flags",
+  "template": "t.ftl",
+  "source": "${'aXa'?replace('x', '-', 'mic')}|${'aXa'?split('x', 'smi')?join(',')}"
+ },
+ {
+  "name": "err-matches-no-args",
+  "template": "t.ftl",
+  "source": "${'x'?matches()}"
+ },
+ {
+  "name": "err-matches-three-args",
+  "template": "t.ftl",
+  "source": "${'x'?matches('x', '', '')}"
+ },
+ {
+  "name": "matches-number-arg",
+  "template": "t.ftl",
+  "source": "${'1'?matches(1)?c}"
+ },
+ {
+  "name": "err-matches-print",
+  "template": "t.ftl",
+  "source": "${'x'?matches('x')}"
+ },
+ {
+  "name": "err-matches-null-target",
+  "template": "t.ftl",
+  "source": "${nothing?matches('x')}"
+ },
+ {
+  "name": "err-groups-of-string",
+  "template": "t.ftl",
+  "source": "${'x'?groups}"
+ },
+ {
+  "name": "err-groups-of-null",
+  "template": "t.ftl",
+  "source": "${nothing?groups}"
+ },
+ {
+  "name": "err-groups-of-failed-match",
+  "template": "t.ftl",
+  "source": "${'x'?matches('(y)')?groups[1]}"
+ },
+ {
+  "name": "err-groups-of-failed-match-0",
+  "template": "t.ftl",
+  "source": "${'x'?matches('y')?groups[0]}"
+ },
+ {
+  "name": "err-match-index",
+  "template": "t.ftl",
+  "source": "${'x'?matches('x')[1]}"
+ },
+ {
+  "name": "err-malformed-unclosed-group",
+  "template": "t.ftl",
+  "source": "${'x'?matches('(x')?c}"
+ },
+ {
+  "name": "err-malformed-unmatched-paren",
+  "template": "t.ftl",
+  "source": "${'x'?matches('x)')?c}"
+ },
+ {
+  "name": "err-malformed-dangling",
+  "template": "t.ftl",
+  "source": "${'x'?matches('*x')?c}"
+ },
+ {
+  "name": "err-malformed-class",
+  "template": "t.ftl",
+  "source": "${'x'?replace('[x', '', 'r')}"
+ },
+ {
+  "name": "err-malformed-escape",
+  "template": "t.ftl",
+  "source": "${'x'?split(r'\\', 'r')?size}"
+ },
+ {
+  "name": "err-malformed-bad-escape",
+  "template": "t.ftl",
+  "source": "${'x'?matches(r'\\y')?c}"
+ },
+ {
+  "name": "err-malformed-backref-name",
+  "template": "t.ftl",
+  "source": "${'x'?matches(r'\\k<n>')?c}"
+ },
+ {
+  "name": "err-malformed-keep",
+  "template": "t.ftl",
+  "source": "${'x'?keep_after('(', 'r')}"
+ },
+ {
+  "name": "err-malformed-brace",
+  "template": "t.ftl",
+  "source": "${'{'?matches('{')?c}"
+ },
+ {
+  "name": "err-malformed-brace-after",
+  "template": "t.ftl",
+  "source": "${'a{'?matches('a{')?c}"
+ },
+ {
+  "name": "err-malformed-brace-no-min",
+  "template": "t.ftl",
+  "source": "${'x'?matches('x{,2}')?c}"
+ },
+ {
+  "name": "err-keep-after-last-empty-match-at-end",
+  "template": "t.ftl",
+  "source": "${'ab'?keep_after_last('$', 'r')}"
+ },
+ {
+  "name": "keep-before-last-empty-match-at-end",
+  "template": "t.ftl",
+  "source": "${'ab'?keep_before_last('$', 'r')}|${'ab'?keep_before_last('x*', 'r')}"
+ },
+ {
+  "name": "err-replace-no-group",
+  "template": "t.ftl",
+  "source": "${'ab'?replace('a', '$2', 'r')}"
+ },
+ {
+  "name": "err-replace-trailing-backslash",
+  "template": "t.ftl",
+  "source": "${'ab'?replace('a', r'\\', 'r')}"
+ },
+ {
+  "name": "err-replace-bad-group-name",
+  "template": "t.ftl",
+  "source": "${'ab'?replace('a', r'${n}', 'r')}"
+ },
+ {
+  "name": "err-replace-dollar-alone",
+  "template": "t.ftl",
+  "source": "${'ab'?replace('a', '$', 'r')}"
+ },
+ {
+  "name": "err-replace-arg-count",
+  "template": "t.ftl",
+  "source": "${'ab'?replace('a')}"
+ },
+ {
+  "name": "abc",
+  "template": "t.ftl",
+  "source": "${1?lower_abc} ${27?upper_abc} ${100?lower_abc} ${1.0?lower_abc} ${3?float?upper_abc}"
+ },
+ {
+  "name": "err-abc-zero",
+  "template": "t.ftl",
+  "source": "${0?lower_abc}"
+ },
+ {
+  "name": "err-abc-negative",
+  "template": "t.ftl",
+  "source": "${(-1)?upper_abc}"
+ },
+ {
+  "name": "err-abc-fraction",
+  "template": "t.ftl",
+  "source": "${1.00001?lower_abc}"
+ },
+ {
+  "name": "err-abc-double-fraction",
+  "template": "t.ftl",
+  "source": "${1.5?double?upper_abc}"
+ },
+ {
+  "name": "err-abc-too-big",
+  "template": "t.ftl",
+  "source": "${2147483648?lower_abc}"
+ },
+ {
+  "name": "err-abc-long-too-big",
+  "template": "t.ftl",
+  "source": "${2147483648?long?lower_abc}"
+ },
+ {
+  "name": "err-split-arg-count",
+  "template": "t.ftl",
+  "source": "${'ab'?split('a', 'r', 'x')}"
+ }
+]

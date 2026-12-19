@@ -1,0 +1,4908 @@
+[
+ {
+  "name": "template-defaults",
+  "template": "driver.ftl",
+  "dir": "tests/keycloak-themes/keycloak.v2/login",
+  "source": "<#import \"template.ftl\" as layout><@layout.registrationLayout ; section><#if section = \"header\">Sign in to ${realm.displayName}<#elseif section = \"form\"><form>F</form><#elseif section = \"info\">Info <b>here</b><#elseif section = \"socialProviders\">SP<#elseif section = \"show-username\">SU</#if></@layout.registrationLayout>",
+  "model": {
+   "properties": {
+    "kcHtmlClass": "kcHtmlClass-cls",
+    "kcBodyClass": "kcBodyClass-cls",
+    "kcLogin": "kcLogin-cls",
+    "kcLoginContainer": "kcLoginContainer-cls",
+    "kcLoginMain": "kcLoginMain-cls",
+    "kcLoginMainHeader": "kcLoginMainHeader-cls",
+    "kcLoginMainTitle": "kcLoginMainTitle-cls",
+    "kcLoginMainHeaderUtilities": "kcLoginMainHeaderUtilities-cls",
+    "kcInputClass": "pf-v5-c-form-control \"q\"&",
+    "kcFormControlUtilClass": "kcFormControlUtilClass-cls",
+    "kcFormControlToggleIcon": "kcFormControlToggleIcon-cls",
+    "kcLoginMainBody": "kcLoginMainBody-cls",
+    "kcContentWrapperClass": "kcContentWrapperClass-cls",
+    "kcLabelWrapperClass": "kcLabelWrapperClass-cls",
+    "kcInputHelperTextItemTextClass": "kcInputHelperTextItemTextClass-cls",
+    "kcInputRequiredClass": "kcInputRequiredClass-cls",
+    "kcFormClass": "kcFormClass-cls",
+    "kcAlertClass": "kcAlertClass-cls",
+    "kcAlertIconClass": "kcAlertIconClass-cls",
+    "kcFeedbackSuccessIcon": "kcFeedbackSuccessIcon-cls",
+    "kcFeedbackWarningIcon": "kcFeedbackWarningIcon-cls",
+    "kcFeedbackErrorIcon": "kcFeedbackErrorIcon-cls",
+    "kcFeedbackInfoIcon": "kcFeedbackInfoIcon-cls",
+    "kcAlertTitleClass": "kcAlertTitleClass-cls",
+    "kcButtonSecondaryClass": "kcButtonSecondaryClass-cls",
+    "kcButtonBlockClass": "kcButtonBlockClass-cls",
+    "kcMarginTopClass": "kcMarginTopClass-cls",
+    "kcLoginMainFooter": "kcLoginMainFooter-cls",
+    "kcLoginMainFooterBand": "kcLoginMainFooterBand-cls",
+    "kcLoginMainFooterBandItem": "kcLoginMainFooterBandItem-cls",
+    "kcInputGroup": "kcInputGroup-cls",
+    "kcInputGroupItemClass": "kcInputGroupItemClass-cls",
+    "kcFill": "kcFill-cls",
+    "kcFormReadOnlyClass": "kcFormReadOnlyClass-cls",
+    "kcFormPasswordVisibilityButtonClass": "kcFormPasswordVisibilityButtonClass-cls",
+    "kcDarkModeClass": "kcDarkModeClass-cls",
+    "kcFormGroupClass": "kcFormGroupClass-cls",
+    "kcFormGroupLabelClass": "kcFormGroupLabelClass-cls",
+    "kcFormLabelClass": "kcFormLabelClass-cls",
+    "kcFormLabelTextClass": "kcFormLabelTextClass-cls",
+    "kcFormHelperTextClass": "kcFormHelperTextClass-cls",
+    "kcInputHelperTextClass": "kcInputHelperTextClass-cls",
+    "kcInputHelperTextItemClass": "kcInputHelperTextItemClass-cls",
+    "kcError": "kcError-cls",
+    "kcInputErrorMessageClass": "kcInputErrorMessageClass-cls",
+    "kcInputErrorIconStatusClass": "kcInputErrorIconStatusClass-cls",
+    "kcInputErrorIconClass": "kcInputErrorIconClass-cls",
+    "kcFormPasswordVisibilityIconShow": "kcFormPasswordVisibilityIconShow-cls",
+    "kcFormPasswordVisibilityIconHide": "kcFormPasswordVisibilityIconHide-cls",
+    "kcCodeClipboardCopyClass": "kcCodeClipboardCopyClass-cls",
+    "kcCodeClipboardCopyGroupClass": "kcCodeClipboardCopyGroupClass-cls",
+    "kcAngleDownIconClass": "kcAngleDownIconClass-cls",
+    "kcAngleRightIconClass": "kcAngleRightIconClass-cls",
+    "kcExpandedClass": "kcExpandedClass-cls",
+    "kcCheckIconClass": "kcCheckIconClass-cls",
+    "kcCopyIconClass": "kcCopyIconClass-cls",
+    "kcCodeClipboardCopyContentClass": "kcCodeClipboardCopyContentClass-cls",
+    "kcCheckboxClass": "kcCheckboxClass-cls",
+    "kcCheckboxInputClass": "kcCheckboxInputClass-cls",
+    "kcCheckboxLabelClass": "kcCheckboxLabelClass-cls",
+    "kcCheckboxLabelRequiredClass": "kcCheckboxLabelRequiredClass-cls",
+    "kcFormActionGroupClass": "kcFormActionGroupClass-cls",
+    "kcButtonPrimaryClass": "kcButtonPrimaryClass-cls",
+    "kcLoginMainFooterHelperText": "kcLoginMainFooterHelperText-cls",
+    "kcFormSocialAccountSectionClass": "kcFormSocialAccountSectionClass-cls",
+    "kcFormSocialAccountListClass": "kcFormSocialAccountListClass-cls",
+    "kcFormSocialAccountListGridClass": "kcFormSocialAccountListGridClass-cls",
+    "kcFormSocialAccountGridItem": "kcFormSocialAccountGridItem-cls",
+    "kcFormSocialAccountListItemClass": "kcFormSocialAccountListItemClass-cls",
+    "kcFormSocialAccountListButtonDisabledClass": "kcFormSocialAccountListButtonDisabledClass-cls",
+    "kcFormSocialAccountListButtonClass": "kcFormSocialAccountListButtonClass-cls",
+    "kcFormSocialAccountNameClass": "kcFormSocialAccountNameClass-cls",
+    "meta": "viewport==width=device-width referrer==no-referrer",
+    "stylesCommon": "vendor/patternfly-v5/patternfly.min.css vendor/patternfly-v5/patternfly-addons.css",
+    "styles": "css/styles.css",
+    "scripts": ""
+   },
+   "msg": {
+    "$method": {
+     "$echo": true
+    }
+   },
+   "kcSanitize": {
+    "$method": {
+     "$echo": true
+    }
+   },
+   "lang": "en",
+   "pageId": "login",
+   "darkMode": true,
+   "realm": {
+    "displayName": "Acme <Corp>",
+    "displayNameHtml": "<b>Acme</b>",
+    "internationalizationEnabled": false,
+    "loginWithEmailAllowed": true,
+    "registrationEmailAsUsername": false,
+    "password": true,
+    "registrationAllowed": true,
+    "resetPasswordAllowed": true,
+    "rememberMe": true
+   },
+   "url": {
+    "resourcesPath": "/resources/abc/login/keycloak.v2",
+    "resourcesCommonPath": "/resources/abc/common/keycloak",
+    "ssoLoginInOtherTabsUrl": "http://localhost:8080/realms/acme/login-actions/switch?x=\"1\"&y=</script>",
+    "loginAction": "http://localhost:8080/realms/acme/login-actions/authenticate?session_code=a&b=c",
+    "loginRestartFlowUrl": "/realms/acme/login-actions/restart?client_id=app&tab_id=t",
+    "loginResetCredentialsUrl": "/realms/acme/login-actions/reset-credentials"
+   },
+   "auth": {
+    "showUsername": {
+     "$method": {
+      "": false
+     }
+    },
+    "showResetCredentials": {
+     "$method": {
+      "": false
+     }
+    },
+    "showTryAnotherWayLink": {
+     "$method": {
+      "": false
+     }
+    },
+    "attemptedUsername": "alice<script>"
+   },
+   "messagesPerField": {
+    "get": {
+     "$method": {
+      "username": "Invalid username.",
+      "*": ""
+     }
+    },
+    "existsError": {
+     "$method": {
+      "username,password": true,
+      "*": false
+     }
+    },
+    "getFirstError": {
+     "$method": {
+      "username,password": "Invalid username or password."
+     }
+    }
+   },
+   "locale": {
+    "currentLanguageTag": "de",
+    "rtl": false,
+    "supported": [
+     {
+      "label": "English",
+      "url": "/x?kc_locale=en",
+      "languageTag": "en"
+     },
+     {
+      "label": "Deutsch",
+      "url": "/x?kc_locale=de",
+      "languageTag": "de"
+     },
+     {
+      "label": "Español",
+      "url": "/x?kc_locale=es",
+      "languageTag": "es"
+     },
+     {
+      "label": "日本語",
+      "url": "/x?kc_locale=ja",
+      "languageTag": "ja"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "template-info-message",
+  "template": "driver.ftl",
+  "dir": "tests/keycloak-themes/keycloak.v2/login",
+  "source": "<#import \"template.ftl\" as layout><@layout.registrationLayout displayInfo=true displayMessage=true; section><#if section = \"header\">Sign in to ${realm.displayName}<#elseif section = \"form\"><form>F</form><#elseif section = \"info\">Info <b>here</b><#elseif section = \"socialProviders\">SP<#elseif section = \"show-username\">SU</#if></@layout.registrationLayout>",
+  "model": {
+   "properties": {
+    "kcHtmlClass": "kcHtmlClass-cls",
+    "kcBodyClass": "kcBodyClass-cls",
+    "kcLogin": "kcLogin-cls",
+    "kcLoginContainer": "kcLoginContainer-cls",
+    "kcLoginMain": "kcLoginMain-cls",
+    "kcLoginMainHeader": "kcLoginMainHeader-cls",
+    "kcLoginMainTitle": "kcLoginMainTitle-cls",
+    "kcLoginMainHeaderUtilities": "kcLoginMainHeaderUtilities-cls",
+    "kcInputClass": "pf-v5-c-form-control \"q\"&",
+    "kcFormControlUtilClass": "kcFormControlUtilClass-cls",
+    "kcFormControlToggleIcon": "kcFormControlToggleIcon-cls",
+    "kcLoginMainBody": "kcLoginMainBody-cls",
+    "kcContentWrapperClass": "kcContentWrapperClass-cls",
+    "kcLabelWrapperClass": "kcLabelWrapperClass-cls",
+    "kcInputHelperTextItemTextClass": "kcInputHelperTextItemTextClass-cls",
+    "kcInputRequiredClass": "kcInputRequiredClass-cls",
+    "kcFormClass": "kcFormClass-cls",
+    "kcAlertClass": "kcAlertClass-cls",
+    "kcAlertIconClass": "kcAlertIconClass-cls",
+    "kcFeedbackSuccessIcon": "kcFeedbackSuccessIcon-cls",
+    "kcFeedbackWarningIcon": "kcFeedbackWarningIcon-cls",
+    "kcFeedbackErrorIcon": "kcFeedbackErrorIcon-cls",
+    "kcFeedbackInfoIcon": "kcFeedbackInfoIcon-cls",
+    "kcAlertTitleClass": "kcAlertTitleClass-cls",
+    "kcButtonSecondaryClass": "kcButtonSecondaryClass-cls",
+    "kcButtonBlockClass": "kcButtonBlockClass-cls",
+    "kcMarginTopClass": "kcMarginTopClass-cls",
+    "kcLoginMainFooter": "kcLoginMainFooter-cls",
+    "kcLoginMainFooterBand": "kcLoginMainFooterBand-cls",
+    "kcLoginMainFooterBandItem": "kcLoginMainFooterBandItem-cls",
+    "kcInputGroup": "kcInputGroup-cls",
+    "kcInputGroupItemClass": "kcInputGroupItemClass-cls",
+    "kcFill": "kcFill-cls",
+    "kcFormReadOnlyClass": "kcFormReadOnlyClass-cls",
+    "kcFormPasswordVisibilityButtonClass": "kcFormPasswordVisibilityButtonClass-cls",
+    "kcDarkModeClass": "kcDarkModeClass-cls",
+    "kcFormGroupClass": "kcFormGroupClass-cls",
+    "kcFormGroupLabelClass": "kcFormGroupLabelClass-cls",
+    "kcFormLabelClass": "kcFormLabelClass-cls",
+    "kcFormLabelTextClass": "kcFormLabelTextClass-cls",
+    "kcFormHelperTextClass": "kcFormHelperTextClass-cls",
+    "kcInputHelperTextClass": "kcInputHelperTextClass-cls",
+    "kcInputHelperTextItemClass": "kcInputHelperTextItemClass-cls",
+    "kcError": "kcError-cls",
+    "kcInputErrorMessageClass": "kcInputErrorMessageClass-cls",
+    "kcInputErrorIconStatusClass": "kcInputErrorIconStatusClass-cls",
+    "kcInputErrorIconClass": "kcInputErrorIconClass-cls",
+    "kcFormPasswordVisibilityIconShow": "kcFormPasswordVisibilityIconShow-cls",
+    "kcFormPasswordVisibilityIconHide": "kcFormPasswordVisibilityIconHide-cls",
+    "kcCodeClipboardCopyClass": "kcCodeClipboardCopyClass-cls",
+    "kcCodeClipboardCopyGroupClass": "kcCodeClipboardCopyGroupClass-cls",
+    "kcAngleDownIconClass": "kcAngleDownIconClass-cls",
+    "kcAngleRightIconClass": "kcAngleRightIconClass-cls",
+    "kcExpandedClass": "kcExpandedClass-cls",
+    "kcCheckIconClass": "kcCheckIconClass-cls",
+    "kcCopyIconClass": "kcCopyIconClass-cls",
+    "kcCodeClipboardCopyContentClass": "kcCodeClipboardCopyContentClass-cls",
+    "kcCheckboxClass": "kcCheckboxClass-cls",
+    "kcCheckboxInputClass": "kcCheckboxInputClass-cls",
+    "kcCheckboxLabelClass": "kcCheckboxLabelClass-cls",
+    "kcCheckboxLabelRequiredClass": "kcCheckboxLabelRequiredClass-cls",
+    "kcFormActionGroupClass": "kcFormActionGroupClass-cls",
+    "kcButtonPrimaryClass": "kcButtonPrimaryClass-cls",
+    "kcLoginMainFooterHelperText": "kcLoginMainFooterHelperText-cls",
+    "kcFormSocialAccountSectionClass": "kcFormSocialAccountSectionClass-cls",
+    "kcFormSocialAccountListClass": "kcFormSocialAccountListClass-cls",
+    "kcFormSocialAccountListGridClass": "kcFormSocialAccountListGridClass-cls",
+    "kcFormSocialAccountGridItem": "kcFormSocialAccountGridItem-cls",
+    "kcFormSocialAccountListItemClass": "kcFormSocialAccountListItemClass-cls",
+    "kcFormSocialAccountListButtonDisabledClass": "kcFormSocialAccountListButtonDisabledClass-cls",
+    "kcFormSocialAccountListButtonClass": "kcFormSocialAccountListButtonClass-cls",
+    "kcFormSocialAccountNameClass": "kcFormSocialAccountNameClass-cls",
+    "meta": "viewport==width=device-width referrer==no-referrer",
+    "stylesCommon": "vendor/patternfly-v5/patternfly.min.css vendor/patternfly-v5/patternfly-addons.css",
+    "styles": "css/styles.css",
+    "scripts": ""
+   },
+   "msg": {
+    "$method": {
+     "$echo": true
+    }
+   },
+   "kcSanitize": {
+    "$method": {
+     "$echo": true
+    }
+   },
+   "lang": "en",
+   "pageId": "login",
+   "darkMode": true,
+   "realm": {
+    "displayName": "Acme <Corp>",
+    "displayNameHtml": "<b>Acme</b>",
+    "internationalizationEnabled": false,
+    "loginWithEmailAllowed": true,
+    "registrationEmailAsUsername": false,
+    "password": true,
+    "registrationAllowed": true,
+    "resetPasswordAllowed": true,
+    "rememberMe": true
+   },
+   "url": {
+    "resourcesPath": "/resources/abc/login/keycloak.v2",
+    "resourcesCommonPath": "/resources/abc/common/keycloak",
+    "ssoLoginInOtherTabsUrl": "http://localhost:8080/realms/acme/login-actions/switch?x=\"1\"&y=</script>",
+    "loginAction": "http://localhost:8080/realms/acme/login-actions/authenticate?session_code=a&b=c",
+    "loginRestartFlowUrl": "/realms/acme/login-actions/restart?client_id=app&tab_id=t",
+    "loginResetCredentialsUrl": "/realms/acme/login-actions/reset-credentials"
+   },
+   "auth": {
+    "showUsername": {
+     "$method": {
+      "": false
+     }
+    },
+    "showResetCredentials": {
+     "$method": {
+      "": false
+     }
+    },
+    "showTryAnotherWayLink": {
+     "$method": {
+      "": false
+     }
+    },
+    "attemptedUsername": "alice<script>"
+   },
+   "messagesPerField": {
+    "get": {
+     "$method": {
+      "username": "Invalid username.",
+      "*": ""
+     }
+    },
+    "existsError": {
+     "$method": {
+      "username,password": true,
+      "*": false
+     }
+    },
+    "getFirstError": {
+     "$method": {
+      "username,password": "Invalid username or password."
+     }
+    }
+   },
+   "locale": {
+    "currentLanguageTag": "de",
+    "rtl": false,
+    "supported": [
+     {
+      "label": "English",
+      "url": "/x?kc_locale=en",
+      "languageTag": "en"
+     },
+     {
+      "label": "Deutsch",
+      "url": "/x?kc_locale=de",
+      "languageTag": "de"
+     },
+     {
+      "label": "Español",
+      "url": "/x?kc_locale=es",
+      "languageTag": "es"
+     },
+     {
+      "label": "日本語",
+      "url": "/x?kc_locale=ja",
+      "languageTag": "ja"
+     }
+    ]
+   },
+   "message": {
+    "type": "error",
+    "summary": "Invalid <username> & \"password\"."
+   }
+  }
+ },
+ {
+  "name": "template-warning-app-initiated",
+  "template": "driver.ftl",
+  "dir": "tests/keycloak-themes/keycloak.v2/login",
+  "source": "<#import \"template.ftl\" as layout><@layout.registrationLayout displayMessage=true; section><#if section = \"header\">Sign in to ${realm.displayName}<#elseif section = \"form\"><form>F</form><#elseif section = \"info\">Info <b>here</b><#elseif section = \"socialProviders\">SP<#elseif section = \"show-username\">SU</#if></@layout.registrationLayout>",
+  "model": {
+   "properties": {
+    "kcHtmlClass": "kcHtmlClass-cls",
+    "kcBodyClass": "kcBodyClass-cls",
+    "kcLogin": "kcLogin-cls",
+    "kcLoginContainer": "kcLoginContainer-cls",
+    "kcLoginMain": "kcLoginMain-cls",
+    "kcLoginMainHeader": "kcLoginMainHeader-cls",
+    "kcLoginMainTitle": "kcLoginMainTitle-cls",
+    "kcLoginMainHeaderUtilities": "kcLoginMainHeaderUtilities-cls",
+    "kcInputClass": "pf-v5-c-form-control \"q\"&",
+    "kcFormControlUtilClass": "kcFormControlUtilClass-cls",
+    "kcFormControlToggleIcon": "kcFormControlToggleIcon-cls",
+    "kcLoginMainBody": "kcLoginMainBody-cls",
+    "kcContentWrapperClass": "kcContentWrapperClass-cls",
+    "kcLabelWrapperClass": "kcLabelWrapperClass-cls",
+    "kcInputHelperTextItemTextClass": "kcInputHelperTextItemTextClass-cls",
+    "kcInputRequiredClass": "kcInputRequiredClass-cls",
+    "kcFormClass": "kcFormClass-cls",
+    "kcAlertClass": "kcAlertClass-cls",
+    "kcAlertIconClass": "kcAlertIconClass-cls",
+    "kcFeedbackSuccessIcon": "kcFeedbackSuccessIcon-cls",
+    "kcFeedbackWarningIcon": "kcFeedbackWarningIcon-cls",
+    "kcFeedbackErrorIcon": "kcFeedbackErrorIcon-cls",
+    "kcFeedbackInfoIcon": "kcFeedbackInfoIcon-cls",
+    "kcAlertTitleClass": "kcAlertTitleClass-cls",
+    "kcButtonSecondaryClass": "kcButtonSecondaryClass-cls",
+    "kcButtonBlockClass": "kcButtonBlockClass-cls",
+    "kcMarginTopClass": "kcMarginTopClass-cls",
+    "kcLoginMainFooter": "kcLoginMainFooter-cls",
+    "kcLoginMainFooterBand": "kcLoginMainFooterBand-cls",
+    "kcLoginMainFooterBandItem": "kcLoginMainFooterBandItem-cls",
+    "kcInputGroup": "kcInputGroup-cls",
+    "kcInputGroupItemClass": "kcInputGroupItemClass-cls",
+    "kcFill": "kcFill-cls",
+    "kcFormReadOnlyClass": "kcFormReadOnlyClass-cls",
+    "kcFormPasswordVisibilityButtonClass": "kcFormPasswordVisibilityButtonClass-cls",
+    "kcDarkModeClass": "kcDarkModeClass-cls",
+    "kcFormGroupClass": "kcFormGroupClass-cls",
+    "kcFormGroupLabelClass": "kcFormGroupLabelClass-cls",
+    "kcFormLabelClass": "kcFormLabelClass-cls",
+    "kcFormLabelTextClass": "kcFormLabelTextClass-cls",
+    "kcFormHelperTextClass": "kcFormHelperTextClass-cls",
+    "kcInputHelperTextClass": "kcInputHelperTextClass-cls",
+    "kcInputHelperTextItemClass": "kcInputHelperTextItemClass-cls",
+    "kcError": "kcError-cls",
+    "kcInputErrorMessageClass": "kcInputErrorMessageClass-cls",
+    "kcInputErrorIconStatusClass": "kcInputErrorIconStatusClass-cls",
+    "kcInputErrorIconClass": "kcInputErrorIconClass-cls",
+    "kcFormPasswordVisibilityIconShow": "kcFormPasswordVisibilityIconShow-cls",
+    "kcFormPasswordVisibilityIconHide": "kcFormPasswordVisibilityIconHide-cls",
+    "kcCodeClipboardCopyClass": "kcCodeClipboardCopyClass-cls",
+    "kcCodeClipboardCopyGroupClass": "kcCodeClipboardCopyGroupClass-cls",
+    "kcAngleDownIconClass": "kcAngleDownIconClass-cls",
+    "kcAngleRightIconClass": "kcAngleRightIconClass-cls",
+    "kcExpandedClass": "kcExpandedClass-cls",
+    "kcCheckIconClass": "kcCheckIconClass-cls",
+    "kcCopyIconClass": "kcCopyIconClass-cls",
+    "kcCodeClipboardCopyContentClass": "kcCodeClipboardCopyContentClass-cls",
+    "kcCheckboxClass": "kcCheckboxClass-cls",
+    "kcCheckboxInputClass": "kcCheckboxInputClass-cls",
+    "kcCheckboxLabelClass": "kcCheckboxLabelClass-cls",
+    "kcCheckboxLabelRequiredClass": "kcCheckboxLabelRequiredClass-cls",
+    "kcFormActionGroupClass": "kcFormActionGroupClass-cls",
+    "kcButtonPrimaryClass": "kcButtonPrimaryClass-cls",
+    "kcLoginMainFooterHelperText": "kcLoginMainFooterHelperText-cls",
+    "kcFormSocialAccountSectionClass": "kcFormSocialAccountSectionClass-cls",
+    "kcFormSocialAccountListClass": "kcFormSocialAccountListClass-cls",
+    "kcFormSocialAccountListGridClass": "kcFormSocialAccountListGridClass-cls",
+    "kcFormSocialAccountGridItem": "kcFormSocialAccountGridItem-cls",
+    "kcFormSocialAccountListItemClass": "kcFormSocialAccountListItemClass-cls",
+    "kcFormSocialAccountListButtonDisabledClass": "kcFormSocialAccountListButtonDisabledClass-cls",
+    "kcFormSocialAccountListButtonClass": "kcFormSocialAccountListButtonClass-cls",
+    "kcFormSocialAccountNameClass": "kcFormSocialAccountNameClass-cls",
+    "meta": "viewport==width=device-width referrer==no-referrer",
+    "stylesCommon": "vendor/patternfly-v5/patternfly.min.css vendor/patternfly-v5/patternfly-addons.css",
+    "styles": "css/styles.css",
+    "scripts": ""
+   },
+   "msg": {
+    "$method": {
+     "$echo": true
+    }
+   },
+   "kcSanitize": {
+    "$method": {
+     "$echo": true
+    }
+   },
+   "lang": "en",
+   "pageId": "login",
+   "darkMode": true,
+   "realm": {
+    "displayName": "Acme <Corp>",
+    "displayNameHtml": "<b>Acme</b>",
+    "internationalizationEnabled": false,
+    "loginWithEmailAllowed": true,
+    "registrationEmailAsUsername": false,
+    "password": true,
+    "registrationAllowed": true,
+    "resetPasswordAllowed": true,
+    "rememberMe": true
+   },
+   "url": {
+    "resourcesPath": "/resources/abc/login/keycloak.v2",
+    "resourcesCommonPath": "/resources/abc/common/keycloak",
+    "ssoLoginInOtherTabsUrl": "http://localhost:8080/realms/acme/login-actions/switch?x=\"1\"&y=</script>",
+    "loginAction": "http://localhost:8080/realms/acme/login-actions/authenticate?session_code=a&b=c",
+    "loginRestartFlowUrl": "/realms/acme/login-actions/restart?client_id=app&tab_id=t",
+    "loginResetCredentialsUrl": "/realms/acme/login-actions/reset-credentials"
+   },
+   "auth": {
+    "showUsername": {
+     "$method": {
+      "": false
+     }
+    },
+    "showResetCredentials": {
+     "$method": {
+      "": false
+     }
+    },
+    "showTryAnotherWayLink": {
+     "$method": {
+      "": false
+     }
+    },
+    "attemptedUsername": "alice<script>"
+   },
+   "messagesPerField": {
+    "get": {
+     "$method": {
+      "username": "Invalid username.",
+      "*": ""
+     }
+    },
+    "existsError": {
+     "$method": {
+      "username,password": true,
+      "*": false
+     }
+    },
+    "getFirstError": {
+     "$method": {
+      "username,password": "Invalid username or password."
+     }
+    }
+   },
+   "locale": {
+    "currentLanguageTag": "de",
+    "rtl": false,
+    "supported": [
+     {
+      "label": "English",
+      "url": "/x?kc_locale=en",
+      "languageTag": "en"
+     },
+     {
+      "label": "Deutsch",
+      "url": "/x?kc_locale=de",
+      "languageTag": "de"
+     },
+     {
+      "label": "Español",
+      "url": "/x?kc_locale=es",
+      "languageTag": "es"
+     },
+     {
+      "label": "日本語",
+      "url": "/x?kc_locale=ja",
+      "languageTag": "ja"
+     }
+    ]
+   },
+   "message": {
+    "type": "warning",
+    "summary": "Warn"
+   },
+   "isAppInitiatedAction": true
+  }
+ },
+ {
+  "name": "template-success-required",
+  "template": "driver.ftl",
+  "dir": "tests/keycloak-themes/keycloak.v2/login",
+  "source": "<#import \"template.ftl\" as layout><@layout.registrationLayout displayRequiredFields=true; section><#if section = \"header\">Sign in to ${realm.displayName}<#elseif section = \"form\"><form>F</form><#elseif section = \"info\">Info <b>here</b><#elseif section = \"socialProviders\">SP<#elseif section = \"show-username\">SU</#if></@layout.registrationLayout>",
+  "model": {
+   "properties": {
+    "kcHtmlClass": "kcHtmlClass-cls",
+    "kcBodyClass": "kcBodyClass-cls",
+    "kcLogin": "kcLogin-cls",
+    "kcLoginContainer": "kcLoginContainer-cls",
+    "kcLoginMain": "kcLoginMain-cls",
+    "kcLoginMainHeader": "kcLoginMainHeader-cls",
+    "kcLoginMainTitle": "kcLoginMainTitle-cls",
+    "kcLoginMainHeaderUtilities": "kcLoginMainHeaderUtilities-cls",
+    "kcInputClass": "pf-v5-c-form-control \"q\"&",
+    "kcFormControlUtilClass": "kcFormControlUtilClass-cls",
+    "kcFormControlToggleIcon": "kcFormControlToggleIcon-cls",
+    "kcLoginMainBody": "kcLoginMainBody-cls",
+    "kcContentWrapperClass": "kcContentWrapperClass-cls",
+    "kcLabelWrapperClass": "kcLabelWrapperClass-cls",
+    "kcInputHelperTextItemTextClass": "kcInputHelperTextItemTextClass-cls",
+    "kcInputRequiredClass": "kcInputRequiredClass-cls",
+    "kcFormClass": "kcFormClass-cls",
+    "kcAlertClass": "kcAlertClass-cls",
+    "kcAlertIconClass": "kcAlertIconClass-cls",
+    "kcFeedbackSuccessIcon": "kcFeedbackSuccessIcon-cls",
+    "kcFeedbackWarningIcon": "kcFeedbackWarningIcon-cls",
+    "kcFeedbackErrorIcon": "kcFeedbackErrorIcon-cls",
+    "kcFeedbackInfoIcon": "kcFeedbackInfoIcon-cls",
+    "kcAlertTitleClass": "kcAlertTitleClass-cls",
+    "kcButtonSecondaryClass": "kcButtonSecondaryClass-cls",
+    "kcButtonBlockClass": "kcButtonBlockClass-cls",
+    "kcMarginTopClass": "kcMarginTopClass-cls",
+    "kcLoginMainFooter": "kcLoginMainFooter-cls",
+    "kcLoginMainFooterBand": "kcLoginMainFooterBand-cls",
+    "kcLoginMainFooterBandItem": "kcLoginMainFooterBandItem-cls",
+    "kcInputGroup": "kcInputGroup-cls",
+    "kcInputGroupItemClass": "kcInputGroupItemClass-cls",
+    "kcFill": "kcFill-cls",
+    "kcFormReadOnlyClass": "kcFormReadOnlyClass-cls",
+    "kcFormPasswordVisibilityButtonClass": "kcFormPasswordVisibilityButtonClass-cls",
+    "kcDarkModeClass": "kcDarkModeClass-cls",
+    "kcFormGroupClass": "kcFormGroupClass-cls",
+    "kcFormGroupLabelClass": "kcFormGroupLabelClass-cls",
+    "kcFormLabelClass": "kcFormLabelClass-cls",
+    "kcFormLabelTextClass": "kcFormLabelTextClass-cls",
+    "kcFormHelperTextClass": "kcFormHelperTextClass-cls",
+    "kcInputHelperTextClass": "kcInputHelperTextClass-cls",
+    "kcInputHelperTextItemClass": "kcInputHelperTextItemClass-cls",
+    "kcError": "kcError-cls",
+    "kcInputErrorMessageClass": "kcInputErrorMessageClass-cls",
+    "kcInputErrorIconStatusClass": "kcInputErrorIconStatusClass-cls",
+    "kcInputErrorIconClass": "kcInputErrorIconClass-cls",
+    "kcFormPasswordVisibilityIconShow": "kcFormPasswordVisibilityIconShow-cls",
+    "kcFormPasswordVisibilityIconHide": "kcFormPasswordVisibilityIconHide-cls",
+    "kcCodeClipboardCopyClass": "kcCodeClipboardCopyClass-cls",
+    "kcCodeClipboardCopyGroupClass": "kcCodeClipboardCopyGroupClass-cls",
+    "kcAngleDownIconClass": "kcAngleDownIconClass-cls",
+    "kcAngleRightIconClass": "kcAngleRightIconClass-cls",
+    "kcExpandedClass": "kcExpandedClass-cls",
+    "kcCheckIconClass": "kcCheckIconClass-cls",
+    "kcCopyIconClass": "kcCopyIconClass-cls",
+    "kcCodeClipboardCopyContentClass": "kcCodeClipboardCopyContentClass-cls",
+    "kcCheckboxClass": "kcCheckboxClass-cls",
+    "kcCheckboxInputClass": "kcCheckboxInputClass-cls",
+    "kcCheckboxLabelClass": "kcCheckboxLabelClass-cls",
+    "kcCheckboxLabelRequiredClass": "kcCheckboxLabelRequiredClass-cls",
+    "kcFormActionGroupClass": "kcFormActionGroupClass-cls",
+    "kcButtonPrimaryClass": "kcButtonPrimaryClass-cls",
+    "kcLoginMainFooterHelperText": "kcLoginMainFooterHelperText-cls",
+    "kcFormSocialAccountSectionClass": "kcFormSocialAccountSectionClass-cls",
+    "kcFormSocialAccountListClass": "kcFormSocialAccountListClass-cls",
+    "kcFormSocialAccountListGridClass": "kcFormSocialAccountListGridClass-cls",
+    "kcFormSocialAccountGridItem": "kcFormSocialAccountGridItem-cls",
+    "kcFormSocialAccountListItemClass": "kcFormSocialAccountListItemClass-cls",
+    "kcFormSocialAccountListButtonDisabledClass": "kcFormSocialAccountListButtonDisabledClass-cls",
+    "kcFormSocialAccountListButtonClass": "kcFormSocialAccountListButtonClass-cls",
+    "kcFormSocialAccountNameClass": "kcFormSocialAccountNameClass-cls",
+    "meta": "viewport==width=device-width referrer==no-referrer",
+    "stylesCommon": "vendor/patternfly-v5/patternfly.min.css vendor/patternfly-v5/patternfly-addons.css",
+    "styles": "css/styles.css",
+    "scripts": ""
+   },
+   "msg": {
+    "$method": {
+     "$echo": true
+    }
+   },
+   "kcSanitize": {
+    "$method": {
+     "$echo": true
+    }
+   },
+   "lang": "en",
+   "pageId": "login",
+   "darkMode": true,
+   "realm": {
+    "displayName": "Acme <Corp>",
+    "displayNameHtml": "<b>Acme</b>",
+    "internationalizationEnabled": false,
+    "loginWithEmailAllowed": true,
+    "registrationEmailAsUsername": false,
+    "password": true,
+    "registrationAllowed": true,
+    "resetPasswordAllowed": true,
+    "rememberMe": true
+   },
+   "url": {
+    "resourcesPath": "/resources/abc/login/keycloak.v2",
+    "resourcesCommonPath": "/resources/abc/common/keycloak",
+    "ssoLoginInOtherTabsUrl": "http://localhost:8080/realms/acme/login-actions/switch?x=\"1\"&y=</script>",
+    "loginAction": "http://localhost:8080/realms/acme/login-actions/authenticate?session_code=a&b=c",
+    "loginRestartFlowUrl": "/realms/acme/login-actions/restart?client_id=app&tab_id=t",
+    "loginResetCredentialsUrl": "/realms/acme/login-actions/reset-credentials"
+   },
+   "auth": {
+    "showUsername": {
+     "$method": {
+      "": false
+     }
+    },
+    "showResetCredentials": {
+     "$method": {
+      "": false
+     }
+    },
+    "showTryAnotherWayLink": {
+     "$method": {
+      "": false
+     }
+    },
+    "attemptedUsername": "alice<script>"
+   },
+   "messagesPerField": {
+    "get": {
+     "$method": {
+      "username": "Invalid username.",
+      "*": ""
+     }
+    },
+    "existsError": {
+     "$method": {
+      "username,password": true,
+      "*": false
+     }
+    },
+    "getFirstError": {
+     "$method": {
+      "username,password": "Invalid username or password."
+     }
+    }
+   },
+   "locale": {
+    "currentLanguageTag": "de",
+    "rtl": false,
+    "supported": [
+     {
+      "label": "English",
+      "url": "/x?kc_locale=en",
+      "languageTag": "en"
+     },
+     {
+      "label": "Deutsch",
+      "url": "/x?kc_locale=de",
+      "languageTag": "de"
+     },
+     {
+      "label": "Español",
+      "url": "/x?kc_locale=es",
+      "languageTag": "es"
+     },
+     {
+      "label": "日本語",
+      "url": "/x?kc_locale=ja",
+      "languageTag": "ja"
+     }
+    ]
+   },
+   "message": {
+    "type": "success",
+    "summary": "Done"
+   }
+  }
+ },
+ {
+  "name": "template-info-type",
+  "template": "driver.ftl",
+  "dir": "tests/keycloak-themes/keycloak.v2/login",
+  "source": "<#import \"template.ftl\" as layout><@layout.registrationLayout ; section><#if section = \"header\">Sign in to ${realm.displayName}<#elseif section = \"form\"><form>F</form><#elseif section = \"info\">Info <b>here</b><#elseif section = \"socialProviders\">SP<#elseif section = \"show-username\">SU</#if></@layout.registrationLayout>",
+  "model": {
+   "properties": {
+    "kcHtmlClass": "kcHtmlClass-cls",
+    "kcBodyClass": "kcBodyClass-cls",
+    "kcLogin": "kcLogin-cls",
+    "kcLoginContainer": "kcLoginContainer-cls",
+    "kcLoginMain": "kcLoginMain-cls",
+    "kcLoginMainHeader": "kcLoginMainHeader-cls",
+    "kcLoginMainTitle": "kcLoginMainTitle-cls",
+    "kcLoginMainHeaderUtilities": "kcLoginMainHeaderUtilities-cls",
+    "kcInputClass": "pf-v5-c-form-control \"q\"&",
+    "kcFormControlUtilClass": "kcFormControlUtilClass-cls",
+    "kcFormControlToggleIcon": "kcFormControlToggleIcon-cls",
+    "kcLoginMainBody": "kcLoginMainBody-cls",
+    "kcContentWrapperClass": "kcContentWrapperClass-cls",
+    "kcLabelWrapperClass": "kcLabelWrapperClass-cls",
+    "kcInputHelperTextItemTextClass": "kcInputHelperTextItemTextClass-cls",
+    "kcInputRequiredClass": "kcInputRequiredClass-cls",
+    "kcFormClass": "kcFormClass-cls",
+    "kcAlertClass": "kcAlertClass-cls",
+    "kcAlertIconClass": "kcAlertIconClass-cls",
+    "kcFeedbackSuccessIcon": "kcFeedbackSuccessIcon-cls",
+    "kcFeedbackWarningIcon": "kcFeedbackWarningIcon-cls",
+    "kcFeedbackErrorIcon": "kcFeedbackErrorIcon-cls",
+    "kcFeedbackInfoIcon": "kcFeedbackInfoIcon-cls",
+    "kcAlertTitleClass": "kcAlertTitleClass-cls",
+    "kcButtonSecondaryClass": "kcButtonSecondaryClass-cls",
+    "kcButtonBlockClass": "kcButtonBlockClass-cls",
+    "kcMarginTopClass": "kcMarginTopClass-cls",
+    "kcLoginMainFooter": "kcLoginMainFooter-cls",
+    "kcLoginMainFooterBand": "kcLoginMainFooterBand-cls",
+    "kcLoginMainFooterBandItem": "kcLoginMainFooterBandItem-cls",
+    "kcInputGroup": "kcInputGroup-cls",
+    "kcInputGroupItemClass": "kcInputGroupItemClass-cls",
+    "kcFill": "kcFill-cls",
+    "kcFormReadOnlyClass": "kcFormReadOnlyClass-cls",
+    "kcFormPasswordVisibilityButtonClass": "kcFormPasswordVisibilityButtonClass-cls",
+    "kcDarkModeClass": "kcDarkModeClass-cls",
+    "kcFormGroupClass": "kcFormGroupClass-cls",
+    "kcFormGroupLabelClass": "kcFormGroupLabelClass-cls",
+    "kcFormLabelClass": "kcFormLabelClass-cls",
+    "kcFormLabelTextClass": "kcFormLabelTextClass-cls",
+    "kcFormHelperTextClass": "kcFormHelperTextClass-cls",
+    "kcInputHelperTextClass": "kcInputHelperTextClass-cls",
+    "kcInputHelperTextItemClass": "kcInputHelperTextItemClass-cls",
+    "kcError": "kcError-cls",
+    "kcInputErrorMessageClass": "kcInputErrorMessageClass-cls",
+    "kcInputErrorIconStatusClass": "kcInputErrorIconStatusClass-cls",
+    "kcInputErrorIconClass": "kcInputErrorIconClass-cls",
+    "kcFormPasswordVisibilityIconShow": "kcFormPasswordVisibilityIconShow-cls",
+    "kcFormPasswordVisibilityIconHide": "kcFormPasswordVisibilityIconHide-cls",
+    "kcCodeClipboardCopyClass": "kcCodeClipboardCopyClass-cls",
+    "kcCodeClipboardCopyGroupClass": "kcCodeClipboardCopyGroupClass-cls",
+    "kcAngleDownIconClass": "kcAngleDownIconClass-cls",
+    "kcAngleRightIconClass": "kcAngleRightIconClass-cls",
+    "kcExpandedClass": "kcExpandedClass-cls",
+    "kcCheckIconClass": "kcCheckIconClass-cls",
+    "kcCopyIconClass": "kcCopyIconClass-cls",
+    "kcCodeClipboardCopyContentClass": "kcCodeClipboardCopyContentClass-cls",
+    "kcCheckboxClass": "kcCheckboxClass-cls",
+    "kcCheckboxInputClass": "kcCheckboxInputClass-cls",
+    "kcCheckboxLabelClass": "kcCheckboxLabelClass-cls",
+    "kcCheckboxLabelRequiredClass": "kcCheckboxLabelRequiredClass-cls",
+    "kcFormActionGroupClass": "kcFormActionGroupClass-cls",
+    "kcButtonPrimaryClass": "kcButtonPrimaryClass-cls",
+    "kcLoginMainFooterHelperText": "kcLoginMainFooterHelperText-cls",
+    "kcFormSocialAccountSectionClass": "kcFormSocialAccountSectionClass-cls",
+    "kcFormSocialAccountListClass": "kcFormSocialAccountListClass-cls",
+    "kcFormSocialAccountListGridClass": "kcFormSocialAccountListGridClass-cls",
+    "kcFormSocialAccountGridItem": "kcFormSocialAccountGridItem-cls",
+    "kcFormSocialAccountListItemClass": "kcFormSocialAccountListItemClass-cls",
+    "kcFormSocialAccountListButtonDisabledClass": "kcFormSocialAccountListButtonDisabledClass-cls",
+    "kcFormSocialAccountListButtonClass": "kcFormSocialAccountListButtonClass-cls",
+    "kcFormSocialAccountNameClass": "kcFormSocialAccountNameClass-cls",
+    "meta": "viewport==width=device-width referrer==no-referrer",
+    "stylesCommon": "vendor/patternfly-v5/patternfly.min.css vendor/patternfly-v5/patternfly-addons.css",
+    "styles": "css/styles.css",
+    "scripts": ""
+   },
+   "msg": {
+    "$method": {
+     "$echo": true
+    }
+   },
+   "kcSanitize": {
+    "$method": {
+     "$echo": true
+    }
+   },
+   "lang": "en",
+   "pageId": "login",
+   "darkMode": true,
+   "realm": {
+    "displayName": "Acme <Corp>",
+    "displayNameHtml": "<b>Acme</b>",
+    "internationalizationEnabled": false,
+    "loginWithEmailAllowed": true,
+    "registrationEmailAsUsername": false,
+    "password": true,
+    "registrationAllowed": true,
+    "resetPasswordAllowed": true,
+    "rememberMe": true
+   },
+   "url": {
+    "resourcesPath": "/resources/abc/login/keycloak.v2",
+    "resourcesCommonPath": "/resources/abc/common/keycloak",
+    "ssoLoginInOtherTabsUrl": "http://localhost:8080/realms/acme/login-actions/switch?x=\"1\"&y=</script>",
+    "loginAction": "http://localhost:8080/realms/acme/login-actions/authenticate?session_code=a&b=c",
+    "loginRestartFlowUrl": "/realms/acme/login-actions/restart?client_id=app&tab_id=t",
+    "loginResetCredentialsUrl": "/realms/acme/login-actions/reset-credentials"
+   },
+   "auth": {
+    "showUsername": {
+     "$method": {
+      "": false
+     }
+    },
+    "showResetCredentials": {
+     "$method": {
+      "": false
+     }
+    },
+    "showTryAnotherWayLink": {
+     "$method": {
+      "": false
+     }
+    },
+    "attemptedUsername": "alice<script>"
+   },
+   "messagesPerField": {
+    "get": {
+     "$method": {
+      "username": "Invalid username.",
+      "*": ""
+     }
+    },
+    "existsError": {
+     "$method": {
+      "username,password": true,
+      "*": false
+     }
+    },
+    "getFirstError": {
+     "$method": {
+      "username,password": "Invalid username or password."
+     }
+    }
+   },
+   "locale": {
+    "currentLanguageTag": "de",
+    "rtl": false,
+    "supported": [
+     {
+      "label": "English",
+      "url": "/x?kc_locale=en",
+      "languageTag": "en"
+     },
+     {
+      "label": "Deutsch",
+      "url": "/x?kc_locale=de",
+      "languageTag": "de"
+     },
+     {
+      "label": "Español",
+      "url": "/x?kc_locale=es",
+      "languageTag": "es"
+     },
+     {
+      "label": "日本語",
+      "url": "/x?kc_locale=ja",
+      "languageTag": "ja"
+     }
+    ]
+   },
+   "message": {
+    "type": "info",
+    "summary": "FYI"
+   }
+  }
+ },
+ {
+  "name": "template-i18n",
+  "template": "driver.ftl",
+  "dir": "tests/keycloak-themes/keycloak.v2/login",
+  "source": "<#import \"template.ftl\" as layout><@layout.registrationLayout bodyClass=\"x\"; section><#if section = \"header\">Sign in to ${realm.displayName}<#elseif section = \"form\"><form>F</form><#elseif section = \"info\">Info <b>here</b><#elseif section = \"socialProviders\">SP<#elseif section = \"show-username\">SU</#if></@layout.registrationLayout>",
+  "model": {
+   "properties": {
+    "kcHtmlClass": "kcHtmlClass-cls",
+    "kcBodyClass": "kcBodyClass-cls",
+    "kcLogin": "kcLogin-cls",
+    "kcLoginContainer": "kcLoginContainer-cls",
+    "kcLoginMain": "kcLoginMain-cls",
+    "kcLoginMainHeader": "kcLoginMainHeader-cls",
+    "kcLoginMainTitle": "kcLoginMainTitle-cls",
+    "kcLoginMainHeaderUtilities": "kcLoginMainHeaderUtilities-cls",
+    "kcInputClass": "pf-v5-c-form-control \"q\"&",
+    "kcFormControlUtilClass": "kcFormControlUtilClass-cls",
+    "kcFormControlToggleIcon": "kcFormControlToggleIcon-cls",
+    "kcLoginMainBody": "kcLoginMainBody-cls",
+    "kcContentWrapperClass": "kcContentWrapperClass-cls",
+    "kcLabelWrapperClass": "kcLabelWrapperClass-cls",
+    "kcInputHelperTextItemTextClass": "kcInputHelperTextItemTextClass-cls",
+    "kcInputRequiredClass": "kcInputRequiredClass-cls",
+    "kcFormClass": "kcFormClass-cls",
+    "kcAlertClass": "kcAlertClass-cls",
+    "kcAlertIconClass": "kcAlertIconClass-cls",
+    "kcFeedbackSuccessIcon": "kcFeedbackSuccessIcon-cls",
+    "kcFeedbackWarningIcon": "kcFeedbackWarningIcon-cls",
+    "kcFeedbackErrorIcon": "kcFeedbackErrorIcon-cls",
+    "kcFeedbackInfoIcon": "kcFeedbackInfoIcon-cls",
+    "kcAlertTitleClass": "kcAlertTitleClass-cls",
+    "kcButtonSecondaryClass": "kcButtonSecondaryClass-cls",
+    "kcButtonBlockClass": "kcButtonBlockClass-cls",
+    "kcMarginTopClass": "kcMarginTopClass-cls",
+    "kcLoginMainFooter": "kcLoginMainFooter-cls",
+    "kcLoginMainFooterBand": "kcLoginMainFooterBand-cls",
+    "kcLoginMainFooterBandItem": "kcLoginMainFooterBandItem-cls",
+    "kcInputGroup": "kcInputGroup-cls",
+    "kcInputGroupItemClass": "kcInputGroupItemClass-cls",
+    "kcFill": "kcFill-cls",
+    "kcFormReadOnlyClass": "kcFormReadOnlyClass-cls",
+    "kcFormPasswordVisibilityButtonClass": "kcFormPasswordVisibilityButtonClass-cls",
+    "kcDarkModeClass": "kcDarkModeClass-cls",
+    "kcFormGroupClass": "kcFormGroupClass-cls",
+    "kcFormGroupLabelClass": "kcFormGroupLabelClass-cls",
+    "kcFormLabelClass": "kcFormLabelClass-cls",
+    "kcFormLabelTextClass": "kcFormLabelTextClass-cls",
+    "kcFormHelperTextClass": "kcFormHelperTextClass-cls",
+    "kcInputHelperTextClass": "kcInputHelperTextClass-cls",
+    "kcInputHelperTextItemClass": "kcInputHelperTextItemClass-cls",
+    "kcError": "kcError-cls",
+    "kcInputErrorMessageClass": "kcInputErrorMessageClass-cls",
+    "kcInputErrorIconStatusClass": "kcInputErrorIconStatusClass-cls",
+    "kcInputErrorIconClass": "kcInputErrorIconClass-cls",
+    "kcFormPasswordVisibilityIconShow": "kcFormPasswordVisibilityIconShow-cls",
+    "kcFormPasswordVisibilityIconHide": "kcFormPasswordVisibilityIconHide-cls",
+    "kcCodeClipboardCopyClass": "kcCodeClipboardCopyClass-cls",
+    "kcCodeClipboardCopyGroupClass": "kcCodeClipboardCopyGroupClass-cls",
+    "kcAngleDownIconClass": "kcAngleDownIconClass-cls",
+    "kcAngleRightIconClass": "kcAngleRightIconClass-cls",
+    "kcExpandedClass": "kcExpandedClass-cls",
+    "kcCheckIconClass": "kcCheckIconClass-cls",
+    "kcCopyIconClass": "kcCopyIconClass-cls",
+    "kcCodeClipboardCopyContentClass": "kcCodeClipboardCopyContentClass-cls",
+    "kcCheckboxClass": "kcCheckboxClass-cls",
+    "kcCheckboxInputClass": "kcCheckboxInputClass-cls",
+    "kcCheckboxLabelClass": "kcCheckboxLabelClass-cls",
+    "kcCheckboxLabelRequiredClass": "kcCheckboxLabelRequiredClass-cls",
+    "kcFormActionGroupClass": "kcFormActionGroupClass-cls",
+    "kcButtonPrimaryClass": "kcButtonPrimaryClass-cls",
+    "kcLoginMainFooterHelperText": "kcLoginMainFooterHelperText-cls",
+    "kcFormSocialAccountSectionClass": "kcFormSocialAccountSectionClass-cls",
+    "kcFormSocialAccountListClass": "kcFormSocialAccountListClass-cls",
+    "kcFormSocialAccountListGridClass": "kcFormSocialAccountListGridClass-cls",
+    "kcFormSocialAccountGridItem": "kcFormSocialAccountGridItem-cls",
+    "kcFormSocialAccountListItemClass": "kcFormSocialAccountListItemClass-cls",
+    "kcFormSocialAccountListButtonDisabledClass": "kcFormSocialAccountListButtonDisabledClass-cls",
+    "kcFormSocialAccountListButtonClass": "kcFormSocialAccountListButtonClass-cls",
+    "kcFormSocialAccountNameClass": "kcFormSocialAccountNameClass-cls",
+    "meta": "viewport==width=device-width referrer==no-referrer",
+    "stylesCommon": "vendor/patternfly-v5/patternfly.min.css vendor/patternfly-v5/patternfly-addons.css",
+    "styles": "css/styles.css",
+    "scripts": ""
+   },
+   "msg": {
+    "$method": {
+     "$echo": true
+    }
+   },
+   "kcSanitize": {
+    "$method": {
+     "$echo": true
+    }
+   },
+   "lang": "en",
+   "pageId": "login",
+   "darkMode": false,
+   "realm": {
+    "displayName": "Acme <Corp>",
+    "displayNameHtml": "<b>Acme</b>",
+    "internationalizationEnabled": true,
+    "loginWithEmailAllowed": true,
+    "registrationEmailAsUsername": false,
+    "password": true,
+    "registrationAllowed": true,
+    "resetPasswordAllowed": true,
+    "rememberMe": true
+   },
+   "url": {
+    "resourcesPath": "/resources/abc/login/keycloak.v2",
+    "resourcesCommonPath": "/resources/abc/common/keycloak",
+    "ssoLoginInOtherTabsUrl": "http://localhost:8080/realms/acme/login-actions/switch?x=\"1\"&y=</script>",
+    "loginAction": "http://localhost:8080/realms/acme/login-actions/authenticate?session_code=a&b=c",
+    "loginRestartFlowUrl": "/realms/acme/login-actions/restart?client_id=app&tab_id=t",
+    "loginResetCredentialsUrl": "/realms/acme/login-actions/reset-credentials"
+   },
+   "auth": {
+    "showUsername": {
+     "$method": {
+      "": false
+     }
+    },
+    "showResetCredentials": {
+     "$method": {
+      "": false
+     }
+    },
+    "showTryAnotherWayLink": {
+     "$method": {
+      "": false
+     }
+    },
+    "attemptedUsername": "alice<script>"
+   },
+   "messagesPerField": {
+    "get": {
+     "$method": {
+      "username": "Invalid username.",
+      "*": ""
+     }
+    },
+    "existsError": {
+     "$method": {
+      "username,password": true,
+      "*": false
+     }
+    },
+    "getFirstError": {
+     "$method": {
+      "username,password": "Invalid username or password."
+     }
+    }
+   },
+   "locale": {
+    "currentLanguageTag": "de",
+    "rtl": true,
+    "supported": [
+     {
+      "label": "English",
+      "url": "/x?kc_locale=en",
+      "languageTag": "en"
+     },
+     {
+      "label": "Deutsch",
+      "url": "/x?kc_locale=de",
+      "languageTag": "de"
+     },
+     {
+      "label": "Español",
+      "url": "/x?kc_locale=es",
+      "languageTag": "es"
+     },
+     {
+      "label": "日本語",
+      "url": "/x?kc_locale=ja",
+      "languageTag": "ja"
+     }
+    ]
+   },
+   "scripts": [
+    "/js/a.js",
+    "/js/b&c.js"
+   ],
+   "authenticationSession": {
+    "authSessionIdHash": "h\"ash"
+   }
+  }
+ },
+ {
+  "name": "template-show-username",
+  "template": "driver.ftl",
+  "dir": "tests/keycloak-themes/keycloak.v2/login",
+  "source": "<#import \"template.ftl\" as layout><@layout.registrationLayout displayRequiredFields=false; section><#if section = \"header\">Sign in to ${realm.displayName}<#elseif section = \"form\"><form>F</form><#elseif section = \"info\">Info <b>here</b><#elseif section = \"socialProviders\">SP<#elseif section = \"show-username\">SU</#if></@layout.registrationLayout>",
+  "model": {
+   "properties": {
+    "kcHtmlClass": "kcHtmlClass-cls",
+    "kcBodyClass": "kcBodyClass-cls",
+    "kcLogin": "kcLogin-cls",
+    "kcLoginContainer": "kcLoginContainer-cls",
+    "kcLoginMain": "kcLoginMain-cls",
+    "kcLoginMainHeader": "kcLoginMainHeader-cls",
+    "kcLoginMainTitle": "kcLoginMainTitle-cls",
+    "kcLoginMainHeaderUtilities": "kcLoginMainHeaderUtilities-cls",
+    "kcInputClass": "pf-v5-c-form-control \"q\"&",
+    "kcFormControlUtilClass": "kcFormControlUtilClass-cls",
+    "kcFormControlToggleIcon": "kcFormControlToggleIcon-cls",
+    "kcLoginMainBody": "kcLoginMainBody-cls",
+    "kcContentWrapperClass": "kcContentWrapperClass-cls",
+    "kcLabelWrapperClass": "kcLabelWrapperClass-cls",
+    "kcInputHelperTextItemTextClass": "kcInputHelperTextItemTextClass-cls",
+    "kcInputRequiredClass": "kcInputRequiredClass-cls",
+    "kcFormClass": "kcFormClass-cls",
+    "kcAlertClass": "kcAlertClass-cls",
+    "kcAlertIconClass": "kcAlertIconClass-cls",
+    "kcFeedbackSuccessIcon": "kcFeedbackSuccessIcon-cls",
+    "kcFeedbackWarningIcon": "kcFeedbackWarningIcon-cls",
+    "kcFeedbackErrorIcon": "kcFeedbackErrorIcon-cls",
+    "kcFeedbackInfoIcon": "kcFeedbackInfoIcon-cls",
+    "kcAlertTitleClass": "kcAlertTitleClass-cls",
+    "kcButtonSecondaryClass": "kcButtonSecondaryClass-cls",
+    "kcButtonBlockClass": "kcButtonBlockClass-cls",
+    "kcMarginTopClass": "kcMarginTopClass-cls",
+    "kcLoginMainFooter": "kcLoginMainFooter-cls",
+    "kcLoginMainFooterBand": "kcLoginMainFooterBand-cls",
+    "kcLoginMainFooterBandItem": "kcLoginMainFooterBandItem-cls",
+    "kcInputGroup": "kcInputGroup-cls",
+    "kcInputGroupItemClass": "kcInputGroupItemClass-cls",
+    "kcFill": "kcFill-cls",
+    "kcFormReadOnlyClass": "kcFormReadOnlyClass-cls",
+    "kcFormPasswordVisibilityButtonClass": "kcFormPasswordVisibilityButtonClass-cls",
+    "kcDarkModeClass": "kcDarkModeClass-cls",
+    "kcFormGroupClass": "kcFormGroupClass-cls",
+    "kcFormGroupLabelClass": "kcFormGroupLabelClass-cls",
+    "kcFormLabelClass": "kcFormLabelClass-cls",
+    "kcFormLabelTextClass": "kcFormLabelTextClass-cls",
+    "kcFormHelperTextClass": "kcFormHelperTextClass-cls",
+    "kcInputHelperTextClass": "kcInputHelperTextClass-cls",
+    "kcInputHelperTextItemClass": "kcInputHelperTextItemClass-cls",
+    "kcError": "kcError-cls",
+    "kcInputErrorMessageClass": "kcInputErrorMessageClass-cls",
+    "kcInputErrorIconStatusClass": "kcInputErrorIconStatusClass-cls",
+    "kcInputErrorIconClass": "kcInputErrorIconClass-cls",
+    "kcFormPasswordVisibilityIconShow": "kcFormPasswordVisibilityIconShow-cls",
+    "kcFormPasswordVisibilityIconHide": "kcFormPasswordVisibilityIconHide-cls",
+    "kcCodeClipboardCopyClass": "kcCodeClipboardCopyClass-cls",
+    "kcCodeClipboardCopyGroupClass": "kcCodeClipboardCopyGroupClass-cls",
+    "kcAngleDownIconClass": "kcAngleDownIconClass-cls",
+    "kcAngleRightIconClass": "kcAngleRightIconClass-cls",
+    "kcExpandedClass": "kcExpandedClass-cls",
+    "kcCheckIconClass": "kcCheckIconClass-cls",
+    "kcCopyIconClass": "kcCopyIconClass-cls",
+    "kcCodeClipboardCopyContentClass": "kcCodeClipboardCopyContentClass-cls",
+    "kcCheckboxClass": "kcCheckboxClass-cls",
+    "kcCheckboxInputClass": "kcCheckboxInputClass-cls",
+    "kcCheckboxLabelClass": "kcCheckboxLabelClass-cls",
+    "kcCheckboxLabelRequiredClass": "kcCheckboxLabelRequiredClass-cls",
+    "kcFormActionGroupClass": "kcFormActionGroupClass-cls",
+    "kcButtonPrimaryClass": "kcButtonPrimaryClass-cls",
+    "kcLoginMainFooterHelperText": "kcLoginMainFooterHelperText-cls",
+    "kcFormSocialAccountSectionClass": "kcFormSocialAccountSectionClass-cls",
+    "kcFormSocialAccountListClass": "kcFormSocialAccountListClass-cls",
+    "kcFormSocialAccountListGridClass": "kcFormSocialAccountListGridClass-cls",
+    "kcFormSocialAccountGridItem": "kcFormSocialAccountGridItem-cls",
+    "kcFormSocialAccountListItemClass": "kcFormSocialAccountListItemClass-cls",
+    "kcFormSocialAccountListButtonDisabledClass": "kcFormSocialAccountListButtonDisabledClass-cls",
+    "kcFormSocialAccountListButtonClass": "kcFormSocialAccountListButtonClass-cls",
+    "kcFormSocialAccountNameClass": "kcFormSocialAccountNameClass-cls",
+    "meta": "viewport==width=device-width referrer==no-referrer",
+    "stylesCommon": "vendor/patternfly-v5/patternfly.min.css vendor/patternfly-v5/patternfly-addons.css",
+    "styles": "css/styles.css",
+    "scripts": ""
+   },
+   "msg": {
+    "$method": {
+     "$echo": true
+    }
+   },
+   "kcSanitize": {
+    "$method": {
+     "$echo": true
+    }
+   },
+   "lang": "en",
+   "pageId": "login",
+   "darkMode": true,
+   "realm": {
+    "displayName": "Acme <Corp>",
+    "displayNameHtml": "<b>Acme</b>",
+    "internationalizationEnabled": false,
+    "loginWithEmailAllowed": false,
+    "registrationEmailAsUsername": false,
+    "password": true,
+    "registrationAllowed": true,
+    "resetPasswordAllowed": true,
+    "rememberMe": true
+   },
+   "url": {
+    "resourcesPath": "/resources/abc/login/keycloak.v2",
+    "resourcesCommonPath": "/resources/abc/common/keycloak",
+    "ssoLoginInOtherTabsUrl": "http://localhost:8080/realms/acme/login-actions/switch?x=\"1\"&y=</script>",
+    "loginAction": "http://localhost:8080/realms/acme/login-actions/authenticate?session_code=a&b=c",
+    "loginRestartFlowUrl": "/realms/acme/login-actions/restart?client_id=app&tab_id=t",
+    "loginResetCredentialsUrl": "/realms/acme/login-actions/reset-credentials"
+   },
+   "auth": {
+    "showUsername": {
+     "$method": {
+      "": true
+     }
+    },
+    "showResetCredentials": {
+     "$method": {
+      "": false
+     }
+    },
+    "showTryAnotherWayLink": {
+     "$method": {
+      "": false
+     }
+    },
+    "attemptedUsername": "alice<script>"
+   },
+   "messagesPerField": {
+    "get": {
+     "$method": {
+      "username": "Invalid username.",
+      "*": ""
+     }
+    },
+    "existsError": {
+     "$method": {
+      "username,password": true,
+      "*": false
+     }
+    },
+    "getFirstError": {
+     "$method": {
+      "username,password": "Invalid username or password."
+     }
+    }
+   },
+   "locale": {
+    "currentLanguageTag": "de",
+    "rtl": false,
+    "supported": [
+     {
+      "label": "English",
+      "url": "/x?kc_locale=en",
+      "languageTag": "en"
+     },
+     {
+      "label": "Deutsch",
+      "url": "/x?kc_locale=de",
+      "languageTag": "de"
+     },
+     {
+      "label": "Español",
+      "url": "/x?kc_locale=es",
+      "languageTag": "es"
+     },
+     {
+      "label": "日本語",
+      "url": "/x?kc_locale=ja",
+      "languageTag": "ja"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "template-show-username-required",
+  "template": "driver.ftl",
+  "dir": "tests/keycloak-themes/keycloak.v2/login",
+  "source": "<#import \"template.ftl\" as layout><@layout.registrationLayout displayRequiredFields=true; section><#if section = \"header\">Sign in to ${realm.displayName}<#elseif section = \"form\"><form>F</form><#elseif section = \"info\">Info <b>here</b><#elseif section = \"socialProviders\">SP<#elseif section = \"show-username\">SU</#if></@layout.registrationLayout>",
+  "model": {
+   "properties": {
+    "kcHtmlClass": "kcHtmlClass-cls",
+    "kcBodyClass": "kcBodyClass-cls",
+    "kcLogin": "kcLogin-cls",
+    "kcLoginContainer": "kcLoginContainer-cls",
+    "kcLoginMain": "kcLoginMain-cls",
+    "kcLoginMainHeader": "kcLoginMainHeader-cls",
+    "kcLoginMainTitle": "kcLoginMainTitle-cls",
+    "kcLoginMainHeaderUtilities": "kcLoginMainHeaderUtilities-cls",
+    "kcInputClass": "pf-v5-c-form-control \"q\"&",
+    "kcFormControlUtilClass": "kcFormControlUtilClass-cls",
+    "kcFormControlToggleIcon": "kcFormControlToggleIcon-cls",
+    "kcLoginMainBody": "kcLoginMainBody-cls",
+    "kcContentWrapperClass": "kcContentWrapperClass-cls",
+    "kcLabelWrapperClass": "kcLabelWrapperClass-cls",
+    "kcInputHelperTextItemTextClass": "kcInputHelperTextItemTextClass-cls",
+    "kcInputRequiredClass": "kcInputRequiredClass-cls",
+    "kcFormClass": "kcFormClass-cls",
+    "kcAlertClass": "kcAlertClass-cls",
+    "kcAlertIconClass": "kcAlertIconClass-cls",
+    "kcFeedbackSuccessIcon": "kcFeedbackSuccessIcon-cls",
+    "kcFeedbackWarningIcon": "kcFeedbackWarningIcon-cls",
+    "kcFeedbackErrorIcon": "kcFeedbackErrorIcon-cls",
+    "kcFeedbackInfoIcon": "kcFeedbackInfoIcon-cls",
+    "kcAlertTitleClass": "kcAlertTitleClass-cls",
+    "kcButtonSecondaryClass": "kcButtonSecondaryClass-cls",
+    "kcButtonBlockClass": "kcButtonBlockClass-cls",
+    "kcMarginTopClass": "kcMarginTopClass-cls",
+    "kcLoginMainFooter": "kcLoginMainFooter-cls",
+    "kcLoginMainFooterBand": "kcLoginMainFooterBand-cls",
+    "kcLoginMainFooterBandItem": "kcLoginMainFooterBandItem-cls",
+    "kcInputGroup": "kcInputGroup-cls",
+    "kcInputGroupItemClass": "kcInputGroupItemClass-cls",
+    "kcFill": "kcFill-cls",
+    "kcFormReadOnlyClass": "kcFormReadOnlyClass-cls",
+    "kcFormPasswordVisibilityButtonClass": "kcFormPasswordVisibilityButtonClass-cls",
+    "kcDarkModeClass": "kcDarkModeClass-cls",
+    "kcFormGroupClass": "kcFormGroupClass-cls",
+    "kcFormGroupLabelClass": "kcFormGroupLabelClass-cls",
+    "kcFormLabelClass": "kcFormLabelClass-cls",
+    "kcFormLabelTextClass": "kcFormLabelTextClass-cls",
+    "kcFormHelperTextClass": "kcFormHelperTextClass-cls",
+    "kcInputHelperTextClass": "kcInputHelperTextClass-cls",
+    "kcInputHelperTextItemClass": "kcInputHelperTextItemClass-cls",
+    "kcError": "kcError-cls",
+    "kcInputErrorMessageClass": "kcInputErrorMessageClass-cls",
+    "kcInputErrorIconStatusClass": "kcInputErrorIconStatusClass-cls",
+    "kcInputErrorIconClass": "kcInputErrorIconClass-cls",
+    "kcFormPasswordVisibilityIconShow": "kcFormPasswordVisibilityIconShow-cls",
+    "kcFormPasswordVisibilityIconHide": "kcFormPasswordVisibilityIconHide-cls",
+    "kcCodeClipboardCopyClass": "kcCodeClipboardCopyClass-cls",
+    "kcCodeClipboardCopyGroupClass": "kcCodeClipboardCopyGroupClass-cls",
+    "kcAngleDownIconClass": "kcAngleDownIconClass-cls",
+    "kcAngleRightIconClass": "kcAngleRightIconClass-cls",
+    "kcExpandedClass": "kcExpandedClass-cls",
+    "kcCheckIconClass": "kcCheckIconClass-cls",
+    "kcCopyIconClass": "kcCopyIconClass-cls",
+    "kcCodeClipboardCopyContentClass": "kcCodeClipboardCopyContentClass-cls",
+    "kcCheckboxClass": "kcCheckboxClass-cls",
+    "kcCheckboxInputClass": "kcCheckboxInputClass-cls",
+    "kcCheckboxLabelClass": "kcCheckboxLabelClass-cls",
+    "kcCheckboxLabelRequiredClass": "kcCheckboxLabelRequiredClass-cls",
+    "kcFormActionGroupClass": "kcFormActionGroupClass-cls",
+    "kcButtonPrimaryClass": "kcButtonPrimaryClass-cls",
+    "kcLoginMainFooterHelperText": "kcLoginMainFooterHelperText-cls",
+    "kcFormSocialAccountSectionClass": "kcFormSocialAccountSectionClass-cls",
+    "kcFormSocialAccountListClass": "kcFormSocialAccountListClass-cls",
+    "kcFormSocialAccountListGridClass": "kcFormSocialAccountListGridClass-cls",
+    "kcFormSocialAccountGridItem": "kcFormSocialAccountGridItem-cls",
+    "kcFormSocialAccountListItemClass": "kcFormSocialAccountListItemClass-cls",
+    "kcFormSocialAccountListButtonDisabledClass": "kcFormSocialAccountListButtonDisabledClass-cls",
+    "kcFormSocialAccountListButtonClass": "kcFormSocialAccountListButtonClass-cls",
+    "kcFormSocialAccountNameClass": "kcFormSocialAccountNameClass-cls",
+    "meta": "viewport==width=device-width referrer==no-referrer",
+    "stylesCommon": "vendor/patternfly-v5/patternfly.min.css vendor/patternfly-v5/patternfly-addons.css",
+    "styles": "css/styles.css",
+    "scripts": ""
+   },
+   "msg": {
+    "$method": {
+     "$echo": true
+    }
+   },
+   "kcSanitize": {
+    "$method": {
+     "$echo": true
+    }
+   },
+   "lang": "en",
+   "pageId": "login",
+   "darkMode": true,
+   "realm": {
+    "displayName": "Acme <Corp>",
+    "displayNameHtml": "<b>Acme</b>",
+    "internationalizationEnabled": false,
+    "loginWithEmailAllowed": true,
+    "registrationEmailAsUsername": true,
+    "password": true,
+    "registrationAllowed": true,
+    "resetPasswordAllowed": true,
+    "rememberMe": true
+   },
+   "url": {
+    "resourcesPath": "/resources/abc/login/keycloak.v2",
+    "resourcesCommonPath": "/resources/abc/common/keycloak",
+    "ssoLoginInOtherTabsUrl": "http://localhost:8080/realms/acme/login-actions/switch?x=\"1\"&y=</script>",
+    "loginAction": "http://localhost:8080/realms/acme/login-actions/authenticate?session_code=a&b=c",
+    "loginRestartFlowUrl": "/realms/acme/login-actions/restart?client_id=app&tab_id=t",
+    "loginResetCredentialsUrl": "/realms/acme/login-actions/reset-credentials"
+   },
+   "auth": {
+    "showUsername": {
+     "$method": {
+      "": true
+     }
+    },
+    "showResetCredentials": {
+     "$method": {
+      "": false
+     }
+    },
+    "showTryAnotherWayLink": {
+     "$method": {
+      "": true
+     }
+    },
+    "attemptedUsername": "alice<script>"
+   },
+   "messagesPerField": {
+    "get": {
+     "$method": {
+      "username": "Invalid username.",
+      "*": ""
+     }
+    },
+    "existsError": {
+     "$method": {
+      "username,password": true,
+      "*": false
+     }
+    },
+    "getFirstError": {
+     "$method": {
+      "username,password": "Invalid username or password."
+     }
+    }
+   },
+   "locale": {
+    "currentLanguageTag": "de",
+    "rtl": false,
+    "supported": [
+     {
+      "label": "English",
+      "url": "/x?kc_locale=en",
+      "languageTag": "en"
+     },
+     {
+      "label": "Deutsch",
+      "url": "/x?kc_locale=de",
+      "languageTag": "de"
+     },
+     {
+      "label": "Español",
+      "url": "/x?kc_locale=es",
+      "languageTag": "es"
+     },
+     {
+      "label": "日本語",
+      "url": "/x?kc_locale=ja",
+      "languageTag": "ja"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "template-show-username-email",
+  "template": "driver.ftl",
+  "dir": "tests/keycloak-themes/keycloak.v2/login",
+  "source": "<#import \"template.ftl\" as layout><@layout.registrationLayout ; section><#if section = \"header\">Sign in to ${realm.displayName}<#elseif section = \"form\"><form>F</form><#elseif section = \"info\">Info <b>here</b><#elseif section = \"socialProviders\">SP<#elseif section = \"show-username\">SU</#if></@layout.registrationLayout>",
+  "model": {
+   "properties": {
+    "kcHtmlClass": "kcHtmlClass-cls",
+    "kcBodyClass": "kcBodyClass-cls",
+    "kcLogin": "kcLogin-cls",
+    "kcLoginContainer": "kcLoginContainer-cls",
+    "kcLoginMain": "kcLoginMain-cls",
+    "kcLoginMainHeader": "kcLoginMainHeader-cls",
+    "kcLoginMainTitle": "kcLoginMainTitle-cls",
+    "kcLoginMainHeaderUtilities": "kcLoginMainHeaderUtilities-cls",
+    "kcInputClass": "pf-v5-c-form-control \"q\"&",
+    "kcFormControlUtilClass": "kcFormControlUtilClass-cls",
+    "kcFormControlToggleIcon": "kcFormControlToggleIcon-cls",
+    "kcLoginMainBody": "kcLoginMainBody-cls",
+    "kcContentWrapperClass": "kcContentWrapperClass-cls",
+    "kcLabelWrapperClass": "kcLabelWrapperClass-cls",
+    "kcInputHelperTextItemTextClass": "kcInputHelperTextItemTextClass-cls",
+    "kcInputRequiredClass": "kcInputRequiredClass-cls",
+    "kcFormClass": "kcFormClass-cls",
+    "kcAlertClass": "kcAlertClass-cls",
+    "kcAlertIconClass": "kcAlertIconClass-cls",
+    "kcFeedbackSuccessIcon": "kcFeedbackSuccessIcon-cls",
+    "kcFeedbackWarningIcon": "kcFeedbackWarningIcon-cls",
+    "kcFeedbackErrorIcon": "kcFeedbackErrorIcon-cls",
+    "kcFeedbackInfoIcon": "kcFeedbackInfoIcon-cls",
+    "kcAlertTitleClass": "kcAlertTitleClass-cls",
+    "kcButtonSecondaryClass": "kcButtonSecondaryClass-cls",
+    "kcButtonBlockClass": "kcButtonBlockClass-cls",
+    "kcMarginTopClass": "kcMarginTopClass-cls",
+    "kcLoginMainFooter": "kcLoginMainFooter-cls",
+    "kcLoginMainFooterBand": "kcLoginMainFooterBand-cls",
+    "kcLoginMainFooterBandItem": "kcLoginMainFooterBandItem-cls",
+    "kcInputGroup": "kcInputGroup-cls",
+    "kcInputGroupItemClass": "kcInputGroupItemClass-cls",
+    "kcFill": "kcFill-cls",
+    "kcFormReadOnlyClass": "kcFormReadOnlyClass-cls",
+    "kcFormPasswordVisibilityButtonClass": "kcFormPasswordVisibilityButtonClass-cls",
+    "kcDarkModeClass": "kcDarkModeClass-cls",
+    "kcFormGroupClass": "kcFormGroupClass-cls",
+    "kcFormGroupLabelClass": "kcFormGroupLabelClass-cls",
+    "kcFormLabelClass": "kcFormLabelClass-cls",
+    "kcFormLabelTextClass": "kcFormLabelTextClass-cls",
+    "kcFormHelperTextClass": "kcFormHelperTextClass-cls",
+    "kcInputHelperTextClass": "kcInputHelperTextClass-cls",
+    "kcInputHelperTextItemClass": "kcInputHelperTextItemClass-cls",
+    "kcError": "kcError-cls",
+    "kcInputErrorMessageClass": "kcInputErrorMessageClass-cls",
+    "kcInputErrorIconStatusClass": "kcInputErrorIconStatusClass-cls",
+    "kcInputErrorIconClass": "kcInputErrorIconClass-cls",
+    "kcFormPasswordVisibilityIconShow": "kcFormPasswordVisibilityIconShow-cls",
+    "kcFormPasswordVisibilityIconHide": "kcFormPasswordVisibilityIconHide-cls",
+    "kcCodeClipboardCopyClass": "kcCodeClipboardCopyClass-cls",
+    "kcCodeClipboardCopyGroupClass": "kcCodeClipboardCopyGroupClass-cls",
+    "kcAngleDownIconClass": "kcAngleDownIconClass-cls",
+    "kcAngleRightIconClass": "kcAngleRightIconClass-cls",
+    "kcExpandedClass": "kcExpandedClass-cls",
+    "kcCheckIconClass": "kcCheckIconClass-cls",
+    "kcCopyIconClass": "kcCopyIconClass-cls",
+    "kcCodeClipboardCopyContentClass": "kcCodeClipboardCopyContentClass-cls",
+    "kcCheckboxClass": "kcCheckboxClass-cls",
+    "kcCheckboxInputClass": "kcCheckboxInputClass-cls",
+    "kcCheckboxLabelClass": "kcCheckboxLabelClass-cls",
+    "kcCheckboxLabelRequiredClass": "kcCheckboxLabelRequiredClass-cls",
+    "kcFormActionGroupClass": "kcFormActionGroupClass-cls",
+    "kcButtonPrimaryClass": "kcButtonPrimaryClass-cls",
+    "kcLoginMainFooterHelperText": "kcLoginMainFooterHelperText-cls",
+    "kcFormSocialAccountSectionClass": "kcFormSocialAccountSectionClass-cls",
+    "kcFormSocialAccountListClass": "kcFormSocialAccountListClass-cls",
+    "kcFormSocialAccountListGridClass": "kcFormSocialAccountListGridClass-cls",
+    "kcFormSocialAccountGridItem": "kcFormSocialAccountGridItem-cls",
+    "kcFormSocialAccountListItemClass": "kcFormSocialAccountListItemClass-cls",
+    "kcFormSocialAccountListButtonDisabledClass": "kcFormSocialAccountListButtonDisabledClass-cls",
+    "kcFormSocialAccountListButtonClass": "kcFormSocialAccountListButtonClass-cls",
+    "kcFormSocialAccountNameClass": "kcFormSocialAccountNameClass-cls",
+    "meta": "viewport==width=device-width referrer==no-referrer",
+    "stylesCommon": "vendor/patternfly-v5/patternfly.min.css vendor/patternfly-v5/patternfly-addons.css",
+    "styles": "css/styles.css",
+    "scripts": ""
+   },
+   "msg": {
+    "$method": {
+     "$echo": true
+    }
+   },
+   "kcSanitize": {
+    "$method": {
+     "$echo": true
+    }
+   },
+   "lang": "en",
+   "pageId": "login",
+   "darkMode": true,
+   "realm": {
+    "displayName": "Acme <Corp>",
+    "displayNameHtml": "<b>Acme</b>",
+    "internationalizationEnabled": false,
+    "loginWithEmailAllowed": true,
+    "registrationEmailAsUsername": false,
+    "password": true,
+    "registrationAllowed": true,
+    "resetPasswordAllowed": true,
+    "rememberMe": true
+   },
+   "url": {
+    "resourcesPath": "/resources/abc/login/keycloak.v2",
+    "resourcesCommonPath": "/resources/abc/common/keycloak",
+    "ssoLoginInOtherTabsUrl": "http://localhost:8080/realms/acme/login-actions/switch?x=\"1\"&y=</script>",
+    "loginAction": "http://localhost:8080/realms/acme/login-actions/authenticate?session_code=a&b=c",
+    "loginRestartFlowUrl": "/realms/acme/login-actions/restart?client_id=app&tab_id=t",
+    "loginResetCredentialsUrl": "/realms/acme/login-actions/reset-credentials"
+   },
+   "auth": {
+    "showUsername": {
+     "$method": {
+      "": true
+     }
+    },
+    "showResetCredentials": {
+     "$method": {
+      "": false
+     }
+    },
+    "showTryAnotherWayLink": {
+     "$method": {
+      "": false
+     }
+    },
+    "attemptedUsername": "alice<script>"
+   },
+   "messagesPerField": {
+    "get": {
+     "$method": {
+      "username": "Invalid username.",
+      "*": ""
+     }
+    },
+    "existsError": {
+     "$method": {
+      "username,password": true,
+      "*": false
+     }
+    },
+    "getFirstError": {
+     "$method": {
+      "username,password": "Invalid username or password."
+     }
+    }
+   },
+   "locale": {
+    "currentLanguageTag": "de",
+    "rtl": false,
+    "supported": [
+     {
+      "label": "English",
+      "url": "/x?kc_locale=en",
+      "languageTag": "en"
+     },
+     {
+      "label": "Deutsch",
+      "url": "/x?kc_locale=de",
+      "languageTag": "de"
+     },
+     {
+      "label": "Español",
+      "url": "/x?kc_locale=es",
+      "languageTag": "es"
+     },
+     {
+      "label": "日本語",
+      "url": "/x?kc_locale=ja",
+      "languageTag": "ja"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "template-no-properties",
+  "template": "driver.ftl",
+  "dir": "tests/keycloak-themes/keycloak.v2/login",
+  "source": "<#import \"template.ftl\" as layout><@layout.registrationLayout ; section><#if section = \"header\">Sign in to ${realm.displayName}<#elseif section = \"form\"><form>F</form><#elseif section = \"info\">Info <b>here</b><#elseif section = \"socialProviders\">SP<#elseif section = \"show-username\">SU</#if></@layout.registrationLayout>",
+  "model": {
+   "properties": {
+    "kcInputClass": "i",
+    "kcFormClass": "f",
+    "kcContentWrapperClass": "c",
+    "kcFormControlUtilClass": "u",
+    "kcDarkModeClass": "d"
+   },
+   "msg": {
+    "$method": {
+     "$echo": true
+    }
+   },
+   "kcSanitize": {
+    "$method": {
+     "$echo": true
+    }
+   },
+   "lang": "en",
+   "pageId": "login",
+   "darkMode": true,
+   "realm": {
+    "displayName": "Acme <Corp>",
+    "displayNameHtml": "<b>Acme</b>",
+    "internationalizationEnabled": false,
+    "loginWithEmailAllowed": true,
+    "registrationEmailAsUsername": false,
+    "password": true,
+    "registrationAllowed": true,
+    "resetPasswordAllowed": true,
+    "rememberMe": true
+   },
+   "url": {
+    "resourcesPath": "/resources/abc/login/keycloak.v2",
+    "resourcesCommonPath": "/resources/abc/common/keycloak",
+    "ssoLoginInOtherTabsUrl": "http://localhost:8080/realms/acme/login-actions/switch?x=\"1\"&y=</script>",
+    "loginAction": "http://localhost:8080/realms/acme/login-actions/authenticate?session_code=a&b=c",
+    "loginRestartFlowUrl": "/realms/acme/login-actions/restart?client_id=app&tab_id=t",
+    "loginResetCredentialsUrl": "/realms/acme/login-actions/reset-credentials"
+   },
+   "auth": {
+    "showUsername": {
+     "$method": {
+      "": false
+     }
+    },
+    "showResetCredentials": {
+     "$method": {
+      "": false
+     }
+    },
+    "showTryAnotherWayLink": {
+     "$method": {
+      "": false
+     }
+    },
+    "attemptedUsername": "alice<script>"
+   },
+   "messagesPerField": {
+    "get": {
+     "$method": {
+      "username": "Invalid username.",
+      "*": ""
+     }
+    },
+    "existsError": {
+     "$method": {
+      "username,password": true,
+      "*": false
+     }
+    },
+    "getFirstError": {
+     "$method": {
+      "username,password": "Invalid username or password."
+     }
+    }
+   },
+   "locale": {
+    "currentLanguageTag": "de",
+    "rtl": false,
+    "supported": [
+     {
+      "label": "English",
+      "url": "/x?kc_locale=en",
+      "languageTag": "en"
+     },
+     {
+      "label": "Deutsch",
+      "url": "/x?kc_locale=de",
+      "languageTag": "de"
+     },
+     {
+      "label": "Español",
+      "url": "/x?kc_locale=es",
+      "languageTag": "es"
+     },
+     {
+      "label": "日本語",
+      "url": "/x?kc_locale=ja",
+      "languageTag": "ja"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "template-no-auth",
+  "template": "driver.ftl",
+  "dir": "tests/keycloak-themes/keycloak.v2/login",
+  "source": "<#import \"template.ftl\" as layout><@layout.registrationLayout ; section><#if section = \"header\">Sign in to ${realm.displayName}<#elseif section = \"form\"><form>F</form><#elseif section = \"info\">Info <b>here</b><#elseif section = \"socialProviders\">SP<#elseif section = \"show-username\">SU</#if></@layout.registrationLayout>",
+  "model": {
+   "properties": {
+    "kcHtmlClass": "kcHtmlClass-cls",
+    "kcBodyClass": "kcBodyClass-cls",
+    "kcLogin": "kcLogin-cls",
+    "kcLoginContainer": "kcLoginContainer-cls",
+    "kcLoginMain": "kcLoginMain-cls",
+    "kcLoginMainHeader": "kcLoginMainHeader-cls",
+    "kcLoginMainTitle": "kcLoginMainTitle-cls",
+    "kcLoginMainHeaderUtilities": "kcLoginMainHeaderUtilities-cls",
+    "kcInputClass": "pf-v5-c-form-control \"q\"&",
+    "kcFormControlUtilClass": "kcFormControlUtilClass-cls",
+    "kcFormControlToggleIcon": "kcFormControlToggleIcon-cls",
+    "kcLoginMainBody": "kcLoginMainBody-cls",
+    "kcContentWrapperClass": "kcContentWrapperClass-cls",
+    "kcLabelWrapperClass": "kcLabelWrapperClass-cls",
+    "kcInputHelperTextItemTextClass": "kcInputHelperTextItemTextClass-cls",
+    "kcInputRequiredClass": "kcInputRequiredClass-cls",
+    "kcFormClass": "kcFormClass-cls",
+    "kcAlertClass": "kcAlertClass-cls",
+    "kcAlertIconClass": "kcAlertIconClass-cls",
+    "kcFeedbackSuccessIcon": "kcFeedbackSuccessIcon-cls",
+    "kcFeedbackWarningIcon": "kcFeedbackWarningIcon-cls",
+    "kcFeedbackErrorIcon": "kcFeedbackErrorIcon-cls",
+    "kcFeedbackInfoIcon": "kcFeedbackInfoIcon-cls",
+    "kcAlertTitleClass": "kcAlertTitleClass-cls",
+    "kcButtonSecondaryClass": "kcButtonSecondaryClass-cls",
+    "kcButtonBlockClass": "kcButtonBlockClass-cls",
+    "kcMarginTopClass": "kcMarginTopClass-cls",
+    "kcLoginMainFooter": "kcLoginMainFooter-cls",
+    "kcLoginMainFooterBand": "kcLoginMainFooterBand-cls",
+    "kcLoginMainFooterBandItem": "kcLoginMainFooterBandItem-cls",
+    "kcInputGroup": "kcInputGroup-cls",
+    "kcInputGroupItemClass": "kcInputGroupItemClass-cls",
+    "kcFill": "kcFill-cls",
+    "kcFormReadOnlyClass": "kcFormReadOnlyClass-cls",
+    "kcFormPasswordVisibilityButtonClass": "kcFormPasswordVisibilityButtonClass-cls",
+    "kcDarkModeClass": "kcDarkModeClass-cls",
+    "kcFormGroupClass": "kcFormGroupClass-cls",
+    "kcFormGroupLabelClass": "kcFormGroupLabelClass-cls",
+    "kcFormLabelClass": "kcFormLabelClass-cls",
+    "kcFormLabelTextClass": "kcFormLabelTextClass-cls",
+    "kcFormHelperTextClass": "kcFormHelperTextClass-cls",
+    "kcInputHelperTextClass": "kcInputHelperTextClass-cls",
+    "kcInputHelperTextItemClass": "kcInputHelperTextItemClass-cls",
+    "kcError": "kcError-cls",
+    "kcInputErrorMessageClass": "kcInputErrorMessageClass-cls",
+    "kcInputErrorIconStatusClass": "kcInputErrorIconStatusClass-cls",
+    "kcInputErrorIconClass": "kcInputErrorIconClass-cls",
+    "kcFormPasswordVisibilityIconShow": "kcFormPasswordVisibilityIconShow-cls",
+    "kcFormPasswordVisibilityIconHide": "kcFormPasswordVisibilityIconHide-cls",
+    "kcCodeClipboardCopyClass": "kcCodeClipboardCopyClass-cls",
+    "kcCodeClipboardCopyGroupClass": "kcCodeClipboardCopyGroupClass-cls",
+    "kcAngleDownIconClass": "kcAngleDownIconClass-cls",
+    "kcAngleRightIconClass": "kcAngleRightIconClass-cls",
+    "kcExpandedClass": "kcExpandedClass-cls",
+    "kcCheckIconClass": "kcCheckIconClass-cls",
+    "kcCopyIconClass": "kcCopyIconClass-cls",
+    "kcCodeClipboardCopyContentClass": "kcCodeClipboardCopyContentClass-cls",
+    "kcCheckboxClass": "kcCheckboxClass-cls",
+    "kcCheckboxInputClass": "kcCheckboxInputClass-cls",
+    "kcCheckboxLabelClass": "kcCheckboxLabelClass-cls",
+    "kcCheckboxLabelRequiredClass": "kcCheckboxLabelRequiredClass-cls",
+    "kcFormActionGroupClass": "kcFormActionGroupClass-cls",
+    "kcButtonPrimaryClass": "kcButtonPrimaryClass-cls",
+    "kcLoginMainFooterHelperText": "kcLoginMainFooterHelperText-cls",
+    "kcFormSocialAccountSectionClass": "kcFormSocialAccountSectionClass-cls",
+    "kcFormSocialAccountListClass": "kcFormSocialAccountListClass-cls",
+    "kcFormSocialAccountListGridClass": "kcFormSocialAccountListGridClass-cls",
+    "kcFormSocialAccountGridItem": "kcFormSocialAccountGridItem-cls",
+    "kcFormSocialAccountListItemClass": "kcFormSocialAccountListItemClass-cls",
+    "kcFormSocialAccountListButtonDisabledClass": "kcFormSocialAccountListButtonDisabledClass-cls",
+    "kcFormSocialAccountListButtonClass": "kcFormSocialAccountListButtonClass-cls",
+    "kcFormSocialAccountNameClass": "kcFormSocialAccountNameClass-cls",
+    "meta": "viewport==width=device-width referrer==no-referrer",
+    "stylesCommon": "vendor/patternfly-v5/patternfly.min.css vendor/patternfly-v5/patternfly-addons.css",
+    "styles": "css/styles.css",
+    "scripts": ""
+   },
+   "msg": {
+    "$method": {
+     "$echo": true
+    }
+   },
+   "kcSanitize": {
+    "$method": {
+     "$echo": true
+    }
+   },
+   "lang": "en",
+   "pageId": "login",
+   "darkMode": true,
+   "realm": {
+    "displayName": "Acme <Corp>",
+    "displayNameHtml": "<b>Acme</b>",
+    "internationalizationEnabled": false,
+    "loginWithEmailAllowed": true,
+    "registrationEmailAsUsername": false,
+    "password": true,
+    "registrationAllowed": true,
+    "resetPasswordAllowed": true,
+    "rememberMe": true
+   },
+   "url": {
+    "resourcesPath": "/resources/abc/login/keycloak.v2",
+    "resourcesCommonPath": "/resources/abc/common/keycloak",
+    "ssoLoginInOtherTabsUrl": "http://localhost:8080/realms/acme/login-actions/switch?x=\"1\"&y=</script>",
+    "loginAction": "http://localhost:8080/realms/acme/login-actions/authenticate?session_code=a&b=c",
+    "loginRestartFlowUrl": "/realms/acme/login-actions/restart?client_id=app&tab_id=t",
+    "loginResetCredentialsUrl": "/realms/acme/login-actions/reset-credentials"
+   },
+   "messagesPerField": {
+    "get": {
+     "$method": {
+      "username": "Invalid username.",
+      "*": ""
+     }
+    },
+    "existsError": {
+     "$method": {
+      "username,password": true,
+      "*": false
+     }
+    },
+    "getFirstError": {
+     "$method": {
+      "username,password": "Invalid username or password."
+     }
+    }
+   },
+   "locale": {
+    "currentLanguageTag": "de",
+    "rtl": false,
+    "supported": [
+     {
+      "label": "English",
+      "url": "/x?kc_locale=en",
+      "languageTag": "en"
+     },
+     {
+      "label": "Deutsch",
+      "url": "/x?kc_locale=de",
+      "languageTag": "de"
+     },
+     {
+      "label": "Español",
+      "url": "/x?kc_locale=es",
+      "languageTag": "es"
+     },
+     {
+      "label": "日本語",
+      "url": "/x?kc_locale=ja",
+      "languageTag": "ja"
+     }
+    ]
+   },
+   "message": {
+    "type": "error",
+    "summary": "E"
+   }
+  }
+ },
+ {
+  "name": "template-missing-realm",
+  "template": "driver.ftl",
+  "dir": "tests/keycloak-themes/keycloak.v2/login",
+  "source": "<#import \"template.ftl\" as layout><@layout.registrationLayout ; section><#if section = \"header\">Sign in to ${realm.displayName}<#elseif section = \"form\"><form>F</form><#elseif section = \"info\">Info <b>here</b><#elseif section = \"socialProviders\">SP<#elseif section = \"show-username\">SU</#if></@layout.registrationLayout>",
+  "model": {
+   "properties": {
+    "kcHtmlClass": "kcHtmlClass-cls",
+    "kcBodyClass": "kcBodyClass-cls",
+    "kcLogin": "kcLogin-cls",
+    "kcLoginContainer": "kcLoginContainer-cls",
+    "kcLoginMain": "kcLoginMain-cls",
+    "kcLoginMainHeader": "kcLoginMainHeader-cls",
+    "kcLoginMainTitle": "kcLoginMainTitle-cls",
+    "kcLoginMainHeaderUtilities": "kcLoginMainHeaderUtilities-cls",
+    "kcInputClass": "pf-v5-c-form-control \"q\"&",
+    "kcFormControlUtilClass": "kcFormControlUtilClass-cls",
+    "kcFormControlToggleIcon": "kcFormControlToggleIcon-cls",
+    "kcLoginMainBody": "kcLoginMainBody-cls",
+    "kcContentWrapperClass": "kcContentWrapperClass-cls",
+    "kcLabelWrapperClass": "kcLabelWrapperClass-cls",
+    "kcInputHelperTextItemTextClass": "kcInputHelperTextItemTextClass-cls",
+    "kcInputRequiredClass": "kcInputRequiredClass-cls",
+    "kcFormClass": "kcFormClass-cls",
+    "kcAlertClass": "kcAlertClass-cls",
+    "kcAlertIconClass": "kcAlertIconClass-cls",
+    "kcFeedbackSuccessIcon": "kcFeedbackSuccessIcon-cls",
+    "kcFeedbackWarningIcon": "kcFeedbackWarningIcon-cls",
+    "kcFeedbackErrorIcon": "kcFeedbackErrorIcon-cls",
+    "kcFeedbackInfoIcon": "kcFeedbackInfoIcon-cls",
+    "kcAlertTitleClass": "kcAlertTitleClass-cls",
+    "kcButtonSecondaryClass": "kcButtonSecondaryClass-cls",
+    "kcButtonBlockClass": "kcButtonBlockClass-cls",
+    "kcMarginTopClass": "kcMarginTopClass-cls",
+    "kcLoginMainFooter": "kcLoginMainFooter-cls",
+    "kcLoginMainFooterBand": "kcLoginMainFooterBand-cls",
+    "kcLoginMainFooterBandItem": "kcLoginMainFooterBandItem-cls",
+    "kcInputGroup": "kcInputGroup-cls",
+    "kcInputGroupItemClass": "kcInputGroupItemClass-cls",
+    "kcFill": "kcFill-cls",
+    "kcFormReadOnlyClass": "kcFormReadOnlyClass-cls",
+    "kcFormPasswordVisibilityButtonClass": "kcFormPasswordVisibilityButtonClass-cls",
+    "kcDarkModeClass": "kcDarkModeClass-cls",
+    "kcFormGroupClass": "kcFormGroupClass-cls",
+    "kcFormGroupLabelClass": "kcFormGroupLabelClass-cls",
+    "kcFormLabelClass": "kcFormLabelClass-cls",
+    "kcFormLabelTextClass": "kcFormLabelTextClass-cls",
+    "kcFormHelperTextClass": "kcFormHelperTextClass-cls",
+    "kcInputHelperTextClass": "kcInputHelperTextClass-cls",
+    "kcInputHelperTextItemClass": "kcInputHelperTextItemClass-cls",
+    "kcError": "kcError-cls",
+    "kcInputErrorMessageClass": "kcInputErrorMessageClass-cls",
+    "kcInputErrorIconStatusClass": "kcInputErrorIconStatusClass-cls",
+    "kcInputErrorIconClass": "kcInputErrorIconClass-cls",
+    "kcFormPasswordVisibilityIconShow": "kcFormPasswordVisibilityIconShow-cls",
+    "kcFormPasswordVisibilityIconHide": "kcFormPasswordVisibilityIconHide-cls",
+    "kcCodeClipboardCopyClass": "kcCodeClipboardCopyClass-cls",
+    "kcCodeClipboardCopyGroupClass": "kcCodeClipboardCopyGroupClass-cls",
+    "kcAngleDownIconClass": "kcAngleDownIconClass-cls",
+    "kcAngleRightIconClass": "kcAngleRightIconClass-cls",
+    "kcExpandedClass": "kcExpandedClass-cls",
+    "kcCheckIconClass": "kcCheckIconClass-cls",
+    "kcCopyIconClass": "kcCopyIconClass-cls",
+    "kcCodeClipboardCopyContentClass": "kcCodeClipboardCopyContentClass-cls",
+    "kcCheckboxClass": "kcCheckboxClass-cls",
+    "kcCheckboxInputClass": "kcCheckboxInputClass-cls",
+    "kcCheckboxLabelClass": "kcCheckboxLabelClass-cls",
+    "kcCheckboxLabelRequiredClass": "kcCheckboxLabelRequiredClass-cls",
+    "kcFormActionGroupClass": "kcFormActionGroupClass-cls",
+    "kcButtonPrimaryClass": "kcButtonPrimaryClass-cls",
+    "kcLoginMainFooterHelperText": "kcLoginMainFooterHelperText-cls",
+    "kcFormSocialAccountSectionClass": "kcFormSocialAccountSectionClass-cls",
+    "kcFormSocialAccountListClass": "kcFormSocialAccountListClass-cls",
+    "kcFormSocialAccountListGridClass": "kcFormSocialAccountListGridClass-cls",
+    "kcFormSocialAccountGridItem": "kcFormSocialAccountGridItem-cls",
+    "kcFormSocialAccountListItemClass": "kcFormSocialAccountListItemClass-cls",
+    "kcFormSocialAccountListButtonDisabledClass": "kcFormSocialAccountListButtonDisabledClass-cls",
+    "kcFormSocialAccountListButtonClass": "kcFormSocialAccountListButtonClass-cls",
+    "kcFormSocialAccountNameClass": "kcFormSocialAccountNameClass-cls",
+    "meta": "viewport==width=device-width referrer==no-referrer",
+    "stylesCommon": "vendor/patternfly-v5/patternfly.min.css vendor/patternfly-v5/patternfly-addons.css",
+    "styles": "css/styles.css",
+    "scripts": ""
+   },
+   "msg": {
+    "$method": {
+     "$echo": true
+    }
+   },
+   "kcSanitize": {
+    "$method": {
+     "$echo": true
+    }
+   },
+   "lang": "en",
+   "pageId": "login",
+   "darkMode": true,
+   "url": {
+    "resourcesPath": "/resources/abc/login/keycloak.v2",
+    "resourcesCommonPath": "/resources/abc/common/keycloak",
+    "ssoLoginInOtherTabsUrl": "http://localhost:8080/realms/acme/login-actions/switch?x=\"1\"&y=</script>",
+    "loginAction": "http://localhost:8080/realms/acme/login-actions/authenticate?session_code=a&b=c",
+    "loginRestartFlowUrl": "/realms/acme/login-actions/restart?client_id=app&tab_id=t",
+    "loginResetCredentialsUrl": "/realms/acme/login-actions/reset-credentials"
+   },
+   "auth": {
+    "showUsername": {
+     "$method": {
+      "": false
+     }
+    },
+    "showResetCredentials": {
+     "$method": {
+      "": false
+     }
+    },
+    "showTryAnotherWayLink": {
+     "$method": {
+      "": false
+     }
+    },
+    "attemptedUsername": "alice<script>"
+   },
+   "messagesPerField": {
+    "get": {
+     "$method": {
+      "username": "Invalid username.",
+      "*": ""
+     }
+    },
+    "existsError": {
+     "$method": {
+      "username,password": true,
+      "*": false
+     }
+    },
+    "getFirstError": {
+     "$method": {
+      "username,password": "Invalid username or password."
+     }
+    }
+   },
+   "locale": {
+    "currentLanguageTag": "de",
+    "rtl": false,
+    "supported": [
+     {
+      "label": "English",
+      "url": "/x?kc_locale=en",
+      "languageTag": "en"
+     },
+     {
+      "label": "Deutsch",
+      "url": "/x?kc_locale=de",
+      "languageTag": "de"
+     },
+     {
+      "label": "Español",
+      "url": "/x?kc_locale=es",
+      "languageTag": "es"
+     },
+     {
+      "label": "日本語",
+      "url": "/x?kc_locale=ja",
+      "languageTag": "ja"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "template-msg-null",
+  "template": "driver.ftl",
+  "dir": "tests/keycloak-themes/keycloak.v2/login",
+  "source": "<#import \"template.ftl\" as layout><@layout.registrationLayout ; section><#if section = \"header\">Sign in to ${realm.displayName}<#elseif section = \"form\"><form>F</form><#elseif section = \"info\">Info <b>here</b><#elseif section = \"socialProviders\">SP<#elseif section = \"show-username\">SU</#if></@layout.registrationLayout>",
+  "model": {
+   "properties": {
+    "kcHtmlClass": "kcHtmlClass-cls",
+    "kcBodyClass": "kcBodyClass-cls",
+    "kcLogin": "kcLogin-cls",
+    "kcLoginContainer": "kcLoginContainer-cls",
+    "kcLoginMain": "kcLoginMain-cls",
+    "kcLoginMainHeader": "kcLoginMainHeader-cls",
+    "kcLoginMainTitle": "kcLoginMainTitle-cls",
+    "kcLoginMainHeaderUtilities": "kcLoginMainHeaderUtilities-cls",
+    "kcInputClass": "pf-v5-c-form-control \"q\"&",
+    "kcFormControlUtilClass": "kcFormControlUtilClass-cls",
+    "kcFormControlToggleIcon": "kcFormControlToggleIcon-cls",
+    "kcLoginMainBody": "kcLoginMainBody-cls",
+    "kcContentWrapperClass": "kcContentWrapperClass-cls",
+    "kcLabelWrapperClass": "kcLabelWrapperClass-cls",
+    "kcInputHelperTextItemTextClass": "kcInputHelperTextItemTextClass-cls",
+    "kcInputRequiredClass": "kcInputRequiredClass-cls",
+    "kcFormClass": "kcFormClass-cls",
+    "kcAlertClass": "kcAlertClass-cls",
+    "kcAlertIconClass": "kcAlertIconClass-cls",
+    "kcFeedbackSuccessIcon": "kcFeedbackSuccessIcon-cls",
+    "kcFeedbackWarningIcon": "kcFeedbackWarningIcon-cls",
+    "kcFeedbackErrorIcon": "kcFeedbackErrorIcon-cls",
+    "kcFeedbackInfoIcon": "kcFeedbackInfoIcon-cls",
+    "kcAlertTitleClass": "kcAlertTitleClass-cls",
+    "kcButtonSecondaryClass": "kcButtonSecondaryClass-cls",
+    "kcButtonBlockClass": "kcButtonBlockClass-cls",
+    "kcMarginTopClass": "kcMarginTopClass-cls",
+    "kcLoginMainFooter": "kcLoginMainFooter-cls",
+    "kcLoginMainFooterBand": "kcLoginMainFooterBand-cls",
+    "kcLoginMainFooterBandItem": "kcLoginMainFooterBandItem-cls",
+    "kcInputGroup": "kcInputGroup-cls",
+    "kcInputGroupItemClass": "kcInputGroupItemClass-cls",
+    "kcFill": "kcFill-cls",
+    "kcFormReadOnlyClass": "kcFormReadOnlyClass-cls",
+    "kcFormPasswordVisibilityButtonClass": "kcFormPasswordVisibilityButtonClass-cls",
+    "kcDarkModeClass": "kcDarkModeClass-cls",
+    "kcFormGroupClass": "kcFormGroupClass-cls",
+    "kcFormGroupLabelClass": "kcFormGroupLabelClass-cls",
+    "kcFormLabelClass": "kcFormLabelClass-cls",
+    "kcFormLabelTextClass": "kcFormLabelTextClass-cls",
+    "kcFormHelperTextClass": "kcFormHelperTextClass-cls",
+    "kcInputHelperTextClass": "kcInputHelperTextClass-cls",
+    "kcInputHelperTextItemClass": "kcInputHelperTextItemClass-cls",
+    "kcError": "kcError-cls",
+    "kcInputErrorMessageClass": "kcInputErrorMessageClass-cls",
+    "kcInputErrorIconStatusClass": "kcInputErrorIconStatusClass-cls",
+    "kcInputErrorIconClass": "kcInputErrorIconClass-cls",
+    "kcFormPasswordVisibilityIconShow": "kcFormPasswordVisibilityIconShow-cls",
+    "kcFormPasswordVisibilityIconHide": "kcFormPasswordVisibilityIconHide-cls",
+    "kcCodeClipboardCopyClass": "kcCodeClipboardCopyClass-cls",
+    "kcCodeClipboardCopyGroupClass": "kcCodeClipboardCopyGroupClass-cls",
+    "kcAngleDownIconClass": "kcAngleDownIconClass-cls",
+    "kcAngleRightIconClass": "kcAngleRightIconClass-cls",
+    "kcExpandedClass": "kcExpandedClass-cls",
+    "kcCheckIconClass": "kcCheckIconClass-cls",
+    "kcCopyIconClass": "kcCopyIconClass-cls",
+    "kcCodeClipboardCopyContentClass": "kcCodeClipboardCopyContentClass-cls",
+    "kcCheckboxClass": "kcCheckboxClass-cls",
+    "kcCheckboxInputClass": "kcCheckboxInputClass-cls",
+    "kcCheckboxLabelClass": "kcCheckboxLabelClass-cls",
+    "kcCheckboxLabelRequiredClass": "kcCheckboxLabelRequiredClass-cls",
+    "kcFormActionGroupClass": "kcFormActionGroupClass-cls",
+    "kcButtonPrimaryClass": "kcButtonPrimaryClass-cls",
+    "kcLoginMainFooterHelperText": "kcLoginMainFooterHelperText-cls",
+    "kcFormSocialAccountSectionClass": "kcFormSocialAccountSectionClass-cls",
+    "kcFormSocialAccountListClass": "kcFormSocialAccountListClass-cls",
+    "kcFormSocialAccountListGridClass": "kcFormSocialAccountListGridClass-cls",
+    "kcFormSocialAccountGridItem": "kcFormSocialAccountGridItem-cls",
+    "kcFormSocialAccountListItemClass": "kcFormSocialAccountListItemClass-cls",
+    "kcFormSocialAccountListButtonDisabledClass": "kcFormSocialAccountListButtonDisabledClass-cls",
+    "kcFormSocialAccountListButtonClass": "kcFormSocialAccountListButtonClass-cls",
+    "kcFormSocialAccountNameClass": "kcFormSocialAccountNameClass-cls",
+    "meta": "viewport==width=device-width referrer==no-referrer",
+    "stylesCommon": "vendor/patternfly-v5/patternfly.min.css vendor/patternfly-v5/patternfly-addons.css",
+    "styles": "css/styles.css",
+    "scripts": ""
+   },
+   "msg": {
+    "$method": {}
+   },
+   "kcSanitize": {
+    "$method": {
+     "$echo": true
+    }
+   },
+   "lang": "en",
+   "pageId": "login",
+   "darkMode": true,
+   "realm": {
+    "displayName": "Acme <Corp>",
+    "displayNameHtml": "<b>Acme</b>",
+    "internationalizationEnabled": false,
+    "loginWithEmailAllowed": true,
+    "registrationEmailAsUsername": false,
+    "password": true,
+    "registrationAllowed": true,
+    "resetPasswordAllowed": true,
+    "rememberMe": true
+   },
+   "url": {
+    "resourcesPath": "/resources/abc/login/keycloak.v2",
+    "resourcesCommonPath": "/resources/abc/common/keycloak",
+    "ssoLoginInOtherTabsUrl": "http://localhost:8080/realms/acme/login-actions/switch?x=\"1\"&y=</script>",
+    "loginAction": "http://localhost:8080/realms/acme/login-actions/authenticate?session_code=a&b=c",
+    "loginRestartFlowUrl": "/realms/acme/login-actions/restart?client_id=app&tab_id=t",
+    "loginResetCredentialsUrl": "/realms/acme/login-actions/reset-credentials"
+   },
+   "auth": {
+    "showUsername": {
+     "$method": {
+      "": false
+     }
+    },
+    "showResetCredentials": {
+     "$method": {
+      "": false
+     }
+    },
+    "showTryAnotherWayLink": {
+     "$method": {
+      "": false
+     }
+    },
+    "attemptedUsername": "alice<script>"
+   },
+   "messagesPerField": {
+    "get": {
+     "$method": {
+      "username": "Invalid username.",
+      "*": ""
+     }
+    },
+    "existsError": {
+     "$method": {
+      "username,password": true,
+      "*": false
+     }
+    },
+    "getFirstError": {
+     "$method": {
+      "username,password": "Invalid username or password."
+     }
+    }
+   },
+   "locale": {
+    "currentLanguageTag": "de",
+    "rtl": false,
+    "supported": [
+     {
+      "label": "English",
+      "url": "/x?kc_locale=en",
+      "languageTag": "en"
+     },
+     {
+      "label": "Deutsch",
+      "url": "/x?kc_locale=de",
+      "languageTag": "de"
+     },
+     {
+      "label": "Español",
+      "url": "/x?kc_locale=es",
+      "languageTag": "es"
+     },
+     {
+      "label": "日本語",
+      "url": "/x?kc_locale=ja",
+      "languageTag": "ja"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "field-all",
+  "template": "driver.ftl",
+  "dir": "tests/keycloak-themes/keycloak.v2/login",
+  "source": "<#import \"field.ftl\" as field><@field.input name=\"username\" label=\"User <name>\" value=\"bob&co\" autofocus=true autocomplete=\"one-time-code\"/><@field.input name=\"email\" label=\"Email\" required=true/><@field.password name=\"password\" label=msg(\"password\") forgotPassword=true autofocus=false><span>nested</span></@field.password><@field.password name=\"password-new\" label=\"New\" error=\"Too short\" value=\"x\"/><@field.clipboard name=\"secret\" label=\"Secret\" value=\"ABC DEF\"/><@field.clipboard name=\"code\" label=\"Code\" ariaLabel=\"Copy code\" readonly=false/><@field.checkbox name=\"rememberMe\" label=msg(\"rememberMe\") value=true required=true/><@field.checkbox name=\"terms\" label=\"Terms\"/><@field.group name=\"g\" label=\"G\" error=\"Err <x>\" required=true>body</@field.group><@field.errorIcon error=\"\"/><@field.errorIcon error=\"e\"/>",
+  "model": {
+   "properties": {
+    "kcHtmlClass": "kcHtmlClass-cls",
+    "kcBodyClass": "kcBodyClass-cls",
+    "kcLogin": "kcLogin-cls",
+    "kcLoginContainer": "kcLoginContainer-cls",
+    "kcLoginMain": "kcLoginMain-cls",
+    "kcLoginMainHeader": "kcLoginMainHeader-cls",
+    "kcLoginMainTitle": "kcLoginMainTitle-cls",
+    "kcLoginMainHeaderUtilities": "kcLoginMainHeaderUtilities-cls",
+    "kcInputClass": "pf-v5-c-form-control \"q\"&",
+    "kcFormControlUtilClass": "kcFormControlUtilClass-cls",
+    "kcFormControlToggleIcon": "kcFormControlToggleIcon-cls",
+    "kcLoginMainBody": "kcLoginMainBody-cls",
+    "kcContentWrapperClass": "kcContentWrapperClass-cls",
+    "kcLabelWrapperClass": "kcLabelWrapperClass-cls",
+    "kcInputHelperTextItemTextClass": "kcInputHelperTextItemTextClass-cls",
+    "kcInputRequiredClass": "kcInputRequiredClass-cls",
+    "kcFormClass": "kcFormClass-cls",
+    "kcAlertClass": "kcAlertClass-cls",
+    "kcAlertIconClass": "kcAlertIconClass-cls",
+    "kcFeedbackSuccessIcon": "kcFeedbackSuccessIcon-cls",
+    "kcFeedbackWarningIcon": "kcFeedbackWarningIcon-cls",
+    "kcFeedbackErrorIcon": "kcFeedbackErrorIcon-cls",
+    "kcFeedbackInfoIcon": "kcFeedbackInfoIcon-cls",
+    "kcAlertTitleClass": "kcAlertTitleClass-cls",
+    "kcButtonSecondaryClass": "kcButtonSecondaryClass-cls",
+    "kcButtonBlockClass": "kcButtonBlockClass-cls",
+    "kcMarginTopClass": "kcMarginTopClass-cls",
+    "kcLoginMainFooter": "kcLoginMainFooter-cls",
+    "kcLoginMainFooterBand": "kcLoginMainFooterBand-cls",
+    "kcLoginMainFooterBandItem": "kcLoginMainFooterBandItem-cls",
+    "kcInputGroup": "kcInputGroup-cls",
+    "kcInputGroupItemClass": "kcInputGroupItemClass-cls",
+    "kcFill": "kcFill-cls",
+    "kcFormReadOnlyClass": "kcFormReadOnlyClass-cls",
+    "kcFormPasswordVisibilityButtonClass": "kcFormPasswordVisibilityButtonClass-cls",
+    "kcDarkModeClass": "kcDarkModeClass-cls",
+    "kcFormGroupClass": "kcFormGroupClass-cls",
+    "kcFormGroupLabelClass": "kcFormGroupLabelClass-cls",
+    "kcFormLabelClass": "kcFormLabelClass-cls",
+    "kcFormLabelTextClass": "kcFormLabelTextClass-cls",
+    "kcFormHelperTextClass": "kcFormHelperTextClass-cls",
+    "kcInputHelperTextClass": "kcInputHelperTextClass-cls",
+    "kcInputHelperTextItemClass": "kcInputHelperTextItemClass-cls",
+    "kcError": "kcError-cls",
+    "kcInputErrorMessageClass": "kcInputErrorMessageClass-cls",
+    "kcInputErrorIconStatusClass": "kcInputErrorIconStatusClass-cls",
+    "kcInputErrorIconClass": "kcInputErrorIconClass-cls",
+    "kcFormPasswordVisibilityIconShow": "kcFormPasswordVisibilityIconShow-cls",
+    "kcFormPasswordVisibilityIconHide": "kcFormPasswordVisibilityIconHide-cls",
+    "kcCodeClipboardCopyClass": "kcCodeClipboardCopyClass-cls",
+    "kcCodeClipboardCopyGroupClass": "kcCodeClipboardCopyGroupClass-cls",
+    "kcAngleDownIconClass": "kcAngleDownIconClass-cls",
+    "kcAngleRightIconClass": "kcAngleRightIconClass-cls",
+    "kcExpandedClass": "kcExpandedClass-cls",
+    "kcCheckIconClass": "kcCheckIconClass-cls",
+    "kcCopyIconClass": "kcCopyIconClass-cls",
+    "kcCodeClipboardCopyContentClass": "kcCodeClipboardCopyContentClass-cls",
+    "kcCheckboxClass": "kcCheckboxClass-cls",
+    "kcCheckboxInputClass": "kcCheckboxInputClass-cls",
+    "kcCheckboxLabelClass": "kcCheckboxLabelClass-cls",
+    "kcCheckboxLabelRequiredClass": "kcCheckboxLabelRequiredClass-cls",
+    "kcFormActionGroupClass": "kcFormActionGroupClass-cls",
+    "kcButtonPrimaryClass": "kcButtonPrimaryClass-cls",
+    "kcLoginMainFooterHelperText": "kcLoginMainFooterHelperText-cls",
+    "kcFormSocialAccountSectionClass": "kcFormSocialAccountSectionClass-cls",
+    "kcFormSocialAccountListClass": "kcFormSocialAccountListClass-cls",
+    "kcFormSocialAccountListGridClass": "kcFormSocialAccountListGridClass-cls",
+    "kcFormSocialAccountGridItem": "kcFormSocialAccountGridItem-cls",
+    "kcFormSocialAccountListItemClass": "kcFormSocialAccountListItemClass-cls",
+    "kcFormSocialAccountListButtonDisabledClass": "kcFormSocialAccountListButtonDisabledClass-cls",
+    "kcFormSocialAccountListButtonClass": "kcFormSocialAccountListButtonClass-cls",
+    "kcFormSocialAccountNameClass": "kcFormSocialAccountNameClass-cls",
+    "meta": "viewport==width=device-width referrer==no-referrer",
+    "stylesCommon": "vendor/patternfly-v5/patternfly.min.css vendor/patternfly-v5/patternfly-addons.css",
+    "styles": "css/styles.css",
+    "scripts": ""
+   },
+   "msg": {
+    "$method": {
+     "$echo": true
+    }
+   },
+   "kcSanitize": {
+    "$method": {
+     "$echo": true
+    }
+   },
+   "lang": "en",
+   "pageId": "login",
+   "darkMode": true,
+   "realm": {
+    "displayName": "Acme <Corp>",
+    "displayNameHtml": "<b>Acme</b>",
+    "internationalizationEnabled": false,
+    "loginWithEmailAllowed": true,
+    "registrationEmailAsUsername": false,
+    "password": true,
+    "registrationAllowed": true,
+    "resetPasswordAllowed": true,
+    "rememberMe": true
+   },
+   "url": {
+    "resourcesPath": "/resources/abc/login/keycloak.v2",
+    "resourcesCommonPath": "/resources/abc/common/keycloak",
+    "ssoLoginInOtherTabsUrl": "http://localhost:8080/realms/acme/login-actions/switch?x=\"1\"&y=</script>",
+    "loginAction": "http://localhost:8080/realms/acme/login-actions/authenticate?session_code=a&b=c",
+    "loginRestartFlowUrl": "/realms/acme/login-actions/restart?client_id=app&tab_id=t",
+    "loginResetCredentialsUrl": "/realms/acme/login-actions/reset-credentials"
+   },
+   "auth": {
+    "showUsername": {
+     "$method": {
+      "": false
+     }
+    },
+    "showResetCredentials": {
+     "$method": {
+      "": false
+     }
+    },
+    "showTryAnotherWayLink": {
+     "$method": {
+      "": false
+     }
+    },
+    "attemptedUsername": "alice<script>"
+   },
+   "messagesPerField": {
+    "get": {
+     "$method": {
+      "username": "Invalid username.",
+      "*": ""
+     }
+    },
+    "existsError": {
+     "$method": {
+      "username,password": true,
+      "*": false
+     }
+    },
+    "getFirstError": {
+     "$method": {
+      "username,password": "Invalid username or password."
+     }
+    }
+   },
+   "locale": {
+    "currentLanguageTag": "de",
+    "rtl": false,
+    "supported": [
+     {
+      "label": "English",
+      "url": "/x?kc_locale=en",
+      "languageTag": "en"
+     },
+     {
+      "label": "Deutsch",
+      "url": "/x?kc_locale=de",
+      "languageTag": "de"
+     },
+     {
+      "label": "Español",
+      "url": "/x?kc_locale=es",
+      "languageTag": "es"
+     },
+     {
+      "label": "日本語",
+      "url": "/x?kc_locale=ja",
+      "languageTag": "ja"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "field-no-errors",
+  "template": "driver.ftl",
+  "dir": "tests/keycloak-themes/keycloak.v2/login",
+  "source": "<#import \"field.ftl\" as field><@field.input name=\"username\" label=\"User <name>\" value=\"bob&co\" autofocus=true autocomplete=\"one-time-code\"/><@field.input name=\"email\" label=\"Email\" required=true/><@field.password name=\"password\" label=msg(\"password\") forgotPassword=true autofocus=false><span>nested</span></@field.password><@field.password name=\"password-new\" label=\"New\" error=\"Too short\" value=\"x\"/><@field.clipboard name=\"secret\" label=\"Secret\" value=\"ABC DEF\"/><@field.clipboard name=\"code\" label=\"Code\" ariaLabel=\"Copy code\" readonly=false/><@field.checkbox name=\"rememberMe\" label=msg(\"rememberMe\") value=true required=true/><@field.checkbox name=\"terms\" label=\"Terms\"/><@field.group name=\"g\" label=\"G\" error=\"Err <x>\" required=true>body</@field.group><@field.errorIcon error=\"\"/><@field.errorIcon error=\"e\"/>",
+  "model": {
+   "properties": {
+    "kcHtmlClass": "kcHtmlClass-cls",
+    "kcBodyClass": "kcBodyClass-cls",
+    "kcLogin": "kcLogin-cls",
+    "kcLoginContainer": "kcLoginContainer-cls",
+    "kcLoginMain": "kcLoginMain-cls",
+    "kcLoginMainHeader": "kcLoginMainHeader-cls",
+    "kcLoginMainTitle": "kcLoginMainTitle-cls",
+    "kcLoginMainHeaderUtilities": "kcLoginMainHeaderUtilities-cls",
+    "kcInputClass": "pf-v5-c-form-control \"q\"&",
+    "kcFormControlUtilClass": "kcFormControlUtilClass-cls",
+    "kcFormControlToggleIcon": "kcFormControlToggleIcon-cls",
+    "kcLoginMainBody": "kcLoginMainBody-cls",
+    "kcContentWrapperClass": "kcContentWrapperClass-cls",
+    "kcLabelWrapperClass": "kcLabelWrapperClass-cls",
+    "kcInputHelperTextItemTextClass": "kcInputHelperTextItemTextClass-cls",
+    "kcInputRequiredClass": "kcInputRequiredClass-cls",
+    "kcFormClass": "kcFormClass-cls",
+    "kcAlertClass": "kcAlertClass-cls",
+    "kcAlertIconClass": "kcAlertIconClass-cls",
+    "kcFeedbackSuccessIcon": "kcFeedbackSuccessIcon-cls",
+    "kcFeedbackWarningIcon": "kcFeedbackWarningIcon-cls",
+    "kcFeedbackErrorIcon": "kcFeedbackErrorIcon-cls",
+    "kcFeedbackInfoIcon": "kcFeedbackInfoIcon-cls",
+    "kcAlertTitleClass": "kcAlertTitleClass-cls",
+    "kcButtonSecondaryClass": "kcButtonSecondaryClass-cls",
+    "kcButtonBlockClass": "kcButtonBlockClass-cls",
+    "kcMarginTopClass": "kcMarginTopClass-cls",
+    "kcLoginMainFooter": "kcLoginMainFooter-cls",
+    "kcLoginMainFooterBand": "kcLoginMainFooterBand-cls",
+    "kcLoginMainFooterBandItem": "kcLoginMainFooterBandItem-cls",
+    "kcInputGroup": "kcInputGroup-cls",
+    "kcInputGroupItemClass": "kcInputGroupItemClass-cls",
+    "kcFill": "kcFill-cls",
+    "kcFormReadOnlyClass": "kcFormReadOnlyClass-cls",
+    "kcFormPasswordVisibilityButtonClass": "kcFormPasswordVisibilityButtonClass-cls",
+    "kcDarkModeClass": "kcDarkModeClass-cls",
+    "kcFormGroupClass": "kcFormGroupClass-cls",
+    "kcFormGroupLabelClass": "kcFormGroupLabelClass-cls",
+    "kcFormLabelClass": "kcFormLabelClass-cls",
+    "kcFormLabelTextClass": "kcFormLabelTextClass-cls",
+    "kcFormHelperTextClass": "kcFormHelperTextClass-cls",
+    "kcInputHelperTextClass": "kcInputHelperTextClass-cls",
+    "kcInputHelperTextItemClass": "kcInputHelperTextItemClass-cls",
+    "kcError": "kcError-cls",
+    "kcInputErrorMessageClass": "kcInputErrorMessageClass-cls",
+    "kcInputErrorIconStatusClass": "kcInputErrorIconStatusClass-cls",
+    "kcInputErrorIconClass": "kcInputErrorIconClass-cls",
+    "kcFormPasswordVisibilityIconShow": "kcFormPasswordVisibilityIconShow-cls",
+    "kcFormPasswordVisibilityIconHide": "kcFormPasswordVisibilityIconHide-cls",
+    "kcCodeClipboardCopyClass": "kcCodeClipboardCopyClass-cls",
+    "kcCodeClipboardCopyGroupClass": "kcCodeClipboardCopyGroupClass-cls",
+    "kcAngleDownIconClass": "kcAngleDownIconClass-cls",
+    "kcAngleRightIconClass": "kcAngleRightIconClass-cls",
+    "kcExpandedClass": "kcExpandedClass-cls",
+    "kcCheckIconClass": "kcCheckIconClass-cls",
+    "kcCopyIconClass": "kcCopyIconClass-cls",
+    "kcCodeClipboardCopyContentClass": "kcCodeClipboardCopyContentClass-cls",
+    "kcCheckboxClass": "kcCheckboxClass-cls",
+    "kcCheckboxInputClass": "kcCheckboxInputClass-cls",
+    "kcCheckboxLabelClass": "kcCheckboxLabelClass-cls",
+    "kcCheckboxLabelRequiredClass": "kcCheckboxLabelRequiredClass-cls",
+    "kcFormActionGroupClass": "kcFormActionGroupClass-cls",
+    "kcButtonPrimaryClass": "kcButtonPrimaryClass-cls",
+    "kcLoginMainFooterHelperText": "kcLoginMainFooterHelperText-cls",
+    "kcFormSocialAccountSectionClass": "kcFormSocialAccountSectionClass-cls",
+    "kcFormSocialAccountListClass": "kcFormSocialAccountListClass-cls",
+    "kcFormSocialAccountListGridClass": "kcFormSocialAccountListGridClass-cls",
+    "kcFormSocialAccountGridItem": "kcFormSocialAccountGridItem-cls",
+    "kcFormSocialAccountListItemClass": "kcFormSocialAccountListItemClass-cls",
+    "kcFormSocialAccountListButtonDisabledClass": "kcFormSocialAccountListButtonDisabledClass-cls",
+    "kcFormSocialAccountListButtonClass": "kcFormSocialAccountListButtonClass-cls",
+    "kcFormSocialAccountNameClass": "kcFormSocialAccountNameClass-cls",
+    "meta": "viewport==width=device-width referrer==no-referrer",
+    "stylesCommon": "vendor/patternfly-v5/patternfly.min.css vendor/patternfly-v5/patternfly-addons.css",
+    "styles": "css/styles.css",
+    "scripts": ""
+   },
+   "msg": {
+    "$method": {
+     "$echo": true
+    }
+   },
+   "kcSanitize": {
+    "$method": {
+     "$echo": true
+    }
+   },
+   "lang": "en",
+   "pageId": "login",
+   "darkMode": true,
+   "realm": {
+    "displayName": "Acme <Corp>",
+    "displayNameHtml": "<b>Acme</b>",
+    "internationalizationEnabled": false,
+    "loginWithEmailAllowed": true,
+    "registrationEmailAsUsername": false,
+    "password": true,
+    "registrationAllowed": true,
+    "resetPasswordAllowed": true,
+    "rememberMe": true
+   },
+   "url": {
+    "resourcesPath": "/resources/abc/login/keycloak.v2",
+    "resourcesCommonPath": "/resources/abc/common/keycloak",
+    "ssoLoginInOtherTabsUrl": "http://localhost:8080/realms/acme/login-actions/switch?x=\"1\"&y=</script>",
+    "loginAction": "http://localhost:8080/realms/acme/login-actions/authenticate?session_code=a&b=c",
+    "loginRestartFlowUrl": "/realms/acme/login-actions/restart?client_id=app&tab_id=t",
+    "loginResetCredentialsUrl": "/realms/acme/login-actions/reset-credentials"
+   },
+   "auth": {
+    "showUsername": {
+     "$method": {
+      "": false
+     }
+    },
+    "showResetCredentials": {
+     "$method": {
+      "": false
+     }
+    },
+    "showTryAnotherWayLink": {
+     "$method": {
+      "": false
+     }
+    },
+    "attemptedUsername": "alice<script>"
+   },
+   "messagesPerField": {
+    "get": {
+     "$method": {
+      "*": ""
+     }
+    },
+    "existsError": {
+     "$method": {
+      "username,password": true,
+      "*": false
+     }
+    },
+    "getFirstError": {
+     "$method": {
+      "username,password": "Invalid username or password."
+     }
+    }
+   },
+   "locale": {
+    "currentLanguageTag": "de",
+    "rtl": false,
+    "supported": [
+     {
+      "label": "English",
+      "url": "/x?kc_locale=en",
+      "languageTag": "en"
+     },
+     {
+      "label": "Deutsch",
+      "url": "/x?kc_locale=de",
+      "languageTag": "de"
+     },
+     {
+      "label": "Español",
+      "url": "/x?kc_locale=es",
+      "languageTag": "es"
+     },
+     {
+      "label": "日本語",
+      "url": "/x?kc_locale=ja",
+      "languageTag": "ja"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "field-missing-messagesPerField",
+  "template": "driver.ftl",
+  "dir": "tests/keycloak-themes/keycloak.v2/login",
+  "source": "<#import \"field.ftl\" as field><@field.input name=\"u\" label=\"U\"/>",
+  "model": {
+   "properties": {
+    "kcHtmlClass": "kcHtmlClass-cls",
+    "kcBodyClass": "kcBodyClass-cls",
+    "kcLogin": "kcLogin-cls",
+    "kcLoginContainer": "kcLoginContainer-cls",
+    "kcLoginMain": "kcLoginMain-cls",
+    "kcLoginMainHeader": "kcLoginMainHeader-cls",
+    "kcLoginMainTitle": "kcLoginMainTitle-cls",
+    "kcLoginMainHeaderUtilities": "kcLoginMainHeaderUtilities-cls",
+    "kcInputClass": "pf-v5-c-form-control \"q\"&",
+    "kcFormControlUtilClass": "kcFormControlUtilClass-cls",
+    "kcFormControlToggleIcon": "kcFormControlToggleIcon-cls",
+    "kcLoginMainBody": "kcLoginMainBody-cls",
+    "kcContentWrapperClass": "kcContentWrapperClass-cls",
+    "kcLabelWrapperClass": "kcLabelWrapperClass-cls",
+    "kcInputHelperTextItemTextClass": "kcInputHelperTextItemTextClass-cls",
+    "kcInputRequiredClass": "kcInputRequiredClass-cls",
+    "kcFormClass": "kcFormClass-cls",
+    "kcAlertClass": "kcAlertClass-cls",
+    "kcAlertIconClass": "kcAlertIconClass-cls",
+    "kcFeedbackSuccessIcon": "kcFeedbackSuccessIcon-cls",
+    "kcFeedbackWarningIcon": "kcFeedbackWarningIcon-cls",
+    "kcFeedbackErrorIcon": "kcFeedbackErrorIcon-cls",
+    "kcFeedbackInfoIcon": "kcFeedbackInfoIcon-cls",
+    "kcAlertTitleClass": "kcAlertTitleClass-cls",
+    "kcButtonSecondaryClass": "kcButtonSecondaryClass-cls",
+    "kcButtonBlockClass": "kcButtonBlockClass-cls",
+    "kcMarginTopClass": "kcMarginTopClass-cls",
+    "kcLoginMainFooter": "kcLoginMainFooter-cls",
+    "kcLoginMainFooterBand": "kcLoginMainFooterBand-cls",
+    "kcLoginMainFooterBandItem": "kcLoginMainFooterBandItem-cls",
+    "kcInputGroup": "kcInputGroup-cls",
+    "kcInputGroupItemClass": "kcInputGroupItemClass-cls",
+    "kcFill": "kcFill-cls",
+    "kcFormReadOnlyClass": "kcFormReadOnlyClass-cls",
+    "kcFormPasswordVisibilityButtonClass": "kcFormPasswordVisibilityButtonClass-cls",
+    "kcDarkModeClass": "kcDarkModeClass-cls",
+    "kcFormGroupClass": "kcFormGroupClass-cls",
+    "kcFormGroupLabelClass": "kcFormGroupLabelClass-cls",
+    "kcFormLabelClass": "kcFormLabelClass-cls",
+    "kcFormLabelTextClass": "kcFormLabelTextClass-cls",
+    "kcFormHelperTextClass": "kcFormHelperTextClass-cls",
+    "kcInputHelperTextClass": "kcInputHelperTextClass-cls",
+    "kcInputHelperTextItemClass": "kcInputHelperTextItemClass-cls",
+    "kcError": "kcError-cls",
+    "kcInputErrorMessageClass": "kcInputErrorMessageClass-cls",
+    "kcInputErrorIconStatusClass": "kcInputErrorIconStatusClass-cls",
+    "kcInputErrorIconClass": "kcInputErrorIconClass-cls",
+    "kcFormPasswordVisibilityIconShow": "kcFormPasswordVisibilityIconShow-cls",
+    "kcFormPasswordVisibilityIconHide": "kcFormPasswordVisibilityIconHide-cls",
+    "kcCodeClipboardCopyClass": "kcCodeClipboardCopyClass-cls",
+    "kcCodeClipboardCopyGroupClass": "kcCodeClipboardCopyGroupClass-cls",
+    "kcAngleDownIconClass": "kcAngleDownIconClass-cls",
+    "kcAngleRightIconClass": "kcAngleRightIconClass-cls",
+    "kcExpandedClass": "kcExpandedClass-cls",
+    "kcCheckIconClass": "kcCheckIconClass-cls",
+    "kcCopyIconClass": "kcCopyIconClass-cls",
+    "kcCodeClipboardCopyContentClass": "kcCodeClipboardCopyContentClass-cls",
+    "kcCheckboxClass": "kcCheckboxClass-cls",
+    "kcCheckboxInputClass": "kcCheckboxInputClass-cls",
+    "kcCheckboxLabelClass": "kcCheckboxLabelClass-cls",
+    "kcCheckboxLabelRequiredClass": "kcCheckboxLabelRequiredClass-cls",
+    "kcFormActionGroupClass": "kcFormActionGroupClass-cls",
+    "kcButtonPrimaryClass": "kcButtonPrimaryClass-cls",
+    "kcLoginMainFooterHelperText": "kcLoginMainFooterHelperText-cls",
+    "kcFormSocialAccountSectionClass": "kcFormSocialAccountSectionClass-cls",
+    "kcFormSocialAccountListClass": "kcFormSocialAccountListClass-cls",
+    "kcFormSocialAccountListGridClass": "kcFormSocialAccountListGridClass-cls",
+    "kcFormSocialAccountGridItem": "kcFormSocialAccountGridItem-cls",
+    "kcFormSocialAccountListItemClass": "kcFormSocialAccountListItemClass-cls",
+    "kcFormSocialAccountListButtonDisabledClass": "kcFormSocialAccountListButtonDisabledClass-cls",
+    "kcFormSocialAccountListButtonClass": "kcFormSocialAccountListButtonClass-cls",
+    "kcFormSocialAccountNameClass": "kcFormSocialAccountNameClass-cls",
+    "meta": "viewport==width=device-width referrer==no-referrer",
+    "stylesCommon": "vendor/patternfly-v5/patternfly.min.css vendor/patternfly-v5/patternfly-addons.css",
+    "styles": "css/styles.css",
+    "scripts": ""
+   },
+   "msg": {
+    "$method": {
+     "$echo": true
+    }
+   },
+   "kcSanitize": {
+    "$method": {
+     "$echo": true
+    }
+   },
+   "lang": "en",
+   "pageId": "login",
+   "darkMode": true,
+   "realm": {
+    "displayName": "Acme <Corp>",
+    "displayNameHtml": "<b>Acme</b>",
+    "internationalizationEnabled": false,
+    "loginWithEmailAllowed": true,
+    "registrationEmailAsUsername": false,
+    "password": true,
+    "registrationAllowed": true,
+    "resetPasswordAllowed": true,
+    "rememberMe": true
+   },
+   "url": {
+    "resourcesPath": "/resources/abc/login/keycloak.v2",
+    "resourcesCommonPath": "/resources/abc/common/keycloak",
+    "ssoLoginInOtherTabsUrl": "http://localhost:8080/realms/acme/login-actions/switch?x=\"1\"&y=</script>",
+    "loginAction": "http://localhost:8080/realms/acme/login-actions/authenticate?session_code=a&b=c",
+    "loginRestartFlowUrl": "/realms/acme/login-actions/restart?client_id=app&tab_id=t",
+    "loginResetCredentialsUrl": "/realms/acme/login-actions/reset-credentials"
+   },
+   "auth": {
+    "showUsername": {
+     "$method": {
+      "": false
+     }
+    },
+    "showResetCredentials": {
+     "$method": {
+      "": false
+     }
+    },
+    "showTryAnotherWayLink": {
+     "$method": {
+      "": false
+     }
+    },
+    "attemptedUsername": "alice<script>"
+   },
+   "locale": {
+    "currentLanguageTag": "de",
+    "rtl": false,
+    "supported": [
+     {
+      "label": "English",
+      "url": "/x?kc_locale=en",
+      "languageTag": "en"
+     },
+     {
+      "label": "Deutsch",
+      "url": "/x?kc_locale=de",
+      "languageTag": "de"
+     },
+     {
+      "label": "Español",
+      "url": "/x?kc_locale=es",
+      "languageTag": "es"
+     },
+     {
+      "label": "日本語",
+      "url": "/x?kc_locale=ja",
+      "languageTag": "ja"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "field-missing-label",
+  "template": "driver.ftl",
+  "dir": "tests/keycloak-themes/keycloak.v2/login",
+  "source": "<#import \"field.ftl\" as field><@field.input name=\"u\"/>",
+  "model": {
+   "properties": {
+    "kcHtmlClass": "kcHtmlClass-cls",
+    "kcBodyClass": "kcBodyClass-cls",
+    "kcLogin": "kcLogin-cls",
+    "kcLoginContainer": "kcLoginContainer-cls",
+    "kcLoginMain": "kcLoginMain-cls",
+    "kcLoginMainHeader": "kcLoginMainHeader-cls",
+    "kcLoginMainTitle": "kcLoginMainTitle-cls",
+    "kcLoginMainHeaderUtilities": "kcLoginMainHeaderUtilities-cls",
+    "kcInputClass": "pf-v5-c-form-control \"q\"&",
+    "kcFormControlUtilClass": "kcFormControlUtilClass-cls",
+    "kcFormControlToggleIcon": "kcFormControlToggleIcon-cls",
+    "kcLoginMainBody": "kcLoginMainBody-cls",
+    "kcContentWrapperClass": "kcContentWrapperClass-cls",
+    "kcLabelWrapperClass": "kcLabelWrapperClass-cls",
+    "kcInputHelperTextItemTextClass": "kcInputHelperTextItemTextClass-cls",
+    "kcInputRequiredClass": "kcInputRequiredClass-cls",
+    "kcFormClass": "kcFormClass-cls",
+    "kcAlertClass": "kcAlertClass-cls",
+    "kcAlertIconClass": "kcAlertIconClass-cls",
+    "kcFeedbackSuccessIcon": "kcFeedbackSuccessIcon-cls",
+    "kcFeedbackWarningIcon": "kcFeedbackWarningIcon-cls",
+    "kcFeedbackErrorIcon": "kcFeedbackErrorIcon-cls",
+    "kcFeedbackInfoIcon": "kcFeedbackInfoIcon-cls",
+    "kcAlertTitleClass": "kcAlertTitleClass-cls",
+    "kcButtonSecondaryClass": "kcButtonSecondaryClass-cls",
+    "kcButtonBlockClass": "kcButtonBlockClass-cls",
+    "kcMarginTopClass": "kcMarginTopClass-cls",
+    "kcLoginMainFooter": "kcLoginMainFooter-cls",
+    "kcLoginMainFooterBand": "kcLoginMainFooterBand-cls",
+    "kcLoginMainFooterBandItem": "kcLoginMainFooterBandItem-cls",
+    "kcInputGroup": "kcInputGroup-cls",
+    "kcInputGroupItemClass": "kcInputGroupItemClass-cls",
+    "kcFill": "kcFill-cls",
+    "kcFormReadOnlyClass": "kcFormReadOnlyClass-cls",
+    "kcFormPasswordVisibilityButtonClass": "kcFormPasswordVisibilityButtonClass-cls",
+    "kcDarkModeClass": "kcDarkModeClass-cls",
+    "kcFormGroupClass": "kcFormGroupClass-cls",
+    "kcFormGroupLabelClass": "kcFormGroupLabelClass-cls",
+    "kcFormLabelClass": "kcFormLabelClass-cls",
+    "kcFormLabelTextClass": "kcFormLabelTextClass-cls",
+    "kcFormHelperTextClass": "kcFormHelperTextClass-cls",
+    "kcInputHelperTextClass": "kcInputHelperTextClass-cls",
+    "kcInputHelperTextItemClass": "kcInputHelperTextItemClass-cls",
+    "kcError": "kcError-cls",
+    "kcInputErrorMessageClass": "kcInputErrorMessageClass-cls",
+    "kcInputErrorIconStatusClass": "kcInputErrorIconStatusClass-cls",
+    "kcInputErrorIconClass": "kcInputErrorIconClass-cls",
+    "kcFormPasswordVisibilityIconShow": "kcFormPasswordVisibilityIconShow-cls",
+    "kcFormPasswordVisibilityIconHide": "kcFormPasswordVisibilityIconHide-cls",
+    "kcCodeClipboardCopyClass": "kcCodeClipboardCopyClass-cls",
+    "kcCodeClipboardCopyGroupClass": "kcCodeClipboardCopyGroupClass-cls",
+    "kcAngleDownIconClass": "kcAngleDownIconClass-cls",
+    "kcAngleRightIconClass": "kcAngleRightIconClass-cls",
+    "kcExpandedClass": "kcExpandedClass-cls",
+    "kcCheckIconClass": "kcCheckIconClass-cls",
+    "kcCopyIconClass": "kcCopyIconClass-cls",
+    "kcCodeClipboardCopyContentClass": "kcCodeClipboardCopyContentClass-cls",
+    "kcCheckboxClass": "kcCheckboxClass-cls",
+    "kcCheckboxInputClass": "kcCheckboxInputClass-cls",
+    "kcCheckboxLabelClass": "kcCheckboxLabelClass-cls",
+    "kcCheckboxLabelRequiredClass": "kcCheckboxLabelRequiredClass-cls",
+    "kcFormActionGroupClass": "kcFormActionGroupClass-cls",
+    "kcButtonPrimaryClass": "kcButtonPrimaryClass-cls",
+    "kcLoginMainFooterHelperText": "kcLoginMainFooterHelperText-cls",
+    "kcFormSocialAccountSectionClass": "kcFormSocialAccountSectionClass-cls",
+    "kcFormSocialAccountListClass": "kcFormSocialAccountListClass-cls",
+    "kcFormSocialAccountListGridClass": "kcFormSocialAccountListGridClass-cls",
+    "kcFormSocialAccountGridItem": "kcFormSocialAccountGridItem-cls",
+    "kcFormSocialAccountListItemClass": "kcFormSocialAccountListItemClass-cls",
+    "kcFormSocialAccountListButtonDisabledClass": "kcFormSocialAccountListButtonDisabledClass-cls",
+    "kcFormSocialAccountListButtonClass": "kcFormSocialAccountListButtonClass-cls",
+    "kcFormSocialAccountNameClass": "kcFormSocialAccountNameClass-cls",
+    "meta": "viewport==width=device-width referrer==no-referrer",
+    "stylesCommon": "vendor/patternfly-v5/patternfly.min.css vendor/patternfly-v5/patternfly-addons.css",
+    "styles": "css/styles.css",
+    "scripts": ""
+   },
+   "msg": {
+    "$method": {
+     "$echo": true
+    }
+   },
+   "kcSanitize": {
+    "$method": {
+     "$echo": true
+    }
+   },
+   "lang": "en",
+   "pageId": "login",
+   "darkMode": true,
+   "realm": {
+    "displayName": "Acme <Corp>",
+    "displayNameHtml": "<b>Acme</b>",
+    "internationalizationEnabled": false,
+    "loginWithEmailAllowed": true,
+    "registrationEmailAsUsername": false,
+    "password": true,
+    "registrationAllowed": true,
+    "resetPasswordAllowed": true,
+    "rememberMe": true
+   },
+   "url": {
+    "resourcesPath": "/resources/abc/login/keycloak.v2",
+    "resourcesCommonPath": "/resources/abc/common/keycloak",
+    "ssoLoginInOtherTabsUrl": "http://localhost:8080/realms/acme/login-actions/switch?x=\"1\"&y=</script>",
+    "loginAction": "http://localhost:8080/realms/acme/login-actions/authenticate?session_code=a&b=c",
+    "loginRestartFlowUrl": "/realms/acme/login-actions/restart?client_id=app&tab_id=t",
+    "loginResetCredentialsUrl": "/realms/acme/login-actions/reset-credentials"
+   },
+   "auth": {
+    "showUsername": {
+     "$method": {
+      "": false
+     }
+    },
+    "showResetCredentials": {
+     "$method": {
+      "": false
+     }
+    },
+    "showTryAnotherWayLink": {
+     "$method": {
+      "": false
+     }
+    },
+    "attemptedUsername": "alice<script>"
+   },
+   "messagesPerField": {
+    "get": {
+     "$method": {
+      "username": "Invalid username.",
+      "*": ""
+     }
+    },
+    "existsError": {
+     "$method": {
+      "username,password": true,
+      "*": false
+     }
+    },
+    "getFirstError": {
+     "$method": {
+      "username,password": "Invalid username or password."
+     }
+    }
+   },
+   "locale": {
+    "currentLanguageTag": "de",
+    "rtl": false,
+    "supported": [
+     {
+      "label": "English",
+      "url": "/x?kc_locale=en",
+      "languageTag": "en"
+     },
+     {
+      "label": "Deutsch",
+      "url": "/x?kc_locale=de",
+      "languageTag": "de"
+     },
+     {
+      "label": "Español",
+      "url": "/x?kc_locale=es",
+      "languageTag": "es"
+     },
+     {
+      "label": "日本語",
+      "url": "/x?kc_locale=ja",
+      "languageTag": "ja"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "field-unknown-param",
+  "template": "driver.ftl",
+  "dir": "tests/keycloak-themes/keycloak.v2/login",
+  "source": "<#import \"field.ftl\" as field><@field.input name=\"u\" label=\"U\" bogus=1/>",
+  "model": {
+   "properties": {
+    "kcHtmlClass": "kcHtmlClass-cls",
+    "kcBodyClass": "kcBodyClass-cls",
+    "kcLogin": "kcLogin-cls",
+    "kcLoginContainer": "kcLoginContainer-cls",
+    "kcLoginMain": "kcLoginMain-cls",
+    "kcLoginMainHeader": "kcLoginMainHeader-cls",
+    "kcLoginMainTitle": "kcLoginMainTitle-cls",
+    "kcLoginMainHeaderUtilities": "kcLoginMainHeaderUtilities-cls",
+    "kcInputClass": "pf-v5-c-form-control \"q\"&",
+    "kcFormControlUtilClass": "kcFormControlUtilClass-cls",
+    "kcFormControlToggleIcon": "kcFormControlToggleIcon-cls",
+    "kcLoginMainBody": "kcLoginMainBody-cls",
+    "kcContentWrapperClass": "kcContentWrapperClass-cls",
+    "kcLabelWrapperClass": "kcLabelWrapperClass-cls",
+    "kcInputHelperTextItemTextClass": "kcInputHelperTextItemTextClass-cls",
+    "kcInputRequiredClass": "kcInputRequiredClass-cls",
+    "kcFormClass": "kcFormClass-cls",
+    "kcAlertClass": "kcAlertClass-cls",
+    "kcAlertIconClass": "kcAlertIconClass-cls",
+    "kcFeedbackSuccessIcon": "kcFeedbackSuccessIcon-cls",
+    "kcFeedbackWarningIcon": "kcFeedbackWarningIcon-cls",
+    "kcFeedbackErrorIcon": "kcFeedbackErrorIcon-cls",
+    "kcFeedbackInfoIcon": "kcFeedbackInfoIcon-cls",
+    "kcAlertTitleClass": "kcAlertTitleClass-cls",
+    "kcButtonSecondaryClass": "kcButtonSecondaryClass-cls",
+    "kcButtonBlockClass": "kcButtonBlockClass-cls",
+    "kcMarginTopClass": "kcMarginTopClass-cls",
+    "kcLoginMainFooter": "kcLoginMainFooter-cls",
+    "kcLoginMainFooterBand": "kcLoginMainFooterBand-cls",
+    "kcLoginMainFooterBandItem": "kcLoginMainFooterBandItem-cls",
+    "kcInputGroup": "kcInputGroup-cls",
+    "kcInputGroupItemClass": "kcInputGroupItemClass-cls",
+    "kcFill": "kcFill-cls",
+    "kcFormReadOnlyClass": "kcFormReadOnlyClass-cls",
+    "kcFormPasswordVisibilityButtonClass": "kcFormPasswordVisibilityButtonClass-cls",
+    "kcDarkModeClass": "kcDarkModeClass-cls",
+    "kcFormGroupClass": "kcFormGroupClass-cls",
+    "kcFormGroupLabelClass": "kcFormGroupLabelClass-cls",
+    "kcFormLabelClass": "kcFormLabelClass-cls",
+    "kcFormLabelTextClass": "kcFormLabelTextClass-cls",
+    "kcFormHelperTextClass": "kcFormHelperTextClass-cls",
+    "kcInputHelperTextClass": "kcInputHelperTextClass-cls",
+    "kcInputHelperTextItemClass": "kcInputHelperTextItemClass-cls",
+    "kcError": "kcError-cls",
+    "kcInputErrorMessageClass": "kcInputErrorMessageClass-cls",
+    "kcInputErrorIconStatusClass": "kcInputErrorIconStatusClass-cls",
+    "kcInputErrorIconClass": "kcInputErrorIconClass-cls",
+    "kcFormPasswordVisibilityIconShow": "kcFormPasswordVisibilityIconShow-cls",
+    "kcFormPasswordVisibilityIconHide": "kcFormPasswordVisibilityIconHide-cls",
+    "kcCodeClipboardCopyClass": "kcCodeClipboardCopyClass-cls",
+    "kcCodeClipboardCopyGroupClass": "kcCodeClipboardCopyGroupClass-cls",
+    "kcAngleDownIconClass": "kcAngleDownIconClass-cls",
+    "kcAngleRightIconClass": "kcAngleRightIconClass-cls",
+    "kcExpandedClass": "kcExpandedClass-cls",
+    "kcCheckIconClass": "kcCheckIconClass-cls",
+    "kcCopyIconClass": "kcCopyIconClass-cls",
+    "kcCodeClipboardCopyContentClass": "kcCodeClipboardCopyContentClass-cls",
+    "kcCheckboxClass": "kcCheckboxClass-cls",
+    "kcCheckboxInputClass": "kcCheckboxInputClass-cls",
+    "kcCheckboxLabelClass": "kcCheckboxLabelClass-cls",
+    "kcCheckboxLabelRequiredClass": "kcCheckboxLabelRequiredClass-cls",
+    "kcFormActionGroupClass": "kcFormActionGroupClass-cls",
+    "kcButtonPrimaryClass": "kcButtonPrimaryClass-cls",
+    "kcLoginMainFooterHelperText": "kcLoginMainFooterHelperText-cls",
+    "kcFormSocialAccountSectionClass": "kcFormSocialAccountSectionClass-cls",
+    "kcFormSocialAccountListClass": "kcFormSocialAccountListClass-cls",
+    "kcFormSocialAccountListGridClass": "kcFormSocialAccountListGridClass-cls",
+    "kcFormSocialAccountGridItem": "kcFormSocialAccountGridItem-cls",
+    "kcFormSocialAccountListItemClass": "kcFormSocialAccountListItemClass-cls",
+    "kcFormSocialAccountListButtonDisabledClass": "kcFormSocialAccountListButtonDisabledClass-cls",
+    "kcFormSocialAccountListButtonClass": "kcFormSocialAccountListButtonClass-cls",
+    "kcFormSocialAccountNameClass": "kcFormSocialAccountNameClass-cls",
+    "meta": "viewport==width=device-width referrer==no-referrer",
+    "stylesCommon": "vendor/patternfly-v5/patternfly.min.css vendor/patternfly-v5/patternfly-addons.css",
+    "styles": "css/styles.css",
+    "scripts": ""
+   },
+   "msg": {
+    "$method": {
+     "$echo": true
+    }
+   },
+   "kcSanitize": {
+    "$method": {
+     "$echo": true
+    }
+   },
+   "lang": "en",
+   "pageId": "login",
+   "darkMode": true,
+   "realm": {
+    "displayName": "Acme <Corp>",
+    "displayNameHtml": "<b>Acme</b>",
+    "internationalizationEnabled": false,
+    "loginWithEmailAllowed": true,
+    "registrationEmailAsUsername": false,
+    "password": true,
+    "registrationAllowed": true,
+    "resetPasswordAllowed": true,
+    "rememberMe": true
+   },
+   "url": {
+    "resourcesPath": "/resources/abc/login/keycloak.v2",
+    "resourcesCommonPath": "/resources/abc/common/keycloak",
+    "ssoLoginInOtherTabsUrl": "http://localhost:8080/realms/acme/login-actions/switch?x=\"1\"&y=</script>",
+    "loginAction": "http://localhost:8080/realms/acme/login-actions/authenticate?session_code=a&b=c",
+    "loginRestartFlowUrl": "/realms/acme/login-actions/restart?client_id=app&tab_id=t",
+    "loginResetCredentialsUrl": "/realms/acme/login-actions/reset-credentials"
+   },
+   "auth": {
+    "showUsername": {
+     "$method": {
+      "": false
+     }
+    },
+    "showResetCredentials": {
+     "$method": {
+      "": false
+     }
+    },
+    "showTryAnotherWayLink": {
+     "$method": {
+      "": false
+     }
+    },
+    "attemptedUsername": "alice<script>"
+   },
+   "messagesPerField": {
+    "get": {
+     "$method": {
+      "username": "Invalid username.",
+      "*": ""
+     }
+    },
+    "existsError": {
+     "$method": {
+      "username,password": true,
+      "*": false
+     }
+    },
+    "getFirstError": {
+     "$method": {
+      "username,password": "Invalid username or password."
+     }
+    }
+   },
+   "locale": {
+    "currentLanguageTag": "de",
+    "rtl": false,
+    "supported": [
+     {
+      "label": "English",
+      "url": "/x?kc_locale=en",
+      "languageTag": "en"
+     },
+     {
+      "label": "Deutsch",
+      "url": "/x?kc_locale=de",
+      "languageTag": "de"
+     },
+     {
+      "label": "Español",
+      "url": "/x?kc_locale=es",
+      "languageTag": "es"
+     },
+     {
+      "label": "日本語",
+      "url": "/x?kc_locale=ja",
+      "languageTag": "ja"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "buttons-all",
+  "template": "driver.ftl",
+  "dir": "tests/keycloak-themes/keycloak.v2/login",
+  "source": "<#import \"buttons.ftl\" as buttons><@buttons.actionGroup horizontal=true><@buttons.button label=\"doSubmit\" id=\"kc-submit\" name=\"s\" class=[\"kcButtonPrimaryClass\", \"kcButtonBlockClass\"] onclick=\"go()\" data_x=\"1 & 2\"/></@buttons.actionGroup><@buttons.actionGroup><@buttons.buttonLink href=\"/back?a=1&b=2\" label=\"doBack\"/></@buttons.actionGroup><@buttons.button label=\"doCancel\"/><@buttons.loginButton/>",
+  "model": {
+   "properties": {
+    "kcHtmlClass": "kcHtmlClass-cls",
+    "kcBodyClass": "kcBodyClass-cls",
+    "kcLogin": "kcLogin-cls",
+    "kcLoginContainer": "kcLoginContainer-cls",
+    "kcLoginMain": "kcLoginMain-cls",
+    "kcLoginMainHeader": "kcLoginMainHeader-cls",
+    "kcLoginMainTitle": "kcLoginMainTitle-cls",
+    "kcLoginMainHeaderUtilities": "kcLoginMainHeaderUtilities-cls",
+    "kcInputClass": "pf-v5-c-form-control \"q\"&",
+    "kcFormControlUtilClass": "kcFormControlUtilClass-cls",
+    "kcFormControlToggleIcon": "kcFormControlToggleIcon-cls",
+    "kcLoginMainBody": "kcLoginMainBody-cls",
+    "kcContentWrapperClass": "kcContentWrapperClass-cls",
+    "kcLabelWrapperClass": "kcLabelWrapperClass-cls",
+    "kcInputHelperTextItemTextClass": "kcInputHelperTextItemTextClass-cls",
+    "kcInputRequiredClass": "kcInputRequiredClass-cls",
+    "kcFormClass": "kcFormClass-cls",
+    "kcAlertClass": "kcAlertClass-cls",
+    "kcAlertIconClass": "kcAlertIconClass-cls",
+    "kcFeedbackSuccessIcon": "kcFeedbackSuccessIcon-cls",
+    "kcFeedbackWarningIcon": "kcFeedbackWarningIcon-cls",
+    "kcFeedbackErrorIcon": "kcFeedbackErrorIcon-cls",
+    "kcFeedbackInfoIcon": "kcFeedbackInfoIcon-cls",
+    "kcAlertTitleClass": "kcAlertTitleClass-cls",
+    "kcButtonSecondaryClass": "kcButtonSecondaryClass-cls",
+    "kcButtonBlockClass": "kcButtonBlockClass-cls",
+    "kcMarginTopClass": "kcMarginTopClass-cls",
+    "kcLoginMainFooter": "kcLoginMainFooter-cls",
+    "kcLoginMainFooterBand": "kcLoginMainFooterBand-cls",
+    "kcLoginMainFooterBandItem": "kcLoginMainFooterBandItem-cls",
+    "kcInputGroup": "kcInputGroup-cls",
+    "kcInputGroupItemClass": "kcInputGroupItemClass-cls",
+    "kcFill": "kcFill-cls",
+    "kcFormReadOnlyClass": "kcFormReadOnlyClass-cls",
+    "kcFormPasswordVisibilityButtonClass": "kcFormPasswordVisibilityButtonClass-cls",
+    "kcDarkModeClass": "kcDarkModeClass-cls",
+    "kcFormGroupClass": "kcFormGroupClass-cls",
+    "kcFormGroupLabelClass": "kcFormGroupLabelClass-cls",
+    "kcFormLabelClass": "kcFormLabelClass-cls",
+    "kcFormLabelTextClass": "kcFormLabelTextClass-cls",
+    "kcFormHelperTextClass": "kcFormHelperTextClass-cls",
+    "kcInputHelperTextClass": "kcInputHelperTextClass-cls",
+    "kcInputHelperTextItemClass": "kcInputHelperTextItemClass-cls",
+    "kcError": "kcError-cls",
+    "kcInputErrorMessageClass": "kcInputErrorMessageClass-cls",
+    "kcInputErrorIconStatusClass": "kcInputErrorIconStatusClass-cls",
+    "kcInputErrorIconClass": "kcInputErrorIconClass-cls",
+    "kcFormPasswordVisibilityIconShow": "kcFormPasswordVisibilityIconShow-cls",
+    "kcFormPasswordVisibilityIconHide": "kcFormPasswordVisibilityIconHide-cls",
+    "kcCodeClipboardCopyClass": "kcCodeClipboardCopyClass-cls",
+    "kcCodeClipboardCopyGroupClass": "kcCodeClipboardCopyGroupClass-cls",
+    "kcAngleDownIconClass": "kcAngleDownIconClass-cls",
+    "kcAngleRightIconClass": "kcAngleRightIconClass-cls",
+    "kcExpandedClass": "kcExpandedClass-cls",
+    "kcCheckIconClass": "kcCheckIconClass-cls",
+    "kcCopyIconClass": "kcCopyIconClass-cls",
+    "kcCodeClipboardCopyContentClass": "kcCodeClipboardCopyContentClass-cls",
+    "kcCheckboxClass": "kcCheckboxClass-cls",
+    "kcCheckboxInputClass": "kcCheckboxInputClass-cls",
+    "kcCheckboxLabelClass": "kcCheckboxLabelClass-cls",
+    "kcCheckboxLabelRequiredClass": "kcCheckboxLabelRequiredClass-cls",
+    "kcFormActionGroupClass": "kcFormActionGroupClass-cls",
+    "kcButtonPrimaryClass": "kcButtonPrimaryClass-cls",
+    "kcLoginMainFooterHelperText": "kcLoginMainFooterHelperText-cls",
+    "kcFormSocialAccountSectionClass": "kcFormSocialAccountSectionClass-cls",
+    "kcFormSocialAccountListClass": "kcFormSocialAccountListClass-cls",
+    "kcFormSocialAccountListGridClass": "kcFormSocialAccountListGridClass-cls",
+    "kcFormSocialAccountGridItem": "kcFormSocialAccountGridItem-cls",
+    "kcFormSocialAccountListItemClass": "kcFormSocialAccountListItemClass-cls",
+    "kcFormSocialAccountListButtonDisabledClass": "kcFormSocialAccountListButtonDisabledClass-cls",
+    "kcFormSocialAccountListButtonClass": "kcFormSocialAccountListButtonClass-cls",
+    "kcFormSocialAccountNameClass": "kcFormSocialAccountNameClass-cls",
+    "meta": "viewport==width=device-width referrer==no-referrer",
+    "stylesCommon": "vendor/patternfly-v5/patternfly.min.css vendor/patternfly-v5/patternfly-addons.css",
+    "styles": "css/styles.css",
+    "scripts": ""
+   },
+   "msg": {
+    "$method": {
+     "$echo": true
+    }
+   },
+   "kcSanitize": {
+    "$method": {
+     "$echo": true
+    }
+   },
+   "lang": "en",
+   "pageId": "login",
+   "darkMode": true,
+   "realm": {
+    "displayName": "Acme <Corp>",
+    "displayNameHtml": "<b>Acme</b>",
+    "internationalizationEnabled": false,
+    "loginWithEmailAllowed": true,
+    "registrationEmailAsUsername": false,
+    "password": true,
+    "registrationAllowed": true,
+    "resetPasswordAllowed": true,
+    "rememberMe": true
+   },
+   "url": {
+    "resourcesPath": "/resources/abc/login/keycloak.v2",
+    "resourcesCommonPath": "/resources/abc/common/keycloak",
+    "ssoLoginInOtherTabsUrl": "http://localhost:8080/realms/acme/login-actions/switch?x=\"1\"&y=</script>",
+    "loginAction": "http://localhost:8080/realms/acme/login-actions/authenticate?session_code=a&b=c",
+    "loginRestartFlowUrl": "/realms/acme/login-actions/restart?client_id=app&tab_id=t",
+    "loginResetCredentialsUrl": "/realms/acme/login-actions/reset-credentials"
+   },
+   "auth": {
+    "showUsername": {
+     "$method": {
+      "": false
+     }
+    },
+    "showResetCredentials": {
+     "$method": {
+      "": false
+     }
+    },
+    "showTryAnotherWayLink": {
+     "$method": {
+      "": false
+     }
+    },
+    "attemptedUsername": "alice<script>"
+   },
+   "messagesPerField": {
+    "get": {
+     "$method": {
+      "username": "Invalid username.",
+      "*": ""
+     }
+    },
+    "existsError": {
+     "$method": {
+      "username,password": true,
+      "*": false
+     }
+    },
+    "getFirstError": {
+     "$method": {
+      "username,password": "Invalid username or password."
+     }
+    }
+   },
+   "locale": {
+    "currentLanguageTag": "de",
+    "rtl": false,
+    "supported": [
+     {
+      "label": "English",
+      "url": "/x?kc_locale=en",
+      "languageTag": "en"
+     },
+     {
+      "label": "Deutsch",
+      "url": "/x?kc_locale=de",
+      "languageTag": "de"
+     },
+     {
+      "label": "Español",
+      "url": "/x?kc_locale=es",
+      "languageTag": "es"
+     },
+     {
+      "label": "日本語",
+      "url": "/x?kc_locale=ja",
+      "languageTag": "ja"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "buttons-missing-property",
+  "template": "driver.ftl",
+  "dir": "tests/keycloak-themes/keycloak.v2/login",
+  "source": "<#import \"buttons.ftl\" as buttons><@buttons.button label=\"x\" class=[\"noSuchClass\"]/>",
+  "model": {
+   "properties": {
+    "kcHtmlClass": "kcHtmlClass-cls",
+    "kcBodyClass": "kcBodyClass-cls",
+    "kcLogin": "kcLogin-cls",
+    "kcLoginContainer": "kcLoginContainer-cls",
+    "kcLoginMain": "kcLoginMain-cls",
+    "kcLoginMainHeader": "kcLoginMainHeader-cls",
+    "kcLoginMainTitle": "kcLoginMainTitle-cls",
+    "kcLoginMainHeaderUtilities": "kcLoginMainHeaderUtilities-cls",
+    "kcInputClass": "pf-v5-c-form-control \"q\"&",
+    "kcFormControlUtilClass": "kcFormControlUtilClass-cls",
+    "kcFormControlToggleIcon": "kcFormControlToggleIcon-cls",
+    "kcLoginMainBody": "kcLoginMainBody-cls",
+    "kcContentWrapperClass": "kcContentWrapperClass-cls",
+    "kcLabelWrapperClass": "kcLabelWrapperClass-cls",
+    "kcInputHelperTextItemTextClass": "kcInputHelperTextItemTextClass-cls",
+    "kcInputRequiredClass": "kcInputRequiredClass-cls",
+    "kcFormClass": "kcFormClass-cls",
+    "kcAlertClass": "kcAlertClass-cls",
+    "kcAlertIconClass": "kcAlertIconClass-cls",
+    "kcFeedbackSuccessIcon": "kcFeedbackSuccessIcon-cls",
+    "kcFeedbackWarningIcon": "kcFeedbackWarningIcon-cls",
+    "kcFeedbackErrorIcon": "kcFeedbackErrorIcon-cls",
+    "kcFeedbackInfoIcon": "kcFeedbackInfoIcon-cls",
+    "kcAlertTitleClass": "kcAlertTitleClass-cls",
+    "kcButtonSecondaryClass": "kcButtonSecondaryClass-cls",
+    "kcButtonBlockClass": "kcButtonBlockClass-cls",
+    "kcMarginTopClass": "kcMarginTopClass-cls",
+    "kcLoginMainFooter": "kcLoginMainFooter-cls",
+    "kcLoginMainFooterBand": "kcLoginMainFooterBand-cls",
+    "kcLoginMainFooterBandItem": "kcLoginMainFooterBandItem-cls",
+    "kcInputGroup": "kcInputGroup-cls",
+    "kcInputGroupItemClass": "kcInputGroupItemClass-cls",
+    "kcFill": "kcFill-cls",
+    "kcFormReadOnlyClass": "kcFormReadOnlyClass-cls",
+    "kcFormPasswordVisibilityButtonClass": "kcFormPasswordVisibilityButtonClass-cls",
+    "kcDarkModeClass": "kcDarkModeClass-cls",
+    "kcFormGroupClass": "kcFormGroupClass-cls",
+    "kcFormGroupLabelClass": "kcFormGroupLabelClass-cls",
+    "kcFormLabelClass": "kcFormLabelClass-cls",
+    "kcFormLabelTextClass": "kcFormLabelTextClass-cls",
+    "kcFormHelperTextClass": "kcFormHelperTextClass-cls",
+    "kcInputHelperTextClass": "kcInputHelperTextClass-cls",
+    "kcInputHelperTextItemClass": "kcInputHelperTextItemClass-cls",
+    "kcError": "kcError-cls",
+    "kcInputErrorMessageClass": "kcInputErrorMessageClass-cls",
+    "kcInputErrorIconStatusClass": "kcInputErrorIconStatusClass-cls",
+    "kcInputErrorIconClass": "kcInputErrorIconClass-cls",
+    "kcFormPasswordVisibilityIconShow": "kcFormPasswordVisibilityIconShow-cls",
+    "kcFormPasswordVisibilityIconHide": "kcFormPasswordVisibilityIconHide-cls",
+    "kcCodeClipboardCopyClass": "kcCodeClipboardCopyClass-cls",
+    "kcCodeClipboardCopyGroupClass": "kcCodeClipboardCopyGroupClass-cls",
+    "kcAngleDownIconClass": "kcAngleDownIconClass-cls",
+    "kcAngleRightIconClass": "kcAngleRightIconClass-cls",
+    "kcExpandedClass": "kcExpandedClass-cls",
+    "kcCheckIconClass": "kcCheckIconClass-cls",
+    "kcCopyIconClass": "kcCopyIconClass-cls",
+    "kcCodeClipboardCopyContentClass": "kcCodeClipboardCopyContentClass-cls",
+    "kcCheckboxClass": "kcCheckboxClass-cls",
+    "kcCheckboxInputClass": "kcCheckboxInputClass-cls",
+    "kcCheckboxLabelClass": "kcCheckboxLabelClass-cls",
+    "kcCheckboxLabelRequiredClass": "kcCheckboxLabelRequiredClass-cls",
+    "kcFormActionGroupClass": "kcFormActionGroupClass-cls",
+    "kcButtonPrimaryClass": "kcButtonPrimaryClass-cls",
+    "kcLoginMainFooterHelperText": "kcLoginMainFooterHelperText-cls",
+    "kcFormSocialAccountSectionClass": "kcFormSocialAccountSectionClass-cls",
+    "kcFormSocialAccountListClass": "kcFormSocialAccountListClass-cls",
+    "kcFormSocialAccountListGridClass": "kcFormSocialAccountListGridClass-cls",
+    "kcFormSocialAccountGridItem": "kcFormSocialAccountGridItem-cls",
+    "kcFormSocialAccountListItemClass": "kcFormSocialAccountListItemClass-cls",
+    "kcFormSocialAccountListButtonDisabledClass": "kcFormSocialAccountListButtonDisabledClass-cls",
+    "kcFormSocialAccountListButtonClass": "kcFormSocialAccountListButtonClass-cls",
+    "kcFormSocialAccountNameClass": "kcFormSocialAccountNameClass-cls",
+    "meta": "viewport==width=device-width referrer==no-referrer",
+    "stylesCommon": "vendor/patternfly-v5/patternfly.min.css vendor/patternfly-v5/patternfly-addons.css",
+    "styles": "css/styles.css",
+    "scripts": ""
+   },
+   "msg": {
+    "$method": {
+     "$echo": true
+    }
+   },
+   "kcSanitize": {
+    "$method": {
+     "$echo": true
+    }
+   },
+   "lang": "en",
+   "pageId": "login",
+   "darkMode": true,
+   "realm": {
+    "displayName": "Acme <Corp>",
+    "displayNameHtml": "<b>Acme</b>",
+    "internationalizationEnabled": false,
+    "loginWithEmailAllowed": true,
+    "registrationEmailAsUsername": false,
+    "password": true,
+    "registrationAllowed": true,
+    "resetPasswordAllowed": true,
+    "rememberMe": true
+   },
+   "url": {
+    "resourcesPath": "/resources/abc/login/keycloak.v2",
+    "resourcesCommonPath": "/resources/abc/common/keycloak",
+    "ssoLoginInOtherTabsUrl": "http://localhost:8080/realms/acme/login-actions/switch?x=\"1\"&y=</script>",
+    "loginAction": "http://localhost:8080/realms/acme/login-actions/authenticate?session_code=a&b=c",
+    "loginRestartFlowUrl": "/realms/acme/login-actions/restart?client_id=app&tab_id=t",
+    "loginResetCredentialsUrl": "/realms/acme/login-actions/reset-credentials"
+   },
+   "auth": {
+    "showUsername": {
+     "$method": {
+      "": false
+     }
+    },
+    "showResetCredentials": {
+     "$method": {
+      "": false
+     }
+    },
+    "showTryAnotherWayLink": {
+     "$method": {
+      "": false
+     }
+    },
+    "attemptedUsername": "alice<script>"
+   },
+   "messagesPerField": {
+    "get": {
+     "$method": {
+      "username": "Invalid username.",
+      "*": ""
+     }
+    },
+    "existsError": {
+     "$method": {
+      "username,password": true,
+      "*": false
+     }
+    },
+    "getFirstError": {
+     "$method": {
+      "username,password": "Invalid username or password."
+     }
+    }
+   },
+   "locale": {
+    "currentLanguageTag": "de",
+    "rtl": false,
+    "supported": [
+     {
+      "label": "English",
+      "url": "/x?kc_locale=en",
+      "languageTag": "en"
+     },
+     {
+      "label": "Deutsch",
+      "url": "/x?kc_locale=de",
+      "languageTag": "de"
+     },
+     {
+      "label": "Español",
+      "url": "/x?kc_locale=es",
+      "languageTag": "es"
+     },
+     {
+      "label": "日本語",
+      "url": "/x?kc_locale=ja",
+      "languageTag": "ja"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "social-five",
+  "template": "driver.ftl",
+  "dir": "tests/keycloak-themes/keycloak.v2/login",
+  "source": "<#import \"social-providers.ftl\" as identityProviders><@identityProviders.show social=social/>",
+  "model": {
+   "properties": {
+    "kcHtmlClass": "kcHtmlClass-cls",
+    "kcBodyClass": "kcBodyClass-cls",
+    "kcLogin": "kcLogin-cls",
+    "kcLoginContainer": "kcLoginContainer-cls",
+    "kcLoginMain": "kcLoginMain-cls",
+    "kcLoginMainHeader": "kcLoginMainHeader-cls",
+    "kcLoginMainTitle": "kcLoginMainTitle-cls",
+    "kcLoginMainHeaderUtilities": "kcLoginMainHeaderUtilities-cls",
+    "kcInputClass": "pf-v5-c-form-control \"q\"&",
+    "kcFormControlUtilClass": "kcFormControlUtilClass-cls",
+    "kcFormControlToggleIcon": "kcFormControlToggleIcon-cls",
+    "kcLoginMainBody": "kcLoginMainBody-cls",
+    "kcContentWrapperClass": "kcContentWrapperClass-cls",
+    "kcLabelWrapperClass": "kcLabelWrapperClass-cls",
+    "kcInputHelperTextItemTextClass": "kcInputHelperTextItemTextClass-cls",
+    "kcInputRequiredClass": "kcInputRequiredClass-cls",
+    "kcFormClass": "kcFormClass-cls",
+    "kcAlertClass": "kcAlertClass-cls",
+    "kcAlertIconClass": "kcAlertIconClass-cls",
+    "kcFeedbackSuccessIcon": "kcFeedbackSuccessIcon-cls",
+    "kcFeedbackWarningIcon": "kcFeedbackWarningIcon-cls",
+    "kcFeedbackErrorIcon": "kcFeedbackErrorIcon-cls",
+    "kcFeedbackInfoIcon": "kcFeedbackInfoIcon-cls",
+    "kcAlertTitleClass": "kcAlertTitleClass-cls",
+    "kcButtonSecondaryClass": "kcButtonSecondaryClass-cls",
+    "kcButtonBlockClass": "kcButtonBlockClass-cls",
+    "kcMarginTopClass": "kcMarginTopClass-cls",
+    "kcLoginMainFooter": "kcLoginMainFooter-cls",
+    "kcLoginMainFooterBand": "kcLoginMainFooterBand-cls",
+    "kcLoginMainFooterBandItem": "kcLoginMainFooterBandItem-cls",
+    "kcInputGroup": "kcInputGroup-cls",
+    "kcInputGroupItemClass": "kcInputGroupItemClass-cls",
+    "kcFill": "kcFill-cls",
+    "kcFormReadOnlyClass": "kcFormReadOnlyClass-cls",
+    "kcFormPasswordVisibilityButtonClass": "kcFormPasswordVisibilityButtonClass-cls",
+    "kcDarkModeClass": "kcDarkModeClass-cls",
+    "kcFormGroupClass": "kcFormGroupClass-cls",
+    "kcFormGroupLabelClass": "kcFormGroupLabelClass-cls",
+    "kcFormLabelClass": "kcFormLabelClass-cls",
+    "kcFormLabelTextClass": "kcFormLabelTextClass-cls",
+    "kcFormHelperTextClass": "kcFormHelperTextClass-cls",
+    "kcInputHelperTextClass": "kcInputHelperTextClass-cls",
+    "kcInputHelperTextItemClass": "kcInputHelperTextItemClass-cls",
+    "kcError": "kcError-cls",
+    "kcInputErrorMessageClass": "kcInputErrorMessageClass-cls",
+    "kcInputErrorIconStatusClass": "kcInputErrorIconStatusClass-cls",
+    "kcInputErrorIconClass": "kcInputErrorIconClass-cls",
+    "kcFormPasswordVisibilityIconShow": "kcFormPasswordVisibilityIconShow-cls",
+    "kcFormPasswordVisibilityIconHide": "kcFormPasswordVisibilityIconHide-cls",
+    "kcCodeClipboardCopyClass": "kcCodeClipboardCopyClass-cls",
+    "kcCodeClipboardCopyGroupClass": "kcCodeClipboardCopyGroupClass-cls",
+    "kcAngleDownIconClass": "kcAngleDownIconClass-cls",
+    "kcAngleRightIconClass": "kcAngleRightIconClass-cls",
+    "kcExpandedClass": "kcExpandedClass-cls",
+    "kcCheckIconClass": "kcCheckIconClass-cls",
+    "kcCopyIconClass": "kcCopyIconClass-cls",
+    "kcCodeClipboardCopyContentClass": "kcCodeClipboardCopyContentClass-cls",
+    "kcCheckboxClass": "kcCheckboxClass-cls",
+    "kcCheckboxInputClass": "kcCheckboxInputClass-cls",
+    "kcCheckboxLabelClass": "kcCheckboxLabelClass-cls",
+    "kcCheckboxLabelRequiredClass": "kcCheckboxLabelRequiredClass-cls",
+    "kcFormActionGroupClass": "kcFormActionGroupClass-cls",
+    "kcButtonPrimaryClass": "kcButtonPrimaryClass-cls",
+    "kcLoginMainFooterHelperText": "kcLoginMainFooterHelperText-cls",
+    "kcFormSocialAccountSectionClass": "kcFormSocialAccountSectionClass-cls",
+    "kcFormSocialAccountListClass": "kcFormSocialAccountListClass-cls",
+    "kcFormSocialAccountListGridClass": "kcFormSocialAccountListGridClass-cls",
+    "kcFormSocialAccountGridItem": "kcFormSocialAccountGridItem-cls",
+    "kcFormSocialAccountListItemClass": "kcFormSocialAccountListItemClass-cls",
+    "kcFormSocialAccountListButtonDisabledClass": "kcFormSocialAccountListButtonDisabledClass-cls",
+    "kcFormSocialAccountListButtonClass": "kcFormSocialAccountListButtonClass-cls",
+    "kcFormSocialAccountNameClass": "kcFormSocialAccountNameClass-cls",
+    "meta": "viewport==width=device-width referrer==no-referrer",
+    "stylesCommon": "vendor/patternfly-v5/patternfly.min.css vendor/patternfly-v5/patternfly-addons.css",
+    "styles": "css/styles.css",
+    "scripts": ""
+   },
+   "msg": {
+    "$method": {
+     "$echo": true
+    }
+   },
+   "kcSanitize": {
+    "$method": {
+     "$echo": true
+    }
+   },
+   "lang": "en",
+   "pageId": "login",
+   "darkMode": true,
+   "realm": {
+    "displayName": "Acme <Corp>",
+    "displayNameHtml": "<b>Acme</b>",
+    "internationalizationEnabled": false,
+    "loginWithEmailAllowed": true,
+    "registrationEmailAsUsername": false,
+    "password": true,
+    "registrationAllowed": true,
+    "resetPasswordAllowed": true,
+    "rememberMe": true
+   },
+   "url": {
+    "resourcesPath": "/resources/abc/login/keycloak.v2",
+    "resourcesCommonPath": "/resources/abc/common/keycloak",
+    "ssoLoginInOtherTabsUrl": "http://localhost:8080/realms/acme/login-actions/switch?x=\"1\"&y=</script>",
+    "loginAction": "http://localhost:8080/realms/acme/login-actions/authenticate?session_code=a&b=c",
+    "loginRestartFlowUrl": "/realms/acme/login-actions/restart?client_id=app&tab_id=t",
+    "loginResetCredentialsUrl": "/realms/acme/login-actions/reset-credentials"
+   },
+   "auth": {
+    "showUsername": {
+     "$method": {
+      "": false
+     }
+    },
+    "showResetCredentials": {
+     "$method": {
+      "": false
+     }
+    },
+    "showTryAnotherWayLink": {
+     "$method": {
+      "": false
+     }
+    },
+    "attemptedUsername": "alice<script>"
+   },
+   "messagesPerField": {
+    "get": {
+     "$method": {
+      "username": "Invalid username.",
+      "*": ""
+     }
+    },
+    "existsError": {
+     "$method": {
+      "username,password": true,
+      "*": false
+     }
+    },
+    "getFirstError": {
+     "$method": {
+      "username,password": "Invalid username or password."
+     }
+    }
+   },
+   "locale": {
+    "currentLanguageTag": "de",
+    "rtl": false,
+    "supported": [
+     {
+      "label": "English",
+      "url": "/x?kc_locale=en",
+      "languageTag": "en"
+     },
+     {
+      "label": "Deutsch",
+      "url": "/x?kc_locale=de",
+      "languageTag": "de"
+     },
+     {
+      "label": "Español",
+      "url": "/x?kc_locale=es",
+      "languageTag": "es"
+     },
+     {
+      "label": "日本語",
+      "url": "/x?kc_locale=ja",
+      "languageTag": "ja"
+     }
+    ]
+   },
+   "social": {
+    "providers": [
+     {
+      "alias": "google",
+      "displayName": "Google",
+      "loginUrl": "/broker/google/login?x=1&y=2",
+      "providerId": "google",
+      "iconClasses": ""
+     },
+     {
+      "alias": "gh",
+      "displayName": "GitHub <dev>",
+      "loginUrl": "/broker/gh/login",
+      "providerId": "github",
+      "iconClasses": ""
+     },
+     {
+      "alias": "li",
+      "displayName": "LinkedIn",
+      "loginUrl": "/broker/li/login",
+      "providerId": "linkedin-openid-connect",
+      "iconClasses": ""
+     },
+     {
+      "alias": "custom",
+      "displayName": "Custom",
+      "loginUrl": "/broker/custom/login",
+      "providerId": "oidc",
+      "iconClasses": "fa fa-key"
+     },
+     {
+      "alias": "other",
+      "displayName": "Other",
+      "loginUrl": "/broker/other/login",
+      "providerId": "saml",
+      "iconClasses": ""
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "social-two",
+  "template": "driver.ftl",
+  "dir": "tests/keycloak-themes/keycloak.v2/login",
+  "source": "<#import \"social-providers.ftl\" as identityProviders><@identityProviders.show social=social/>",
+  "model": {
+   "properties": {
+    "kcHtmlClass": "kcHtmlClass-cls",
+    "kcBodyClass": "kcBodyClass-cls",
+    "kcLogin": "kcLogin-cls",
+    "kcLoginContainer": "kcLoginContainer-cls",
+    "kcLoginMain": "kcLoginMain-cls",
+    "kcLoginMainHeader": "kcLoginMainHeader-cls",
+    "kcLoginMainTitle": "kcLoginMainTitle-cls",
+    "kcLoginMainHeaderUtilities": "kcLoginMainHeaderUtilities-cls",
+    "kcInputClass": "pf-v5-c-form-control \"q\"&",
+    "kcFormControlUtilClass": "kcFormControlUtilClass-cls",
+    "kcFormControlToggleIcon": "kcFormControlToggleIcon-cls",
+    "kcLoginMainBody": "kcLoginMainBody-cls",
+    "kcContentWrapperClass": "kcContentWrapperClass-cls",
+    "kcLabelWrapperClass": "kcLabelWrapperClass-cls",
+    "kcInputHelperTextItemTextClass": "kcInputHelperTextItemTextClass-cls",
+    "kcInputRequiredClass": "kcInputRequiredClass-cls",
+    "kcFormClass": "kcFormClass-cls",
+    "kcAlertClass": "kcAlertClass-cls",
+    "kcAlertIconClass": "kcAlertIconClass-cls",
+    "kcFeedbackSuccessIcon": "kcFeedbackSuccessIcon-cls",
+    "kcFeedbackWarningIcon": "kcFeedbackWarningIcon-cls",
+    "kcFeedbackErrorIcon": "kcFeedbackErrorIcon-cls",
+    "kcFeedbackInfoIcon": "kcFeedbackInfoIcon-cls",
+    "kcAlertTitleClass": "kcAlertTitleClass-cls",
+    "kcButtonSecondaryClass": "kcButtonSecondaryClass-cls",
+    "kcButtonBlockClass": "kcButtonBlockClass-cls",
+    "kcMarginTopClass": "kcMarginTopClass-cls",
+    "kcLoginMainFooter": "kcLoginMainFooter-cls",
+    "kcLoginMainFooterBand": "kcLoginMainFooterBand-cls",
+    "kcLoginMainFooterBandItem": "kcLoginMainFooterBandItem-cls",
+    "kcInputGroup": "kcInputGroup-cls",
+    "kcInputGroupItemClass": "kcInputGroupItemClass-cls",
+    "kcFill": "kcFill-cls",
+    "kcFormReadOnlyClass": "kcFormReadOnlyClass-cls",
+    "kcFormPasswordVisibilityButtonClass": "kcFormPasswordVisibilityButtonClass-cls",
+    "kcDarkModeClass": "kcDarkModeClass-cls",
+    "kcFormGroupClass": "kcFormGroupClass-cls",
+    "kcFormGroupLabelClass": "kcFormGroupLabelClass-cls",
+    "kcFormLabelClass": "kcFormLabelClass-cls",
+    "kcFormLabelTextClass": "kcFormLabelTextClass-cls",
+    "kcFormHelperTextClass": "kcFormHelperTextClass-cls",
+    "kcInputHelperTextClass": "kcInputHelperTextClass-cls",
+    "kcInputHelperTextItemClass": "kcInputHelperTextItemClass-cls",
+    "kcError": "kcError-cls",
+    "kcInputErrorMessageClass": "kcInputErrorMessageClass-cls",
+    "kcInputErrorIconStatusClass": "kcInputErrorIconStatusClass-cls",
+    "kcInputErrorIconClass": "kcInputErrorIconClass-cls",
+    "kcFormPasswordVisibilityIconShow": "kcFormPasswordVisibilityIconShow-cls",
+    "kcFormPasswordVisibilityIconHide": "kcFormPasswordVisibilityIconHide-cls",
+    "kcCodeClipboardCopyClass": "kcCodeClipboardCopyClass-cls",
+    "kcCodeClipboardCopyGroupClass": "kcCodeClipboardCopyGroupClass-cls",
+    "kcAngleDownIconClass": "kcAngleDownIconClass-cls",
+    "kcAngleRightIconClass": "kcAngleRightIconClass-cls",
+    "kcExpandedClass": "kcExpandedClass-cls",
+    "kcCheckIconClass": "kcCheckIconClass-cls",
+    "kcCopyIconClass": "kcCopyIconClass-cls",
+    "kcCodeClipboardCopyContentClass": "kcCodeClipboardCopyContentClass-cls",
+    "kcCheckboxClass": "kcCheckboxClass-cls",
+    "kcCheckboxInputClass": "kcCheckboxInputClass-cls",
+    "kcCheckboxLabelClass": "kcCheckboxLabelClass-cls",
+    "kcCheckboxLabelRequiredClass": "kcCheckboxLabelRequiredClass-cls",
+    "kcFormActionGroupClass": "kcFormActionGroupClass-cls",
+    "kcButtonPrimaryClass": "kcButtonPrimaryClass-cls",
+    "kcLoginMainFooterHelperText": "kcLoginMainFooterHelperText-cls",
+    "kcFormSocialAccountSectionClass": "kcFormSocialAccountSectionClass-cls",
+    "kcFormSocialAccountListClass": "kcFormSocialAccountListClass-cls",
+    "kcFormSocialAccountListGridClass": "kcFormSocialAccountListGridClass-cls",
+    "kcFormSocialAccountGridItem": "kcFormSocialAccountGridItem-cls",
+    "kcFormSocialAccountListItemClass": "kcFormSocialAccountListItemClass-cls",
+    "kcFormSocialAccountListButtonDisabledClass": "kcFormSocialAccountListButtonDisabledClass-cls",
+    "kcFormSocialAccountListButtonClass": "kcFormSocialAccountListButtonClass-cls",
+    "kcFormSocialAccountNameClass": "kcFormSocialAccountNameClass-cls",
+    "meta": "viewport==width=device-width referrer==no-referrer",
+    "stylesCommon": "vendor/patternfly-v5/patternfly.min.css vendor/patternfly-v5/patternfly-addons.css",
+    "styles": "css/styles.css",
+    "scripts": ""
+   },
+   "msg": {
+    "$method": {
+     "$echo": true
+    }
+   },
+   "kcSanitize": {
+    "$method": {
+     "$echo": true
+    }
+   },
+   "lang": "en",
+   "pageId": "login",
+   "darkMode": true,
+   "realm": {
+    "displayName": "Acme <Corp>",
+    "displayNameHtml": "<b>Acme</b>",
+    "internationalizationEnabled": false,
+    "loginWithEmailAllowed": true,
+    "registrationEmailAsUsername": false,
+    "password": true,
+    "registrationAllowed": true,
+    "resetPasswordAllowed": true,
+    "rememberMe": true
+   },
+   "url": {
+    "resourcesPath": "/resources/abc/login/keycloak.v2",
+    "resourcesCommonPath": "/resources/abc/common/keycloak",
+    "ssoLoginInOtherTabsUrl": "http://localhost:8080/realms/acme/login-actions/switch?x=\"1\"&y=</script>",
+    "loginAction": "http://localhost:8080/realms/acme/login-actions/authenticate?session_code=a&b=c",
+    "loginRestartFlowUrl": "/realms/acme/login-actions/restart?client_id=app&tab_id=t",
+    "loginResetCredentialsUrl": "/realms/acme/login-actions/reset-credentials"
+   },
+   "auth": {
+    "showUsername": {
+     "$method": {
+      "": false
+     }
+    },
+    "showResetCredentials": {
+     "$method": {
+      "": false
+     }
+    },
+    "showTryAnotherWayLink": {
+     "$method": {
+      "": false
+     }
+    },
+    "attemptedUsername": "alice<script>"
+   },
+   "messagesPerField": {
+    "get": {
+     "$method": {
+      "username": "Invalid username.",
+      "*": ""
+     }
+    },
+    "existsError": {
+     "$method": {
+      "username,password": true,
+      "*": false
+     }
+    },
+    "getFirstError": {
+     "$method": {
+      "username,password": "Invalid username or password."
+     }
+    }
+   },
+   "locale": {
+    "currentLanguageTag": "de",
+    "rtl": false,
+    "supported": [
+     {
+      "label": "English",
+      "url": "/x?kc_locale=en",
+      "languageTag": "en"
+     },
+     {
+      "label": "Deutsch",
+      "url": "/x?kc_locale=de",
+      "languageTag": "de"
+     },
+     {
+      "label": "Español",
+      "url": "/x?kc_locale=es",
+      "languageTag": "es"
+     },
+     {
+      "label": "日本語",
+      "url": "/x?kc_locale=ja",
+      "languageTag": "ja"
+     }
+    ]
+   },
+   "social": {
+    "providers": [
+     {
+      "alias": "google",
+      "displayName": "Google",
+      "loginUrl": "/broker/google/login?x=1&y=2",
+      "providerId": "google",
+      "iconClasses": ""
+     },
+     {
+      "alias": "gh",
+      "displayName": "GitHub <dev>",
+      "loginUrl": "/broker/gh/login",
+      "providerId": "github",
+      "iconClasses": ""
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "social-no-display-name",
+  "template": "driver.ftl",
+  "dir": "tests/keycloak-themes/keycloak.v2/login",
+  "source": "<#import \"social-providers.ftl\" as identityProviders><@identityProviders.show social=social/>",
+  "model": {
+   "properties": {
+    "kcHtmlClass": "kcHtmlClass-cls",
+    "kcBodyClass": "kcBodyClass-cls",
+    "kcLogin": "kcLogin-cls",
+    "kcLoginContainer": "kcLoginContainer-cls",
+    "kcLoginMain": "kcLoginMain-cls",
+    "kcLoginMainHeader": "kcLoginMainHeader-cls",
+    "kcLoginMainTitle": "kcLoginMainTitle-cls",
+    "kcLoginMainHeaderUtilities": "kcLoginMainHeaderUtilities-cls",
+    "kcInputClass": "pf-v5-c-form-control \"q\"&",
+    "kcFormControlUtilClass": "kcFormControlUtilClass-cls",
+    "kcFormControlToggleIcon": "kcFormControlToggleIcon-cls",
+    "kcLoginMainBody": "kcLoginMainBody-cls",
+    "kcContentWrapperClass": "kcContentWrapperClass-cls",
+    "kcLabelWrapperClass": "kcLabelWrapperClass-cls",
+    "kcInputHelperTextItemTextClass": "kcInputHelperTextItemTextClass-cls",
+    "kcInputRequiredClass": "kcInputRequiredClass-cls",
+    "kcFormClass": "kcFormClass-cls",
+    "kcAlertClass": "kcAlertClass-cls",
+    "kcAlertIconClass": "kcAlertIconClass-cls",
+    "kcFeedbackSuccessIcon": "kcFeedbackSuccessIcon-cls",
+    "kcFeedbackWarningIcon": "kcFeedbackWarningIcon-cls",
+    "kcFeedbackErrorIcon": "kcFeedbackErrorIcon-cls",
+    "kcFeedbackInfoIcon": "kcFeedbackInfoIcon-cls",
+    "kcAlertTitleClass": "kcAlertTitleClass-cls",
+    "kcButtonSecondaryClass": "kcButtonSecondaryClass-cls",
+    "kcButtonBlockClass": "kcButtonBlockClass-cls",
+    "kcMarginTopClass": "kcMarginTopClass-cls",
+    "kcLoginMainFooter": "kcLoginMainFooter-cls",
+    "kcLoginMainFooterBand": "kcLoginMainFooterBand-cls",
+    "kcLoginMainFooterBandItem": "kcLoginMainFooterBandItem-cls",
+    "kcInputGroup": "kcInputGroup-cls",
+    "kcInputGroupItemClass": "kcInputGroupItemClass-cls",
+    "kcFill": "kcFill-cls",
+    "kcFormReadOnlyClass": "kcFormReadOnlyClass-cls",
+    "kcFormPasswordVisibilityButtonClass": "kcFormPasswordVisibilityButtonClass-cls",
+    "kcDarkModeClass": "kcDarkModeClass-cls",
+    "kcFormGroupClass": "kcFormGroupClass-cls",
+    "kcFormGroupLabelClass": "kcFormGroupLabelClass-cls",
+    "kcFormLabelClass": "kcFormLabelClass-cls",
+    "kcFormLabelTextClass": "kcFormLabelTextClass-cls",
+    "kcFormHelperTextClass": "kcFormHelperTextClass-cls",
+    "kcInputHelperTextClass": "kcInputHelperTextClass-cls",
+    "kcInputHelperTextItemClass": "kcInputHelperTextItemClass-cls",
+    "kcError": "kcError-cls",
+    "kcInputErrorMessageClass": "kcInputErrorMessageClass-cls",
+    "kcInputErrorIconStatusClass": "kcInputErrorIconStatusClass-cls",
+    "kcInputErrorIconClass": "kcInputErrorIconClass-cls",
+    "kcFormPasswordVisibilityIconShow": "kcFormPasswordVisibilityIconShow-cls",
+    "kcFormPasswordVisibilityIconHide": "kcFormPasswordVisibilityIconHide-cls",
+    "kcCodeClipboardCopyClass": "kcCodeClipboardCopyClass-cls",
+    "kcCodeClipboardCopyGroupClass": "kcCodeClipboardCopyGroupClass-cls",
+    "kcAngleDownIconClass": "kcAngleDownIconClass-cls",
+    "kcAngleRightIconClass": "kcAngleRightIconClass-cls",
+    "kcExpandedClass": "kcExpandedClass-cls",
+    "kcCheckIconClass": "kcCheckIconClass-cls",
+    "kcCopyIconClass": "kcCopyIconClass-cls",
+    "kcCodeClipboardCopyContentClass": "kcCodeClipboardCopyContentClass-cls",
+    "kcCheckboxClass": "kcCheckboxClass-cls",
+    "kcCheckboxInputClass": "kcCheckboxInputClass-cls",
+    "kcCheckboxLabelClass": "kcCheckboxLabelClass-cls",
+    "kcCheckboxLabelRequiredClass": "kcCheckboxLabelRequiredClass-cls",
+    "kcFormActionGroupClass": "kcFormActionGroupClass-cls",
+    "kcButtonPrimaryClass": "kcButtonPrimaryClass-cls",
+    "kcLoginMainFooterHelperText": "kcLoginMainFooterHelperText-cls",
+    "kcFormSocialAccountSectionClass": "kcFormSocialAccountSectionClass-cls",
+    "kcFormSocialAccountListClass": "kcFormSocialAccountListClass-cls",
+    "kcFormSocialAccountListGridClass": "kcFormSocialAccountListGridClass-cls",
+    "kcFormSocialAccountGridItem": "kcFormSocialAccountGridItem-cls",
+    "kcFormSocialAccountListItemClass": "kcFormSocialAccountListItemClass-cls",
+    "kcFormSocialAccountListButtonDisabledClass": "kcFormSocialAccountListButtonDisabledClass-cls",
+    "kcFormSocialAccountListButtonClass": "kcFormSocialAccountListButtonClass-cls",
+    "kcFormSocialAccountNameClass": "kcFormSocialAccountNameClass-cls",
+    "meta": "viewport==width=device-width referrer==no-referrer",
+    "stylesCommon": "vendor/patternfly-v5/patternfly.min.css vendor/patternfly-v5/patternfly-addons.css",
+    "styles": "css/styles.css",
+    "scripts": ""
+   },
+   "msg": {
+    "$method": {
+     "$echo": true
+    }
+   },
+   "kcSanitize": {
+    "$method": {
+     "$echo": true
+    }
+   },
+   "lang": "en",
+   "pageId": "login",
+   "darkMode": true,
+   "realm": {
+    "displayName": "Acme <Corp>",
+    "displayNameHtml": "<b>Acme</b>",
+    "internationalizationEnabled": false,
+    "loginWithEmailAllowed": true,
+    "registrationEmailAsUsername": false,
+    "password": true,
+    "registrationAllowed": true,
+    "resetPasswordAllowed": true,
+    "rememberMe": true
+   },
+   "url": {
+    "resourcesPath": "/resources/abc/login/keycloak.v2",
+    "resourcesCommonPath": "/resources/abc/common/keycloak",
+    "ssoLoginInOtherTabsUrl": "http://localhost:8080/realms/acme/login-actions/switch?x=\"1\"&y=</script>",
+    "loginAction": "http://localhost:8080/realms/acme/login-actions/authenticate?session_code=a&b=c",
+    "loginRestartFlowUrl": "/realms/acme/login-actions/restart?client_id=app&tab_id=t",
+    "loginResetCredentialsUrl": "/realms/acme/login-actions/reset-credentials"
+   },
+   "auth": {
+    "showUsername": {
+     "$method": {
+      "": false
+     }
+    },
+    "showResetCredentials": {
+     "$method": {
+      "": false
+     }
+    },
+    "showTryAnotherWayLink": {
+     "$method": {
+      "": false
+     }
+    },
+    "attemptedUsername": "alice<script>"
+   },
+   "messagesPerField": {
+    "get": {
+     "$method": {
+      "username": "Invalid username.",
+      "*": ""
+     }
+    },
+    "existsError": {
+     "$method": {
+      "username,password": true,
+      "*": false
+     }
+    },
+    "getFirstError": {
+     "$method": {
+      "username,password": "Invalid username or password."
+     }
+    }
+   },
+   "locale": {
+    "currentLanguageTag": "de",
+    "rtl": false,
+    "supported": [
+     {
+      "label": "English",
+      "url": "/x?kc_locale=en",
+      "languageTag": "en"
+     },
+     {
+      "label": "Deutsch",
+      "url": "/x?kc_locale=de",
+      "languageTag": "de"
+     },
+     {
+      "label": "Español",
+      "url": "/x?kc_locale=es",
+      "languageTag": "es"
+     },
+     {
+      "label": "日本語",
+      "url": "/x?kc_locale=ja",
+      "languageTag": "ja"
+     }
+    ]
+   },
+   "social": {
+    "providers": [
+     {
+      "alias": "x",
+      "loginUrl": "/l",
+      "providerId": "x",
+      "iconClasses": "c",
+      "displayName": "X"
+     },
+     {
+      "alias": "y",
+      "loginUrl": "/l",
+      "providerId": "twitter",
+      "iconClasses": "",
+      "displayName": "Y"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "passkeys-enabled",
+  "template": "driver.ftl",
+  "dir": "tests/keycloak-themes/base/login",
+  "source": "<#import \"passkeys.ftl\" as passkeys><@passkeys.conditionalUIData/>",
+  "model": {
+   "properties": {
+    "kcHtmlClass": "kcHtmlClass-cls",
+    "kcBodyClass": "kcBodyClass-cls",
+    "kcLogin": "kcLogin-cls",
+    "kcLoginContainer": "kcLoginContainer-cls",
+    "kcLoginMain": "kcLoginMain-cls",
+    "kcLoginMainHeader": "kcLoginMainHeader-cls",
+    "kcLoginMainTitle": "kcLoginMainTitle-cls",
+    "kcLoginMainHeaderUtilities": "kcLoginMainHeaderUtilities-cls",
+    "kcInputClass": "pf-v5-c-form-control \"q\"&",
+    "kcFormControlUtilClass": "kcFormControlUtilClass-cls",
+    "kcFormControlToggleIcon": "kcFormControlToggleIcon-cls",
+    "kcLoginMainBody": "kcLoginMainBody-cls",
+    "kcContentWrapperClass": "kcContentWrapperClass-cls",
+    "kcLabelWrapperClass": "kcLabelWrapperClass-cls",
+    "kcInputHelperTextItemTextClass": "kcInputHelperTextItemTextClass-cls",
+    "kcInputRequiredClass": "kcInputRequiredClass-cls",
+    "kcFormClass": "kcFormClass-cls",
+    "kcAlertClass": "kcAlertClass-cls",
+    "kcAlertIconClass": "kcAlertIconClass-cls",
+    "kcFeedbackSuccessIcon": "kcFeedbackSuccessIcon-cls",
+    "kcFeedbackWarningIcon": "kcFeedbackWarningIcon-cls",
+    "kcFeedbackErrorIcon": "kcFeedbackErrorIcon-cls",
+    "kcFeedbackInfoIcon": "kcFeedbackInfoIcon-cls",
+    "kcAlertTitleClass": "kcAlertTitleClass-cls",
+    "kcButtonSecondaryClass": "kcButtonSecondaryClass-cls",
+    "kcButtonBlockClass": "kcButtonBlockClass-cls",
+    "kcMarginTopClass": "kcMarginTopClass-cls",
+    "kcLoginMainFooter": "kcLoginMainFooter-cls",
+    "kcLoginMainFooterBand": "kcLoginMainFooterBand-cls",
+    "kcLoginMainFooterBandItem": "kcLoginMainFooterBandItem-cls",
+    "kcInputGroup": "kcInputGroup-cls",
+    "kcInputGroupItemClass": "kcInputGroupItemClass-cls",
+    "kcFill": "kcFill-cls",
+    "kcFormReadOnlyClass": "kcFormReadOnlyClass-cls",
+    "kcFormPasswordVisibilityButtonClass": "kcFormPasswordVisibilityButtonClass-cls",
+    "kcDarkModeClass": "kcDarkModeClass-cls",
+    "kcFormGroupClass": "kcFormGroupClass-cls",
+    "kcFormGroupLabelClass": "kcFormGroupLabelClass-cls",
+    "kcFormLabelClass": "kcFormLabelClass-cls",
+    "kcFormLabelTextClass": "kcFormLabelTextClass-cls",
+    "kcFormHelperTextClass": "kcFormHelperTextClass-cls",
+    "kcInputHelperTextClass": "kcInputHelperTextClass-cls",
+    "kcInputHelperTextItemClass": "kcInputHelperTextItemClass-cls",
+    "kcError": "kcError-cls",
+    "kcInputErrorMessageClass": "kcInputErrorMessageClass-cls",
+    "kcInputErrorIconStatusClass": "kcInputErrorIconStatusClass-cls",
+    "kcInputErrorIconClass": "kcInputErrorIconClass-cls",
+    "kcFormPasswordVisibilityIconShow": "kcFormPasswordVisibilityIconShow-cls",
+    "kcFormPasswordVisibilityIconHide": "kcFormPasswordVisibilityIconHide-cls",
+    "kcCodeClipboardCopyClass": "kcCodeClipboardCopyClass-cls",
+    "kcCodeClipboardCopyGroupClass": "kcCodeClipboardCopyGroupClass-cls",
+    "kcAngleDownIconClass": "kcAngleDownIconClass-cls",
+    "kcAngleRightIconClass": "kcAngleRightIconClass-cls",
+    "kcExpandedClass": "kcExpandedClass-cls",
+    "kcCheckIconClass": "kcCheckIconClass-cls",
+    "kcCopyIconClass": "kcCopyIconClass-cls",
+    "kcCodeClipboardCopyContentClass": "kcCodeClipboardCopyContentClass-cls",
+    "kcCheckboxClass": "kcCheckboxClass-cls",
+    "kcCheckboxInputClass": "kcCheckboxInputClass-cls",
+    "kcCheckboxLabelClass": "kcCheckboxLabelClass-cls",
+    "kcCheckboxLabelRequiredClass": "kcCheckboxLabelRequiredClass-cls",
+    "kcFormActionGroupClass": "kcFormActionGroupClass-cls",
+    "kcButtonPrimaryClass": "kcButtonPrimaryClass-cls",
+    "kcLoginMainFooterHelperText": "kcLoginMainFooterHelperText-cls",
+    "kcFormSocialAccountSectionClass": "kcFormSocialAccountSectionClass-cls",
+    "kcFormSocialAccountListClass": "kcFormSocialAccountListClass-cls",
+    "kcFormSocialAccountListGridClass": "kcFormSocialAccountListGridClass-cls",
+    "kcFormSocialAccountGridItem": "kcFormSocialAccountGridItem-cls",
+    "kcFormSocialAccountListItemClass": "kcFormSocialAccountListItemClass-cls",
+    "kcFormSocialAccountListButtonDisabledClass": "kcFormSocialAccountListButtonDisabledClass-cls",
+    "kcFormSocialAccountListButtonClass": "kcFormSocialAccountListButtonClass-cls",
+    "kcFormSocialAccountNameClass": "kcFormSocialAccountNameClass-cls",
+    "meta": "viewport==width=device-width referrer==no-referrer",
+    "stylesCommon": "vendor/patternfly-v5/patternfly.min.css vendor/patternfly-v5/patternfly-addons.css",
+    "styles": "css/styles.css",
+    "scripts": ""
+   },
+   "msg": {
+    "$method": {
+     "$echo": true
+    }
+   },
+   "kcSanitize": {
+    "$method": {
+     "$echo": true
+    }
+   },
+   "lang": "en",
+   "pageId": "login",
+   "darkMode": true,
+   "realm": {
+    "displayName": "Acme <Corp>",
+    "displayNameHtml": "<b>Acme</b>",
+    "internationalizationEnabled": false,
+    "loginWithEmailAllowed": true,
+    "registrationEmailAsUsername": false,
+    "password": true,
+    "registrationAllowed": true,
+    "resetPasswordAllowed": true,
+    "rememberMe": true
+   },
+   "url": {
+    "resourcesPath": "/resources/abc/login/keycloak.v2",
+    "resourcesCommonPath": "/resources/abc/common/keycloak",
+    "ssoLoginInOtherTabsUrl": "http://localhost:8080/realms/acme/login-actions/switch?x=\"1\"&y=</script>",
+    "loginAction": "http://localhost:8080/realms/acme/login-actions/authenticate?session_code=a&b=c",
+    "loginRestartFlowUrl": "/realms/acme/login-actions/restart?client_id=app&tab_id=t",
+    "loginResetCredentialsUrl": "/realms/acme/login-actions/reset-credentials"
+   },
+   "auth": {
+    "showUsername": {
+     "$method": {
+      "": false
+     }
+    },
+    "showResetCredentials": {
+     "$method": {
+      "": false
+     }
+    },
+    "showTryAnotherWayLink": {
+     "$method": {
+      "": false
+     }
+    },
+    "attemptedUsername": "alice<script>"
+   },
+   "messagesPerField": {
+    "get": {
+     "$method": {
+      "username": "Invalid username.",
+      "*": ""
+     }
+    },
+    "existsError": {
+     "$method": {
+      "username,password": true,
+      "*": false
+     }
+    },
+    "getFirstError": {
+     "$method": {
+      "username,password": "Invalid username or password."
+     }
+    }
+   },
+   "locale": {
+    "currentLanguageTag": "de",
+    "rtl": false,
+    "supported": [
+     {
+      "label": "English",
+      "url": "/x?kc_locale=en",
+      "languageTag": "en"
+     },
+     {
+      "label": "Deutsch",
+      "url": "/x?kc_locale=de",
+      "languageTag": "de"
+     },
+     {
+      "label": "Español",
+      "url": "/x?kc_locale=es",
+      "languageTag": "es"
+     },
+     {
+      "label": "日本語",
+      "url": "/x?kc_locale=ja",
+      "languageTag": "ja"
+     }
+    ]
+   },
+   "enableWebAuthnConditionalUI": true,
+   "isUserIdentified": "false",
+   "challenge": "abc\"</script>",
+   "userVerification": "preferred",
+   "rpId": "localhost",
+   "createTimeout": 0,
+   "authenticators": {
+    "authenticators": [
+     {
+      "credentialId": "c1&"
+     },
+     {
+      "credentialId": "c2"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "passkeys-no-authenticators",
+  "template": "driver.ftl",
+  "dir": "tests/keycloak-themes/base/login",
+  "source": "<#import \"passkeys.ftl\" as passkeys><@passkeys.conditionalUIData/>",
+  "model": {
+   "properties": {
+    "kcHtmlClass": "kcHtmlClass-cls",
+    "kcBodyClass": "kcBodyClass-cls",
+    "kcLogin": "kcLogin-cls",
+    "kcLoginContainer": "kcLoginContainer-cls",
+    "kcLoginMain": "kcLoginMain-cls",
+    "kcLoginMainHeader": "kcLoginMainHeader-cls",
+    "kcLoginMainTitle": "kcLoginMainTitle-cls",
+    "kcLoginMainHeaderUtilities": "kcLoginMainHeaderUtilities-cls",
+    "kcInputClass": "pf-v5-c-form-control \"q\"&",
+    "kcFormControlUtilClass": "kcFormControlUtilClass-cls",
+    "kcFormControlToggleIcon": "kcFormControlToggleIcon-cls",
+    "kcLoginMainBody": "kcLoginMainBody-cls",
+    "kcContentWrapperClass": "kcContentWrapperClass-cls",
+    "kcLabelWrapperClass": "kcLabelWrapperClass-cls",
+    "kcInputHelperTextItemTextClass": "kcInputHelperTextItemTextClass-cls",
+    "kcInputRequiredClass": "kcInputRequiredClass-cls",
+    "kcFormClass": "kcFormClass-cls",
+    "kcAlertClass": "kcAlertClass-cls",
+    "kcAlertIconClass": "kcAlertIconClass-cls",
+    "kcFeedbackSuccessIcon": "kcFeedbackSuccessIcon-cls",
+    "kcFeedbackWarningIcon": "kcFeedbackWarningIcon-cls",
+    "kcFeedbackErrorIcon": "kcFeedbackErrorIcon-cls",
+    "kcFeedbackInfoIcon": "kcFeedbackInfoIcon-cls",
+    "kcAlertTitleClass": "kcAlertTitleClass-cls",
+    "kcButtonSecondaryClass": "kcButtonSecondaryClass-cls",
+    "kcButtonBlockClass": "kcButtonBlockClass-cls",
+    "kcMarginTopClass": "kcMarginTopClass-cls",
+    "kcLoginMainFooter": "kcLoginMainFooter-cls",
+    "kcLoginMainFooterBand": "kcLoginMainFooterBand-cls",
+    "kcLoginMainFooterBandItem": "kcLoginMainFooterBandItem-cls",
+    "kcInputGroup": "kcInputGroup-cls",
+    "kcInputGroupItemClass": "kcInputGroupItemClass-cls",
+    "kcFill": "kcFill-cls",
+    "kcFormReadOnlyClass": "kcFormReadOnlyClass-cls",
+    "kcFormPasswordVisibilityButtonClass": "kcFormPasswordVisibilityButtonClass-cls",
+    "kcDarkModeClass": "kcDarkModeClass-cls",
+    "kcFormGroupClass": "kcFormGroupClass-cls",
+    "kcFormGroupLabelClass": "kcFormGroupLabelClass-cls",
+    "kcFormLabelClass": "kcFormLabelClass-cls",
+    "kcFormLabelTextClass": "kcFormLabelTextClass-cls",
+    "kcFormHelperTextClass": "kcFormHelperTextClass-cls",
+    "kcInputHelperTextClass": "kcInputHelperTextClass-cls",
+    "kcInputHelperTextItemClass": "kcInputHelperTextItemClass-cls",
+    "kcError": "kcError-cls",
+    "kcInputErrorMessageClass": "kcInputErrorMessageClass-cls",
+    "kcInputErrorIconStatusClass": "kcInputErrorIconStatusClass-cls",
+    "kcInputErrorIconClass": "kcInputErrorIconClass-cls",
+    "kcFormPasswordVisibilityIconShow": "kcFormPasswordVisibilityIconShow-cls",
+    "kcFormPasswordVisibilityIconHide": "kcFormPasswordVisibilityIconHide-cls",
+    "kcCodeClipboardCopyClass": "kcCodeClipboardCopyClass-cls",
+    "kcCodeClipboardCopyGroupClass": "kcCodeClipboardCopyGroupClass-cls",
+    "kcAngleDownIconClass": "kcAngleDownIconClass-cls",
+    "kcAngleRightIconClass": "kcAngleRightIconClass-cls",
+    "kcExpandedClass": "kcExpandedClass-cls",
+    "kcCheckIconClass": "kcCheckIconClass-cls",
+    "kcCopyIconClass": "kcCopyIconClass-cls",
+    "kcCodeClipboardCopyContentClass": "kcCodeClipboardCopyContentClass-cls",
+    "kcCheckboxClass": "kcCheckboxClass-cls",
+    "kcCheckboxInputClass": "kcCheckboxInputClass-cls",
+    "kcCheckboxLabelClass": "kcCheckboxLabelClass-cls",
+    "kcCheckboxLabelRequiredClass": "kcCheckboxLabelRequiredClass-cls",
+    "kcFormActionGroupClass": "kcFormActionGroupClass-cls",
+    "kcButtonPrimaryClass": "kcButtonPrimaryClass-cls",
+    "kcLoginMainFooterHelperText": "kcLoginMainFooterHelperText-cls",
+    "kcFormSocialAccountSectionClass": "kcFormSocialAccountSectionClass-cls",
+    "kcFormSocialAccountListClass": "kcFormSocialAccountListClass-cls",
+    "kcFormSocialAccountListGridClass": "kcFormSocialAccountListGridClass-cls",
+    "kcFormSocialAccountGridItem": "kcFormSocialAccountGridItem-cls",
+    "kcFormSocialAccountListItemClass": "kcFormSocialAccountListItemClass-cls",
+    "kcFormSocialAccountListButtonDisabledClass": "kcFormSocialAccountListButtonDisabledClass-cls",
+    "kcFormSocialAccountListButtonClass": "kcFormSocialAccountListButtonClass-cls",
+    "kcFormSocialAccountNameClass": "kcFormSocialAccountNameClass-cls",
+    "meta": "viewport==width=device-width referrer==no-referrer",
+    "stylesCommon": "vendor/patternfly-v5/patternfly.min.css vendor/patternfly-v5/patternfly-addons.css",
+    "styles": "css/styles.css",
+    "scripts": ""
+   },
+   "msg": {
+    "$method": {
+     "$echo": true
+    }
+   },
+   "kcSanitize": {
+    "$method": {
+     "$echo": true
+    }
+   },
+   "lang": "en",
+   "pageId": "login",
+   "darkMode": true,
+   "realm": {
+    "displayName": "Acme <Corp>",
+    "displayNameHtml": "<b>Acme</b>",
+    "internationalizationEnabled": false,
+    "loginWithEmailAllowed": true,
+    "registrationEmailAsUsername": false,
+    "password": true,
+    "registrationAllowed": true,
+    "resetPasswordAllowed": true,
+    "rememberMe": true
+   },
+   "url": {
+    "resourcesPath": "/resources/abc/login/keycloak.v2",
+    "resourcesCommonPath": "/resources/abc/common/keycloak",
+    "ssoLoginInOtherTabsUrl": "http://localhost:8080/realms/acme/login-actions/switch?x=\"1\"&y=</script>",
+    "loginAction": "http://localhost:8080/realms/acme/login-actions/authenticate?session_code=a&b=c",
+    "loginRestartFlowUrl": "/realms/acme/login-actions/restart?client_id=app&tab_id=t",
+    "loginResetCredentialsUrl": "/realms/acme/login-actions/reset-credentials"
+   },
+   "auth": {
+    "showUsername": {
+     "$method": {
+      "": false
+     }
+    },
+    "showResetCredentials": {
+     "$method": {
+      "": false
+     }
+    },
+    "showTryAnotherWayLink": {
+     "$method": {
+      "": false
+     }
+    },
+    "attemptedUsername": "alice<script>"
+   },
+   "messagesPerField": {
+    "get": {
+     "$method": {
+      "username": "Invalid username.",
+      "*": ""
+     }
+    },
+    "existsError": {
+     "$method": {
+      "username,password": true,
+      "*": false
+     }
+    },
+    "getFirstError": {
+     "$method": {
+      "username,password": "Invalid username or password."
+     }
+    }
+   },
+   "locale": {
+    "currentLanguageTag": "de",
+    "rtl": false,
+    "supported": [
+     {
+      "label": "English",
+      "url": "/x?kc_locale=en",
+      "languageTag": "en"
+     },
+     {
+      "label": "Deutsch",
+      "url": "/x?kc_locale=de",
+      "languageTag": "de"
+     },
+     {
+      "label": "Español",
+      "url": "/x?kc_locale=es",
+      "languageTag": "es"
+     },
+     {
+      "label": "日本語",
+      "url": "/x?kc_locale=ja",
+      "languageTag": "ja"
+     }
+    ]
+   },
+   "enableWebAuthnConditionalUI": true,
+   "isUserIdentified": "false",
+   "challenge": "abc\"</script>",
+   "userVerification": "preferred",
+   "rpId": "localhost",
+   "createTimeout": 0
+  }
+ },
+ {
+  "name": "passkeys-disabled",
+  "template": "driver.ftl",
+  "dir": "tests/keycloak-themes/base/login",
+  "source": "<#import \"passkeys.ftl\" as passkeys><@passkeys.conditionalUIData/>",
+  "model": {
+   "properties": {
+    "kcHtmlClass": "kcHtmlClass-cls",
+    "kcBodyClass": "kcBodyClass-cls",
+    "kcLogin": "kcLogin-cls",
+    "kcLoginContainer": "kcLoginContainer-cls",
+    "kcLoginMain": "kcLoginMain-cls",
+    "kcLoginMainHeader": "kcLoginMainHeader-cls",
+    "kcLoginMainTitle": "kcLoginMainTitle-cls",
+    "kcLoginMainHeaderUtilities": "kcLoginMainHeaderUtilities-cls",
+    "kcInputClass": "pf-v5-c-form-control \"q\"&",
+    "kcFormControlUtilClass": "kcFormControlUtilClass-cls",
+    "kcFormControlToggleIcon": "kcFormControlToggleIcon-cls",
+    "kcLoginMainBody": "kcLoginMainBody-cls",
+    "kcContentWrapperClass": "kcContentWrapperClass-cls",
+    "kcLabelWrapperClass": "kcLabelWrapperClass-cls",
+    "kcInputHelperTextItemTextClass": "kcInputHelperTextItemTextClass-cls",
+    "kcInputRequiredClass": "kcInputRequiredClass-cls",
+    "kcFormClass": "kcFormClass-cls",
+    "kcAlertClass": "kcAlertClass-cls",
+    "kcAlertIconClass": "kcAlertIconClass-cls",
+    "kcFeedbackSuccessIcon": "kcFeedbackSuccessIcon-cls",
+    "kcFeedbackWarningIcon": "kcFeedbackWarningIcon-cls",
+    "kcFeedbackErrorIcon": "kcFeedbackErrorIcon-cls",
+    "kcFeedbackInfoIcon": "kcFeedbackInfoIcon-cls",
+    "kcAlertTitleClass": "kcAlertTitleClass-cls",
+    "kcButtonSecondaryClass": "kcButtonSecondaryClass-cls",
+    "kcButtonBlockClass": "kcButtonBlockClass-cls",
+    "kcMarginTopClass": "kcMarginTopClass-cls",
+    "kcLoginMainFooter": "kcLoginMainFooter-cls",
+    "kcLoginMainFooterBand": "kcLoginMainFooterBand-cls",
+    "kcLoginMainFooterBandItem": "kcLoginMainFooterBandItem-cls",
+    "kcInputGroup": "kcInputGroup-cls",
+    "kcInputGroupItemClass": "kcInputGroupItemClass-cls",
+    "kcFill": "kcFill-cls",
+    "kcFormReadOnlyClass": "kcFormReadOnlyClass-cls",
+    "kcFormPasswordVisibilityButtonClass": "kcFormPasswordVisibilityButtonClass-cls",
+    "kcDarkModeClass": "kcDarkModeClass-cls",
+    "kcFormGroupClass": "kcFormGroupClass-cls",
+    "kcFormGroupLabelClass": "kcFormGroupLabelClass-cls",
+    "kcFormLabelClass": "kcFormLabelClass-cls",
+    "kcFormLabelTextClass": "kcFormLabelTextClass-cls",
+    "kcFormHelperTextClass": "kcFormHelperTextClass-cls",
+    "kcInputHelperTextClass": "kcInputHelperTextClass-cls",
+    "kcInputHelperTextItemClass": "kcInputHelperTextItemClass-cls",
+    "kcError": "kcError-cls",
+    "kcInputErrorMessageClass": "kcInputErrorMessageClass-cls",
+    "kcInputErrorIconStatusClass": "kcInputErrorIconStatusClass-cls",
+    "kcInputErrorIconClass": "kcInputErrorIconClass-cls",
+    "kcFormPasswordVisibilityIconShow": "kcFormPasswordVisibilityIconShow-cls",
+    "kcFormPasswordVisibilityIconHide": "kcFormPasswordVisibilityIconHide-cls",
+    "kcCodeClipboardCopyClass": "kcCodeClipboardCopyClass-cls",
+    "kcCodeClipboardCopyGroupClass": "kcCodeClipboardCopyGroupClass-cls",
+    "kcAngleDownIconClass": "kcAngleDownIconClass-cls",
+    "kcAngleRightIconClass": "kcAngleRightIconClass-cls",
+    "kcExpandedClass": "kcExpandedClass-cls",
+    "kcCheckIconClass": "kcCheckIconClass-cls",
+    "kcCopyIconClass": "kcCopyIconClass-cls",
+    "kcCodeClipboardCopyContentClass": "kcCodeClipboardCopyContentClass-cls",
+    "kcCheckboxClass": "kcCheckboxClass-cls",
+    "kcCheckboxInputClass": "kcCheckboxInputClass-cls",
+    "kcCheckboxLabelClass": "kcCheckboxLabelClass-cls",
+    "kcCheckboxLabelRequiredClass": "kcCheckboxLabelRequiredClass-cls",
+    "kcFormActionGroupClass": "kcFormActionGroupClass-cls",
+    "kcButtonPrimaryClass": "kcButtonPrimaryClass-cls",
+    "kcLoginMainFooterHelperText": "kcLoginMainFooterHelperText-cls",
+    "kcFormSocialAccountSectionClass": "kcFormSocialAccountSectionClass-cls",
+    "kcFormSocialAccountListClass": "kcFormSocialAccountListClass-cls",
+    "kcFormSocialAccountListGridClass": "kcFormSocialAccountListGridClass-cls",
+    "kcFormSocialAccountGridItem": "kcFormSocialAccountGridItem-cls",
+    "kcFormSocialAccountListItemClass": "kcFormSocialAccountListItemClass-cls",
+    "kcFormSocialAccountListButtonDisabledClass": "kcFormSocialAccountListButtonDisabledClass-cls",
+    "kcFormSocialAccountListButtonClass": "kcFormSocialAccountListButtonClass-cls",
+    "kcFormSocialAccountNameClass": "kcFormSocialAccountNameClass-cls",
+    "meta": "viewport==width=device-width referrer==no-referrer",
+    "stylesCommon": "vendor/patternfly-v5/patternfly.min.css vendor/patternfly-v5/patternfly-addons.css",
+    "styles": "css/styles.css",
+    "scripts": ""
+   },
+   "msg": {
+    "$method": {
+     "$echo": true
+    }
+   },
+   "kcSanitize": {
+    "$method": {
+     "$echo": true
+    }
+   },
+   "lang": "en",
+   "pageId": "login",
+   "darkMode": true,
+   "realm": {
+    "displayName": "Acme <Corp>",
+    "displayNameHtml": "<b>Acme</b>",
+    "internationalizationEnabled": false,
+    "loginWithEmailAllowed": true,
+    "registrationEmailAsUsername": false,
+    "password": true,
+    "registrationAllowed": true,
+    "resetPasswordAllowed": true,
+    "rememberMe": true
+   },
+   "url": {
+    "resourcesPath": "/resources/abc/login/keycloak.v2",
+    "resourcesCommonPath": "/resources/abc/common/keycloak",
+    "ssoLoginInOtherTabsUrl": "http://localhost:8080/realms/acme/login-actions/switch?x=\"1\"&y=</script>",
+    "loginAction": "http://localhost:8080/realms/acme/login-actions/authenticate?session_code=a&b=c",
+    "loginRestartFlowUrl": "/realms/acme/login-actions/restart?client_id=app&tab_id=t",
+    "loginResetCredentialsUrl": "/realms/acme/login-actions/reset-credentials"
+   },
+   "auth": {
+    "showUsername": {
+     "$method": {
+      "": false
+     }
+    },
+    "showResetCredentials": {
+     "$method": {
+      "": false
+     }
+    },
+    "showTryAnotherWayLink": {
+     "$method": {
+      "": false
+     }
+    },
+    "attemptedUsername": "alice<script>"
+   },
+   "messagesPerField": {
+    "get": {
+     "$method": {
+      "username": "Invalid username.",
+      "*": ""
+     }
+    },
+    "existsError": {
+     "$method": {
+      "username,password": true,
+      "*": false
+     }
+    },
+    "getFirstError": {
+     "$method": {
+      "username,password": "Invalid username or password."
+     }
+    }
+   },
+   "locale": {
+    "currentLanguageTag": "de",
+    "rtl": false,
+    "supported": [
+     {
+      "label": "English",
+      "url": "/x?kc_locale=en",
+      "languageTag": "en"
+     },
+     {
+      "label": "Deutsch",
+      "url": "/x?kc_locale=de",
+      "languageTag": "de"
+     },
+     {
+      "label": "Español",
+      "url": "/x?kc_locale=es",
+      "languageTag": "es"
+     },
+     {
+      "label": "日本語",
+      "url": "/x?kc_locale=ja",
+      "languageTag": "ja"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "passkeys-timeout-number",
+  "template": "driver.ftl",
+  "dir": "tests/keycloak-themes/base/login",
+  "source": "<#import \"passkeys.ftl\" as passkeys><@passkeys.conditionalUIData/>",
+  "model": {
+   "properties": {
+    "kcHtmlClass": "kcHtmlClass-cls",
+    "kcBodyClass": "kcBodyClass-cls",
+    "kcLogin": "kcLogin-cls",
+    "kcLoginContainer": "kcLoginContainer-cls",
+    "kcLoginMain": "kcLoginMain-cls",
+    "kcLoginMainHeader": "kcLoginMainHeader-cls",
+    "kcLoginMainTitle": "kcLoginMainTitle-cls",
+    "kcLoginMainHeaderUtilities": "kcLoginMainHeaderUtilities-cls",
+    "kcInputClass": "pf-v5-c-form-control \"q\"&",
+    "kcFormControlUtilClass": "kcFormControlUtilClass-cls",
+    "kcFormControlToggleIcon": "kcFormControlToggleIcon-cls",
+    "kcLoginMainBody": "kcLoginMainBody-cls",
+    "kcContentWrapperClass": "kcContentWrapperClass-cls",
+    "kcLabelWrapperClass": "kcLabelWrapperClass-cls",
+    "kcInputHelperTextItemTextClass": "kcInputHelperTextItemTextClass-cls",
+    "kcInputRequiredClass": "kcInputRequiredClass-cls",
+    "kcFormClass": "kcFormClass-cls",
+    "kcAlertClass": "kcAlertClass-cls",
+    "kcAlertIconClass": "kcAlertIconClass-cls",
+    "kcFeedbackSuccessIcon": "kcFeedbackSuccessIcon-cls",
+    "kcFeedbackWarningIcon": "kcFeedbackWarningIcon-cls",
+    "kcFeedbackErrorIcon": "kcFeedbackErrorIcon-cls",
+    "kcFeedbackInfoIcon": "kcFeedbackInfoIcon-cls",
+    "kcAlertTitleClass": "kcAlertTitleClass-cls",
+    "kcButtonSecondaryClass": "kcButtonSecondaryClass-cls",
+    "kcButtonBlockClass": "kcButtonBlockClass-cls",
+    "kcMarginTopClass": "kcMarginTopClass-cls",
+    "kcLoginMainFooter": "kcLoginMainFooter-cls",
+    "kcLoginMainFooterBand": "kcLoginMainFooterBand-cls",
+    "kcLoginMainFooterBandItem": "kcLoginMainFooterBandItem-cls",
+    "kcInputGroup": "kcInputGroup-cls",
+    "kcInputGroupItemClass": "kcInputGroupItemClass-cls",
+    "kcFill": "kcFill-cls",
+    "kcFormReadOnlyClass": "kcFormReadOnlyClass-cls",
+    "kcFormPasswordVisibilityButtonClass": "kcFormPasswordVisibilityButtonClass-cls",
+    "kcDarkModeClass": "kcDarkModeClass-cls",
+    "kcFormGroupClass": "kcFormGroupClass-cls",
+    "kcFormGroupLabelClass": "kcFormGroupLabelClass-cls",
+    "kcFormLabelClass": "kcFormLabelClass-cls",
+    "kcFormLabelTextClass": "kcFormLabelTextClass-cls",
+    "kcFormHelperTextClass": "kcFormHelperTextClass-cls",
+    "kcInputHelperTextClass": "kcInputHelperTextClass-cls",
+    "kcInputHelperTextItemClass": "kcInputHelperTextItemClass-cls",
+    "kcError": "kcError-cls",
+    "kcInputErrorMessageClass": "kcInputErrorMessageClass-cls",
+    "kcInputErrorIconStatusClass": "kcInputErrorIconStatusClass-cls",
+    "kcInputErrorIconClass": "kcInputErrorIconClass-cls",
+    "kcFormPasswordVisibilityIconShow": "kcFormPasswordVisibilityIconShow-cls",
+    "kcFormPasswordVisibilityIconHide": "kcFormPasswordVisibilityIconHide-cls",
+    "kcCodeClipboardCopyClass": "kcCodeClipboardCopyClass-cls",
+    "kcCodeClipboardCopyGroupClass": "kcCodeClipboardCopyGroupClass-cls",
+    "kcAngleDownIconClass": "kcAngleDownIconClass-cls",
+    "kcAngleRightIconClass": "kcAngleRightIconClass-cls",
+    "kcExpandedClass": "kcExpandedClass-cls",
+    "kcCheckIconClass": "kcCheckIconClass-cls",
+    "kcCopyIconClass": "kcCopyIconClass-cls",
+    "kcCodeClipboardCopyContentClass": "kcCodeClipboardCopyContentClass-cls",
+    "kcCheckboxClass": "kcCheckboxClass-cls",
+    "kcCheckboxInputClass": "kcCheckboxInputClass-cls",
+    "kcCheckboxLabelClass": "kcCheckboxLabelClass-cls",
+    "kcCheckboxLabelRequiredClass": "kcCheckboxLabelRequiredClass-cls",
+    "kcFormActionGroupClass": "kcFormActionGroupClass-cls",
+    "kcButtonPrimaryClass": "kcButtonPrimaryClass-cls",
+    "kcLoginMainFooterHelperText": "kcLoginMainFooterHelperText-cls",
+    "kcFormSocialAccountSectionClass": "kcFormSocialAccountSectionClass-cls",
+    "kcFormSocialAccountListClass": "kcFormSocialAccountListClass-cls",
+    "kcFormSocialAccountListGridClass": "kcFormSocialAccountListGridClass-cls",
+    "kcFormSocialAccountGridItem": "kcFormSocialAccountGridItem-cls",
+    "kcFormSocialAccountListItemClass": "kcFormSocialAccountListItemClass-cls",
+    "kcFormSocialAccountListButtonDisabledClass": "kcFormSocialAccountListButtonDisabledClass-cls",
+    "kcFormSocialAccountListButtonClass": "kcFormSocialAccountListButtonClass-cls",
+    "kcFormSocialAccountNameClass": "kcFormSocialAccountNameClass-cls",
+    "meta": "viewport==width=device-width referrer==no-referrer",
+    "stylesCommon": "vendor/patternfly-v5/patternfly.min.css vendor/patternfly-v5/patternfly-addons.css",
+    "styles": "css/styles.css",
+    "scripts": ""
+   },
+   "msg": {
+    "$method": {
+     "$echo": true
+    }
+   },
+   "kcSanitize": {
+    "$method": {
+     "$echo": true
+    }
+   },
+   "lang": "en",
+   "pageId": "login",
+   "darkMode": true,
+   "realm": {
+    "displayName": "Acme <Corp>",
+    "displayNameHtml": "<b>Acme</b>",
+    "internationalizationEnabled": false,
+    "loginWithEmailAllowed": true,
+    "registrationEmailAsUsername": false,
+    "password": true,
+    "registrationAllowed": true,
+    "resetPasswordAllowed": true,
+    "rememberMe": true
+   },
+   "url": {
+    "resourcesPath": "/resources/abc/login/keycloak.v2",
+    "resourcesCommonPath": "/resources/abc/common/keycloak",
+    "ssoLoginInOtherTabsUrl": "http://localhost:8080/realms/acme/login-actions/switch?x=\"1\"&y=</script>",
+    "loginAction": "http://localhost:8080/realms/acme/login-actions/authenticate?session_code=a&b=c",
+    "loginRestartFlowUrl": "/realms/acme/login-actions/restart?client_id=app&tab_id=t",
+    "loginResetCredentialsUrl": "/realms/acme/login-actions/reset-credentials"
+   },
+   "auth": {
+    "showUsername": {
+     "$method": {
+      "": false
+     }
+    },
+    "showResetCredentials": {
+     "$method": {
+      "": false
+     }
+    },
+    "showTryAnotherWayLink": {
+     "$method": {
+      "": false
+     }
+    },
+    "attemptedUsername": "alice<script>"
+   },
+   "messagesPerField": {
+    "get": {
+     "$method": {
+      "username": "Invalid username.",
+      "*": ""
+     }
+    },
+    "existsError": {
+     "$method": {
+      "username,password": true,
+      "*": false
+     }
+    },
+    "getFirstError": {
+     "$method": {
+      "username,password": "Invalid username or password."
+     }
+    }
+   },
+   "locale": {
+    "currentLanguageTag": "de",
+    "rtl": false,
+    "supported": [
+     {
+      "label": "English",
+      "url": "/x?kc_locale=en",
+      "languageTag": "en"
+     },
+     {
+      "label": "Deutsch",
+      "url": "/x?kc_locale=de",
+      "languageTag": "de"
+     },
+     {
+      "label": "Español",
+      "url": "/x?kc_locale=es",
+      "languageTag": "es"
+     },
+     {
+      "label": "日本語",
+      "url": "/x?kc_locale=ja",
+      "languageTag": "ja"
+     }
+    ]
+   },
+   "enableWebAuthnConditionalUI": true,
+   "isUserIdentified": "false",
+   "challenge": "abc\"</script>",
+   "userVerification": "preferred",
+   "rpId": "localhost",
+   "createTimeout": 1234567,
+   "authenticators": {
+    "authenticators": [
+     {
+      "credentialId": "c1&"
+     },
+     {
+      "credentialId": "c2"
+     }
+    ]
+   }
+  }
+ }
+]

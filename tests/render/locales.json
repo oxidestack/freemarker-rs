@@ -1,0 +1,1315 @@
+[
+ {
+  "name": "numbers-ar",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"ar\">\n${.locale} ${.lang}\n${1234567} ${-1234567.891} ${0.5} ${n} ${d} ${l} ${big} ${1234567.8915}\n${(-1234567.891)?string.currency} ${0.256?string.percent} ${(-0.256)?string.percent} ${12?string.number}\n${1234567.891?string(\"#,##0.00\")} ${(-1234.5)?string(\"0.###E0\")} ${0.000123?string(\"##0.##E0\")}\n${2.5?string(\"0;;roundingMode=halfUp\")} ${(-1234.5)?string(\",##0.0;; decimalSeparator='|' groupingSeparator=_\")}\n${1234.5?string(\"0.0#;; multiplier=100, minusSign='~'\")} ${(-1)?string(\"0;; minusSign='~'\")}\n#{1234.5678; m2M3} #{-0.5} #{d}\n${\"NaN\"?number} ${\"INF\"?number} ${\"-INF\"?number} ${\"NaN\"?number?c} ${1234567.891?c}\n<#setting number_format=\"0.00\">${-1234.5} <#setting number_format=\",##0.##\">${1234567.891}\n<#setting number_format=\"percent\">${0.5} <#setting number_format=\"currency\">${1.5} <#setting number_format=\"c\">${1234.5}\n${\"title i I \\x0130 \\x0131\"?upper_case} ${\"TITLE I I\\x0307 \\x0130 J\\x0301\"?lower_case} ${\"i\"?c_upper_case}\n",
+  "model": {
+   "n": 1234567,
+   "d": -9876.54321,
+   "l": 9007199254740993,
+   "big": 123456789012345678901234567890
+  }
+ },
+ {
+  "name": "numbers-az",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"az\">\n${.locale} ${.lang}\n${1234567} ${-1234567.891} ${0.5} ${n} ${d} ${l} ${big} ${1234567.8915}\n${(-1234567.891)?string.currency} ${0.256?string.percent} ${(-0.256)?string.percent} ${12?string.number}\n${1234567.891?string(\"#,##0.00\")} ${(-1234.5)?string(\"0.###E0\")} ${0.000123?string(\"##0.##E0\")}\n${2.5?string(\"0;;roundingMode=halfUp\")} ${(-1234.5)?string(\",##0.0;; decimalSeparator='|' groupingSeparator=_\")}\n${1234.5?string(\"0.0#;; multiplier=100, minusSign='~'\")} ${(-1)?string(\"0;; minusSign='~'\")}\n#{1234.5678; m2M3} #{-0.5} #{d}\n${\"NaN\"?number} ${\"INF\"?number} ${\"-INF\"?number} ${\"NaN\"?number?c} ${1234567.891?c}\n<#setting number_format=\"0.00\">${-1234.5} <#setting number_format=\",##0.##\">${1234567.891}\n<#setting number_format=\"percent\">${0.5} <#setting number_format=\"currency\">${1.5} <#setting number_format=\"c\">${1234.5}\n${\"title i I \\x0130 \\x0131\"?upper_case} ${\"TITLE I I\\x0307 \\x0130 J\\x0301\"?lower_case} ${\"i\"?c_upper_case}\n",
+  "model": {
+   "n": 1234567,
+   "d": -9876.54321,
+   "l": 9007199254740993,
+   "big": 123456789012345678901234567890
+  }
+ },
+ {
+  "name": "numbers-ca",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"ca\">\n${.locale} ${.lang}\n${1234567} ${-1234567.891} ${0.5} ${n} ${d} ${l} ${big} ${1234567.8915}\n${(-1234567.891)?string.currency} ${0.256?string.percent} ${(-0.256)?string.percent} ${12?string.number}\n${1234567.891?string(\"#,##0.00\")} ${(-1234.5)?string(\"0.###E0\")} ${0.000123?string(\"##0.##E0\")}\n${2.5?string(\"0;;roundingMode=halfUp\")} ${(-1234.5)?string(\",##0.0;; decimalSeparator='|' groupingSeparator=_\")}\n${1234.5?string(\"0.0#;; multiplier=100, minusSign='~'\")} ${(-1)?string(\"0;; minusSign='~'\")}\n#{1234.5678; m2M3} #{-0.5} #{d}\n${\"NaN\"?number} ${\"INF\"?number} ${\"-INF\"?number} ${\"NaN\"?number?c} ${1234567.891?c}\n<#setting number_format=\"0.00\">${-1234.5} <#setting number_format=\",##0.##\">${1234567.891}\n<#setting number_format=\"percent\">${0.5} <#setting number_format=\"currency\">${1.5} <#setting number_format=\"c\">${1234.5}\n${\"title i I \\x0130 \\x0131\"?upper_case} ${\"TITLE I I\\x0307 \\x0130 J\\x0301\"?lower_case} ${\"i\"?c_upper_case}\n",
+  "model": {
+   "n": 1234567,
+   "d": -9876.54321,
+   "l": 9007199254740993,
+   "big": 123456789012345678901234567890
+  }
+ },
+ {
+  "name": "numbers-cs",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"cs\">\n${.locale} ${.lang}\n${1234567} ${-1234567.891} ${0.5} ${n} ${d} ${l} ${big} ${1234567.8915}\n${(-1234567.891)?string.currency} ${0.256?string.percent} ${(-0.256)?string.percent} ${12?string.number}\n${1234567.891?string(\"#,##0.00\")} ${(-1234.5)?string(\"0.###E0\")} ${0.000123?string(\"##0.##E0\")}\n${2.5?string(\"0;;roundingMode=halfUp\")} ${(-1234.5)?string(\",##0.0;; decimalSeparator='|' groupingSeparator=_\")}\n${1234.5?string(\"0.0#;; multiplier=100, minusSign='~'\")} ${(-1)?string(\"0;; minusSign='~'\")}\n#{1234.5678; m2M3} #{-0.5} #{d}\n${\"NaN\"?number} ${\"INF\"?number} ${\"-INF\"?number} ${\"NaN\"?number?c} ${1234567.891?c}\n<#setting number_format=\"0.00\">${-1234.5} <#setting number_format=\",##0.##\">${1234567.891}\n<#setting number_format=\"percent\">${0.5} <#setting number_format=\"currency\">${1.5} <#setting number_format=\"c\">${1234.5}\n${\"title i I \\x0130 \\x0131\"?upper_case} ${\"TITLE I I\\x0307 \\x0130 J\\x0301\"?lower_case} ${\"i\"?c_upper_case}\n",
+  "model": {
+   "n": 1234567,
+   "d": -9876.54321,
+   "l": 9007199254740993,
+   "big": 123456789012345678901234567890
+  }
+ },
+ {
+  "name": "numbers-da",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"da\">\n${.locale} ${.lang}\n${1234567} ${-1234567.891} ${0.5} ${n} ${d} ${l} ${big} ${1234567.8915}\n${(-1234567.891)?string.currency} ${0.256?string.percent} ${(-0.256)?string.percent} ${12?string.number}\n${1234567.891?string(\"#,##0.00\")} ${(-1234.5)?string(\"0.###E0\")} ${0.000123?string(\"##0.##E0\")}\n${2.5?string(\"0;;roundingMode=halfUp\")} ${(-1234.5)?string(\",##0.0;; decimalSeparator='|' groupingSeparator=_\")}\n${1234.5?string(\"0.0#;; multiplier=100, minusSign='~'\")} ${(-1)?string(\"0;; minusSign='~'\")}\n#{1234.5678; m2M3} #{-0.5} #{d}\n${\"NaN\"?number} ${\"INF\"?number} ${\"-INF\"?number} ${\"NaN\"?number?c} ${1234567.891?c}\n<#setting number_format=\"0.00\">${-1234.5} <#setting number_format=\",##0.##\">${1234567.891}\n<#setting number_format=\"percent\">${0.5} <#setting number_format=\"currency\">${1.5} <#setting number_format=\"c\">${1234.5}\n${\"title i I \\x0130 \\x0131\"?upper_case} ${\"TITLE I I\\x0307 \\x0130 J\\x0301\"?lower_case} ${\"i\"?c_upper_case}\n",
+  "model": {
+   "n": 1234567,
+   "d": -9876.54321,
+   "l": 9007199254740993,
+   "big": 123456789012345678901234567890
+  }
+ },
+ {
+  "name": "numbers-de",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"de\">\n${.locale} ${.lang}\n${1234567} ${-1234567.891} ${0.5} ${n} ${d} ${l} ${big} ${1234567.8915}\n${(-1234567.891)?string.currency} ${0.256?string.percent} ${(-0.256)?string.percent} ${12?string.number}\n${1234567.891?string(\"#,##0.00\")} ${(-1234.5)?string(\"0.###E0\")} ${0.000123?string(\"##0.##E0\")}\n${2.5?string(\"0;;roundingMode=halfUp\")} ${(-1234.5)?string(\",##0.0;; decimalSeparator='|' groupingSeparator=_\")}\n${1234.5?string(\"0.0#;; multiplier=100, minusSign='~'\")} ${(-1)?string(\"0;; minusSign='~'\")}\n#{1234.5678; m2M3} #{-0.5} #{d}\n${\"NaN\"?number} ${\"INF\"?number} ${\"-INF\"?number} ${\"NaN\"?number?c} ${1234567.891?c}\n<#setting number_format=\"0.00\">${-1234.5} <#setting number_format=\",##0.##\">${1234567.891}\n<#setting number_format=\"percent\">${0.5} <#setting number_format=\"currency\">${1.5} <#setting number_format=\"c\">${1234.5}\n${\"title i I \\x0130 \\x0131\"?upper_case} ${\"TITLE I I\\x0307 \\x0130 J\\x0301\"?lower_case} ${\"i\"?c_upper_case}\n",
+  "model": {
+   "n": 1234567,
+   "d": -9876.54321,
+   "l": 9007199254740993,
+   "big": 123456789012345678901234567890
+  }
+ },
+ {
+  "name": "numbers-el",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"el\">\n${.locale} ${.lang}\n${1234567} ${-1234567.891} ${0.5} ${n} ${d} ${l} ${big} ${1234567.8915}\n${(-1234567.891)?string.currency} ${0.256?string.percent} ${(-0.256)?string.percent} ${12?string.number}\n${1234567.891?string(\"#,##0.00\")} ${(-1234.5)?string(\"0.###E0\")} ${0.000123?string(\"##0.##E0\")}\n${2.5?string(\"0;;roundingMode=halfUp\")} ${(-1234.5)?string(\",##0.0;; decimalSeparator='|' groupingSeparator=_\")}\n${1234.5?string(\"0.0#;; multiplier=100, minusSign='~'\")} ${(-1)?string(\"0;; minusSign='~'\")}\n#{1234.5678; m2M3} #{-0.5} #{d}\n${\"NaN\"?number} ${\"INF\"?number} ${\"-INF\"?number} ${\"NaN\"?number?c} ${1234567.891?c}\n<#setting number_format=\"0.00\">${-1234.5} <#setting number_format=\",##0.##\">${1234567.891}\n<#setting number_format=\"percent\">${0.5} <#setting number_format=\"currency\">${1.5} <#setting number_format=\"c\">${1234.5}\n${\"title i I \\x0130 \\x0131\"?upper_case} ${\"TITLE I I\\x0307 \\x0130 J\\x0301\"?lower_case} ${\"i\"?c_upper_case}\n",
+  "model": {
+   "n": 1234567,
+   "d": -9876.54321,
+   "l": 9007199254740993,
+   "big": 123456789012345678901234567890
+  }
+ },
+ {
+  "name": "numbers-en",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"en\">\n${.locale} ${.lang}\n${1234567} ${-1234567.891} ${0.5} ${n} ${d} ${l} ${big} ${1234567.8915}\n${(-1234567.891)?string.currency} ${0.256?string.percent} ${(-0.256)?string.percent} ${12?string.number}\n${1234567.891?string(\"#,##0.00\")} ${(-1234.5)?string(\"0.###E0\")} ${0.000123?string(\"##0.##E0\")}\n${2.5?string(\"0;;roundingMode=halfUp\")} ${(-1234.5)?string(\",##0.0;; decimalSeparator='|' groupingSeparator=_\")}\n${1234.5?string(\"0.0#;; multiplier=100, minusSign='~'\")} ${(-1)?string(\"0;; minusSign='~'\")}\n#{1234.5678; m2M3} #{-0.5} #{d}\n${\"NaN\"?number} ${\"INF\"?number} ${\"-INF\"?number} ${\"NaN\"?number?c} ${1234567.891?c}\n<#setting number_format=\"0.00\">${-1234.5} <#setting number_format=\",##0.##\">${1234567.891}\n<#setting number_format=\"percent\">${0.5} <#setting number_format=\"currency\">${1.5} <#setting number_format=\"c\">${1234.5}\n${\"title i I \\x0130 \\x0131\"?upper_case} ${\"TITLE I I\\x0307 \\x0130 J\\x0301\"?lower_case} ${\"i\"?c_upper_case}\n",
+  "model": {
+   "n": 1234567,
+   "d": -9876.54321,
+   "l": 9007199254740993,
+   "big": 123456789012345678901234567890
+  }
+ },
+ {
+  "name": "numbers-es",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"es\">\n${.locale} ${.lang}\n${1234567} ${-1234567.891} ${0.5} ${n} ${d} ${l} ${big} ${1234567.8915}\n${(-1234567.891)?string.currency} ${0.256?string.percent} ${(-0.256)?string.percent} ${12?string.number}\n${1234567.891?string(\"#,##0.00\")} ${(-1234.5)?string(\"0.###E0\")} ${0.000123?string(\"##0.##E0\")}\n${2.5?string(\"0;;roundingMode=halfUp\")} ${(-1234.5)?string(\",##0.0;; decimalSeparator='|' groupingSeparator=_\")}\n${1234.5?string(\"0.0#;; multiplier=100, minusSign='~'\")} ${(-1)?string(\"0;; minusSign='~'\")}\n#{1234.5678; m2M3} #{-0.5} #{d}\n${\"NaN\"?number} ${\"INF\"?number} ${\"-INF\"?number} ${\"NaN\"?number?c} ${1234567.891?c}\n<#setting number_format=\"0.00\">${-1234.5} <#setting number_format=\",##0.##\">${1234567.891}\n<#setting number_format=\"percent\">${0.5} <#setting number_format=\"currency\">${1.5} <#setting number_format=\"c\">${1234.5}\n${\"title i I \\x0130 \\x0131\"?upper_case} ${\"TITLE I I\\x0307 \\x0130 J\\x0301\"?lower_case} ${\"i\"?c_upper_case}\n",
+  "model": {
+   "n": 1234567,
+   "d": -9876.54321,
+   "l": 9007199254740993,
+   "big": 123456789012345678901234567890
+  }
+ },
+ {
+  "name": "numbers-eu",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"eu\">\n${.locale} ${.lang}\n${1234567} ${-1234567.891} ${0.5} ${n} ${d} ${l} ${big} ${1234567.8915}\n${(-1234567.891)?string.currency} ${0.256?string.percent} ${(-0.256)?string.percent} ${12?string.number}\n${1234567.891?string(\"#,##0.00\")} ${(-1234.5)?string(\"0.###E0\")} ${0.000123?string(\"##0.##E0\")}\n${2.5?string(\"0;;roundingMode=halfUp\")} ${(-1234.5)?string(\",##0.0;; decimalSeparator='|' groupingSeparator=_\")}\n${1234.5?string(\"0.0#;; multiplier=100, minusSign='~'\")} ${(-1)?string(\"0;; minusSign='~'\")}\n#{1234.5678; m2M3} #{-0.5} #{d}\n${\"NaN\"?number} ${\"INF\"?number} ${\"-INF\"?number} ${\"NaN\"?number?c} ${1234567.891?c}\n<#setting number_format=\"0.00\">${-1234.5} <#setting number_format=\",##0.##\">${1234567.891}\n<#setting number_format=\"percent\">${0.5} <#setting number_format=\"currency\">${1.5} <#setting number_format=\"c\">${1234.5}\n${\"title i I \\x0130 \\x0131\"?upper_case} ${\"TITLE I I\\x0307 \\x0130 J\\x0301\"?lower_case} ${\"i\"?c_upper_case}\n",
+  "model": {
+   "n": 1234567,
+   "d": -9876.54321,
+   "l": 9007199254740993,
+   "big": 123456789012345678901234567890
+  }
+ },
+ {
+  "name": "numbers-fa",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"fa\">\n${.locale} ${.lang}\n${1234567} ${-1234567.891} ${0.5} ${n} ${d} ${l} ${big} ${1234567.8915}\n${(-1234567.891)?string.currency} ${0.256?string.percent} ${(-0.256)?string.percent} ${12?string.number}\n${1234567.891?string(\"#,##0.00\")} ${(-1234.5)?string(\"0.###E0\")} ${0.000123?string(\"##0.##E0\")}\n${2.5?string(\"0;;roundingMode=halfUp\")} ${(-1234.5)?string(\",##0.0;; decimalSeparator='|' groupingSeparator=_\")}\n${1234.5?string(\"0.0#;; multiplier=100, minusSign='~'\")} ${(-1)?string(\"0;; minusSign='~'\")}\n#{1234.5678; m2M3} #{-0.5} #{d}\n${\"NaN\"?number} ${\"INF\"?number} ${\"-INF\"?number} ${\"NaN\"?number?c} ${1234567.891?c}\n<#setting number_format=\"0.00\">${-1234.5} <#setting number_format=\",##0.##\">${1234567.891}\n<#setting number_format=\"percent\">${0.5} <#setting number_format=\"currency\">${1.5} <#setting number_format=\"c\">${1234.5}\n${\"title i I \\x0130 \\x0131\"?upper_case} ${\"TITLE I I\\x0307 \\x0130 J\\x0301\"?lower_case} ${\"i\"?c_upper_case}\n",
+  "model": {
+   "n": 1234567,
+   "d": -9876.54321,
+   "l": 9007199254740993,
+   "big": 123456789012345678901234567890
+  }
+ },
+ {
+  "name": "numbers-fr",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"fr\">\n${.locale} ${.lang}\n${1234567} ${-1234567.891} ${0.5} ${n} ${d} ${l} ${big} ${1234567.8915}\n${(-1234567.891)?string.currency} ${0.256?string.percent} ${(-0.256)?string.percent} ${12?string.number}\n${1234567.891?string(\"#,##0.00\")} ${(-1234.5)?string(\"0.###E0\")} ${0.000123?string(\"##0.##E0\")}\n${2.5?string(\"0;;roundingMode=halfUp\")} ${(-1234.5)?string(\",##0.0;; decimalSeparator='|' groupingSeparator=_\")}\n${1234.5?string(\"0.0#;; multiplier=100, minusSign='~'\")} ${(-1)?string(\"0;; minusSign='~'\")}\n#{1234.5678; m2M3} #{-0.5} #{d}\n${\"NaN\"?number} ${\"INF\"?number} ${\"-INF\"?number} ${\"NaN\"?number?c} ${1234567.891?c}\n<#setting number_format=\"0.00\">${-1234.5} <#setting number_format=\",##0.##\">${1234567.891}\n<#setting number_format=\"percent\">${0.5} <#setting number_format=\"currency\">${1.5} <#setting number_format=\"c\">${1234.5}\n${\"title i I \\x0130 \\x0131\"?upper_case} ${\"TITLE I I\\x0307 \\x0130 J\\x0301\"?lower_case} ${\"i\"?c_upper_case}\n",
+  "model": {
+   "n": 1234567,
+   "d": -9876.54321,
+   "l": 9007199254740993,
+   "big": 123456789012345678901234567890
+  }
+ },
+ {
+  "name": "numbers-fi",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"fi\">\n${.locale} ${.lang}\n${1234567} ${-1234567.891} ${0.5} ${n} ${d} ${l} ${big} ${1234567.8915}\n${(-1234567.891)?string.currency} ${0.256?string.percent} ${(-0.256)?string.percent} ${12?string.number}\n${1234567.891?string(\"#,##0.00\")} ${(-1234.5)?string(\"0.###E0\")} ${0.000123?string(\"##0.##E0\")}\n${2.5?string(\"0;;roundingMode=halfUp\")} ${(-1234.5)?string(\",##0.0;; decimalSeparator='|' groupingSeparator=_\")}\n${1234.5?string(\"0.0#;; multiplier=100, minusSign='~'\")} ${(-1)?string(\"0;; minusSign='~'\")}\n#{1234.5678; m2M3} #{-0.5} #{d}\n${\"NaN\"?number} ${\"INF\"?number} ${\"-INF\"?number} ${\"NaN\"?number?c} ${1234567.891?c}\n<#setting number_format=\"0.00\">${-1234.5} <#setting number_format=\",##0.##\">${1234567.891}\n<#setting number_format=\"percent\">${0.5} <#setting number_format=\"currency\">${1.5} <#setting number_format=\"c\">${1234.5}\n${\"title i I \\x0130 \\x0131\"?upper_case} ${\"TITLE I I\\x0307 \\x0130 J\\x0301\"?lower_case} ${\"i\"?c_upper_case}\n",
+  "model": {
+   "n": 1234567,
+   "d": -9876.54321,
+   "l": 9007199254740993,
+   "big": 123456789012345678901234567890
+  }
+ },
+ {
+  "name": "numbers-hr",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"hr\">\n${.locale} ${.lang}\n${1234567} ${-1234567.891} ${0.5} ${n} ${d} ${l} ${big} ${1234567.8915}\n${(-1234567.891)?string.currency} ${0.256?string.percent} ${(-0.256)?string.percent} ${12?string.number}\n${1234567.891?string(\"#,##0.00\")} ${(-1234.5)?string(\"0.###E0\")} ${0.000123?string(\"##0.##E0\")}\n${2.5?string(\"0;;roundingMode=halfUp\")} ${(-1234.5)?string(\",##0.0;; decimalSeparator='|' groupingSeparator=_\")}\n${1234.5?string(\"0.0#;; multiplier=100, minusSign='~'\")} ${(-1)?string(\"0;; minusSign='~'\")}\n#{1234.5678; m2M3} #{-0.5} #{d}\n${\"NaN\"?number} ${\"INF\"?number} ${\"-INF\"?number} ${\"NaN\"?number?c} ${1234567.891?c}\n<#setting number_format=\"0.00\">${-1234.5} <#setting number_format=\",##0.##\">${1234567.891}\n<#setting number_format=\"percent\">${0.5} <#setting number_format=\"currency\">${1.5} <#setting number_format=\"c\">${1234.5}\n${\"title i I \\x0130 \\x0131\"?upper_case} ${\"TITLE I I\\x0307 \\x0130 J\\x0301\"?lower_case} ${\"i\"?c_upper_case}\n",
+  "model": {
+   "n": 1234567,
+   "d": -9876.54321,
+   "l": 9007199254740993,
+   "big": 123456789012345678901234567890
+  }
+ },
+ {
+  "name": "numbers-hu",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"hu\">\n${.locale} ${.lang}\n${1234567} ${-1234567.891} ${0.5} ${n} ${d} ${l} ${big} ${1234567.8915}\n${(-1234567.891)?string.currency} ${0.256?string.percent} ${(-0.256)?string.percent} ${12?string.number}\n${1234567.891?string(\"#,##0.00\")} ${(-1234.5)?string(\"0.###E0\")} ${0.000123?string(\"##0.##E0\")}\n${2.5?string(\"0;;roundingMode=halfUp\")} ${(-1234.5)?string(\",##0.0;; decimalSeparator='|' groupingSeparator=_\")}\n${1234.5?string(\"0.0#;; multiplier=100, minusSign='~'\")} ${(-1)?string(\"0;; minusSign='~'\")}\n#{1234.5678; m2M3} #{-0.5} #{d}\n${\"NaN\"?number} ${\"INF\"?number} ${\"-INF\"?number} ${\"NaN\"?number?c} ${1234567.891?c}\n<#setting number_format=\"0.00\">${-1234.5} <#setting number_format=\",##0.##\">${1234567.891}\n<#setting number_format=\"percent\">${0.5} <#setting number_format=\"currency\">${1.5} <#setting number_format=\"c\">${1234.5}\n${\"title i I \\x0130 \\x0131\"?upper_case} ${\"TITLE I I\\x0307 \\x0130 J\\x0301\"?lower_case} ${\"i\"?c_upper_case}\n",
+  "model": {
+   "n": 1234567,
+   "d": -9876.54321,
+   "l": 9007199254740993,
+   "big": 123456789012345678901234567890
+  }
+ },
+ {
+  "name": "numbers-it",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"it\">\n${.locale} ${.lang}\n${1234567} ${-1234567.891} ${0.5} ${n} ${d} ${l} ${big} ${1234567.8915}\n${(-1234567.891)?string.currency} ${0.256?string.percent} ${(-0.256)?string.percent} ${12?string.number}\n${1234567.891?string(\"#,##0.00\")} ${(-1234.5)?string(\"0.###E0\")} ${0.000123?string(\"##0.##E0\")}\n${2.5?string(\"0;;roundingMode=halfUp\")} ${(-1234.5)?string(\",##0.0;; decimalSeparator='|' groupingSeparator=_\")}\n${1234.5?string(\"0.0#;; multiplier=100, minusSign='~'\")} ${(-1)?string(\"0;; minusSign='~'\")}\n#{1234.5678; m2M3} #{-0.5} #{d}\n${\"NaN\"?number} ${\"INF\"?number} ${\"-INF\"?number} ${\"NaN\"?number?c} ${1234567.891?c}\n<#setting number_format=\"0.00\">${-1234.5} <#setting number_format=\",##0.##\">${1234567.891}\n<#setting number_format=\"percent\">${0.5} <#setting number_format=\"currency\">${1.5} <#setting number_format=\"c\">${1234.5}\n${\"title i I \\x0130 \\x0131\"?upper_case} ${\"TITLE I I\\x0307 \\x0130 J\\x0301\"?lower_case} ${\"i\"?c_upper_case}\n",
+  "model": {
+   "n": 1234567,
+   "d": -9876.54321,
+   "l": 9007199254740993,
+   "big": 123456789012345678901234567890
+  }
+ },
+ {
+  "name": "numbers-ja",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"ja\">\n${.locale} ${.lang}\n${1234567} ${-1234567.891} ${0.5} ${n} ${d} ${l} ${big} ${1234567.8915}\n${(-1234567.891)?string.currency} ${0.256?string.percent} ${(-0.256)?string.percent} ${12?string.number}\n${1234567.891?string(\"#,##0.00\")} ${(-1234.5)?string(\"0.###E0\")} ${0.000123?string(\"##0.##E0\")}\n${2.5?string(\"0;;roundingMode=halfUp\")} ${(-1234.5)?string(\",##0.0;; decimalSeparator='|' groupingSeparator=_\")}\n${1234.5?string(\"0.0#;; multiplier=100, minusSign='~'\")} ${(-1)?string(\"0;; minusSign='~'\")}\n#{1234.5678; m2M3} #{-0.5} #{d}\n${\"NaN\"?number} ${\"INF\"?number} ${\"-INF\"?number} ${\"NaN\"?number?c} ${1234567.891?c}\n<#setting number_format=\"0.00\">${-1234.5} <#setting number_format=\",##0.##\">${1234567.891}\n<#setting number_format=\"percent\">${0.5} <#setting number_format=\"currency\">${1.5} <#setting number_format=\"c\">${1234.5}\n${\"title i I \\x0130 \\x0131\"?upper_case} ${\"TITLE I I\\x0307 \\x0130 J\\x0301\"?lower_case} ${\"i\"?c_upper_case}\n",
+  "model": {
+   "n": 1234567,
+   "d": -9876.54321,
+   "l": 9007199254740993,
+   "big": 123456789012345678901234567890
+  }
+ },
+ {
+  "name": "numbers-ka",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"ka\">\n${.locale} ${.lang}\n${1234567} ${-1234567.891} ${0.5} ${n} ${d} ${l} ${big} ${1234567.8915}\n${(-1234567.891)?string.currency} ${0.256?string.percent} ${(-0.256)?string.percent} ${12?string.number}\n${1234567.891?string(\"#,##0.00\")} ${(-1234.5)?string(\"0.###E0\")} ${0.000123?string(\"##0.##E0\")}\n${2.5?string(\"0;;roundingMode=halfUp\")} ${(-1234.5)?string(\",##0.0;; decimalSeparator='|' groupingSeparator=_\")}\n${1234.5?string(\"0.0#;; multiplier=100, minusSign='~'\")} ${(-1)?string(\"0;; minusSign='~'\")}\n#{1234.5678; m2M3} #{-0.5} #{d}\n${\"NaN\"?number} ${\"INF\"?number} ${\"-INF\"?number} ${\"NaN\"?number?c} ${1234567.891?c}\n<#setting number_format=\"0.00\">${-1234.5} <#setting number_format=\",##0.##\">${1234567.891}\n<#setting number_format=\"percent\">${0.5} <#setting number_format=\"currency\">${1.5} <#setting number_format=\"c\">${1234.5}\n${\"title i I \\x0130 \\x0131\"?upper_case} ${\"TITLE I I\\x0307 \\x0130 J\\x0301\"?lower_case} ${\"i\"?c_upper_case}\n",
+  "model": {
+   "n": 1234567,
+   "d": -9876.54321,
+   "l": 9007199254740993,
+   "big": 123456789012345678901234567890
+  }
+ },
+ {
+  "name": "numbers-kk",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"kk\">\n${.locale} ${.lang}\n${1234567} ${-1234567.891} ${0.5} ${n} ${d} ${l} ${big} ${1234567.8915}\n${(-1234567.891)?string.currency} ${0.256?string.percent} ${(-0.256)?string.percent} ${12?string.number}\n${1234567.891?string(\"#,##0.00\")} ${(-1234.5)?string(\"0.###E0\")} ${0.000123?string(\"##0.##E0\")}\n${2.5?string(\"0;;roundingMode=halfUp\")} ${(-1234.5)?string(\",##0.0;; decimalSeparator='|' groupingSeparator=_\")}\n${1234.5?string(\"0.0#;; multiplier=100, minusSign='~'\")} ${(-1)?string(\"0;; minusSign='~'\")}\n#{1234.5678; m2M3} #{-0.5} #{d}\n${\"NaN\"?number} ${\"INF\"?number} ${\"-INF\"?number} ${\"NaN\"?number?c} ${1234567.891?c}\n<#setting number_format=\"0.00\">${-1234.5} <#setting number_format=\",##0.##\">${1234567.891}\n<#setting number_format=\"percent\">${0.5} <#setting number_format=\"currency\">${1.5} <#setting number_format=\"c\">${1234.5}\n${\"title i I \\x0130 \\x0131\"?upper_case} ${\"TITLE I I\\x0307 \\x0130 J\\x0301\"?lower_case} ${\"i\"?c_upper_case}\n",
+  "model": {
+   "n": 1234567,
+   "d": -9876.54321,
+   "l": 9007199254740993,
+   "big": 123456789012345678901234567890
+  }
+ },
+ {
+  "name": "numbers-ko",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"ko\">\n${.locale} ${.lang}\n${1234567} ${-1234567.891} ${0.5} ${n} ${d} ${l} ${big} ${1234567.8915}\n${(-1234567.891)?string.currency} ${0.256?string.percent} ${(-0.256)?string.percent} ${12?string.number}\n${1234567.891?string(\"#,##0.00\")} ${(-1234.5)?string(\"0.###E0\")} ${0.000123?string(\"##0.##E0\")}\n${2.5?string(\"0;;roundingMode=halfUp\")} ${(-1234.5)?string(\",##0.0;; decimalSeparator='|' groupingSeparator=_\")}\n${1234.5?string(\"0.0#;; multiplier=100, minusSign='~'\")} ${(-1)?string(\"0;; minusSign='~'\")}\n#{1234.5678; m2M3} #{-0.5} #{d}\n${\"NaN\"?number} ${\"INF\"?number} ${\"-INF\"?number} ${\"NaN\"?number?c} ${1234567.891?c}\n<#setting number_format=\"0.00\">${-1234.5} <#setting number_format=\",##0.##\">${1234567.891}\n<#setting number_format=\"percent\">${0.5} <#setting number_format=\"currency\">${1.5} <#setting number_format=\"c\">${1234.5}\n${\"title i I \\x0130 \\x0131\"?upper_case} ${\"TITLE I I\\x0307 \\x0130 J\\x0301\"?lower_case} ${\"i\"?c_upper_case}\n",
+  "model": {
+   "n": 1234567,
+   "d": -9876.54321,
+   "l": 9007199254740993,
+   "big": 123456789012345678901234567890
+  }
+ },
+ {
+  "name": "numbers-ky",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"ky\">\n${.locale} ${.lang}\n${1234567} ${-1234567.891} ${0.5} ${n} ${d} ${l} ${big} ${1234567.8915}\n${(-1234567.891)?string.currency} ${0.256?string.percent} ${(-0.256)?string.percent} ${12?string.number}\n${1234567.891?string(\"#,##0.00\")} ${(-1234.5)?string(\"0.###E0\")} ${0.000123?string(\"##0.##E0\")}\n${2.5?string(\"0;;roundingMode=halfUp\")} ${(-1234.5)?string(\",##0.0;; decimalSeparator='|' groupingSeparator=_\")}\n${1234.5?string(\"0.0#;; multiplier=100, minusSign='~'\")} ${(-1)?string(\"0;; minusSign='~'\")}\n#{1234.5678; m2M3} #{-0.5} #{d}\n${\"NaN\"?number} ${\"INF\"?number} ${\"-INF\"?number} ${\"NaN\"?number?c} ${1234567.891?c}\n<#setting number_format=\"0.00\">${-1234.5} <#setting number_format=\",##0.##\">${1234567.891}\n<#setting number_format=\"percent\">${0.5} <#setting number_format=\"currency\">${1.5} <#setting number_format=\"c\">${1234.5}\n${\"title i I \\x0130 \\x0131\"?upper_case} ${\"TITLE I I\\x0307 \\x0130 J\\x0301\"?lower_case} ${\"i\"?c_upper_case}\n",
+  "model": {
+   "n": 1234567,
+   "d": -9876.54321,
+   "l": 9007199254740993,
+   "big": 123456789012345678901234567890
+  }
+ },
+ {
+  "name": "numbers-lt",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"lt\">\n${.locale} ${.lang}\n${1234567} ${-1234567.891} ${0.5} ${n} ${d} ${l} ${big} ${1234567.8915}\n${(-1234567.891)?string.currency} ${0.256?string.percent} ${(-0.256)?string.percent} ${12?string.number}\n${1234567.891?string(\"#,##0.00\")} ${(-1234.5)?string(\"0.###E0\")} ${0.000123?string(\"##0.##E0\")}\n${2.5?string(\"0;;roundingMode=halfUp\")} ${(-1234.5)?string(\",##0.0;; decimalSeparator='|' groupingSeparator=_\")}\n${1234.5?string(\"0.0#;; multiplier=100, minusSign='~'\")} ${(-1)?string(\"0;; minusSign='~'\")}\n#{1234.5678; m2M3} #{-0.5} #{d}\n${\"NaN\"?number} ${\"INF\"?number} ${\"-INF\"?number} ${\"NaN\"?number?c} ${1234567.891?c}\n<#setting number_format=\"0.00\">${-1234.5} <#setting number_format=\",##0.##\">${1234567.891}\n<#setting number_format=\"percent\">${0.5} <#setting number_format=\"currency\">${1.5} <#setting number_format=\"c\">${1234.5}\n${\"title i I \\x0130 \\x0131\"?upper_case} ${\"TITLE I I\\x0307 \\x0130 J\\x0301\"?lower_case} ${\"i\"?c_upper_case}\n",
+  "model": {
+   "n": 1234567,
+   "d": -9876.54321,
+   "l": 9007199254740993,
+   "big": 123456789012345678901234567890
+  }
+ },
+ {
+  "name": "numbers-lv",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"lv\">\n${.locale} ${.lang}\n${1234567} ${-1234567.891} ${0.5} ${n} ${d} ${l} ${big} ${1234567.8915}\n${(-1234567.891)?string.currency} ${0.256?string.percent} ${(-0.256)?string.percent} ${12?string.number}\n${1234567.891?string(\"#,##0.00\")} ${(-1234.5)?string(\"0.###E0\")} ${0.000123?string(\"##0.##E0\")}\n${2.5?string(\"0;;roundingMode=halfUp\")} ${(-1234.5)?string(\",##0.0;; decimalSeparator='|' groupingSeparator=_\")}\n${1234.5?string(\"0.0#;; multiplier=100, minusSign='~'\")} ${(-1)?string(\"0;; minusSign='~'\")}\n#{1234.5678; m2M3} #{-0.5} #{d}\n${\"NaN\"?number} ${\"INF\"?number} ${\"-INF\"?number} ${\"NaN\"?number?c} ${1234567.891?c}\n<#setting number_format=\"0.00\">${-1234.5} <#setting number_format=\",##0.##\">${1234567.891}\n<#setting number_format=\"percent\">${0.5} <#setting number_format=\"currency\">${1.5} <#setting number_format=\"c\">${1234.5}\n${\"title i I \\x0130 \\x0131\"?upper_case} ${\"TITLE I I\\x0307 \\x0130 J\\x0301\"?lower_case} ${\"i\"?c_upper_case}\n",
+  "model": {
+   "n": 1234567,
+   "d": -9876.54321,
+   "l": 9007199254740993,
+   "big": 123456789012345678901234567890
+  }
+ },
+ {
+  "name": "numbers-nl",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"nl\">\n${.locale} ${.lang}\n${1234567} ${-1234567.891} ${0.5} ${n} ${d} ${l} ${big} ${1234567.8915}\n${(-1234567.891)?string.currency} ${0.256?string.percent} ${(-0.256)?string.percent} ${12?string.number}\n${1234567.891?string(\"#,##0.00\")} ${(-1234.5)?string(\"0.###E0\")} ${0.000123?string(\"##0.##E0\")}\n${2.5?string(\"0;;roundingMode=halfUp\")} ${(-1234.5)?string(\",##0.0;; decimalSeparator='|' groupingSeparator=_\")}\n${1234.5?string(\"0.0#;; multiplier=100, minusSign='~'\")} ${(-1)?string(\"0;; minusSign='~'\")}\n#{1234.5678; m2M3} #{-0.5} #{d}\n${\"NaN\"?number} ${\"INF\"?number} ${\"-INF\"?number} ${\"NaN\"?number?c} ${1234567.891?c}\n<#setting number_format=\"0.00\">${-1234.5} <#setting number_format=\",##0.##\">${1234567.891}\n<#setting number_format=\"percent\">${0.5} <#setting number_format=\"currency\">${1.5} <#setting number_format=\"c\">${1234.5}\n${\"title i I \\x0130 \\x0131\"?upper_case} ${\"TITLE I I\\x0307 \\x0130 J\\x0301\"?lower_case} ${\"i\"?c_upper_case}\n",
+  "model": {
+   "n": 1234567,
+   "d": -9876.54321,
+   "l": 9007199254740993,
+   "big": 123456789012345678901234567890
+  }
+ },
+ {
+  "name": "numbers-no",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"no\">\n${.locale} ${.lang}\n${1234567} ${-1234567.891} ${0.5} ${n} ${d} ${l} ${big} ${1234567.8915}\n${(-1234567.891)?string.currency} ${0.256?string.percent} ${(-0.256)?string.percent} ${12?string.number}\n${1234567.891?string(\"#,##0.00\")} ${(-1234.5)?string(\"0.###E0\")} ${0.000123?string(\"##0.##E0\")}\n${2.5?string(\"0;;roundingMode=halfUp\")} ${(-1234.5)?string(\",##0.0;; decimalSeparator='|' groupingSeparator=_\")}\n${1234.5?string(\"0.0#;; multiplier=100, minusSign='~'\")} ${(-1)?string(\"0;; minusSign='~'\")}\n#{1234.5678; m2M3} #{-0.5} #{d}\n${\"NaN\"?number} ${\"INF\"?number} ${\"-INF\"?number} ${\"NaN\"?number?c} ${1234567.891?c}\n<#setting number_format=\"0.00\">${-1234.5} <#setting number_format=\",##0.##\">${1234567.891}\n<#setting number_format=\"percent\">${0.5} <#setting number_format=\"currency\">${1.5} <#setting number_format=\"c\">${1234.5}\n${\"title i I \\x0130 \\x0131\"?upper_case} ${\"TITLE I I\\x0307 \\x0130 J\\x0301\"?lower_case} ${\"i\"?c_upper_case}\n",
+  "model": {
+   "n": 1234567,
+   "d": -9876.54321,
+   "l": 9007199254740993,
+   "big": 123456789012345678901234567890
+  }
+ },
+ {
+  "name": "numbers-pl",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"pl\">\n${.locale} ${.lang}\n${1234567} ${-1234567.891} ${0.5} ${n} ${d} ${l} ${big} ${1234567.8915}\n${(-1234567.891)?string.currency} ${0.256?string.percent} ${(-0.256)?string.percent} ${12?string.number}\n${1234567.891?string(\"#,##0.00\")} ${(-1234.5)?string(\"0.###E0\")} ${0.000123?string(\"##0.##E0\")}\n${2.5?string(\"0;;roundingMode=halfUp\")} ${(-1234.5)?string(\",##0.0;; decimalSeparator='|' groupingSeparator=_\")}\n${1234.5?string(\"0.0#;; multiplier=100, minusSign='~'\")} ${(-1)?string(\"0;; minusSign='~'\")}\n#{1234.5678; m2M3} #{-0.5} #{d}\n${\"NaN\"?number} ${\"INF\"?number} ${\"-INF\"?number} ${\"NaN\"?number?c} ${1234567.891?c}\n<#setting number_format=\"0.00\">${-1234.5} <#setting number_format=\",##0.##\">${1234567.891}\n<#setting number_format=\"percent\">${0.5} <#setting number_format=\"currency\">${1.5} <#setting number_format=\"c\">${1234.5}\n${\"title i I \\x0130 \\x0131\"?upper_case} ${\"TITLE I I\\x0307 \\x0130 J\\x0301\"?lower_case} ${\"i\"?c_upper_case}\n",
+  "model": {
+   "n": 1234567,
+   "d": -9876.54321,
+   "l": 9007199254740993,
+   "big": 123456789012345678901234567890
+  }
+ },
+ {
+  "name": "numbers-pt",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"pt\">\n${.locale} ${.lang}\n${1234567} ${-1234567.891} ${0.5} ${n} ${d} ${l} ${big} ${1234567.8915}\n${(-1234567.891)?string.currency} ${0.256?string.percent} ${(-0.256)?string.percent} ${12?string.number}\n${1234567.891?string(\"#,##0.00\")} ${(-1234.5)?string(\"0.###E0\")} ${0.000123?string(\"##0.##E0\")}\n${2.5?string(\"0;;roundingMode=halfUp\")} ${(-1234.5)?string(\",##0.0;; decimalSeparator='|' groupingSeparator=_\")}\n${1234.5?string(\"0.0#;; multiplier=100, minusSign='~'\")} ${(-1)?string(\"0;; minusSign='~'\")}\n#{1234.5678; m2M3} #{-0.5} #{d}\n${\"NaN\"?number} ${\"INF\"?number} ${\"-INF\"?number} ${\"NaN\"?number?c} ${1234567.891?c}\n<#setting number_format=\"0.00\">${-1234.5} <#setting number_format=\",##0.##\">${1234567.891}\n<#setting number_format=\"percent\">${0.5} <#setting number_format=\"currency\">${1.5} <#setting number_format=\"c\">${1234.5}\n${\"title i I \\x0130 \\x0131\"?upper_case} ${\"TITLE I I\\x0307 \\x0130 J\\x0301\"?lower_case} ${\"i\"?c_upper_case}\n",
+  "model": {
+   "n": 1234567,
+   "d": -9876.54321,
+   "l": 9007199254740993,
+   "big": 123456789012345678901234567890
+  }
+ },
+ {
+  "name": "numbers-pt-BR",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"pt-BR\">\n${.locale} ${.lang}\n${1234567} ${-1234567.891} ${0.5} ${n} ${d} ${l} ${big} ${1234567.8915}\n${(-1234567.891)?string.currency} ${0.256?string.percent} ${(-0.256)?string.percent} ${12?string.number}\n${1234567.891?string(\"#,##0.00\")} ${(-1234.5)?string(\"0.###E0\")} ${0.000123?string(\"##0.##E0\")}\n${2.5?string(\"0;;roundingMode=halfUp\")} ${(-1234.5)?string(\",##0.0;; decimalSeparator='|' groupingSeparator=_\")}\n${1234.5?string(\"0.0#;; multiplier=100, minusSign='~'\")} ${(-1)?string(\"0;; minusSign='~'\")}\n#{1234.5678; m2M3} #{-0.5} #{d}\n${\"NaN\"?number} ${\"INF\"?number} ${\"-INF\"?number} ${\"NaN\"?number?c} ${1234567.891?c}\n<#setting number_format=\"0.00\">${-1234.5} <#setting number_format=\",##0.##\">${1234567.891}\n<#setting number_format=\"percent\">${0.5} <#setting number_format=\"currency\">${1.5} <#setting number_format=\"c\">${1234.5}\n${\"title i I \\x0130 \\x0131\"?upper_case} ${\"TITLE I I\\x0307 \\x0130 J\\x0301\"?lower_case} ${\"i\"?c_upper_case}\n",
+  "model": {
+   "n": 1234567,
+   "d": -9876.54321,
+   "l": 9007199254740993,
+   "big": 123456789012345678901234567890
+  }
+ },
+ {
+  "name": "numbers-ro",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"ro\">\n${.locale} ${.lang}\n${1234567} ${-1234567.891} ${0.5} ${n} ${d} ${l} ${big} ${1234567.8915}\n${(-1234567.891)?string.currency} ${0.256?string.percent} ${(-0.256)?string.percent} ${12?string.number}\n${1234567.891?string(\"#,##0.00\")} ${(-1234.5)?string(\"0.###E0\")} ${0.000123?string(\"##0.##E0\")}\n${2.5?string(\"0;;roundingMode=halfUp\")} ${(-1234.5)?string(\",##0.0;; decimalSeparator='|' groupingSeparator=_\")}\n${1234.5?string(\"0.0#;; multiplier=100, minusSign='~'\")} ${(-1)?string(\"0;; minusSign='~'\")}\n#{1234.5678; m2M3} #{-0.5} #{d}\n${\"NaN\"?number} ${\"INF\"?number} ${\"-INF\"?number} ${\"NaN\"?number?c} ${1234567.891?c}\n<#setting number_format=\"0.00\">${-1234.5} <#setting number_format=\",##0.##\">${1234567.891}\n<#setting number_format=\"percent\">${0.5} <#setting number_format=\"currency\">${1.5} <#setting number_format=\"c\">${1234.5}\n${\"title i I \\x0130 \\x0131\"?upper_case} ${\"TITLE I I\\x0307 \\x0130 J\\x0301\"?lower_case} ${\"i\"?c_upper_case}\n",
+  "model": {
+   "n": 1234567,
+   "d": -9876.54321,
+   "l": 9007199254740993,
+   "big": 123456789012345678901234567890
+  }
+ },
+ {
+  "name": "numbers-ru",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"ru\">\n${.locale} ${.lang}\n${1234567} ${-1234567.891} ${0.5} ${n} ${d} ${l} ${big} ${1234567.8915}\n${(-1234567.891)?string.currency} ${0.256?string.percent} ${(-0.256)?string.percent} ${12?string.number}\n${1234567.891?string(\"#,##0.00\")} ${(-1234.5)?string(\"0.###E0\")} ${0.000123?string(\"##0.##E0\")}\n${2.5?string(\"0;;roundingMode=halfUp\")} ${(-1234.5)?string(\",##0.0;; decimalSeparator='|' groupingSeparator=_\")}\n${1234.5?string(\"0.0#;; multiplier=100, minusSign='~'\")} ${(-1)?string(\"0;; minusSign='~'\")}\n#{1234.5678; m2M3} #{-0.5} #{d}\n${\"NaN\"?number} ${\"INF\"?number} ${\"-INF\"?number} ${\"NaN\"?number?c} ${1234567.891?c}\n<#setting number_format=\"0.00\">${-1234.5} <#setting number_format=\",##0.##\">${1234567.891}\n<#setting number_format=\"percent\">${0.5} <#setting number_format=\"currency\">${1.5} <#setting number_format=\"c\">${1234.5}\n${\"title i I \\x0130 \\x0131\"?upper_case} ${\"TITLE I I\\x0307 \\x0130 J\\x0301\"?lower_case} ${\"i\"?c_upper_case}\n",
+  "model": {
+   "n": 1234567,
+   "d": -9876.54321,
+   "l": 9007199254740993,
+   "big": 123456789012345678901234567890
+  }
+ },
+ {
+  "name": "numbers-sk",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"sk\">\n${.locale} ${.lang}\n${1234567} ${-1234567.891} ${0.5} ${n} ${d} ${l} ${big} ${1234567.8915}\n${(-1234567.891)?string.currency} ${0.256?string.percent} ${(-0.256)?string.percent} ${12?string.number}\n${1234567.891?string(\"#,##0.00\")} ${(-1234.5)?string(\"0.###E0\")} ${0.000123?string(\"##0.##E0\")}\n${2.5?string(\"0;;roundingMode=halfUp\")} ${(-1234.5)?string(\",##0.0;; decimalSeparator='|' groupingSeparator=_\")}\n${1234.5?string(\"0.0#;; multiplier=100, minusSign='~'\")} ${(-1)?string(\"0;; minusSign='~'\")}\n#{1234.5678; m2M3} #{-0.5} #{d}\n${\"NaN\"?number} ${\"INF\"?number} ${\"-INF\"?number} ${\"NaN\"?number?c} ${1234567.891?c}\n<#setting number_format=\"0.00\">${-1234.5} <#setting number_format=\",##0.##\">${1234567.891}\n<#setting number_format=\"percent\">${0.5} <#setting number_format=\"currency\">${1.5} <#setting number_format=\"c\">${1234.5}\n${\"title i I \\x0130 \\x0131\"?upper_case} ${\"TITLE I I\\x0307 \\x0130 J\\x0301\"?lower_case} ${\"i\"?c_upper_case}\n",
+  "model": {
+   "n": 1234567,
+   "d": -9876.54321,
+   "l": 9007199254740993,
+   "big": 123456789012345678901234567890
+  }
+ },
+ {
+  "name": "numbers-sl",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"sl\">\n${.locale} ${.lang}\n${1234567} ${-1234567.891} ${0.5} ${n} ${d} ${l} ${big} ${1234567.8915}\n${(-1234567.891)?string.currency} ${0.256?string.percent} ${(-0.256)?string.percent} ${12?string.number}\n${1234567.891?string(\"#,##0.00\")} ${(-1234.5)?string(\"0.###E0\")} ${0.000123?string(\"##0.##E0\")}\n${2.5?string(\"0;;roundingMode=halfUp\")} ${(-1234.5)?string(\",##0.0;; decimalSeparator='|' groupingSeparator=_\")}\n${1234.5?string(\"0.0#;; multiplier=100, minusSign='~'\")} ${(-1)?string(\"0;; minusSign='~'\")}\n#{1234.5678; m2M3} #{-0.5} #{d}\n${\"NaN\"?number} ${\"INF\"?number} ${\"-INF\"?number} ${\"NaN\"?number?c} ${1234567.891?c}\n<#setting number_format=\"0.00\">${-1234.5} <#setting number_format=\",##0.##\">${1234567.891}\n<#setting number_format=\"percent\">${0.5} <#setting number_format=\"currency\">${1.5} <#setting number_format=\"c\">${1234.5}\n${\"title i I \\x0130 \\x0131\"?upper_case} ${\"TITLE I I\\x0307 \\x0130 J\\x0301\"?lower_case} ${\"i\"?c_upper_case}\n",
+  "model": {
+   "n": 1234567,
+   "d": -9876.54321,
+   "l": 9007199254740993,
+   "big": 123456789012345678901234567890
+  }
+ },
+ {
+  "name": "numbers-sv",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"sv\">\n${.locale} ${.lang}\n${1234567} ${-1234567.891} ${0.5} ${n} ${d} ${l} ${big} ${1234567.8915}\n${(-1234567.891)?string.currency} ${0.256?string.percent} ${(-0.256)?string.percent} ${12?string.number}\n${1234567.891?string(\"#,##0.00\")} ${(-1234.5)?string(\"0.###E0\")} ${0.000123?string(\"##0.##E0\")}\n${2.5?string(\"0;;roundingMode=halfUp\")} ${(-1234.5)?string(\",##0.0;; decimalSeparator='|' groupingSeparator=_\")}\n${1234.5?string(\"0.0#;; multiplier=100, minusSign='~'\")} ${(-1)?string(\"0;; minusSign='~'\")}\n#{1234.5678; m2M3} #{-0.5} #{d}\n${\"NaN\"?number} ${\"INF\"?number} ${\"-INF\"?number} ${\"NaN\"?number?c} ${1234567.891?c}\n<#setting number_format=\"0.00\">${-1234.5} <#setting number_format=\",##0.##\">${1234567.891}\n<#setting number_format=\"percent\">${0.5} <#setting number_format=\"currency\">${1.5} <#setting number_format=\"c\">${1234.5}\n${\"title i I \\x0130 \\x0131\"?upper_case} ${\"TITLE I I\\x0307 \\x0130 J\\x0301\"?lower_case} ${\"i\"?c_upper_case}\n",
+  "model": {
+   "n": 1234567,
+   "d": -9876.54321,
+   "l": 9007199254740993,
+   "big": 123456789012345678901234567890
+  }
+ },
+ {
+  "name": "numbers-th",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"th\">\n${.locale} ${.lang}\n${1234567} ${-1234567.891} ${0.5} ${n} ${d} ${l} ${big} ${1234567.8915}\n${(-1234567.891)?string.currency} ${0.256?string.percent} ${(-0.256)?string.percent} ${12?string.number}\n${1234567.891?string(\"#,##0.00\")} ${(-1234.5)?string(\"0.###E0\")} ${0.000123?string(\"##0.##E0\")}\n${2.5?string(\"0;;roundingMode=halfUp\")} ${(-1234.5)?string(\",##0.0;; decimalSeparator='|' groupingSeparator=_\")}\n${1234.5?string(\"0.0#;; multiplier=100, minusSign='~'\")} ${(-1)?string(\"0;; minusSign='~'\")}\n#{1234.5678; m2M3} #{-0.5} #{d}\n${\"NaN\"?number} ${\"INF\"?number} ${\"-INF\"?number} ${\"NaN\"?number?c} ${1234567.891?c}\n<#setting number_format=\"0.00\">${-1234.5} <#setting number_format=\",##0.##\">${1234567.891}\n<#setting number_format=\"percent\">${0.5} <#setting number_format=\"currency\">${1.5} <#setting number_format=\"c\">${1234.5}\n${\"title i I \\x0130 \\x0131\"?upper_case} ${\"TITLE I I\\x0307 \\x0130 J\\x0301\"?lower_case} ${\"i\"?c_upper_case}\n",
+  "model": {
+   "n": 1234567,
+   "d": -9876.54321,
+   "l": 9007199254740993,
+   "big": 123456789012345678901234567890
+  }
+ },
+ {
+  "name": "numbers-tr",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"tr\">\n${.locale} ${.lang}\n${1234567} ${-1234567.891} ${0.5} ${n} ${d} ${l} ${big} ${1234567.8915}\n${(-1234567.891)?string.currency} ${0.256?string.percent} ${(-0.256)?string.percent} ${12?string.number}\n${1234567.891?string(\"#,##0.00\")} ${(-1234.5)?string(\"0.###E0\")} ${0.000123?string(\"##0.##E0\")}\n${2.5?string(\"0;;roundingMode=halfUp\")} ${(-1234.5)?string(\",##0.0;; decimalSeparator='|' groupingSeparator=_\")}\n${1234.5?string(\"0.0#;; multiplier=100, minusSign='~'\")} ${(-1)?string(\"0;; minusSign='~'\")}\n#{1234.5678; m2M3} #{-0.5} #{d}\n${\"NaN\"?number} ${\"INF\"?number} ${\"-INF\"?number} ${\"NaN\"?number?c} ${1234567.891?c}\n<#setting number_format=\"0.00\">${-1234.5} <#setting number_format=\",##0.##\">${1234567.891}\n<#setting number_format=\"percent\">${0.5} <#setting number_format=\"currency\">${1.5} <#setting number_format=\"c\">${1234.5}\n${\"title i I \\x0130 \\x0131\"?upper_case} ${\"TITLE I I\\x0307 \\x0130 J\\x0301\"?lower_case} ${\"i\"?c_upper_case}\n",
+  "model": {
+   "n": 1234567,
+   "d": -9876.54321,
+   "l": 9007199254740993,
+   "big": 123456789012345678901234567890
+  }
+ },
+ {
+  "name": "numbers-uk",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"uk\">\n${.locale} ${.lang}\n${1234567} ${-1234567.891} ${0.5} ${n} ${d} ${l} ${big} ${1234567.8915}\n${(-1234567.891)?string.currency} ${0.256?string.percent} ${(-0.256)?string.percent} ${12?string.number}\n${1234567.891?string(\"#,##0.00\")} ${(-1234.5)?string(\"0.###E0\")} ${0.000123?string(\"##0.##E0\")}\n${2.5?string(\"0;;roundingMode=halfUp\")} ${(-1234.5)?string(\",##0.0;; decimalSeparator='|' groupingSeparator=_\")}\n${1234.5?string(\"0.0#;; multiplier=100, minusSign='~'\")} ${(-1)?string(\"0;; minusSign='~'\")}\n#{1234.5678; m2M3} #{-0.5} #{d}\n${\"NaN\"?number} ${\"INF\"?number} ${\"-INF\"?number} ${\"NaN\"?number?c} ${1234567.891?c}\n<#setting number_format=\"0.00\">${-1234.5} <#setting number_format=\",##0.##\">${1234567.891}\n<#setting number_format=\"percent\">${0.5} <#setting number_format=\"currency\">${1.5} <#setting number_format=\"c\">${1234.5}\n${\"title i I \\x0130 \\x0131\"?upper_case} ${\"TITLE I I\\x0307 \\x0130 J\\x0301\"?lower_case} ${\"i\"?c_upper_case}\n",
+  "model": {
+   "n": 1234567,
+   "d": -9876.54321,
+   "l": 9007199254740993,
+   "big": 123456789012345678901234567890
+  }
+ },
+ {
+  "name": "numbers-zh-CN",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"zh-CN\">\n${.locale} ${.lang}\n${1234567} ${-1234567.891} ${0.5} ${n} ${d} ${l} ${big} ${1234567.8915}\n${(-1234567.891)?string.currency} ${0.256?string.percent} ${(-0.256)?string.percent} ${12?string.number}\n${1234567.891?string(\"#,##0.00\")} ${(-1234.5)?string(\"0.###E0\")} ${0.000123?string(\"##0.##E0\")}\n${2.5?string(\"0;;roundingMode=halfUp\")} ${(-1234.5)?string(\",##0.0;; decimalSeparator='|' groupingSeparator=_\")}\n${1234.5?string(\"0.0#;; multiplier=100, minusSign='~'\")} ${(-1)?string(\"0;; minusSign='~'\")}\n#{1234.5678; m2M3} #{-0.5} #{d}\n${\"NaN\"?number} ${\"INF\"?number} ${\"-INF\"?number} ${\"NaN\"?number?c} ${1234567.891?c}\n<#setting number_format=\"0.00\">${-1234.5} <#setting number_format=\",##0.##\">${1234567.891}\n<#setting number_format=\"percent\">${0.5} <#setting number_format=\"currency\">${1.5} <#setting number_format=\"c\">${1234.5}\n${\"title i I \\x0130 \\x0131\"?upper_case} ${\"TITLE I I\\x0307 \\x0130 J\\x0301\"?lower_case} ${\"i\"?c_upper_case}\n",
+  "model": {
+   "n": 1234567,
+   "d": -9876.54321,
+   "l": 9007199254740993,
+   "big": 123456789012345678901234567890
+  }
+ },
+ {
+  "name": "numbers-zh-TW",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"zh-TW\">\n${.locale} ${.lang}\n${1234567} ${-1234567.891} ${0.5} ${n} ${d} ${l} ${big} ${1234567.8915}\n${(-1234567.891)?string.currency} ${0.256?string.percent} ${(-0.256)?string.percent} ${12?string.number}\n${1234567.891?string(\"#,##0.00\")} ${(-1234.5)?string(\"0.###E0\")} ${0.000123?string(\"##0.##E0\")}\n${2.5?string(\"0;;roundingMode=halfUp\")} ${(-1234.5)?string(\",##0.0;; decimalSeparator='|' groupingSeparator=_\")}\n${1234.5?string(\"0.0#;; multiplier=100, minusSign='~'\")} ${(-1)?string(\"0;; minusSign='~'\")}\n#{1234.5678; m2M3} #{-0.5} #{d}\n${\"NaN\"?number} ${\"INF\"?number} ${\"-INF\"?number} ${\"NaN\"?number?c} ${1234567.891?c}\n<#setting number_format=\"0.00\">${-1234.5} <#setting number_format=\",##0.##\">${1234567.891}\n<#setting number_format=\"percent\">${0.5} <#setting number_format=\"currency\">${1.5} <#setting number_format=\"c\">${1234.5}\n${\"title i I \\x0130 \\x0131\"?upper_case} ${\"TITLE I I\\x0307 \\x0130 J\\x0301\"?lower_case} ${\"i\"?c_upper_case}\n",
+  "model": {
+   "n": 1234567,
+   "d": -9876.54321,
+   "l": 9007199254740993,
+   "big": 123456789012345678901234567890
+  }
+ },
+ {
+  "name": "numbers-pt_BR",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"pt_BR\">\n${.locale} ${.lang}\n${1234567} ${-1234567.891} ${0.5} ${n} ${d} ${l} ${big} ${1234567.8915}\n${(-1234567.891)?string.currency} ${0.256?string.percent} ${(-0.256)?string.percent} ${12?string.number}\n${1234567.891?string(\"#,##0.00\")} ${(-1234.5)?string(\"0.###E0\")} ${0.000123?string(\"##0.##E0\")}\n${2.5?string(\"0;;roundingMode=halfUp\")} ${(-1234.5)?string(\",##0.0;; decimalSeparator='|' groupingSeparator=_\")}\n${1234.5?string(\"0.0#;; multiplier=100, minusSign='~'\")} ${(-1)?string(\"0;; minusSign='~'\")}\n#{1234.5678; m2M3} #{-0.5} #{d}\n${\"NaN\"?number} ${\"INF\"?number} ${\"-INF\"?number} ${\"NaN\"?number?c} ${1234567.891?c}\n<#setting number_format=\"0.00\">${-1234.5} <#setting number_format=\",##0.##\">${1234567.891}\n<#setting number_format=\"percent\">${0.5} <#setting number_format=\"currency\">${1.5} <#setting number_format=\"c\">${1234.5}\n${\"title i I \\x0130 \\x0131\"?upper_case} ${\"TITLE I I\\x0307 \\x0130 J\\x0301\"?lower_case} ${\"i\"?c_upper_case}\n",
+  "model": {
+   "n": 1234567,
+   "d": -9876.54321,
+   "l": 9007199254740993,
+   "big": 123456789012345678901234567890
+  }
+ },
+ {
+  "name": "numbers-zh_CN",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"zh_CN\">\n${.locale} ${.lang}\n${1234567} ${-1234567.891} ${0.5} ${n} ${d} ${l} ${big} ${1234567.8915}\n${(-1234567.891)?string.currency} ${0.256?string.percent} ${(-0.256)?string.percent} ${12?string.number}\n${1234567.891?string(\"#,##0.00\")} ${(-1234.5)?string(\"0.###E0\")} ${0.000123?string(\"##0.##E0\")}\n${2.5?string(\"0;;roundingMode=halfUp\")} ${(-1234.5)?string(\",##0.0;; decimalSeparator='|' groupingSeparator=_\")}\n${1234.5?string(\"0.0#;; multiplier=100, minusSign='~'\")} ${(-1)?string(\"0;; minusSign='~'\")}\n#{1234.5678; m2M3} #{-0.5} #{d}\n${\"NaN\"?number} ${\"INF\"?number} ${\"-INF\"?number} ${\"NaN\"?number?c} ${1234567.891?c}\n<#setting number_format=\"0.00\">${-1234.5} <#setting number_format=\",##0.##\">${1234567.891}\n<#setting number_format=\"percent\">${0.5} <#setting number_format=\"currency\">${1.5} <#setting number_format=\"c\">${1234.5}\n${\"title i I \\x0130 \\x0131\"?upper_case} ${\"TITLE I I\\x0307 \\x0130 J\\x0301\"?lower_case} ${\"i\"?c_upper_case}\n",
+  "model": {
+   "n": 1234567,
+   "d": -9876.54321,
+   "l": 9007199254740993,
+   "big": 123456789012345678901234567890
+  }
+ },
+ {
+  "name": "numbers-zh_TW",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"zh_TW\">\n${.locale} ${.lang}\n${1234567} ${-1234567.891} ${0.5} ${n} ${d} ${l} ${big} ${1234567.8915}\n${(-1234567.891)?string.currency} ${0.256?string.percent} ${(-0.256)?string.percent} ${12?string.number}\n${1234567.891?string(\"#,##0.00\")} ${(-1234.5)?string(\"0.###E0\")} ${0.000123?string(\"##0.##E0\")}\n${2.5?string(\"0;;roundingMode=halfUp\")} ${(-1234.5)?string(\",##0.0;; decimalSeparator='|' groupingSeparator=_\")}\n${1234.5?string(\"0.0#;; multiplier=100, minusSign='~'\")} ${(-1)?string(\"0;; minusSign='~'\")}\n#{1234.5678; m2M3} #{-0.5} #{d}\n${\"NaN\"?number} ${\"INF\"?number} ${\"-INF\"?number} ${\"NaN\"?number?c} ${1234567.891?c}\n<#setting number_format=\"0.00\">${-1234.5} <#setting number_format=\",##0.##\">${1234567.891}\n<#setting number_format=\"percent\">${0.5} <#setting number_format=\"currency\">${1.5} <#setting number_format=\"c\">${1234.5}\n${\"title i I \\x0130 \\x0131\"?upper_case} ${\"TITLE I I\\x0307 \\x0130 J\\x0301\"?lower_case} ${\"i\"?c_upper_case}\n",
+  "model": {
+   "n": 1234567,
+   "d": -9876.54321,
+   "l": 9007199254740993,
+   "big": 123456789012345678901234567890
+  }
+ },
+ {
+  "name": "numbers-en_US",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"en_US\">\n${.locale} ${.lang}\n${1234567} ${-1234567.891} ${0.5} ${n} ${d} ${l} ${big} ${1234567.8915}\n${(-1234567.891)?string.currency} ${0.256?string.percent} ${(-0.256)?string.percent} ${12?string.number}\n${1234567.891?string(\"#,##0.00\")} ${(-1234.5)?string(\"0.###E0\")} ${0.000123?string(\"##0.##E0\")}\n${2.5?string(\"0;;roundingMode=halfUp\")} ${(-1234.5)?string(\",##0.0;; decimalSeparator='|' groupingSeparator=_\")}\n${1234.5?string(\"0.0#;; multiplier=100, minusSign='~'\")} ${(-1)?string(\"0;; minusSign='~'\")}\n#{1234.5678; m2M3} #{-0.5} #{d}\n${\"NaN\"?number} ${\"INF\"?number} ${\"-INF\"?number} ${\"NaN\"?number?c} ${1234567.891?c}\n<#setting number_format=\"0.00\">${-1234.5} <#setting number_format=\",##0.##\">${1234567.891}\n<#setting number_format=\"percent\">${0.5} <#setting number_format=\"currency\">${1.5} <#setting number_format=\"c\">${1234.5}\n${\"title i I \\x0130 \\x0131\"?upper_case} ${\"TITLE I I\\x0307 \\x0130 J\\x0301\"?lower_case} ${\"i\"?c_upper_case}\n",
+  "model": {
+   "n": 1234567,
+   "d": -9876.54321,
+   "l": 9007199254740993,
+   "big": 123456789012345678901234567890
+  }
+ },
+ {
+  "name": "numbers-en_AU",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"en_AU\">\n${.locale} ${.lang}\n${1234567} ${-1234567.891} ${0.5} ${n} ${d} ${l} ${big} ${1234567.8915}\n${(-1234567.891)?string.currency} ${0.256?string.percent} ${(-0.256)?string.percent} ${12?string.number}\n${1234567.891?string(\"#,##0.00\")} ${(-1234.5)?string(\"0.###E0\")} ${0.000123?string(\"##0.##E0\")}\n${2.5?string(\"0;;roundingMode=halfUp\")} ${(-1234.5)?string(\",##0.0;; decimalSeparator='|' groupingSeparator=_\")}\n${1234.5?string(\"0.0#;; multiplier=100, minusSign='~'\")} ${(-1)?string(\"0;; minusSign='~'\")}\n#{1234.5678; m2M3} #{-0.5} #{d}\n${\"NaN\"?number} ${\"INF\"?number} ${\"-INF\"?number} ${\"NaN\"?number?c} ${1234567.891?c}\n<#setting number_format=\"0.00\">${-1234.5} <#setting number_format=\",##0.##\">${1234567.891}\n<#setting number_format=\"percent\">${0.5} <#setting number_format=\"currency\">${1.5} <#setting number_format=\"c\">${1234.5}\n${\"title i I \\x0130 \\x0131\"?upper_case} ${\"TITLE I I\\x0307 \\x0130 J\\x0301\"?lower_case} ${\"i\"?c_upper_case}\n",
+  "model": {
+   "n": 1234567,
+   "d": -9876.54321,
+   "l": 9007199254740993,
+   "big": 123456789012345678901234567890
+  }
+ },
+ {
+  "name": "numbers-fr_FR",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"fr_FR\">\n${.locale} ${.lang}\n${1234567} ${-1234567.891} ${0.5} ${n} ${d} ${l} ${big} ${1234567.8915}\n${(-1234567.891)?string.currency} ${0.256?string.percent} ${(-0.256)?string.percent} ${12?string.number}\n${1234567.891?string(\"#,##0.00\")} ${(-1234.5)?string(\"0.###E0\")} ${0.000123?string(\"##0.##E0\")}\n${2.5?string(\"0;;roundingMode=halfUp\")} ${(-1234.5)?string(\",##0.0;; decimalSeparator='|' groupingSeparator=_\")}\n${1234.5?string(\"0.0#;; multiplier=100, minusSign='~'\")} ${(-1)?string(\"0;; minusSign='~'\")}\n#{1234.5678; m2M3} #{-0.5} #{d}\n${\"NaN\"?number} ${\"INF\"?number} ${\"-INF\"?number} ${\"NaN\"?number?c} ${1234567.891?c}\n<#setting number_format=\"0.00\">${-1234.5} <#setting number_format=\",##0.##\">${1234567.891}\n<#setting number_format=\"percent\">${0.5} <#setting number_format=\"currency\">${1.5} <#setting number_format=\"c\">${1234.5}\n${\"title i I \\x0130 \\x0131\"?upper_case} ${\"TITLE I I\\x0307 \\x0130 J\\x0301\"?lower_case} ${\"i\"?c_upper_case}\n",
+  "model": {
+   "n": 1234567,
+   "d": -9876.54321,
+   "l": 9007199254740993,
+   "big": 123456789012345678901234567890
+  }
+ },
+ {
+  "name": "numbers-de_DE",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"de_DE\">\n${.locale} ${.lang}\n${1234567} ${-1234567.891} ${0.5} ${n} ${d} ${l} ${big} ${1234567.8915}\n${(-1234567.891)?string.currency} ${0.256?string.percent} ${(-0.256)?string.percent} ${12?string.number}\n${1234567.891?string(\"#,##0.00\")} ${(-1234.5)?string(\"0.###E0\")} ${0.000123?string(\"##0.##E0\")}\n${2.5?string(\"0;;roundingMode=halfUp\")} ${(-1234.5)?string(\",##0.0;; decimalSeparator='|' groupingSeparator=_\")}\n${1234.5?string(\"0.0#;; multiplier=100, minusSign='~'\")} ${(-1)?string(\"0;; minusSign='~'\")}\n#{1234.5678; m2M3} #{-0.5} #{d}\n${\"NaN\"?number} ${\"INF\"?number} ${\"-INF\"?number} ${\"NaN\"?number?c} ${1234567.891?c}\n<#setting number_format=\"0.00\">${-1234.5} <#setting number_format=\",##0.##\">${1234567.891}\n<#setting number_format=\"percent\">${0.5} <#setting number_format=\"currency\">${1.5} <#setting number_format=\"c\">${1234.5}\n${\"title i I \\x0130 \\x0131\"?upper_case} ${\"TITLE I I\\x0307 \\x0130 J\\x0301\"?lower_case} ${\"i\"?c_upper_case}\n",
+  "model": {
+   "n": 1234567,
+   "d": -9876.54321,
+   "l": 9007199254740993,
+   "big": 123456789012345678901234567890
+  }
+ },
+ {
+  "name": "numbers-es_ES",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"es_ES\">\n${.locale} ${.lang}\n${1234567} ${-1234567.891} ${0.5} ${n} ${d} ${l} ${big} ${1234567.8915}\n${(-1234567.891)?string.currency} ${0.256?string.percent} ${(-0.256)?string.percent} ${12?string.number}\n${1234567.891?string(\"#,##0.00\")} ${(-1234.5)?string(\"0.###E0\")} ${0.000123?string(\"##0.##E0\")}\n${2.5?string(\"0;;roundingMode=halfUp\")} ${(-1234.5)?string(\",##0.0;; decimalSeparator='|' groupingSeparator=_\")}\n${1234.5?string(\"0.0#;; multiplier=100, minusSign='~'\")} ${(-1)?string(\"0;; minusSign='~'\")}\n#{1234.5678; m2M3} #{-0.5} #{d}\n${\"NaN\"?number} ${\"INF\"?number} ${\"-INF\"?number} ${\"NaN\"?number?c} ${1234567.891?c}\n<#setting number_format=\"0.00\">${-1234.5} <#setting number_format=\",##0.##\">${1234567.891}\n<#setting number_format=\"percent\">${0.5} <#setting number_format=\"currency\">${1.5} <#setting number_format=\"c\">${1234.5}\n${\"title i I \\x0130 \\x0131\"?upper_case} ${\"TITLE I I\\x0307 \\x0130 J\\x0301\"?lower_case} ${\"i\"?c_upper_case}\n",
+  "model": {
+   "n": 1234567,
+   "d": -9876.54321,
+   "l": 9007199254740993,
+   "big": 123456789012345678901234567890
+  }
+ },
+ {
+  "name": "numbers-tr_TR",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"tr_TR\">\n${.locale} ${.lang}\n${1234567} ${-1234567.891} ${0.5} ${n} ${d} ${l} ${big} ${1234567.8915}\n${(-1234567.891)?string.currency} ${0.256?string.percent} ${(-0.256)?string.percent} ${12?string.number}\n${1234567.891?string(\"#,##0.00\")} ${(-1234.5)?string(\"0.###E0\")} ${0.000123?string(\"##0.##E0\")}\n${2.5?string(\"0;;roundingMode=halfUp\")} ${(-1234.5)?string(\",##0.0;; decimalSeparator='|' groupingSeparator=_\")}\n${1234.5?string(\"0.0#;; multiplier=100, minusSign='~'\")} ${(-1)?string(\"0;; minusSign='~'\")}\n#{1234.5678; m2M3} #{-0.5} #{d}\n${\"NaN\"?number} ${\"INF\"?number} ${\"-INF\"?number} ${\"NaN\"?number?c} ${1234567.891?c}\n<#setting number_format=\"0.00\">${-1234.5} <#setting number_format=\",##0.##\">${1234567.891}\n<#setting number_format=\"percent\">${0.5} <#setting number_format=\"currency\">${1.5} <#setting number_format=\"c\">${1234.5}\n${\"title i I \\x0130 \\x0131\"?upper_case} ${\"TITLE I I\\x0307 \\x0130 J\\x0301\"?lower_case} ${\"i\"?c_upper_case}\n",
+  "model": {
+   "n": 1234567,
+   "d": -9876.54321,
+   "l": 9007199254740993,
+   "big": 123456789012345678901234567890
+  }
+ },
+ {
+  "name": "numbers-hu_HU",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"hu_HU\">\n${.locale} ${.lang}\n${1234567} ${-1234567.891} ${0.5} ${n} ${d} ${l} ${big} ${1234567.8915}\n${(-1234567.891)?string.currency} ${0.256?string.percent} ${(-0.256)?string.percent} ${12?string.number}\n${1234567.891?string(\"#,##0.00\")} ${(-1234.5)?string(\"0.###E0\")} ${0.000123?string(\"##0.##E0\")}\n${2.5?string(\"0;;roundingMode=halfUp\")} ${(-1234.5)?string(\",##0.0;; decimalSeparator='|' groupingSeparator=_\")}\n${1234.5?string(\"0.0#;; multiplier=100, minusSign='~'\")} ${(-1)?string(\"0;; minusSign='~'\")}\n#{1234.5678; m2M3} #{-0.5} #{d}\n${\"NaN\"?number} ${\"INF\"?number} ${\"-INF\"?number} ${\"NaN\"?number?c} ${1234567.891?c}\n<#setting number_format=\"0.00\">${-1234.5} <#setting number_format=\",##0.##\">${1234567.891}\n<#setting number_format=\"percent\">${0.5} <#setting number_format=\"currency\">${1.5} <#setting number_format=\"c\">${1234.5}\n${\"title i I \\x0130 \\x0131\"?upper_case} ${\"TITLE I I\\x0307 \\x0130 J\\x0301\"?lower_case} ${\"i\"?c_upper_case}\n",
+  "model": {
+   "n": 1234567,
+   "d": -9876.54321,
+   "l": 9007199254740993,
+   "big": 123456789012345678901234567890
+  }
+ },
+ {
+  "name": "numbers-de_CH",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"de_CH\">\n${.locale} ${.lang}\n${1234567} ${-1234567.891} ${0.5} ${n} ${d} ${l} ${big} ${1234567.8915}\n${(-1234567.891)?string.currency} ${0.256?string.percent} ${(-0.256)?string.percent} ${12?string.number}\n${1234567.891?string(\"#,##0.00\")} ${(-1234.5)?string(\"0.###E0\")} ${0.000123?string(\"##0.##E0\")}\n${2.5?string(\"0;;roundingMode=halfUp\")} ${(-1234.5)?string(\",##0.0;; decimalSeparator='|' groupingSeparator=_\")}\n${1234.5?string(\"0.0#;; multiplier=100, minusSign='~'\")} ${(-1)?string(\"0;; minusSign='~'\")}\n#{1234.5678; m2M3} #{-0.5} #{d}\n${\"NaN\"?number} ${\"INF\"?number} ${\"-INF\"?number} ${\"NaN\"?number?c} ${1234567.891?c}\n<#setting number_format=\"0.00\">${-1234.5} <#setting number_format=\",##0.##\">${1234567.891}\n<#setting number_format=\"percent\">${0.5} <#setting number_format=\"currency\">${1.5} <#setting number_format=\"c\">${1234.5}\n${\"title i I \\x0130 \\x0131\"?upper_case} ${\"TITLE I I\\x0307 \\x0130 J\\x0301\"?lower_case} ${\"i\"?c_upper_case}\n",
+  "model": {
+   "n": 1234567,
+   "d": -9876.54321,
+   "l": 9007199254740993,
+   "big": 123456789012345678901234567890
+  }
+ },
+ {
+  "name": "numbers-ar_SA",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"ar_SA\">\n${.locale} ${.lang}\n${1234567} ${-1234567.891} ${0.5} ${n} ${d} ${l} ${big} ${1234567.8915}\n${(-1234567.891)?string.currency} ${0.256?string.percent} ${(-0.256)?string.percent} ${12?string.number}\n${1234567.891?string(\"#,##0.00\")} ${(-1234.5)?string(\"0.###E0\")} ${0.000123?string(\"##0.##E0\")}\n${2.5?string(\"0;;roundingMode=halfUp\")} ${(-1234.5)?string(\",##0.0;; decimalSeparator='|' groupingSeparator=_\")}\n${1234.5?string(\"0.0#;; multiplier=100, minusSign='~'\")} ${(-1)?string(\"0;; minusSign='~'\")}\n#{1234.5678; m2M3} #{-0.5} #{d}\n${\"NaN\"?number} ${\"INF\"?number} ${\"-INF\"?number} ${\"NaN\"?number?c} ${1234567.891?c}\n<#setting number_format=\"0.00\">${-1234.5} <#setting number_format=\",##0.##\">${1234567.891}\n<#setting number_format=\"percent\">${0.5} <#setting number_format=\"currency\">${1.5} <#setting number_format=\"c\">${1234.5}\n${\"title i I \\x0130 \\x0131\"?upper_case} ${\"TITLE I I\\x0307 \\x0130 J\\x0301\"?lower_case} ${\"i\"?c_upper_case}\n",
+  "model": {
+   "n": 1234567,
+   "d": -9876.54321,
+   "l": 9007199254740993,
+   "big": 123456789012345678901234567890
+  }
+ },
+ {
+  "name": "numbers-nb_NO",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"nb_NO\">\n${.locale} ${.lang}\n${1234567} ${-1234567.891} ${0.5} ${n} ${d} ${l} ${big} ${1234567.8915}\n${(-1234567.891)?string.currency} ${0.256?string.percent} ${(-0.256)?string.percent} ${12?string.number}\n${1234567.891?string(\"#,##0.00\")} ${(-1234.5)?string(\"0.###E0\")} ${0.000123?string(\"##0.##E0\")}\n${2.5?string(\"0;;roundingMode=halfUp\")} ${(-1234.5)?string(\",##0.0;; decimalSeparator='|' groupingSeparator=_\")}\n${1234.5?string(\"0.0#;; multiplier=100, minusSign='~'\")} ${(-1)?string(\"0;; minusSign='~'\")}\n#{1234.5678; m2M3} #{-0.5} #{d}\n${\"NaN\"?number} ${\"INF\"?number} ${\"-INF\"?number} ${\"NaN\"?number?c} ${1234567.891?c}\n<#setting number_format=\"0.00\">${-1234.5} <#setting number_format=\",##0.##\">${1234567.891}\n<#setting number_format=\"percent\">${0.5} <#setting number_format=\"currency\">${1.5} <#setting number_format=\"c\">${1234.5}\n${\"title i I \\x0130 \\x0131\"?upper_case} ${\"TITLE I I\\x0307 \\x0130 J\\x0301\"?lower_case} ${\"i\"?c_upper_case}\n",
+  "model": {
+   "n": 1234567,
+   "d": -9876.54321,
+   "l": 9007199254740993,
+   "big": 123456789012345678901234567890
+  }
+ },
+ {
+  "name": "locale-forms",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"de\">[${.locale}|${.lang}|${1234.5}]\n<#setting locale=\"de_DE\">[${.locale}|${.lang}|${1234.5}]\n<#setting locale=\"de DE\">[${.locale}|${.lang}|${1234.5}]\n<#setting locale=\"de,DE\">[${.locale}|${.lang}|${1234.5}]\n<#setting locale=\"_DE\">[${.locale}|${.lang}|${1234.5}]\n<#setting locale=\"de__POSIX\">[${.locale}|${.lang}|${1234.5}]\n<#setting locale=\"DE_de\">[${.locale}|${.lang}|${1234.5}]\n<#setting locale=\"\\\"de_AT\\\"\">[${.locale}|${.lang}|${1234.5}]\n<#setting locale=\"es_ES_Traditional_WIN\">[${.locale}|${.lang}|${1234.5}]\n<#setting locale=\"\">[${.locale}|${.lang}|${1234.5}]\n<#setting locale=\"x\">[${.locale}|${.lang}|${1234.5}]\n<#setting locale=\"iw_IL\">[${.locale}|${.lang}|${1234.5}]\n<#setting locale=\"no_NO_NY\">[${.locale}|${.lang}|${1234.5}]\n"
+ },
+ {
+  "name": "locale-from-configuration",
+  "template": "t.ftl",
+  "source": "${.locale} ${1234.5} ${.locale_object} ${.locale_object?is_string?c}",
+  "settings": {
+   "locale": "de_CH"
+  }
+ },
+ {
+  "name": "err-bad-pattern-setting",
+  "template": "t.ftl",
+  "source": "<#setting number_format=\"0.0.0\">${1}"
+ },
+ {
+  "name": "err-bad-pattern-string",
+  "template": "t.ftl",
+  "source": "${1?string(\"#,##0.0.0\")}"
+ },
+ {
+  "name": "err-bad-pattern-string-key",
+  "template": "t.ftl",
+  "source": "${1?string[\"0.0.0\"]}"
+ },
+ {
+  "name": "err-unknown-parameter",
+  "template": "t.ftl",
+  "source": "${1?string(\"0;; foo=1\")}"
+ },
+ {
+  "name": "err-bad-rounding-mode",
+  "template": "t.ftl",
+  "source": "${1?string(\"0;; roundingMode=near\")}"
+ },
+ {
+  "name": "err-bad-multiplier",
+  "template": "t.ftl",
+  "source": "${1?string(\"0;; multiplier=x\")}"
+ },
+ {
+  "name": "err-two-char-separator",
+  "template": "t.ftl",
+  "source": "${1?string(\"0;; decimalSeparator=ab\")}"
+ },
+ {
+  "name": "err-missing-equals",
+  "template": "t.ftl",
+  "source": "${1?string(\"0;; roundingMode\")}"
+ },
+ {
+  "name": "err-unclosed-quote",
+  "template": "t.ftl",
+  "source": "${1?string(\"0;; nan='x\")}"
+ },
+ {
+  "name": "err-bad-pattern-default-string",
+  "template": "t.ftl",
+  "source": "<#setting number_format=\"0.0.0\">${1?string(\"0\")}"
+ },
+ {
+  "name": "err-bad-pattern-join",
+  "template": "t.ftl",
+  "source": "<#setting number_format=\"0.0.0\">${[1, 2]?join(\", \")}"
+ },
+ {
+  "name": "err-rounding-unnecessary",
+  "template": "t.ftl",
+  "source": "${1.5?string(\"0;; roundingMode=unnecessary\")}"
+ },
+ {
+  "name": "currency-code-ar",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"ar\">${1234.565?string(\"¤#,##0.00;; currencyCode=EUR\")} ${(-1234.5)?string(\"¤¤ #,##0.00;; currencyCode=JPY\")} ${0.5?string(\"#,##0.00 ¤;; currencyCode=USD\")} ${1?string(\"¤0;; currencyCode=CHF\")} ${1?string(\"¤0;; currencyCode=GBP\")} ${1?string(\"¤0;; currencyCode=CAD\")} ${1?string(\"¤0;; currencyCode=XXX\")} ${1?string(\"¤0;; currencyCode=BRL\")} ${1?string(\"¤0;; currencyCode=CNY\")} ${1?string(\"¤0;; currencyCode=RUB, currencySymbol=R\")} ${1?string(\"¤¤0 ¤;; currencySymbol=R currencyCode=BHD\")} <#setting number_format=\"¤ #,##0.##;; currencyCode=KRW\">${1234.5}\n"
+ },
+ {
+  "name": "currency-code-az",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"az\">${1234.565?string(\"¤#,##0.00;; currencyCode=EUR\")} ${(-1234.5)?string(\"¤¤ #,##0.00;; currencyCode=JPY\")} ${0.5?string(\"#,##0.00 ¤;; currencyCode=USD\")} ${1?string(\"¤0;; currencyCode=CHF\")} ${1?string(\"¤0;; currencyCode=GBP\")} ${1?string(\"¤0;; currencyCode=CAD\")} ${1?string(\"¤0;; currencyCode=XXX\")} ${1?string(\"¤0;; currencyCode=BRL\")} ${1?string(\"¤0;; currencyCode=CNY\")} ${1?string(\"¤0;; currencyCode=RUB, currencySymbol=R\")} ${1?string(\"¤¤0 ¤;; currencySymbol=R currencyCode=BHD\")} <#setting number_format=\"¤ #,##0.##;; currencyCode=KRW\">${1234.5}\n"
+ },
+ {
+  "name": "currency-code-ca",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"ca\">${1234.565?string(\"¤#,##0.00;; currencyCode=EUR\")} ${(-1234.5)?string(\"¤¤ #,##0.00;; currencyCode=JPY\")} ${0.5?string(\"#,##0.00 ¤;; currencyCode=USD\")} ${1?string(\"¤0;; currencyCode=CHF\")} ${1?string(\"¤0;; currencyCode=GBP\")} ${1?string(\"¤0;; currencyCode=CAD\")} ${1?string(\"¤0;; currencyCode=XXX\")} ${1?string(\"¤0;; currencyCode=BRL\")} ${1?string(\"¤0;; currencyCode=CNY\")} ${1?string(\"¤0;; currencyCode=RUB, currencySymbol=R\")} ${1?string(\"¤¤0 ¤;; currencySymbol=R currencyCode=BHD\")} <#setting number_format=\"¤ #,##0.##;; currencyCode=KRW\">${1234.5}\n"
+ },
+ {
+  "name": "currency-code-cs",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"cs\">${1234.565?string(\"¤#,##0.00;; currencyCode=EUR\")} ${(-1234.5)?string(\"¤¤ #,##0.00;; currencyCode=JPY\")} ${0.5?string(\"#,##0.00 ¤;; currencyCode=USD\")} ${1?string(\"¤0;; currencyCode=CHF\")} ${1?string(\"¤0;; currencyCode=GBP\")} ${1?string(\"¤0;; currencyCode=CAD\")} ${1?string(\"¤0;; currencyCode=XXX\")} ${1?string(\"¤0;; currencyCode=BRL\")} ${1?string(\"¤0;; currencyCode=CNY\")} ${1?string(\"¤0;; currencyCode=RUB, currencySymbol=R\")} ${1?string(\"¤¤0 ¤;; currencySymbol=R currencyCode=BHD\")} <#setting number_format=\"¤ #,##0.##;; currencyCode=KRW\">${1234.5}\n"
+ },
+ {
+  "name": "currency-code-da",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"da\">${1234.565?string(\"¤#,##0.00;; currencyCode=EUR\")} ${(-1234.5)?string(\"¤¤ #,##0.00;; currencyCode=JPY\")} ${0.5?string(\"#,##0.00 ¤;; currencyCode=USD\")} ${1?string(\"¤0;; currencyCode=CHF\")} ${1?string(\"¤0;; currencyCode=GBP\")} ${1?string(\"¤0;; currencyCode=CAD\")} ${1?string(\"¤0;; currencyCode=XXX\")} ${1?string(\"¤0;; currencyCode=BRL\")} ${1?string(\"¤0;; currencyCode=CNY\")} ${1?string(\"¤0;; currencyCode=RUB, currencySymbol=R\")} ${1?string(\"¤¤0 ¤;; currencySymbol=R currencyCode=BHD\")} <#setting number_format=\"¤ #,##0.##;; currencyCode=KRW\">${1234.5}\n"
+ },
+ {
+  "name": "currency-code-de",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"de\">${1234.565?string(\"¤#,##0.00;; currencyCode=EUR\")} ${(-1234.5)?string(\"¤¤ #,##0.00;; currencyCode=JPY\")} ${0.5?string(\"#,##0.00 ¤;; currencyCode=USD\")} ${1?string(\"¤0;; currencyCode=CHF\")} ${1?string(\"¤0;; currencyCode=GBP\")} ${1?string(\"¤0;; currencyCode=CAD\")} ${1?string(\"¤0;; currencyCode=XXX\")} ${1?string(\"¤0;; currencyCode=BRL\")} ${1?string(\"¤0;; currencyCode=CNY\")} ${1?string(\"¤0;; currencyCode=RUB, currencySymbol=R\")} ${1?string(\"¤¤0 ¤;; currencySymbol=R currencyCode=BHD\")} <#setting number_format=\"¤ #,##0.##;; currencyCode=KRW\">${1234.5}\n"
+ },
+ {
+  "name": "currency-code-el",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"el\">${1234.565?string(\"¤#,##0.00;; currencyCode=EUR\")} ${(-1234.5)?string(\"¤¤ #,##0.00;; currencyCode=JPY\")} ${0.5?string(\"#,##0.00 ¤;; currencyCode=USD\")} ${1?string(\"¤0;; currencyCode=CHF\")} ${1?string(\"¤0;; currencyCode=GBP\")} ${1?string(\"¤0;; currencyCode=CAD\")} ${1?string(\"¤0;; currencyCode=XXX\")} ${1?string(\"¤0;; currencyCode=BRL\")} ${1?string(\"¤0;; currencyCode=CNY\")} ${1?string(\"¤0;; currencyCode=RUB, currencySymbol=R\")} ${1?string(\"¤¤0 ¤;; currencySymbol=R currencyCode=BHD\")} <#setting number_format=\"¤ #,##0.##;; currencyCode=KRW\">${1234.5}\n"
+ },
+ {
+  "name": "currency-code-en",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"en\">${1234.565?string(\"¤#,##0.00;; currencyCode=EUR\")} ${(-1234.5)?string(\"¤¤ #,##0.00;; currencyCode=JPY\")} ${0.5?string(\"#,##0.00 ¤;; currencyCode=USD\")} ${1?string(\"¤0;; currencyCode=CHF\")} ${1?string(\"¤0;; currencyCode=GBP\")} ${1?string(\"¤0;; currencyCode=CAD\")} ${1?string(\"¤0;; currencyCode=XXX\")} ${1?string(\"¤0;; currencyCode=BRL\")} ${1?string(\"¤0;; currencyCode=CNY\")} ${1?string(\"¤0;; currencyCode=RUB, currencySymbol=R\")} ${1?string(\"¤¤0 ¤;; currencySymbol=R currencyCode=BHD\")} <#setting number_format=\"¤ #,##0.##;; currencyCode=KRW\">${1234.5}\n"
+ },
+ {
+  "name": "currency-code-es",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"es\">${1234.565?string(\"¤#,##0.00;; currencyCode=EUR\")} ${(-1234.5)?string(\"¤¤ #,##0.00;; currencyCode=JPY\")} ${0.5?string(\"#,##0.00 ¤;; currencyCode=USD\")} ${1?string(\"¤0;; currencyCode=CHF\")} ${1?string(\"¤0;; currencyCode=GBP\")} ${1?string(\"¤0;; currencyCode=CAD\")} ${1?string(\"¤0;; currencyCode=XXX\")} ${1?string(\"¤0;; currencyCode=BRL\")} ${1?string(\"¤0;; currencyCode=CNY\")} ${1?string(\"¤0;; currencyCode=RUB, currencySymbol=R\")} ${1?string(\"¤¤0 ¤;; currencySymbol=R currencyCode=BHD\")} <#setting number_format=\"¤ #,##0.##;; currencyCode=KRW\">${1234.5}\n"
+ },
+ {
+  "name": "currency-code-eu",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"eu\">${1234.565?string(\"¤#,##0.00;; currencyCode=EUR\")} ${(-1234.5)?string(\"¤¤ #,##0.00;; currencyCode=JPY\")} ${0.5?string(\"#,##0.00 ¤;; currencyCode=USD\")} ${1?string(\"¤0;; currencyCode=CHF\")} ${1?string(\"¤0;; currencyCode=GBP\")} ${1?string(\"¤0;; currencyCode=CAD\")} ${1?string(\"¤0;; currencyCode=XXX\")} ${1?string(\"¤0;; currencyCode=BRL\")} ${1?string(\"¤0;; currencyCode=CNY\")} ${1?string(\"¤0;; currencyCode=RUB, currencySymbol=R\")} ${1?string(\"¤¤0 ¤;; currencySymbol=R currencyCode=BHD\")} <#setting number_format=\"¤ #,##0.##;; currencyCode=KRW\">${1234.5}\n"
+ },
+ {
+  "name": "currency-code-fa",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"fa\">${1234.565?string(\"¤#,##0.00;; currencyCode=EUR\")} ${(-1234.5)?string(\"¤¤ #,##0.00;; currencyCode=JPY\")} ${0.5?string(\"#,##0.00 ¤;; currencyCode=USD\")} ${1?string(\"¤0;; currencyCode=CHF\")} ${1?string(\"¤0;; currencyCode=GBP\")} ${1?string(\"¤0;; currencyCode=CAD\")} ${1?string(\"¤0;; currencyCode=XXX\")} ${1?string(\"¤0;; currencyCode=BRL\")} ${1?string(\"¤0;; currencyCode=CNY\")} ${1?string(\"¤0;; currencyCode=RUB, currencySymbol=R\")} ${1?string(\"¤¤0 ¤;; currencySymbol=R currencyCode=BHD\")} <#setting number_format=\"¤ #,##0.##;; currencyCode=KRW\">${1234.5}\n"
+ },
+ {
+  "name": "currency-code-fr",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"fr\">${1234.565?string(\"¤#,##0.00;; currencyCode=EUR\")} ${(-1234.5)?string(\"¤¤ #,##0.00;; currencyCode=JPY\")} ${0.5?string(\"#,##0.00 ¤;; currencyCode=USD\")} ${1?string(\"¤0;; currencyCode=CHF\")} ${1?string(\"¤0;; currencyCode=GBP\")} ${1?string(\"¤0;; currencyCode=CAD\")} ${1?string(\"¤0;; currencyCode=XXX\")} ${1?string(\"¤0;; currencyCode=BRL\")} ${1?string(\"¤0;; currencyCode=CNY\")} ${1?string(\"¤0;; currencyCode=RUB, currencySymbol=R\")} ${1?string(\"¤¤0 ¤;; currencySymbol=R currencyCode=BHD\")} <#setting number_format=\"¤ #,##0.##;; currencyCode=KRW\">${1234.5}\n"
+ },
+ {
+  "name": "currency-code-fi",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"fi\">${1234.565?string(\"¤#,##0.00;; currencyCode=EUR\")} ${(-1234.5)?string(\"¤¤ #,##0.00;; currencyCode=JPY\")} ${0.5?string(\"#,##0.00 ¤;; currencyCode=USD\")} ${1?string(\"¤0;; currencyCode=CHF\")} ${1?string(\"¤0;; currencyCode=GBP\")} ${1?string(\"¤0;; currencyCode=CAD\")} ${1?string(\"¤0;; currencyCode=XXX\")} ${1?string(\"¤0;; currencyCode=BRL\")} ${1?string(\"¤0;; currencyCode=CNY\")} ${1?string(\"¤0;; currencyCode=RUB, currencySymbol=R\")} ${1?string(\"¤¤0 ¤;; currencySymbol=R currencyCode=BHD\")} <#setting number_format=\"¤ #,##0.##;; currencyCode=KRW\">${1234.5}\n"
+ },
+ {
+  "name": "currency-code-hr",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"hr\">${1234.565?string(\"¤#,##0.00;; currencyCode=EUR\")} ${(-1234.5)?string(\"¤¤ #,##0.00;; currencyCode=JPY\")} ${0.5?string(\"#,##0.00 ¤;; currencyCode=USD\")} ${1?string(\"¤0;; currencyCode=CHF\")} ${1?string(\"¤0;; currencyCode=GBP\")} ${1?string(\"¤0;; currencyCode=CAD\")} ${1?string(\"¤0;; currencyCode=XXX\")} ${1?string(\"¤0;; currencyCode=BRL\")} ${1?string(\"¤0;; currencyCode=CNY\")} ${1?string(\"¤0;; currencyCode=RUB, currencySymbol=R\")} ${1?string(\"¤¤0 ¤;; currencySymbol=R currencyCode=BHD\")} <#setting number_format=\"¤ #,##0.##;; currencyCode=KRW\">${1234.5}\n"
+ },
+ {
+  "name": "currency-code-hu",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"hu\">${1234.565?string(\"¤#,##0.00;; currencyCode=EUR\")} ${(-1234.5)?string(\"¤¤ #,##0.00;; currencyCode=JPY\")} ${0.5?string(\"#,##0.00 ¤;; currencyCode=USD\")} ${1?string(\"¤0;; currencyCode=CHF\")} ${1?string(\"¤0;; currencyCode=GBP\")} ${1?string(\"¤0;; currencyCode=CAD\")} ${1?string(\"¤0;; currencyCode=XXX\")} ${1?string(\"¤0;; currencyCode=BRL\")} ${1?string(\"¤0;; currencyCode=CNY\")} ${1?string(\"¤0;; currencyCode=RUB, currencySymbol=R\")} ${1?string(\"¤¤0 ¤;; currencySymbol=R currencyCode=BHD\")} <#setting number_format=\"¤ #,##0.##;; currencyCode=KRW\">${1234.5}\n"
+ },
+ {
+  "name": "currency-code-it",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"it\">${1234.565?string(\"¤#,##0.00;; currencyCode=EUR\")} ${(-1234.5)?string(\"¤¤ #,##0.00;; currencyCode=JPY\")} ${0.5?string(\"#,##0.00 ¤;; currencyCode=USD\")} ${1?string(\"¤0;; currencyCode=CHF\")} ${1?string(\"¤0;; currencyCode=GBP\")} ${1?string(\"¤0;; currencyCode=CAD\")} ${1?string(\"¤0;; currencyCode=XXX\")} ${1?string(\"¤0;; currencyCode=BRL\")} ${1?string(\"¤0;; currencyCode=CNY\")} ${1?string(\"¤0;; currencyCode=RUB, currencySymbol=R\")} ${1?string(\"¤¤0 ¤;; currencySymbol=R currencyCode=BHD\")} <#setting number_format=\"¤ #,##0.##;; currencyCode=KRW\">${1234.5}\n"
+ },
+ {
+  "name": "currency-code-ja",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"ja\">${1234.565?string(\"¤#,##0.00;; currencyCode=EUR\")} ${(-1234.5)?string(\"¤¤ #,##0.00;; currencyCode=JPY\")} ${0.5?string(\"#,##0.00 ¤;; currencyCode=USD\")} ${1?string(\"¤0;; currencyCode=CHF\")} ${1?string(\"¤0;; currencyCode=GBP\")} ${1?string(\"¤0;; currencyCode=CAD\")} ${1?string(\"¤0;; currencyCode=XXX\")} ${1?string(\"¤0;; currencyCode=BRL\")} ${1?string(\"¤0;; currencyCode=CNY\")} ${1?string(\"¤0;; currencyCode=RUB, currencySymbol=R\")} ${1?string(\"¤¤0 ¤;; currencySymbol=R currencyCode=BHD\")} <#setting number_format=\"¤ #,##0.##;; currencyCode=KRW\">${1234.5}\n"
+ },
+ {
+  "name": "currency-code-ka",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"ka\">${1234.565?string(\"¤#,##0.00;; currencyCode=EUR\")} ${(-1234.5)?string(\"¤¤ #,##0.00;; currencyCode=JPY\")} ${0.5?string(\"#,##0.00 ¤;; currencyCode=USD\")} ${1?string(\"¤0;; currencyCode=CHF\")} ${1?string(\"¤0;; currencyCode=GBP\")} ${1?string(\"¤0;; currencyCode=CAD\")} ${1?string(\"¤0;; currencyCode=XXX\")} ${1?string(\"¤0;; currencyCode=BRL\")} ${1?string(\"¤0;; currencyCode=CNY\")} ${1?string(\"¤0;; currencyCode=RUB, currencySymbol=R\")} ${1?string(\"¤¤0 ¤;; currencySymbol=R currencyCode=BHD\")} <#setting number_format=\"¤ #,##0.##;; currencyCode=KRW\">${1234.5}\n"
+ },
+ {
+  "name": "currency-code-kk",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"kk\">${1234.565?string(\"¤#,##0.00;; currencyCode=EUR\")} ${(-1234.5)?string(\"¤¤ #,##0.00;; currencyCode=JPY\")} ${0.5?string(\"#,##0.00 ¤;; currencyCode=USD\")} ${1?string(\"¤0;; currencyCode=CHF\")} ${1?string(\"¤0;; currencyCode=GBP\")} ${1?string(\"¤0;; currencyCode=CAD\")} ${1?string(\"¤0;; currencyCode=XXX\")} ${1?string(\"¤0;; currencyCode=BRL\")} ${1?string(\"¤0;; currencyCode=CNY\")} ${1?string(\"¤0;; currencyCode=RUB, currencySymbol=R\")} ${1?string(\"¤¤0 ¤;; currencySymbol=R currencyCode=BHD\")} <#setting number_format=\"¤ #,##0.##;; currencyCode=KRW\">${1234.5}\n"
+ },
+ {
+  "name": "currency-code-ko",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"ko\">${1234.565?string(\"¤#,##0.00;; currencyCode=EUR\")} ${(-1234.5)?string(\"¤¤ #,##0.00;; currencyCode=JPY\")} ${0.5?string(\"#,##0.00 ¤;; currencyCode=USD\")} ${1?string(\"¤0;; currencyCode=CHF\")} ${1?string(\"¤0;; currencyCode=GBP\")} ${1?string(\"¤0;; currencyCode=CAD\")} ${1?string(\"¤0;; currencyCode=XXX\")} ${1?string(\"¤0;; currencyCode=BRL\")} ${1?string(\"¤0;; currencyCode=CNY\")} ${1?string(\"¤0;; currencyCode=RUB, currencySymbol=R\")} ${1?string(\"¤¤0 ¤;; currencySymbol=R currencyCode=BHD\")} <#setting number_format=\"¤ #,##0.##;; currencyCode=KRW\">${1234.5}\n"
+ },
+ {
+  "name": "currency-code-ky",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"ky\">${1234.565?string(\"¤#,##0.00;; currencyCode=EUR\")} ${(-1234.5)?string(\"¤¤ #,##0.00;; currencyCode=JPY\")} ${0.5?string(\"#,##0.00 ¤;; currencyCode=USD\")} ${1?string(\"¤0;; currencyCode=CHF\")} ${1?string(\"¤0;; currencyCode=GBP\")} ${1?string(\"¤0;; currencyCode=CAD\")} ${1?string(\"¤0;; currencyCode=XXX\")} ${1?string(\"¤0;; currencyCode=BRL\")} ${1?string(\"¤0;; currencyCode=CNY\")} ${1?string(\"¤0;; currencyCode=RUB, currencySymbol=R\")} ${1?string(\"¤¤0 ¤;; currencySymbol=R currencyCode=BHD\")} <#setting number_format=\"¤ #,##0.##;; currencyCode=KRW\">${1234.5}\n"
+ },
+ {
+  "name": "currency-code-lt",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"lt\">${1234.565?string(\"¤#,##0.00;; currencyCode=EUR\")} ${(-1234.5)?string(\"¤¤ #,##0.00;; currencyCode=JPY\")} ${0.5?string(\"#,##0.00 ¤;; currencyCode=USD\")} ${1?string(\"¤0;; currencyCode=CHF\")} ${1?string(\"¤0;; currencyCode=GBP\")} ${1?string(\"¤0;; currencyCode=CAD\")} ${1?string(\"¤0;; currencyCode=XXX\")} ${1?string(\"¤0;; currencyCode=BRL\")} ${1?string(\"¤0;; currencyCode=CNY\")} ${1?string(\"¤0;; currencyCode=RUB, currencySymbol=R\")} ${1?string(\"¤¤0 ¤;; currencySymbol=R currencyCode=BHD\")} <#setting number_format=\"¤ #,##0.##;; currencyCode=KRW\">${1234.5}\n"
+ },
+ {
+  "name": "currency-code-lv",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"lv\">${1234.565?string(\"¤#,##0.00;; currencyCode=EUR\")} ${(-1234.5)?string(\"¤¤ #,##0.00;; currencyCode=JPY\")} ${0.5?string(\"#,##0.00 ¤;; currencyCode=USD\")} ${1?string(\"¤0;; currencyCode=CHF\")} ${1?string(\"¤0;; currencyCode=GBP\")} ${1?string(\"¤0;; currencyCode=CAD\")} ${1?string(\"¤0;; currencyCode=XXX\")} ${1?string(\"¤0;; currencyCode=BRL\")} ${1?string(\"¤0;; currencyCode=CNY\")} ${1?string(\"¤0;; currencyCode=RUB, currencySymbol=R\")} ${1?string(\"¤¤0 ¤;; currencySymbol=R currencyCode=BHD\")} <#setting number_format=\"¤ #,##0.##;; currencyCode=KRW\">${1234.5}\n"
+ },
+ {
+  "name": "currency-code-nl",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"nl\">${1234.565?string(\"¤#,##0.00;; currencyCode=EUR\")} ${(-1234.5)?string(\"¤¤ #,##0.00;; currencyCode=JPY\")} ${0.5?string(\"#,##0.00 ¤;; currencyCode=USD\")} ${1?string(\"¤0;; currencyCode=CHF\")} ${1?string(\"¤0;; currencyCode=GBP\")} ${1?string(\"¤0;; currencyCode=CAD\")} ${1?string(\"¤0;; currencyCode=XXX\")} ${1?string(\"¤0;; currencyCode=BRL\")} ${1?string(\"¤0;; currencyCode=CNY\")} ${1?string(\"¤0;; currencyCode=RUB, currencySymbol=R\")} ${1?string(\"¤¤0 ¤;; currencySymbol=R currencyCode=BHD\")} <#setting number_format=\"¤ #,##0.##;; currencyCode=KRW\">${1234.5}\n"
+ },
+ {
+  "name": "currency-code-no",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"no\">${1234.565?string(\"¤#,##0.00;; currencyCode=EUR\")} ${(-1234.5)?string(\"¤¤ #,##0.00;; currencyCode=JPY\")} ${0.5?string(\"#,##0.00 ¤;; currencyCode=USD\")} ${1?string(\"¤0;; currencyCode=CHF\")} ${1?string(\"¤0;; currencyCode=GBP\")} ${1?string(\"¤0;; currencyCode=CAD\")} ${1?string(\"¤0;; currencyCode=XXX\")} ${1?string(\"¤0;; currencyCode=BRL\")} ${1?string(\"¤0;; currencyCode=CNY\")} ${1?string(\"¤0;; currencyCode=RUB, currencySymbol=R\")} ${1?string(\"¤¤0 ¤;; currencySymbol=R currencyCode=BHD\")} <#setting number_format=\"¤ #,##0.##;; currencyCode=KRW\">${1234.5}\n"
+ },
+ {
+  "name": "currency-code-pl",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"pl\">${1234.565?string(\"¤#,##0.00;; currencyCode=EUR\")} ${(-1234.5)?string(\"¤¤ #,##0.00;; currencyCode=JPY\")} ${0.5?string(\"#,##0.00 ¤;; currencyCode=USD\")} ${1?string(\"¤0;; currencyCode=CHF\")} ${1?string(\"¤0;; currencyCode=GBP\")} ${1?string(\"¤0;; currencyCode=CAD\")} ${1?string(\"¤0;; currencyCode=XXX\")} ${1?string(\"¤0;; currencyCode=BRL\")} ${1?string(\"¤0;; currencyCode=CNY\")} ${1?string(\"¤0;; currencyCode=RUB, currencySymbol=R\")} ${1?string(\"¤¤0 ¤;; currencySymbol=R currencyCode=BHD\")} <#setting number_format=\"¤ #,##0.##;; currencyCode=KRW\">${1234.5}\n"
+ },
+ {
+  "name": "currency-code-pt",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"pt\">${1234.565?string(\"¤#,##0.00;; currencyCode=EUR\")} ${(-1234.5)?string(\"¤¤ #,##0.00;; currencyCode=JPY\")} ${0.5?string(\"#,##0.00 ¤;; currencyCode=USD\")} ${1?string(\"¤0;; currencyCode=CHF\")} ${1?string(\"¤0;; currencyCode=GBP\")} ${1?string(\"¤0;; currencyCode=CAD\")} ${1?string(\"¤0;; currencyCode=XXX\")} ${1?string(\"¤0;; currencyCode=BRL\")} ${1?string(\"¤0;; currencyCode=CNY\")} ${1?string(\"¤0;; currencyCode=RUB, currencySymbol=R\")} ${1?string(\"¤¤0 ¤;; currencySymbol=R currencyCode=BHD\")} <#setting number_format=\"¤ #,##0.##;; currencyCode=KRW\">${1234.5}\n"
+ },
+ {
+  "name": "currency-code-pt-BR",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"pt-BR\">${1234.565?string(\"¤#,##0.00;; currencyCode=EUR\")} ${(-1234.5)?string(\"¤¤ #,##0.00;; currencyCode=JPY\")} ${0.5?string(\"#,##0.00 ¤;; currencyCode=USD\")} ${1?string(\"¤0;; currencyCode=CHF\")} ${1?string(\"¤0;; currencyCode=GBP\")} ${1?string(\"¤0;; currencyCode=CAD\")} ${1?string(\"¤0;; currencyCode=XXX\")} ${1?string(\"¤0;; currencyCode=BRL\")} ${1?string(\"¤0;; currencyCode=CNY\")} ${1?string(\"¤0;; currencyCode=RUB, currencySymbol=R\")} ${1?string(\"¤¤0 ¤;; currencySymbol=R currencyCode=BHD\")} <#setting number_format=\"¤ #,##0.##;; currencyCode=KRW\">${1234.5}\n"
+ },
+ {
+  "name": "currency-code-ro",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"ro\">${1234.565?string(\"¤#,##0.00;; currencyCode=EUR\")} ${(-1234.5)?string(\"¤¤ #,##0.00;; currencyCode=JPY\")} ${0.5?string(\"#,##0.00 ¤;; currencyCode=USD\")} ${1?string(\"¤0;; currencyCode=CHF\")} ${1?string(\"¤0;; currencyCode=GBP\")} ${1?string(\"¤0;; currencyCode=CAD\")} ${1?string(\"¤0;; currencyCode=XXX\")} ${1?string(\"¤0;; currencyCode=BRL\")} ${1?string(\"¤0;; currencyCode=CNY\")} ${1?string(\"¤0;; currencyCode=RUB, currencySymbol=R\")} ${1?string(\"¤¤0 ¤;; currencySymbol=R currencyCode=BHD\")} <#setting number_format=\"¤ #,##0.##;; currencyCode=KRW\">${1234.5}\n"
+ },
+ {
+  "name": "currency-code-ru",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"ru\">${1234.565?string(\"¤#,##0.00;; currencyCode=EUR\")} ${(-1234.5)?string(\"¤¤ #,##0.00;; currencyCode=JPY\")} ${0.5?string(\"#,##0.00 ¤;; currencyCode=USD\")} ${1?string(\"¤0;; currencyCode=CHF\")} ${1?string(\"¤0;; currencyCode=GBP\")} ${1?string(\"¤0;; currencyCode=CAD\")} ${1?string(\"¤0;; currencyCode=XXX\")} ${1?string(\"¤0;; currencyCode=BRL\")} ${1?string(\"¤0;; currencyCode=CNY\")} ${1?string(\"¤0;; currencyCode=RUB, currencySymbol=R\")} ${1?string(\"¤¤0 ¤;; currencySymbol=R currencyCode=BHD\")} <#setting number_format=\"¤ #,##0.##;; currencyCode=KRW\">${1234.5}\n"
+ },
+ {
+  "name": "currency-code-sk",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"sk\">${1234.565?string(\"¤#,##0.00;; currencyCode=EUR\")} ${(-1234.5)?string(\"¤¤ #,##0.00;; currencyCode=JPY\")} ${0.5?string(\"#,##0.00 ¤;; currencyCode=USD\")} ${1?string(\"¤0;; currencyCode=CHF\")} ${1?string(\"¤0;; currencyCode=GBP\")} ${1?string(\"¤0;; currencyCode=CAD\")} ${1?string(\"¤0;; currencyCode=XXX\")} ${1?string(\"¤0;; currencyCode=BRL\")} ${1?string(\"¤0;; currencyCode=CNY\")} ${1?string(\"¤0;; currencyCode=RUB, currencySymbol=R\")} ${1?string(\"¤¤0 ¤;; currencySymbol=R currencyCode=BHD\")} <#setting number_format=\"¤ #,##0.##;; currencyCode=KRW\">${1234.5}\n"
+ },
+ {
+  "name": "currency-code-sl",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"sl\">${1234.565?string(\"¤#,##0.00;; currencyCode=EUR\")} ${(-1234.5)?string(\"¤¤ #,##0.00;; currencyCode=JPY\")} ${0.5?string(\"#,##0.00 ¤;; currencyCode=USD\")} ${1?string(\"¤0;; currencyCode=CHF\")} ${1?string(\"¤0;; currencyCode=GBP\")} ${1?string(\"¤0;; currencyCode=CAD\")} ${1?string(\"¤0;; currencyCode=XXX\")} ${1?string(\"¤0;; currencyCode=BRL\")} ${1?string(\"¤0;; currencyCode=CNY\")} ${1?string(\"¤0;; currencyCode=RUB, currencySymbol=R\")} ${1?string(\"¤¤0 ¤;; currencySymbol=R currencyCode=BHD\")} <#setting number_format=\"¤ #,##0.##;; currencyCode=KRW\">${1234.5}\n"
+ },
+ {
+  "name": "currency-code-sv",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"sv\">${1234.565?string(\"¤#,##0.00;; currencyCode=EUR\")} ${(-1234.5)?string(\"¤¤ #,##0.00;; currencyCode=JPY\")} ${0.5?string(\"#,##0.00 ¤;; currencyCode=USD\")} ${1?string(\"¤0;; currencyCode=CHF\")} ${1?string(\"¤0;; currencyCode=GBP\")} ${1?string(\"¤0;; currencyCode=CAD\")} ${1?string(\"¤0;; currencyCode=XXX\")} ${1?string(\"¤0;; currencyCode=BRL\")} ${1?string(\"¤0;; currencyCode=CNY\")} ${1?string(\"¤0;; currencyCode=RUB, currencySymbol=R\")} ${1?string(\"¤¤0 ¤;; currencySymbol=R currencyCode=BHD\")} <#setting number_format=\"¤ #,##0.##;; currencyCode=KRW\">${1234.5}\n"
+ },
+ {
+  "name": "currency-code-th",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"th\">${1234.565?string(\"¤#,##0.00;; currencyCode=EUR\")} ${(-1234.5)?string(\"¤¤ #,##0.00;; currencyCode=JPY\")} ${0.5?string(\"#,##0.00 ¤;; currencyCode=USD\")} ${1?string(\"¤0;; currencyCode=CHF\")} ${1?string(\"¤0;; currencyCode=GBP\")} ${1?string(\"¤0;; currencyCode=CAD\")} ${1?string(\"¤0;; currencyCode=XXX\")} ${1?string(\"¤0;; currencyCode=BRL\")} ${1?string(\"¤0;; currencyCode=CNY\")} ${1?string(\"¤0;; currencyCode=RUB, currencySymbol=R\")} ${1?string(\"¤¤0 ¤;; currencySymbol=R currencyCode=BHD\")} <#setting number_format=\"¤ #,##0.##;; currencyCode=KRW\">${1234.5}\n"
+ },
+ {
+  "name": "currency-code-tr",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"tr\">${1234.565?string(\"¤#,##0.00;; currencyCode=EUR\")} ${(-1234.5)?string(\"¤¤ #,##0.00;; currencyCode=JPY\")} ${0.5?string(\"#,##0.00 ¤;; currencyCode=USD\")} ${1?string(\"¤0;; currencyCode=CHF\")} ${1?string(\"¤0;; currencyCode=GBP\")} ${1?string(\"¤0;; currencyCode=CAD\")} ${1?string(\"¤0;; currencyCode=XXX\")} ${1?string(\"¤0;; currencyCode=BRL\")} ${1?string(\"¤0;; currencyCode=CNY\")} ${1?string(\"¤0;; currencyCode=RUB, currencySymbol=R\")} ${1?string(\"¤¤0 ¤;; currencySymbol=R currencyCode=BHD\")} <#setting number_format=\"¤ #,##0.##;; currencyCode=KRW\">${1234.5}\n"
+ },
+ {
+  "name": "currency-code-uk",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"uk\">${1234.565?string(\"¤#,##0.00;; currencyCode=EUR\")} ${(-1234.5)?string(\"¤¤ #,##0.00;; currencyCode=JPY\")} ${0.5?string(\"#,##0.00 ¤;; currencyCode=USD\")} ${1?string(\"¤0;; currencyCode=CHF\")} ${1?string(\"¤0;; currencyCode=GBP\")} ${1?string(\"¤0;; currencyCode=CAD\")} ${1?string(\"¤0;; currencyCode=XXX\")} ${1?string(\"¤0;; currencyCode=BRL\")} ${1?string(\"¤0;; currencyCode=CNY\")} ${1?string(\"¤0;; currencyCode=RUB, currencySymbol=R\")} ${1?string(\"¤¤0 ¤;; currencySymbol=R currencyCode=BHD\")} <#setting number_format=\"¤ #,##0.##;; currencyCode=KRW\">${1234.5}\n"
+ },
+ {
+  "name": "currency-code-zh-CN",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"zh-CN\">${1234.565?string(\"¤#,##0.00;; currencyCode=EUR\")} ${(-1234.5)?string(\"¤¤ #,##0.00;; currencyCode=JPY\")} ${0.5?string(\"#,##0.00 ¤;; currencyCode=USD\")} ${1?string(\"¤0;; currencyCode=CHF\")} ${1?string(\"¤0;; currencyCode=GBP\")} ${1?string(\"¤0;; currencyCode=CAD\")} ${1?string(\"¤0;; currencyCode=XXX\")} ${1?string(\"¤0;; currencyCode=BRL\")} ${1?string(\"¤0;; currencyCode=CNY\")} ${1?string(\"¤0;; currencyCode=RUB, currencySymbol=R\")} ${1?string(\"¤¤0 ¤;; currencySymbol=R currencyCode=BHD\")} <#setting number_format=\"¤ #,##0.##;; currencyCode=KRW\">${1234.5}\n"
+ },
+ {
+  "name": "currency-code-zh-TW",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"zh-TW\">${1234.565?string(\"¤#,##0.00;; currencyCode=EUR\")} ${(-1234.5)?string(\"¤¤ #,##0.00;; currencyCode=JPY\")} ${0.5?string(\"#,##0.00 ¤;; currencyCode=USD\")} ${1?string(\"¤0;; currencyCode=CHF\")} ${1?string(\"¤0;; currencyCode=GBP\")} ${1?string(\"¤0;; currencyCode=CAD\")} ${1?string(\"¤0;; currencyCode=XXX\")} ${1?string(\"¤0;; currencyCode=BRL\")} ${1?string(\"¤0;; currencyCode=CNY\")} ${1?string(\"¤0;; currencyCode=RUB, currencySymbol=R\")} ${1?string(\"¤¤0 ¤;; currencySymbol=R currencyCode=BHD\")} <#setting number_format=\"¤ #,##0.##;; currencyCode=KRW\">${1234.5}\n"
+ },
+ {
+  "name": "currency-code-pt_BR",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"pt_BR\">${1234.565?string(\"¤#,##0.00;; currencyCode=EUR\")} ${(-1234.5)?string(\"¤¤ #,##0.00;; currencyCode=JPY\")} ${0.5?string(\"#,##0.00 ¤;; currencyCode=USD\")} ${1?string(\"¤0;; currencyCode=CHF\")} ${1?string(\"¤0;; currencyCode=GBP\")} ${1?string(\"¤0;; currencyCode=CAD\")} ${1?string(\"¤0;; currencyCode=XXX\")} ${1?string(\"¤0;; currencyCode=BRL\")} ${1?string(\"¤0;; currencyCode=CNY\")} ${1?string(\"¤0;; currencyCode=RUB, currencySymbol=R\")} ${1?string(\"¤¤0 ¤;; currencySymbol=R currencyCode=BHD\")} <#setting number_format=\"¤ #,##0.##;; currencyCode=KRW\">${1234.5}\n"
+ },
+ {
+  "name": "currency-code-zh_CN",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"zh_CN\">${1234.565?string(\"¤#,##0.00;; currencyCode=EUR\")} ${(-1234.5)?string(\"¤¤ #,##0.00;; currencyCode=JPY\")} ${0.5?string(\"#,##0.00 ¤;; currencyCode=USD\")} ${1?string(\"¤0;; currencyCode=CHF\")} ${1?string(\"¤0;; currencyCode=GBP\")} ${1?string(\"¤0;; currencyCode=CAD\")} ${1?string(\"¤0;; currencyCode=XXX\")} ${1?string(\"¤0;; currencyCode=BRL\")} ${1?string(\"¤0;; currencyCode=CNY\")} ${1?string(\"¤0;; currencyCode=RUB, currencySymbol=R\")} ${1?string(\"¤¤0 ¤;; currencySymbol=R currencyCode=BHD\")} <#setting number_format=\"¤ #,##0.##;; currencyCode=KRW\">${1234.5}\n"
+ },
+ {
+  "name": "currency-code-zh_TW",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"zh_TW\">${1234.565?string(\"¤#,##0.00;; currencyCode=EUR\")} ${(-1234.5)?string(\"¤¤ #,##0.00;; currencyCode=JPY\")} ${0.5?string(\"#,##0.00 ¤;; currencyCode=USD\")} ${1?string(\"¤0;; currencyCode=CHF\")} ${1?string(\"¤0;; currencyCode=GBP\")} ${1?string(\"¤0;; currencyCode=CAD\")} ${1?string(\"¤0;; currencyCode=XXX\")} ${1?string(\"¤0;; currencyCode=BRL\")} ${1?string(\"¤0;; currencyCode=CNY\")} ${1?string(\"¤0;; currencyCode=RUB, currencySymbol=R\")} ${1?string(\"¤¤0 ¤;; currencySymbol=R currencyCode=BHD\")} <#setting number_format=\"¤ #,##0.##;; currencyCode=KRW\">${1234.5}\n"
+ },
+ {
+  "name": "currency-code-en_US",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"en_US\">${1234.565?string(\"¤#,##0.00;; currencyCode=EUR\")} ${(-1234.5)?string(\"¤¤ #,##0.00;; currencyCode=JPY\")} ${0.5?string(\"#,##0.00 ¤;; currencyCode=USD\")} ${1?string(\"¤0;; currencyCode=CHF\")} ${1?string(\"¤0;; currencyCode=GBP\")} ${1?string(\"¤0;; currencyCode=CAD\")} ${1?string(\"¤0;; currencyCode=XXX\")} ${1?string(\"¤0;; currencyCode=BRL\")} ${1?string(\"¤0;; currencyCode=CNY\")} ${1?string(\"¤0;; currencyCode=RUB, currencySymbol=R\")} ${1?string(\"¤¤0 ¤;; currencySymbol=R currencyCode=BHD\")} <#setting number_format=\"¤ #,##0.##;; currencyCode=KRW\">${1234.5}\n"
+ },
+ {
+  "name": "currency-code-en_AU",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"en_AU\">${1234.565?string(\"¤#,##0.00;; currencyCode=EUR\")} ${(-1234.5)?string(\"¤¤ #,##0.00;; currencyCode=JPY\")} ${0.5?string(\"#,##0.00 ¤;; currencyCode=USD\")} ${1?string(\"¤0;; currencyCode=CHF\")} ${1?string(\"¤0;; currencyCode=GBP\")} ${1?string(\"¤0;; currencyCode=CAD\")} ${1?string(\"¤0;; currencyCode=XXX\")} ${1?string(\"¤0;; currencyCode=BRL\")} ${1?string(\"¤0;; currencyCode=CNY\")} ${1?string(\"¤0;; currencyCode=RUB, currencySymbol=R\")} ${1?string(\"¤¤0 ¤;; currencySymbol=R currencyCode=BHD\")} <#setting number_format=\"¤ #,##0.##;; currencyCode=KRW\">${1234.5}\n"
+ },
+ {
+  "name": "currency-code-fr_FR",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"fr_FR\">${1234.565?string(\"¤#,##0.00;; currencyCode=EUR\")} ${(-1234.5)?string(\"¤¤ #,##0.00;; currencyCode=JPY\")} ${0.5?string(\"#,##0.00 ¤;; currencyCode=USD\")} ${1?string(\"¤0;; currencyCode=CHF\")} ${1?string(\"¤0;; currencyCode=GBP\")} ${1?string(\"¤0;; currencyCode=CAD\")} ${1?string(\"¤0;; currencyCode=XXX\")} ${1?string(\"¤0;; currencyCode=BRL\")} ${1?string(\"¤0;; currencyCode=CNY\")} ${1?string(\"¤0;; currencyCode=RUB, currencySymbol=R\")} ${1?string(\"¤¤0 ¤;; currencySymbol=R currencyCode=BHD\")} <#setting number_format=\"¤ #,##0.##;; currencyCode=KRW\">${1234.5}\n"
+ },
+ {
+  "name": "currency-code-de_DE",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"de_DE\">${1234.565?string(\"¤#,##0.00;; currencyCode=EUR\")} ${(-1234.5)?string(\"¤¤ #,##0.00;; currencyCode=JPY\")} ${0.5?string(\"#,##0.00 ¤;; currencyCode=USD\")} ${1?string(\"¤0;; currencyCode=CHF\")} ${1?string(\"¤0;; currencyCode=GBP\")} ${1?string(\"¤0;; currencyCode=CAD\")} ${1?string(\"¤0;; currencyCode=XXX\")} ${1?string(\"¤0;; currencyCode=BRL\")} ${1?string(\"¤0;; currencyCode=CNY\")} ${1?string(\"¤0;; currencyCode=RUB, currencySymbol=R\")} ${1?string(\"¤¤0 ¤;; currencySymbol=R currencyCode=BHD\")} <#setting number_format=\"¤ #,##0.##;; currencyCode=KRW\">${1234.5}\n"
+ },
+ {
+  "name": "currency-code-es_ES",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"es_ES\">${1234.565?string(\"¤#,##0.00;; currencyCode=EUR\")} ${(-1234.5)?string(\"¤¤ #,##0.00;; currencyCode=JPY\")} ${0.5?string(\"#,##0.00 ¤;; currencyCode=USD\")} ${1?string(\"¤0;; currencyCode=CHF\")} ${1?string(\"¤0;; currencyCode=GBP\")} ${1?string(\"¤0;; currencyCode=CAD\")} ${1?string(\"¤0;; currencyCode=XXX\")} ${1?string(\"¤0;; currencyCode=BRL\")} ${1?string(\"¤0;; currencyCode=CNY\")} ${1?string(\"¤0;; currencyCode=RUB, currencySymbol=R\")} ${1?string(\"¤¤0 ¤;; currencySymbol=R currencyCode=BHD\")} <#setting number_format=\"¤ #,##0.##;; currencyCode=KRW\">${1234.5}\n"
+ },
+ {
+  "name": "currency-code-tr_TR",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"tr_TR\">${1234.565?string(\"¤#,##0.00;; currencyCode=EUR\")} ${(-1234.5)?string(\"¤¤ #,##0.00;; currencyCode=JPY\")} ${0.5?string(\"#,##0.00 ¤;; currencyCode=USD\")} ${1?string(\"¤0;; currencyCode=CHF\")} ${1?string(\"¤0;; currencyCode=GBP\")} ${1?string(\"¤0;; currencyCode=CAD\")} ${1?string(\"¤0;; currencyCode=XXX\")} ${1?string(\"¤0;; currencyCode=BRL\")} ${1?string(\"¤0;; currencyCode=CNY\")} ${1?string(\"¤0;; currencyCode=RUB, currencySymbol=R\")} ${1?string(\"¤¤0 ¤;; currencySymbol=R currencyCode=BHD\")} <#setting number_format=\"¤ #,##0.##;; currencyCode=KRW\">${1234.5}\n"
+ },
+ {
+  "name": "currency-code-hu_HU",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"hu_HU\">${1234.565?string(\"¤#,##0.00;; currencyCode=EUR\")} ${(-1234.5)?string(\"¤¤ #,##0.00;; currencyCode=JPY\")} ${0.5?string(\"#,##0.00 ¤;; currencyCode=USD\")} ${1?string(\"¤0;; currencyCode=CHF\")} ${1?string(\"¤0;; currencyCode=GBP\")} ${1?string(\"¤0;; currencyCode=CAD\")} ${1?string(\"¤0;; currencyCode=XXX\")} ${1?string(\"¤0;; currencyCode=BRL\")} ${1?string(\"¤0;; currencyCode=CNY\")} ${1?string(\"¤0;; currencyCode=RUB, currencySymbol=R\")} ${1?string(\"¤¤0 ¤;; currencySymbol=R currencyCode=BHD\")} <#setting number_format=\"¤ #,##0.##;; currencyCode=KRW\">${1234.5}\n"
+ },
+ {
+  "name": "currency-code-de_CH",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"de_CH\">${1234.565?string(\"¤#,##0.00;; currencyCode=EUR\")} ${(-1234.5)?string(\"¤¤ #,##0.00;; currencyCode=JPY\")} ${0.5?string(\"#,##0.00 ¤;; currencyCode=USD\")} ${1?string(\"¤0;; currencyCode=CHF\")} ${1?string(\"¤0;; currencyCode=GBP\")} ${1?string(\"¤0;; currencyCode=CAD\")} ${1?string(\"¤0;; currencyCode=XXX\")} ${1?string(\"¤0;; currencyCode=BRL\")} ${1?string(\"¤0;; currencyCode=CNY\")} ${1?string(\"¤0;; currencyCode=RUB, currencySymbol=R\")} ${1?string(\"¤¤0 ¤;; currencySymbol=R currencyCode=BHD\")} <#setting number_format=\"¤ #,##0.##;; currencyCode=KRW\">${1234.5}\n"
+ },
+ {
+  "name": "currency-code-ar_SA",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"ar_SA\">${1234.565?string(\"¤#,##0.00;; currencyCode=EUR\")} ${(-1234.5)?string(\"¤¤ #,##0.00;; currencyCode=JPY\")} ${0.5?string(\"#,##0.00 ¤;; currencyCode=USD\")} ${1?string(\"¤0;; currencyCode=CHF\")} ${1?string(\"¤0;; currencyCode=GBP\")} ${1?string(\"¤0;; currencyCode=CAD\")} ${1?string(\"¤0;; currencyCode=XXX\")} ${1?string(\"¤0;; currencyCode=BRL\")} ${1?string(\"¤0;; currencyCode=CNY\")} ${1?string(\"¤0;; currencyCode=RUB, currencySymbol=R\")} ${1?string(\"¤¤0 ¤;; currencySymbol=R currencyCode=BHD\")} <#setting number_format=\"¤ #,##0.##;; currencyCode=KRW\">${1234.5}\n"
+ },
+ {
+  "name": "currency-code-nb_NO",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"nb_NO\">${1234.565?string(\"¤#,##0.00;; currencyCode=EUR\")} ${(-1234.5)?string(\"¤¤ #,##0.00;; currencyCode=JPY\")} ${0.5?string(\"#,##0.00 ¤;; currencyCode=USD\")} ${1?string(\"¤0;; currencyCode=CHF\")} ${1?string(\"¤0;; currencyCode=GBP\")} ${1?string(\"¤0;; currencyCode=CAD\")} ${1?string(\"¤0;; currencyCode=XXX\")} ${1?string(\"¤0;; currencyCode=BRL\")} ${1?string(\"¤0;; currencyCode=CNY\")} ${1?string(\"¤0;; currencyCode=RUB, currencySymbol=R\")} ${1?string(\"¤¤0 ¤;; currencySymbol=R currencyCode=BHD\")} <#setting number_format=\"¤ #,##0.##;; currencyCode=KRW\">${1234.5}\n"
+ },
+ {
+  "name": "err-unknown-currency-code",
+  "template": "t.ftl",
+  "source": "${1?string(\"0;; currencyCode=EURO\")}"
+ },
+ {
+  "name": "err-lower-case-currency-code",
+  "template": "t.ftl",
+  "source": "${1?string(\"0;; currencyCode=eur\")}"
+ },
+ {
+  "name": "err-currency-code-setting",
+  "template": "t.ftl",
+  "source": "<#setting number_format=\"0;; currencyCode=ABC\">${1}"
+ },
+ {
+  "name": "integer-is-a-pattern",
+  "template": "t.ftl",
+  "source": "${12?string(\"integer\")} <#setting number_format=\"integer\">${3}"
+ },
+ {
+  "name": "dates-ar",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"ar\"><#setting time_zone=\"Europe/Paris\"><#assign d = '2026-01-15T13:05:09.123Z'?datetime.xs><#assign s = '2026-07-04T06:05:09Z'?datetime.xs><#assign b = '-0001-12-31T00:00:00Z'?datetime.xs>\n${d}|${s}|${d?string.short}|${d?string.long}|${d?string.full}|${s?string.short_full}|${s?string.long_medium}\n${d?date}|${d?date?string.short}|${d?date?string.long}|${d?date?string.full}\n${d?time}|${s?time?string.short}|${s?time?string.long}|${s?time?string.full}\n<#list [d, s, b] as x>${x?string(\"G GGGG yyyy|M MMM MMMM|L LLL LLLL|EEE EEEE|d hh HH a|D w W F Y u|z zzzz Z\")}\n</#list><#list 1..12 as m><#assign x = (\"2026-\" + (m?string(\"00\")) + \"-03\")?date(\"yyyy-MM-dd\")>${x?string(\"LLLL LLL|d MMMM|d MMM|EEEE EEE\")};</#list>\n<#assign t = d?string(\"EEEE, d MMMM yyyy G HH:mm\")>${t?datetime(\"EEEE, d MMMM yyyy G HH:mm\")?iso_utc} <#assign t = s?string(\"d MMM yyyy h:mm a\")>${t?datetime(\"d MMM yyyy h:mm a\")?iso_utc} <#assign t = s?string(\"LLLL yyyy\")>${t?date(\"LLLL yyyy\")?iso_utc} ${d?string.full?datetime.full?iso_utc}\n"
+ },
+ {
+  "name": "dates-az",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"az\"><#setting time_zone=\"Europe/Paris\"><#assign d = '2026-01-15T13:05:09.123Z'?datetime.xs><#assign s = '2026-07-04T06:05:09Z'?datetime.xs><#assign b = '-0001-12-31T00:00:00Z'?datetime.xs>\n${d}|${s}|${d?string.short}|${d?string.long}|${d?string.full}|${s?string.short_full}|${s?string.long_medium}\n${d?date}|${d?date?string.short}|${d?date?string.long}|${d?date?string.full}\n${d?time}|${s?time?string.short}|${s?time?string.long}|${s?time?string.full}\n<#list [d, s, b] as x>${x?string(\"G GGGG yyyy|M MMM MMMM|L LLL LLLL|EEE EEEE|d hh HH a|D w W F Y u|z zzzz Z\")}\n</#list><#list 1..12 as m><#assign x = (\"2026-\" + (m?string(\"00\")) + \"-03\")?date(\"yyyy-MM-dd\")>${x?string(\"LLLL LLL|d MMMM|d MMM|EEEE EEE\")};</#list>\n<#assign t = d?string(\"EEEE, d MMMM yyyy G HH:mm\")>${t?datetime(\"EEEE, d MMMM yyyy G HH:mm\")?iso_utc} <#assign t = s?string(\"d MMM yyyy h:mm a\")>${t?datetime(\"d MMM yyyy h:mm a\")?iso_utc} <#assign t = s?string(\"LLLL yyyy\")>${t?date(\"LLLL yyyy\")?iso_utc} ${d?string.full?datetime.full?iso_utc}\n"
+ },
+ {
+  "name": "dates-ca",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"ca\"><#setting time_zone=\"Europe/Paris\"><#assign d = '2026-01-15T13:05:09.123Z'?datetime.xs><#assign s = '2026-07-04T06:05:09Z'?datetime.xs><#assign b = '-0001-12-31T00:00:00Z'?datetime.xs>\n${d}|${s}|${d?string.short}|${d?string.long}|${d?string.full}|${s?string.short_full}|${s?string.long_medium}\n${d?date}|${d?date?string.short}|${d?date?string.long}|${d?date?string.full}\n${d?time}|${s?time?string.short}|${s?time?string.long}|${s?time?string.full}\n<#list [d, s, b] as x>${x?string(\"G GGGG yyyy|M MMM MMMM|L LLL LLLL|EEE EEEE|d hh HH a|D w W F Y u|z zzzz Z\")}\n</#list><#list 1..12 as m><#assign x = (\"2026-\" + (m?string(\"00\")) + \"-03\")?date(\"yyyy-MM-dd\")>${x?string(\"LLLL LLL|d MMMM|d MMM|EEEE EEE\")};</#list>\n<#assign t = d?string(\"EEEE, d MMMM yyyy G HH:mm\")>${t?datetime(\"EEEE, d MMMM yyyy G HH:mm\")?iso_utc} <#assign t = s?string(\"d MMM yyyy h:mm a\")>${t?datetime(\"d MMM yyyy h:mm a\")?iso_utc} <#assign t = s?string(\"LLLL yyyy\")>${t?date(\"LLLL yyyy\")?iso_utc} ${d?string.full?datetime.full?iso_utc}\n"
+ },
+ {
+  "name": "dates-cs",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"cs\"><#setting time_zone=\"Europe/Paris\"><#assign d = '2026-01-15T13:05:09.123Z'?datetime.xs><#assign s = '2026-07-04T06:05:09Z'?datetime.xs><#assign b = '-0001-12-31T00:00:00Z'?datetime.xs>\n${d}|${s}|${d?string.short}|${d?string.long}|${d?string.full}|${s?string.short_full}|${s?string.long_medium}\n${d?date}|${d?date?string.short}|${d?date?string.long}|${d?date?string.full}\n${d?time}|${s?time?string.short}|${s?time?string.long}|${s?time?string.full}\n<#list [d, s, b] as x>${x?string(\"G GGGG yyyy|M MMM MMMM|L LLL LLLL|EEE EEEE|d hh HH a|D w W F Y u|z zzzz Z\")}\n</#list><#list 1..12 as m><#assign x = (\"2026-\" + (m?string(\"00\")) + \"-03\")?date(\"yyyy-MM-dd\")>${x?string(\"LLLL LLL|d MMMM|d MMM|EEEE EEE\")};</#list>\n<#assign t = d?string(\"EEEE, d MMMM yyyy G HH:mm\")>${t?datetime(\"EEEE, d MMMM yyyy G HH:mm\")?iso_utc} <#assign t = s?string(\"d MMM yyyy h:mm a\")>${t?datetime(\"d MMM yyyy h:mm a\")?iso_utc} <#assign t = s?string(\"LLLL yyyy\")>${t?date(\"LLLL yyyy\")?iso_utc} ${d?string.full?datetime.full?iso_utc}\n"
+ },
+ {
+  "name": "dates-da",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"da\"><#setting time_zone=\"Europe/Paris\"><#assign d = '2026-01-15T13:05:09.123Z'?datetime.xs><#assign s = '2026-07-04T06:05:09Z'?datetime.xs><#assign b = '-0001-12-31T00:00:00Z'?datetime.xs>\n${d}|${s}|${d?string.short}|${d?string.long}|${d?string.full}|${s?string.short_full}|${s?string.long_medium}\n${d?date}|${d?date?string.short}|${d?date?string.long}|${d?date?string.full}\n${d?time}|${s?time?string.short}|${s?time?string.long}|${s?time?string.full}\n<#list [d, s, b] as x>${x?string(\"G GGGG yyyy|M MMM MMMM|L LLL LLLL|EEE EEEE|d hh HH a|D w W F Y u|z zzzz Z\")}\n</#list><#list 1..12 as m><#assign x = (\"2026-\" + (m?string(\"00\")) + \"-03\")?date(\"yyyy-MM-dd\")>${x?string(\"LLLL LLL|d MMMM|d MMM|EEEE EEE\")};</#list>\n<#assign t = d?string(\"EEEE, d MMMM yyyy G HH:mm\")>${t?datetime(\"EEEE, d MMMM yyyy G HH:mm\")?iso_utc} <#assign t = s?string(\"d MMM yyyy h:mm a\")>${t?datetime(\"d MMM yyyy h:mm a\")?iso_utc} <#assign t = s?string(\"LLLL yyyy\")>${t?date(\"LLLL yyyy\")?iso_utc} ${d?string.full?datetime.full?iso_utc}\n"
+ },
+ {
+  "name": "dates-de",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"de\"><#setting time_zone=\"Europe/Paris\"><#assign d = '2026-01-15T13:05:09.123Z'?datetime.xs><#assign s = '2026-07-04T06:05:09Z'?datetime.xs><#assign b = '-0001-12-31T00:00:00Z'?datetime.xs>\n${d}|${s}|${d?string.short}|${d?string.long}|${d?string.full}|${s?string.short_full}|${s?string.long_medium}\n${d?date}|${d?date?string.short}|${d?date?string.long}|${d?date?string.full}\n${d?time}|${s?time?string.short}|${s?time?string.long}|${s?time?string.full}\n<#list [d, s, b] as x>${x?string(\"G GGGG yyyy|M MMM MMMM|L LLL LLLL|EEE EEEE|d hh HH a|D w W F Y u|z zzzz Z\")}\n</#list><#list 1..12 as m><#assign x = (\"2026-\" + (m?string(\"00\")) + \"-03\")?date(\"yyyy-MM-dd\")>${x?string(\"LLLL LLL|d MMMM|d MMM|EEEE EEE\")};</#list>\n<#assign t = d?string(\"EEEE, d MMMM yyyy G HH:mm\")>${t?datetime(\"EEEE, d MMMM yyyy G HH:mm\")?iso_utc} <#assign t = s?string(\"d MMM yyyy h:mm a\")>${t?datetime(\"d MMM yyyy h:mm a\")?iso_utc} <#assign t = s?string(\"LLLL yyyy\")>${t?date(\"LLLL yyyy\")?iso_utc} ${d?string.full?datetime.full?iso_utc}\n"
+ },
+ {
+  "name": "dates-el",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"el\"><#setting time_zone=\"Europe/Paris\"><#assign d = '2026-01-15T13:05:09.123Z'?datetime.xs><#assign s = '2026-07-04T06:05:09Z'?datetime.xs><#assign b = '-0001-12-31T00:00:00Z'?datetime.xs>\n${d}|${s}|${d?string.short}|${d?string.long}|${d?string.full}|${s?string.short_full}|${s?string.long_medium}\n${d?date}|${d?date?string.short}|${d?date?string.long}|${d?date?string.full}\n${d?time}|${s?time?string.short}|${s?time?string.long}|${s?time?string.full}\n<#list [d, s, b] as x>${x?string(\"G GGGG yyyy|M MMM MMMM|L LLL LLLL|EEE EEEE|d hh HH a|D w W F Y u|z zzzz Z\")}\n</#list><#list 1..12 as m><#assign x = (\"2026-\" + (m?string(\"00\")) + \"-03\")?date(\"yyyy-MM-dd\")>${x?string(\"LLLL LLL|d MMMM|d MMM|EEEE EEE\")};</#list>\n<#assign t = d?string(\"EEEE, d MMMM yyyy G HH:mm\")>${t?datetime(\"EEEE, d MMMM yyyy G HH:mm\")?iso_utc} <#assign t = s?string(\"d MMM yyyy h:mm a\")>${t?datetime(\"d MMM yyyy h:mm a\")?iso_utc} <#assign t = s?string(\"LLLL yyyy\")>${t?date(\"LLLL yyyy\")?iso_utc} ${d?string.full?datetime.full?iso_utc}\n"
+ },
+ {
+  "name": "dates-en",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"en\"><#setting time_zone=\"Europe/Paris\"><#assign d = '2026-01-15T13:05:09.123Z'?datetime.xs><#assign s = '2026-07-04T06:05:09Z'?datetime.xs><#assign b = '-0001-12-31T00:00:00Z'?datetime.xs>\n${d}|${s}|${d?string.short}|${d?string.long}|${d?string.full}|${s?string.short_full}|${s?string.long_medium}\n${d?date}|${d?date?string.short}|${d?date?string.long}|${d?date?string.full}\n${d?time}|${s?time?string.short}|${s?time?string.long}|${s?time?string.full}\n<#list [d, s, b] as x>${x?string(\"G GGGG yyyy|M MMM MMMM|L LLL LLLL|EEE EEEE|d hh HH a|D w W F Y u|z zzzz Z\")}\n</#list><#list 1..12 as m><#assign x = (\"2026-\" + (m?string(\"00\")) + \"-03\")?date(\"yyyy-MM-dd\")>${x?string(\"LLLL LLL|d MMMM|d MMM|EEEE EEE\")};</#list>\n<#assign t = d?string(\"EEEE, d MMMM yyyy G HH:mm\")>${t?datetime(\"EEEE, d MMMM yyyy G HH:mm\")?iso_utc} <#assign t = s?string(\"d MMM yyyy h:mm a\")>${t?datetime(\"d MMM yyyy h:mm a\")?iso_utc} <#assign t = s?string(\"LLLL yyyy\")>${t?date(\"LLLL yyyy\")?iso_utc} ${d?string.full?datetime.full?iso_utc}\n"
+ },
+ {
+  "name": "dates-es",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"es\"><#setting time_zone=\"Europe/Paris\"><#assign d = '2026-01-15T13:05:09.123Z'?datetime.xs><#assign s = '2026-07-04T06:05:09Z'?datetime.xs><#assign b = '-0001-12-31T00:00:00Z'?datetime.xs>\n${d}|${s}|${d?string.short}|${d?string.long}|${d?string.full}|${s?string.short_full}|${s?string.long_medium}\n${d?date}|${d?date?string.short}|${d?date?string.long}|${d?date?string.full}\n${d?time}|${s?time?string.short}|${s?time?string.long}|${s?time?string.full}\n<#list [d, s, b] as x>${x?string(\"G GGGG yyyy|M MMM MMMM|L LLL LLLL|EEE EEEE|d hh HH a|D w W F Y u|z zzzz Z\")}\n</#list><#list 1..12 as m><#assign x = (\"2026-\" + (m?string(\"00\")) + \"-03\")?date(\"yyyy-MM-dd\")>${x?string(\"LLLL LLL|d MMMM|d MMM|EEEE EEE\")};</#list>\n<#assign t = d?string(\"EEEE, d MMMM yyyy G HH:mm\")>${t?datetime(\"EEEE, d MMMM yyyy G HH:mm\")?iso_utc} <#assign t = s?string(\"d MMM yyyy h:mm a\")>${t?datetime(\"d MMM yyyy h:mm a\")?iso_utc} <#assign t = s?string(\"LLLL yyyy\")>${t?date(\"LLLL yyyy\")?iso_utc} ${d?string.full?datetime.full?iso_utc}\n"
+ },
+ {
+  "name": "dates-eu",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"eu\"><#setting time_zone=\"Europe/Paris\"><#assign d = '2026-01-15T13:05:09.123Z'?datetime.xs><#assign s = '2026-07-04T06:05:09Z'?datetime.xs><#assign b = '-0001-12-31T00:00:00Z'?datetime.xs>\n${d}|${s}|${d?string.short}|${d?string.long}|${d?string.full}|${s?string.short_full}|${s?string.long_medium}\n${d?date}|${d?date?string.short}|${d?date?string.long}|${d?date?string.full}\n${d?time}|${s?time?string.short}|${s?time?string.long}|${s?time?string.full}\n<#list [d, s, b] as x>${x?string(\"G GGGG yyyy|M MMM MMMM|L LLL LLLL|EEE EEEE|d hh HH a|D w W F Y u|z zzzz Z\")}\n</#list><#list 1..12 as m><#assign x = (\"2026-\" + (m?string(\"00\")) + \"-03\")?date(\"yyyy-MM-dd\")>${x?string(\"LLLL LLL|d MMMM|d MMM|EEEE EEE\")};</#list>\n<#assign t = d?string(\"EEEE, d MMMM yyyy G HH:mm\")>${t?datetime(\"EEEE, d MMMM yyyy G HH:mm\")?iso_utc} <#assign t = s?string(\"d MMM yyyy h:mm a\")>${t?datetime(\"d MMM yyyy h:mm a\")?iso_utc} <#assign t = s?string(\"LLLL yyyy\")>${t?date(\"LLLL yyyy\")?iso_utc} ${d?string.full?datetime.full?iso_utc}\n"
+ },
+ {
+  "name": "dates-fa",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"fa\"><#setting time_zone=\"Europe/Paris\"><#assign d = '2026-01-15T13:05:09.123Z'?datetime.xs><#assign s = '2026-07-04T06:05:09Z'?datetime.xs><#assign b = '-0001-12-31T00:00:00Z'?datetime.xs>\n${d}|${s}|${d?string.short}|${d?string.long}|${d?string.full}|${s?string.short_full}|${s?string.long_medium}\n${d?date}|${d?date?string.short}|${d?date?string.long}|${d?date?string.full}\n${d?time}|${s?time?string.short}|${s?time?string.long}|${s?time?string.full}\n<#list [d, s, b] as x>${x?string(\"G GGGG yyyy|M MMM MMMM|L LLL LLLL|EEE EEEE|d hh HH a|D w W F Y u|z zzzz Z\")}\n</#list><#list 1..12 as m><#assign x = (\"2026-\" + (m?string(\"00\")) + \"-03\")?date(\"yyyy-MM-dd\")>${x?string(\"LLLL LLL|d MMMM|d MMM|EEEE EEE\")};</#list>\n<#assign t = d?string(\"EEEE, d MMMM yyyy G HH:mm\")>${t?datetime(\"EEEE, d MMMM yyyy G HH:mm\")?iso_utc} <#assign t = s?string(\"d MMM yyyy h:mm a\")>${t?datetime(\"d MMM yyyy h:mm a\")?iso_utc} <#assign t = s?string(\"LLLL yyyy\")>${t?date(\"LLLL yyyy\")?iso_utc} ${d?string.full?datetime.full?iso_utc}\n"
+ },
+ {
+  "name": "dates-fr",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"fr\"><#setting time_zone=\"Europe/Paris\"><#assign d = '2026-01-15T13:05:09.123Z'?datetime.xs><#assign s = '2026-07-04T06:05:09Z'?datetime.xs><#assign b = '-0001-12-31T00:00:00Z'?datetime.xs>\n${d}|${s}|${d?string.short}|${d?string.long}|${d?string.full}|${s?string.short_full}|${s?string.long_medium}\n${d?date}|${d?date?string.short}|${d?date?string.long}|${d?date?string.full}\n${d?time}|${s?time?string.short}|${s?time?string.long}|${s?time?string.full}\n<#list [d, s, b] as x>${x?string(\"G GGGG yyyy|M MMM MMMM|L LLL LLLL|EEE EEEE|d hh HH a|D w W F Y u|z zzzz Z\")}\n</#list><#list 1..12 as m><#assign x = (\"2026-\" + (m?string(\"00\")) + \"-03\")?date(\"yyyy-MM-dd\")>${x?string(\"LLLL LLL|d MMMM|d MMM|EEEE EEE\")};</#list>\n<#assign t = d?string(\"EEEE, d MMMM yyyy G HH:mm\")>${t?datetime(\"EEEE, d MMMM yyyy G HH:mm\")?iso_utc} <#assign t = s?string(\"d MMM yyyy h:mm a\")>${t?datetime(\"d MMM yyyy h:mm a\")?iso_utc} <#assign t = s?string(\"LLLL yyyy\")>${t?date(\"LLLL yyyy\")?iso_utc} ${d?string.full?datetime.full?iso_utc}\n"
+ },
+ {
+  "name": "dates-fi",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"fi\"><#setting time_zone=\"Europe/Paris\"><#assign d = '2026-01-15T13:05:09.123Z'?datetime.xs><#assign s = '2026-07-04T06:05:09Z'?datetime.xs><#assign b = '-0001-12-31T00:00:00Z'?datetime.xs>\n${d}|${s}|${d?string.short}|${d?string.long}|${d?string.full}|${s?string.short_full}|${s?string.long_medium}\n${d?date}|${d?date?string.short}|${d?date?string.long}|${d?date?string.full}\n${d?time}|${s?time?string.short}|${s?time?string.long}|${s?time?string.full}\n<#list [d, s, b] as x>${x?string(\"G GGGG yyyy|M MMM MMMM|L LLL LLLL|EEE EEEE|d hh HH a|D w W F Y u|z zzzz Z\")}\n</#list><#list 1..12 as m><#assign x = (\"2026-\" + (m?string(\"00\")) + \"-03\")?date(\"yyyy-MM-dd\")>${x?string(\"LLLL LLL|d MMMM|d MMM|EEEE EEE\")};</#list>\n<#assign t = d?string(\"EEEE, d MMMM yyyy G HH:mm\")>${t?datetime(\"EEEE, d MMMM yyyy G HH:mm\")?iso_utc} <#assign t = s?string(\"d MMM yyyy h:mm a\")>${t?datetime(\"d MMM yyyy h:mm a\")?iso_utc} <#assign t = s?string(\"LLLL yyyy\")>${t?date(\"LLLL yyyy\")?iso_utc} ${d?string.full?datetime.full?iso_utc}\n"
+ },
+ {
+  "name": "dates-hr",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"hr\"><#setting time_zone=\"Europe/Paris\"><#assign d = '2026-01-15T13:05:09.123Z'?datetime.xs><#assign s = '2026-07-04T06:05:09Z'?datetime.xs><#assign b = '-0001-12-31T00:00:00Z'?datetime.xs>\n${d}|${s}|${d?string.short}|${d?string.long}|${d?string.full}|${s?string.short_full}|${s?string.long_medium}\n${d?date}|${d?date?string.short}|${d?date?string.long}|${d?date?string.full}\n${d?time}|${s?time?string.short}|${s?time?string.long}|${s?time?string.full}\n<#list [d, s, b] as x>${x?string(\"G GGGG yyyy|M MMM MMMM|L LLL LLLL|EEE EEEE|d hh HH a|D w W F Y u|z zzzz Z\")}\n</#list><#list 1..12 as m><#assign x = (\"2026-\" + (m?string(\"00\")) + \"-03\")?date(\"yyyy-MM-dd\")>${x?string(\"LLLL LLL|d MMMM|d MMM|EEEE EEE\")};</#list>\n<#assign t = d?string(\"EEEE, d MMMM yyyy G HH:mm\")>${t?datetime(\"EEEE, d MMMM yyyy G HH:mm\")?iso_utc} <#assign t = s?string(\"d MMM yyyy h:mm a\")>${t?datetime(\"d MMM yyyy h:mm a\")?iso_utc} <#assign t = s?string(\"LLLL yyyy\")>${t?date(\"LLLL yyyy\")?iso_utc} ${d?string.full?datetime.full?iso_utc}\n"
+ },
+ {
+  "name": "dates-hu",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"hu\"><#setting time_zone=\"Europe/Paris\"><#assign d = '2026-01-15T13:05:09.123Z'?datetime.xs><#assign s = '2026-07-04T06:05:09Z'?datetime.xs><#assign b = '-0001-12-31T00:00:00Z'?datetime.xs>\n${d}|${s}|${d?string.short}|${d?string.long}|${d?string.full}|${s?string.short_full}|${s?string.long_medium}\n${d?date}|${d?date?string.short}|${d?date?string.long}|${d?date?string.full}\n${d?time}|${s?time?string.short}|${s?time?string.long}|${s?time?string.full}\n<#list [d, s, b] as x>${x?string(\"G GGGG yyyy|M MMM MMMM|L LLL LLLL|EEE EEEE|d hh HH a|D w W F Y u|z zzzz Z\")}\n</#list><#list 1..12 as m><#assign x = (\"2026-\" + (m?string(\"00\")) + \"-03\")?date(\"yyyy-MM-dd\")>${x?string(\"LLLL LLL|d MMMM|d MMM|EEEE EEE\")};</#list>\n<#assign t = d?string(\"EEEE, d MMMM yyyy G HH:mm\")>${t?datetime(\"EEEE, d MMMM yyyy G HH:mm\")?iso_utc} <#assign t = s?string(\"d MMM yyyy h:mm a\")>${t?datetime(\"d MMM yyyy h:mm a\")?iso_utc} <#assign t = s?string(\"LLLL yyyy\")>${t?date(\"LLLL yyyy\")?iso_utc} ${d?string.full?datetime.full?iso_utc}\n"
+ },
+ {
+  "name": "dates-it",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"it\"><#setting time_zone=\"Europe/Paris\"><#assign d = '2026-01-15T13:05:09.123Z'?datetime.xs><#assign s = '2026-07-04T06:05:09Z'?datetime.xs><#assign b = '-0001-12-31T00:00:00Z'?datetime.xs>\n${d}|${s}|${d?string.short}|${d?string.long}|${d?string.full}|${s?string.short_full}|${s?string.long_medium}\n${d?date}|${d?date?string.short}|${d?date?string.long}|${d?date?string.full}\n${d?time}|${s?time?string.short}|${s?time?string.long}|${s?time?string.full}\n<#list [d, s, b] as x>${x?string(\"G GGGG yyyy|M MMM MMMM|L LLL LLLL|EEE EEEE|d hh HH a|D w W F Y u|z zzzz Z\")}\n</#list><#list 1..12 as m><#assign x = (\"2026-\" + (m?string(\"00\")) + \"-03\")?date(\"yyyy-MM-dd\")>${x?string(\"LLLL LLL|d MMMM|d MMM|EEEE EEE\")};</#list>\n<#assign t = d?string(\"EEEE, d MMMM yyyy G HH:mm\")>${t?datetime(\"EEEE, d MMMM yyyy G HH:mm\")?iso_utc} <#assign t = s?string(\"d MMM yyyy h:mm a\")>${t?datetime(\"d MMM yyyy h:mm a\")?iso_utc} <#assign t = s?string(\"LLLL yyyy\")>${t?date(\"LLLL yyyy\")?iso_utc} ${d?string.full?datetime.full?iso_utc}\n"
+ },
+ {
+  "name": "dates-ja",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"ja\"><#setting time_zone=\"Europe/Paris\"><#assign d = '2026-01-15T13:05:09.123Z'?datetime.xs><#assign s = '2026-07-04T06:05:09Z'?datetime.xs><#assign b = '-0001-12-31T00:00:00Z'?datetime.xs>\n${d}|${s}|${d?string.short}|${d?string.long}|${d?string.full}|${s?string.short_full}|${s?string.long_medium}\n${d?date}|${d?date?string.short}|${d?date?string.long}|${d?date?string.full}\n${d?time}|${s?time?string.short}|${s?time?string.long}|${s?time?string.full}\n<#list [d, s, b] as x>${x?string(\"G GGGG yyyy|M MMM MMMM|L LLL LLLL|EEE EEEE|d hh HH a|D w W F Y u|z zzzz Z\")}\n</#list><#list 1..12 as m><#assign x = (\"2026-\" + (m?string(\"00\")) + \"-03\")?date(\"yyyy-MM-dd\")>${x?string(\"LLLL LLL|d MMMM|d MMM|EEEE EEE\")};</#list>\n<#assign t = d?string(\"EEEE, d MMMM yyyy G HH:mm\")>${t?datetime(\"EEEE, d MMMM yyyy G HH:mm\")?iso_utc} <#assign t = s?string(\"d MMM yyyy h:mm a\")>${t?datetime(\"d MMM yyyy h:mm a\")?iso_utc} <#assign t = s?string(\"LLLL yyyy\")>${t?date(\"LLLL yyyy\")?iso_utc} ${d?string.full?datetime.full?iso_utc}\n"
+ },
+ {
+  "name": "dates-ka",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"ka\"><#setting time_zone=\"Europe/Paris\"><#assign d = '2026-01-15T13:05:09.123Z'?datetime.xs><#assign s = '2026-07-04T06:05:09Z'?datetime.xs><#assign b = '-0001-12-31T00:00:00Z'?datetime.xs>\n${d}|${s}|${d?string.short}|${d?string.long}|${d?string.full}|${s?string.short_full}|${s?string.long_medium}\n${d?date}|${d?date?string.short}|${d?date?string.long}|${d?date?string.full}\n${d?time}|${s?time?string.short}|${s?time?string.long}|${s?time?string.full}\n<#list [d, s, b] as x>${x?string(\"G GGGG yyyy|M MMM MMMM|L LLL LLLL|EEE EEEE|d hh HH a|D w W F Y u|z zzzz Z\")}\n</#list><#list 1..12 as m><#assign x = (\"2026-\" + (m?string(\"00\")) + \"-03\")?date(\"yyyy-MM-dd\")>${x?string(\"LLLL LLL|d MMMM|d MMM|EEEE EEE\")};</#list>\n<#assign t = d?string(\"EEEE, d MMMM yyyy G HH:mm\")>${t?datetime(\"EEEE, d MMMM yyyy G HH:mm\")?iso_utc} <#assign t = s?string(\"d MMM yyyy h:mm a\")>${t?datetime(\"d MMM yyyy h:mm a\")?iso_utc} <#assign t = s?string(\"LLLL yyyy\")>${t?date(\"LLLL yyyy\")?iso_utc} ${d?string.full?datetime.full?iso_utc}\n"
+ },
+ {
+  "name": "dates-kk",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"kk\"><#setting time_zone=\"Europe/Paris\"><#assign d = '2026-01-15T13:05:09.123Z'?datetime.xs><#assign s = '2026-07-04T06:05:09Z'?datetime.xs><#assign b = '-0001-12-31T00:00:00Z'?datetime.xs>\n${d}|${s}|${d?string.short}|${d?string.long}|${d?string.full}|${s?string.short_full}|${s?string.long_medium}\n${d?date}|${d?date?string.short}|${d?date?string.long}|${d?date?string.full}\n${d?time}|${s?time?string.short}|${s?time?string.long}|${s?time?string.full}\n<#list [d, s, b] as x>${x?string(\"G GGGG yyyy|M MMM MMMM|L LLL LLLL|EEE EEEE|d hh HH a|D w W F Y u|z zzzz Z\")}\n</#list><#list 1..12 as m><#assign x = (\"2026-\" + (m?string(\"00\")) + \"-03\")?date(\"yyyy-MM-dd\")>${x?string(\"LLLL LLL|d MMMM|d MMM|EEEE EEE\")};</#list>\n<#assign t = d?string(\"EEEE, d MMMM yyyy G HH:mm\")>${t?datetime(\"EEEE, d MMMM yyyy G HH:mm\")?iso_utc} <#assign t = s?string(\"d MMM yyyy h:mm a\")>${t?datetime(\"d MMM yyyy h:mm a\")?iso_utc} <#assign t = s?string(\"LLLL yyyy\")>${t?date(\"LLLL yyyy\")?iso_utc} ${d?string.full?datetime.full?iso_utc}\n"
+ },
+ {
+  "name": "dates-ko",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"ko\"><#setting time_zone=\"Europe/Paris\"><#assign d = '2026-01-15T13:05:09.123Z'?datetime.xs><#assign s = '2026-07-04T06:05:09Z'?datetime.xs><#assign b = '-0001-12-31T00:00:00Z'?datetime.xs>\n${d}|${s}|${d?string.short}|${d?string.long}|${d?string.full}|${s?string.short_full}|${s?string.long_medium}\n${d?date}|${d?date?string.short}|${d?date?string.long}|${d?date?string.full}\n${d?time}|${s?time?string.short}|${s?time?string.long}|${s?time?string.full}\n<#list [d, s, b] as x>${x?string(\"G GGGG yyyy|M MMM MMMM|L LLL LLLL|EEE EEEE|d hh HH a|D w W F Y u|z zzzz Z\")}\n</#list><#list 1..12 as m><#assign x = (\"2026-\" + (m?string(\"00\")) + \"-03\")?date(\"yyyy-MM-dd\")>${x?string(\"LLLL LLL|d MMMM|d MMM|EEEE EEE\")};</#list>\n<#assign t = d?string(\"EEEE, d MMMM yyyy G HH:mm\")>${t?datetime(\"EEEE, d MMMM yyyy G HH:mm\")?iso_utc} <#assign t = s?string(\"d MMM yyyy h:mm a\")>${t?datetime(\"d MMM yyyy h:mm a\")?iso_utc} <#assign t = s?string(\"LLLL yyyy\")>${t?date(\"LLLL yyyy\")?iso_utc} ${d?string.full?datetime.full?iso_utc}\n"
+ },
+ {
+  "name": "dates-ky",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"ky\"><#setting time_zone=\"Europe/Paris\"><#assign d = '2026-01-15T13:05:09.123Z'?datetime.xs><#assign s = '2026-07-04T06:05:09Z'?datetime.xs><#assign b = '-0001-12-31T00:00:00Z'?datetime.xs>\n${d}|${s}|${d?string.short}|${d?string.long}|${d?string.full}|${s?string.short_full}|${s?string.long_medium}\n${d?date}|${d?date?string.short}|${d?date?string.long}|${d?date?string.full}\n${d?time}|${s?time?string.short}|${s?time?string.long}|${s?time?string.full}\n<#list [d, s, b] as x>${x?string(\"G GGGG yyyy|M MMM MMMM|L LLL LLLL|EEE EEEE|d hh HH a|D w W F Y u|z zzzz Z\")}\n</#list><#list 1..12 as m><#assign x = (\"2026-\" + (m?string(\"00\")) + \"-03\")?date(\"yyyy-MM-dd\")>${x?string(\"LLLL LLL|d MMMM|d MMM|EEEE EEE\")};</#list>\n<#assign t = d?string(\"EEEE, d MMMM yyyy G HH:mm\")>${t?datetime(\"EEEE, d MMMM yyyy G HH:mm\")?iso_utc} <#assign t = s?string(\"d MMM yyyy h:mm a\")>${t?datetime(\"d MMM yyyy h:mm a\")?iso_utc} <#assign t = s?string(\"LLLL yyyy\")>${t?date(\"LLLL yyyy\")?iso_utc} ${d?string.full?datetime.full?iso_utc}\n"
+ },
+ {
+  "name": "dates-lt",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"lt\"><#setting time_zone=\"Europe/Paris\"><#assign d = '2026-01-15T13:05:09.123Z'?datetime.xs><#assign s = '2026-07-04T06:05:09Z'?datetime.xs><#assign b = '-0001-12-31T00:00:00Z'?datetime.xs>\n${d}|${s}|${d?string.short}|${d?string.long}|${d?string.full}|${s?string.short_full}|${s?string.long_medium}\n${d?date}|${d?date?string.short}|${d?date?string.long}|${d?date?string.full}\n${d?time}|${s?time?string.short}|${s?time?string.long}|${s?time?string.full}\n<#list [d, s, b] as x>${x?string(\"G GGGG yyyy|M MMM MMMM|L LLL LLLL|EEE EEEE|d hh HH a|D w W F Y u|z zzzz Z\")}\n</#list><#list 1..12 as m><#assign x = (\"2026-\" + (m?string(\"00\")) + \"-03\")?date(\"yyyy-MM-dd\")>${x?string(\"LLLL LLL|d MMMM|d MMM|EEEE EEE\")};</#list>\n<#assign t = d?string(\"EEEE, d MMMM yyyy G HH:mm\")>${t?datetime(\"EEEE, d MMMM yyyy G HH:mm\")?iso_utc} <#assign t = s?string(\"d MMM yyyy h:mm a\")>${t?datetime(\"d MMM yyyy h:mm a\")?iso_utc} <#assign t = s?string(\"LLLL yyyy\")>${t?date(\"LLLL yyyy\")?iso_utc} ${d?string.full?datetime.full?iso_utc}\n"
+ },
+ {
+  "name": "dates-lv",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"lv\"><#setting time_zone=\"Europe/Paris\"><#assign d = '2026-01-15T13:05:09.123Z'?datetime.xs><#assign s = '2026-07-04T06:05:09Z'?datetime.xs><#assign b = '-0001-12-31T00:00:00Z'?datetime.xs>\n${d}|${s}|${d?string.short}|${d?string.long}|${d?string.full}|${s?string.short_full}|${s?string.long_medium}\n${d?date}|${d?date?string.short}|${d?date?string.long}|${d?date?string.full}\n${d?time}|${s?time?string.short}|${s?time?string.long}|${s?time?string.full}\n<#list [d, s, b] as x>${x?string(\"G GGGG yyyy|M MMM MMMM|L LLL LLLL|EEE EEEE|d hh HH a|D w W F Y u|z zzzz Z\")}\n</#list><#list 1..12 as m><#assign x = (\"2026-\" + (m?string(\"00\")) + \"-03\")?date(\"yyyy-MM-dd\")>${x?string(\"LLLL LLL|d MMMM|d MMM|EEEE EEE\")};</#list>\n<#assign t = d?string(\"EEEE, d MMMM yyyy G HH:mm\")>${t?datetime(\"EEEE, d MMMM yyyy G HH:mm\")?iso_utc} <#assign t = s?string(\"d MMM yyyy h:mm a\")>${t?datetime(\"d MMM yyyy h:mm a\")?iso_utc} <#assign t = s?string(\"LLLL yyyy\")>${t?date(\"LLLL yyyy\")?iso_utc} ${d?string.full?datetime.full?iso_utc}\n"
+ },
+ {
+  "name": "dates-nl",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"nl\"><#setting time_zone=\"Europe/Paris\"><#assign d = '2026-01-15T13:05:09.123Z'?datetime.xs><#assign s = '2026-07-04T06:05:09Z'?datetime.xs><#assign b = '-0001-12-31T00:00:00Z'?datetime.xs>\n${d}|${s}|${d?string.short}|${d?string.long}|${d?string.full}|${s?string.short_full}|${s?string.long_medium}\n${d?date}|${d?date?string.short}|${d?date?string.long}|${d?date?string.full}\n${d?time}|${s?time?string.short}|${s?time?string.long}|${s?time?string.full}\n<#list [d, s, b] as x>${x?string(\"G GGGG yyyy|M MMM MMMM|L LLL LLLL|EEE EEEE|d hh HH a|D w W F Y u|z zzzz Z\")}\n</#list><#list 1..12 as m><#assign x = (\"2026-\" + (m?string(\"00\")) + \"-03\")?date(\"yyyy-MM-dd\")>${x?string(\"LLLL LLL|d MMMM|d MMM|EEEE EEE\")};</#list>\n<#assign t = d?string(\"EEEE, d MMMM yyyy G HH:mm\")>${t?datetime(\"EEEE, d MMMM yyyy G HH:mm\")?iso_utc} <#assign t = s?string(\"d MMM yyyy h:mm a\")>${t?datetime(\"d MMM yyyy h:mm a\")?iso_utc} <#assign t = s?string(\"LLLL yyyy\")>${t?date(\"LLLL yyyy\")?iso_utc} ${d?string.full?datetime.full?iso_utc}\n"
+ },
+ {
+  "name": "dates-no",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"no\"><#setting time_zone=\"Europe/Paris\"><#assign d = '2026-01-15T13:05:09.123Z'?datetime.xs><#assign s = '2026-07-04T06:05:09Z'?datetime.xs><#assign b = '-0001-12-31T00:00:00Z'?datetime.xs>\n${d}|${s}|${d?string.short}|${d?string.long}|${d?string.full}|${s?string.short_full}|${s?string.long_medium}\n${d?date}|${d?date?string.short}|${d?date?string.long}|${d?date?string.full}\n${d?time}|${s?time?string.short}|${s?time?string.long}|${s?time?string.full}\n<#list [d, s, b] as x>${x?string(\"G GGGG yyyy|M MMM MMMM|L LLL LLLL|EEE EEEE|d hh HH a|D w W F Y u|z zzzz Z\")}\n</#list><#list 1..12 as m><#assign x = (\"2026-\" + (m?string(\"00\")) + \"-03\")?date(\"yyyy-MM-dd\")>${x?string(\"LLLL LLL|d MMMM|d MMM|EEEE EEE\")};</#list>\n<#assign t = d?string(\"EEEE, d MMMM yyyy G HH:mm\")>${t?datetime(\"EEEE, d MMMM yyyy G HH:mm\")?iso_utc} <#assign t = s?string(\"d MMM yyyy h:mm a\")>${t?datetime(\"d MMM yyyy h:mm a\")?iso_utc} <#assign t = s?string(\"LLLL yyyy\")>${t?date(\"LLLL yyyy\")?iso_utc} ${d?string.full?datetime.full?iso_utc}\n"
+ },
+ {
+  "name": "dates-pl",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"pl\"><#setting time_zone=\"Europe/Paris\"><#assign d = '2026-01-15T13:05:09.123Z'?datetime.xs><#assign s = '2026-07-04T06:05:09Z'?datetime.xs><#assign b = '-0001-12-31T00:00:00Z'?datetime.xs>\n${d}|${s}|${d?string.short}|${d?string.long}|${d?string.full}|${s?string.short_full}|${s?string.long_medium}\n${d?date}|${d?date?string.short}|${d?date?string.long}|${d?date?string.full}\n${d?time}|${s?time?string.short}|${s?time?string.long}|${s?time?string.full}\n<#list [d, s, b] as x>${x?string(\"G GGGG yyyy|M MMM MMMM|L LLL LLLL|EEE EEEE|d hh HH a|D w W F Y u|z zzzz Z\")}\n</#list><#list 1..12 as m><#assign x = (\"2026-\" + (m?string(\"00\")) + \"-03\")?date(\"yyyy-MM-dd\")>${x?string(\"LLLL LLL|d MMMM|d MMM|EEEE EEE\")};</#list>\n<#assign t = d?string(\"EEEE, d MMMM yyyy G HH:mm\")>${t?datetime(\"EEEE, d MMMM yyyy G HH:mm\")?iso_utc} <#assign t = s?string(\"d MMM yyyy h:mm a\")>${t?datetime(\"d MMM yyyy h:mm a\")?iso_utc} <#assign t = s?string(\"LLLL yyyy\")>${t?date(\"LLLL yyyy\")?iso_utc} ${d?string.full?datetime.full?iso_utc}\n"
+ },
+ {
+  "name": "dates-pt",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"pt\"><#setting time_zone=\"Europe/Paris\"><#assign d = '2026-01-15T13:05:09.123Z'?datetime.xs><#assign s = '2026-07-04T06:05:09Z'?datetime.xs><#assign b = '-0001-12-31T00:00:00Z'?datetime.xs>\n${d}|${s}|${d?string.short}|${d?string.long}|${d?string.full}|${s?string.short_full}|${s?string.long_medium}\n${d?date}|${d?date?string.short}|${d?date?string.long}|${d?date?string.full}\n${d?time}|${s?time?string.short}|${s?time?string.long}|${s?time?string.full}\n<#list [d, s, b] as x>${x?string(\"G GGGG yyyy|M MMM MMMM|L LLL LLLL|EEE EEEE|d hh HH a|D w W F Y u|z zzzz Z\")}\n</#list><#list 1..12 as m><#assign x = (\"2026-\" + (m?string(\"00\")) + \"-03\")?date(\"yyyy-MM-dd\")>${x?string(\"LLLL LLL|d MMMM|d MMM|EEEE EEE\")};</#list>\n<#assign t = d?string(\"EEEE, d MMMM yyyy G HH:mm\")>${t?datetime(\"EEEE, d MMMM yyyy G HH:mm\")?iso_utc} <#assign t = s?string(\"d MMM yyyy h:mm a\")>${t?datetime(\"d MMM yyyy h:mm a\")?iso_utc} <#assign t = s?string(\"LLLL yyyy\")>${t?date(\"LLLL yyyy\")?iso_utc} ${d?string.full?datetime.full?iso_utc}\n"
+ },
+ {
+  "name": "dates-pt-BR",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"pt-BR\"><#setting time_zone=\"Europe/Paris\"><#assign d = '2026-01-15T13:05:09.123Z'?datetime.xs><#assign s = '2026-07-04T06:05:09Z'?datetime.xs><#assign b = '-0001-12-31T00:00:00Z'?datetime.xs>\n${d}|${s}|${d?string.short}|${d?string.long}|${d?string.full}|${s?string.short_full}|${s?string.long_medium}\n${d?date}|${d?date?string.short}|${d?date?string.long}|${d?date?string.full}\n${d?time}|${s?time?string.short}|${s?time?string.long}|${s?time?string.full}\n<#list [d, s, b] as x>${x?string(\"G GGGG yyyy|M MMM MMMM|L LLL LLLL|EEE EEEE|d hh HH a|D w W F Y u|z zzzz Z\")}\n</#list><#list 1..12 as m><#assign x = (\"2026-\" + (m?string(\"00\")) + \"-03\")?date(\"yyyy-MM-dd\")>${x?string(\"LLLL LLL|d MMMM|d MMM|EEEE EEE\")};</#list>\n<#assign t = d?string(\"EEEE, d MMMM yyyy G HH:mm\")>${t?datetime(\"EEEE, d MMMM yyyy G HH:mm\")?iso_utc} <#assign t = s?string(\"d MMM yyyy h:mm a\")>${t?datetime(\"d MMM yyyy h:mm a\")?iso_utc} <#assign t = s?string(\"LLLL yyyy\")>${t?date(\"LLLL yyyy\")?iso_utc} ${d?string.full?datetime.full?iso_utc}\n"
+ },
+ {
+  "name": "dates-ro",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"ro\"><#setting time_zone=\"Europe/Paris\"><#assign d = '2026-01-15T13:05:09.123Z'?datetime.xs><#assign s = '2026-07-04T06:05:09Z'?datetime.xs><#assign b = '-0001-12-31T00:00:00Z'?datetime.xs>\n${d}|${s}|${d?string.short}|${d?string.long}|${d?string.full}|${s?string.short_full}|${s?string.long_medium}\n${d?date}|${d?date?string.short}|${d?date?string.long}|${d?date?string.full}\n${d?time}|${s?time?string.short}|${s?time?string.long}|${s?time?string.full}\n<#list [d, s, b] as x>${x?string(\"G GGGG yyyy|M MMM MMMM|L LLL LLLL|EEE EEEE|d hh HH a|D w W F Y u|z zzzz Z\")}\n</#list><#list 1..12 as m><#assign x = (\"2026-\" + (m?string(\"00\")) + \"-03\")?date(\"yyyy-MM-dd\")>${x?string(\"LLLL LLL|d MMMM|d MMM|EEEE EEE\")};</#list>\n<#assign t = d?string(\"EEEE, d MMMM yyyy G HH:mm\")>${t?datetime(\"EEEE, d MMMM yyyy G HH:mm\")?iso_utc} <#assign t = s?string(\"d MMM yyyy h:mm a\")>${t?datetime(\"d MMM yyyy h:mm a\")?iso_utc} <#assign t = s?string(\"LLLL yyyy\")>${t?date(\"LLLL yyyy\")?iso_utc} ${d?string.full?datetime.full?iso_utc}\n"
+ },
+ {
+  "name": "dates-ru",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"ru\"><#setting time_zone=\"Europe/Paris\"><#assign d = '2026-01-15T13:05:09.123Z'?datetime.xs><#assign s = '2026-07-04T06:05:09Z'?datetime.xs><#assign b = '-0001-12-31T00:00:00Z'?datetime.xs>\n${d}|${s}|${d?string.short}|${d?string.long}|${d?string.full}|${s?string.short_full}|${s?string.long_medium}\n${d?date}|${d?date?string.short}|${d?date?string.long}|${d?date?string.full}\n${d?time}|${s?time?string.short}|${s?time?string.long}|${s?time?string.full}\n<#list [d, s, b] as x>${x?string(\"G GGGG yyyy|M MMM MMMM|L LLL LLLL|EEE EEEE|d hh HH a|D w W F Y u|z zzzz Z\")}\n</#list><#list 1..12 as m><#assign x = (\"2026-\" + (m?string(\"00\")) + \"-03\")?date(\"yyyy-MM-dd\")>${x?string(\"LLLL LLL|d MMMM|d MMM|EEEE EEE\")};</#list>\n<#assign t = d?string(\"EEEE, d MMMM yyyy G HH:mm\")>${t?datetime(\"EEEE, d MMMM yyyy G HH:mm\")?iso_utc} <#assign t = s?string(\"d MMM yyyy h:mm a\")>${t?datetime(\"d MMM yyyy h:mm a\")?iso_utc} <#assign t = s?string(\"LLLL yyyy\")>${t?date(\"LLLL yyyy\")?iso_utc} ${d?string.full?datetime.full?iso_utc}\n"
+ },
+ {
+  "name": "dates-sk",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"sk\"><#setting time_zone=\"Europe/Paris\"><#assign d = '2026-01-15T13:05:09.123Z'?datetime.xs><#assign s = '2026-07-04T06:05:09Z'?datetime.xs><#assign b = '-0001-12-31T00:00:00Z'?datetime.xs>\n${d}|${s}|${d?string.short}|${d?string.long}|${d?string.full}|${s?string.short_full}|${s?string.long_medium}\n${d?date}|${d?date?string.short}|${d?date?string.long}|${d?date?string.full}\n${d?time}|${s?time?string.short}|${s?time?string.long}|${s?time?string.full}\n<#list [d, s, b] as x>${x?string(\"G GGGG yyyy|M MMM MMMM|L LLL LLLL|EEE EEEE|d hh HH a|D w W F Y u|z zzzz Z\")}\n</#list><#list 1..12 as m><#assign x = (\"2026-\" + (m?string(\"00\")) + \"-03\")?date(\"yyyy-MM-dd\")>${x?string(\"LLLL LLL|d MMMM|d MMM|EEEE EEE\")};</#list>\n<#assign t = d?string(\"EEEE, d MMMM yyyy G HH:mm\")>${t?datetime(\"EEEE, d MMMM yyyy G HH:mm\")?iso_utc} <#assign t = s?string(\"d MMM yyyy h:mm a\")>${t?datetime(\"d MMM yyyy h:mm a\")?iso_utc} <#assign t = s?string(\"LLLL yyyy\")>${t?date(\"LLLL yyyy\")?iso_utc} ${d?string.full?datetime.full?iso_utc}\n"
+ },
+ {
+  "name": "dates-sl",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"sl\"><#setting time_zone=\"Europe/Paris\"><#assign d = '2026-01-15T13:05:09.123Z'?datetime.xs><#assign s = '2026-07-04T06:05:09Z'?datetime.xs><#assign b = '-0001-12-31T00:00:00Z'?datetime.xs>\n${d}|${s}|${d?string.short}|${d?string.long}|${d?string.full}|${s?string.short_full}|${s?string.long_medium}\n${d?date}|${d?date?string.short}|${d?date?string.long}|${d?date?string.full}\n${d?time}|${s?time?string.short}|${s?time?string.long}|${s?time?string.full}\n<#list [d, s, b] as x>${x?string(\"G GGGG yyyy|M MMM MMMM|L LLL LLLL|EEE EEEE|d hh HH a|D w W F Y u|z zzzz Z\")}\n</#list><#list 1..12 as m><#assign x = (\"2026-\" + (m?string(\"00\")) + \"-03\")?date(\"yyyy-MM-dd\")>${x?string(\"LLLL LLL|d MMMM|d MMM|EEEE EEE\")};</#list>\n<#assign t = d?string(\"EEEE, d MMMM yyyy G HH:mm\")>${t?datetime(\"EEEE, d MMMM yyyy G HH:mm\")?iso_utc} <#assign t = s?string(\"d MMM yyyy h:mm a\")>${t?datetime(\"d MMM yyyy h:mm a\")?iso_utc} <#assign t = s?string(\"LLLL yyyy\")>${t?date(\"LLLL yyyy\")?iso_utc} ${d?string.full?datetime.full?iso_utc}\n"
+ },
+ {
+  "name": "dates-sv",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"sv\"><#setting time_zone=\"Europe/Paris\"><#assign d = '2026-01-15T13:05:09.123Z'?datetime.xs><#assign s = '2026-07-04T06:05:09Z'?datetime.xs><#assign b = '-0001-12-31T00:00:00Z'?datetime.xs>\n${d}|${s}|${d?string.short}|${d?string.long}|${d?string.full}|${s?string.short_full}|${s?string.long_medium}\n${d?date}|${d?date?string.short}|${d?date?string.long}|${d?date?string.full}\n${d?time}|${s?time?string.short}|${s?time?string.long}|${s?time?string.full}\n<#list [d, s, b] as x>${x?string(\"G GGGG yyyy|M MMM MMMM|L LLL LLLL|EEE EEEE|d hh HH a|D w W F Y u|z zzzz Z\")}\n</#list><#list 1..12 as m><#assign x = (\"2026-\" + (m?string(\"00\")) + \"-03\")?date(\"yyyy-MM-dd\")>${x?string(\"LLLL LLL|d MMMM|d MMM|EEEE EEE\")};</#list>\n<#assign t = d?string(\"EEEE, d MMMM yyyy G HH:mm\")>${t?datetime(\"EEEE, d MMMM yyyy G HH:mm\")?iso_utc} <#assign t = s?string(\"d MMM yyyy h:mm a\")>${t?datetime(\"d MMM yyyy h:mm a\")?iso_utc} <#assign t = s?string(\"LLLL yyyy\")>${t?date(\"LLLL yyyy\")?iso_utc} ${d?string.full?datetime.full?iso_utc}\n"
+ },
+ {
+  "name": "dates-th",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"th\"><#setting time_zone=\"Europe/Paris\"><#assign d = '2026-01-15T13:05:09.123Z'?datetime.xs><#assign s = '2026-07-04T06:05:09Z'?datetime.xs><#assign b = '-0001-12-31T00:00:00Z'?datetime.xs>\n${d}|${s}|${d?string.short}|${d?string.long}|${d?string.full}|${s?string.short_full}|${s?string.long_medium}\n${d?date}|${d?date?string.short}|${d?date?string.long}|${d?date?string.full}\n${d?time}|${s?time?string.short}|${s?time?string.long}|${s?time?string.full}\n<#list [d, s, b] as x>${x?string(\"G GGGG yyyy|M MMM MMMM|L LLL LLLL|EEE EEEE|d hh HH a|D w W F Y u|z zzzz Z\")}\n</#list><#list 1..12 as m><#assign x = (\"2026-\" + (m?string(\"00\")) + \"-03\")?date(\"yyyy-MM-dd\")>${x?string(\"LLLL LLL|d MMMM|d MMM|EEEE EEE\")};</#list>\n<#assign t = d?string(\"EEEE, d MMMM yyyy G HH:mm\")>${t?datetime(\"EEEE, d MMMM yyyy G HH:mm\")?iso_utc} <#assign t = s?string(\"d MMM yyyy h:mm a\")>${t?datetime(\"d MMM yyyy h:mm a\")?iso_utc} <#assign t = s?string(\"LLLL yyyy\")>${t?date(\"LLLL yyyy\")?iso_utc} ${d?string.full?datetime.full?iso_utc}\n"
+ },
+ {
+  "name": "dates-tr",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"tr\"><#setting time_zone=\"Europe/Paris\"><#assign d = '2026-01-15T13:05:09.123Z'?datetime.xs><#assign s = '2026-07-04T06:05:09Z'?datetime.xs><#assign b = '-0001-12-31T00:00:00Z'?datetime.xs>\n${d}|${s}|${d?string.short}|${d?string.long}|${d?string.full}|${s?string.short_full}|${s?string.long_medium}\n${d?date}|${d?date?string.short}|${d?date?string.long}|${d?date?string.full}\n${d?time}|${s?time?string.short}|${s?time?string.long}|${s?time?string.full}\n<#list [d, s, b] as x>${x?string(\"G GGGG yyyy|M MMM MMMM|L LLL LLLL|EEE EEEE|d hh HH a|D w W F Y u|z zzzz Z\")}\n</#list><#list 1..12 as m><#assign x = (\"2026-\" + (m?string(\"00\")) + \"-03\")?date(\"yyyy-MM-dd\")>${x?string(\"LLLL LLL|d MMMM|d MMM|EEEE EEE\")};</#list>\n<#assign t = d?string(\"EEEE, d MMMM yyyy G HH:mm\")>${t?datetime(\"EEEE, d MMMM yyyy G HH:mm\")?iso_utc} <#assign t = s?string(\"d MMM yyyy h:mm a\")>${t?datetime(\"d MMM yyyy h:mm a\")?iso_utc} <#assign t = s?string(\"LLLL yyyy\")>${t?date(\"LLLL yyyy\")?iso_utc} ${d?string.full?datetime.full?iso_utc}\n"
+ },
+ {
+  "name": "dates-uk",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"uk\"><#setting time_zone=\"Europe/Paris\"><#assign d = '2026-01-15T13:05:09.123Z'?datetime.xs><#assign s = '2026-07-04T06:05:09Z'?datetime.xs><#assign b = '-0001-12-31T00:00:00Z'?datetime.xs>\n${d}|${s}|${d?string.short}|${d?string.long}|${d?string.full}|${s?string.short_full}|${s?string.long_medium}\n${d?date}|${d?date?string.short}|${d?date?string.long}|${d?date?string.full}\n${d?time}|${s?time?string.short}|${s?time?string.long}|${s?time?string.full}\n<#list [d, s, b] as x>${x?string(\"G GGGG yyyy|M MMM MMMM|L LLL LLLL|EEE EEEE|d hh HH a|D w W F Y u|z zzzz Z\")}\n</#list><#list 1..12 as m><#assign x = (\"2026-\" + (m?string(\"00\")) + \"-03\")?date(\"yyyy-MM-dd\")>${x?string(\"LLLL LLL|d MMMM|d MMM|EEEE EEE\")};</#list>\n<#assign t = d?string(\"EEEE, d MMMM yyyy G HH:mm\")>${t?datetime(\"EEEE, d MMMM yyyy G HH:mm\")?iso_utc} <#assign t = s?string(\"d MMM yyyy h:mm a\")>${t?datetime(\"d MMM yyyy h:mm a\")?iso_utc} <#assign t = s?string(\"LLLL yyyy\")>${t?date(\"LLLL yyyy\")?iso_utc} ${d?string.full?datetime.full?iso_utc}\n"
+ },
+ {
+  "name": "dates-zh-CN",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"zh-CN\"><#setting time_zone=\"Europe/Paris\"><#assign d = '2026-01-15T13:05:09.123Z'?datetime.xs><#assign s = '2026-07-04T06:05:09Z'?datetime.xs><#assign b = '-0001-12-31T00:00:00Z'?datetime.xs>\n${d}|${s}|${d?string.short}|${d?string.long}|${d?string.full}|${s?string.short_full}|${s?string.long_medium}\n${d?date}|${d?date?string.short}|${d?date?string.long}|${d?date?string.full}\n${d?time}|${s?time?string.short}|${s?time?string.long}|${s?time?string.full}\n<#list [d, s, b] as x>${x?string(\"G GGGG yyyy|M MMM MMMM|L LLL LLLL|EEE EEEE|d hh HH a|D w W F Y u|z zzzz Z\")}\n</#list><#list 1..12 as m><#assign x = (\"2026-\" + (m?string(\"00\")) + \"-03\")?date(\"yyyy-MM-dd\")>${x?string(\"LLLL LLL|d MMMM|d MMM|EEEE EEE\")};</#list>\n<#assign t = d?string(\"EEEE, d MMMM yyyy G HH:mm\")>${t?datetime(\"EEEE, d MMMM yyyy G HH:mm\")?iso_utc} <#assign t = s?string(\"d MMM yyyy h:mm a\")>${t?datetime(\"d MMM yyyy h:mm a\")?iso_utc} <#assign t = s?string(\"LLLL yyyy\")>${t?date(\"LLLL yyyy\")?iso_utc} ${d?string.full?datetime.full?iso_utc}\n"
+ },
+ {
+  "name": "dates-zh-TW",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"zh-TW\"><#setting time_zone=\"Europe/Paris\"><#assign d = '2026-01-15T13:05:09.123Z'?datetime.xs><#assign s = '2026-07-04T06:05:09Z'?datetime.xs><#assign b = '-0001-12-31T00:00:00Z'?datetime.xs>\n${d}|${s}|${d?string.short}|${d?string.long}|${d?string.full}|${s?string.short_full}|${s?string.long_medium}\n${d?date}|${d?date?string.short}|${d?date?string.long}|${d?date?string.full}\n${d?time}|${s?time?string.short}|${s?time?string.long}|${s?time?string.full}\n<#list [d, s, b] as x>${x?string(\"G GGGG yyyy|M MMM MMMM|L LLL LLLL|EEE EEEE|d hh HH a|D w W F Y u|z zzzz Z\")}\n</#list><#list 1..12 as m><#assign x = (\"2026-\" + (m?string(\"00\")) + \"-03\")?date(\"yyyy-MM-dd\")>${x?string(\"LLLL LLL|d MMMM|d MMM|EEEE EEE\")};</#list>\n<#assign t = d?string(\"EEEE, d MMMM yyyy G HH:mm\")>${t?datetime(\"EEEE, d MMMM yyyy G HH:mm\")?iso_utc} <#assign t = s?string(\"d MMM yyyy h:mm a\")>${t?datetime(\"d MMM yyyy h:mm a\")?iso_utc} <#assign t = s?string(\"LLLL yyyy\")>${t?date(\"LLLL yyyy\")?iso_utc} ${d?string.full?datetime.full?iso_utc}\n"
+ },
+ {
+  "name": "dates-pt_BR",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"pt_BR\"><#setting time_zone=\"Europe/Paris\"><#assign d = '2026-01-15T13:05:09.123Z'?datetime.xs><#assign s = '2026-07-04T06:05:09Z'?datetime.xs><#assign b = '-0001-12-31T00:00:00Z'?datetime.xs>\n${d}|${s}|${d?string.short}|${d?string.long}|${d?string.full}|${s?string.short_full}|${s?string.long_medium}\n${d?date}|${d?date?string.short}|${d?date?string.long}|${d?date?string.full}\n${d?time}|${s?time?string.short}|${s?time?string.long}|${s?time?string.full}\n<#list [d, s, b] as x>${x?string(\"G GGGG yyyy|M MMM MMMM|L LLL LLLL|EEE EEEE|d hh HH a|D w W F Y u|z zzzz Z\")}\n</#list><#list 1..12 as m><#assign x = (\"2026-\" + (m?string(\"00\")) + \"-03\")?date(\"yyyy-MM-dd\")>${x?string(\"LLLL LLL|d MMMM|d MMM|EEEE EEE\")};</#list>\n<#assign t = d?string(\"EEEE, d MMMM yyyy G HH:mm\")>${t?datetime(\"EEEE, d MMMM yyyy G HH:mm\")?iso_utc} <#assign t = s?string(\"d MMM yyyy h:mm a\")>${t?datetime(\"d MMM yyyy h:mm a\")?iso_utc} <#assign t = s?string(\"LLLL yyyy\")>${t?date(\"LLLL yyyy\")?iso_utc} ${d?string.full?datetime.full?iso_utc}\n"
+ },
+ {
+  "name": "dates-zh_CN",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"zh_CN\"><#setting time_zone=\"Europe/Paris\"><#assign d = '2026-01-15T13:05:09.123Z'?datetime.xs><#assign s = '2026-07-04T06:05:09Z'?datetime.xs><#assign b = '-0001-12-31T00:00:00Z'?datetime.xs>\n${d}|${s}|${d?string.short}|${d?string.long}|${d?string.full}|${s?string.short_full}|${s?string.long_medium}\n${d?date}|${d?date?string.short}|${d?date?string.long}|${d?date?string.full}\n${d?time}|${s?time?string.short}|${s?time?string.long}|${s?time?string.full}\n<#list [d, s, b] as x>${x?string(\"G GGGG yyyy|M MMM MMMM|L LLL LLLL|EEE EEEE|d hh HH a|D w W F Y u|z zzzz Z\")}\n</#list><#list 1..12 as m><#assign x = (\"2026-\" + (m?string(\"00\")) + \"-03\")?date(\"yyyy-MM-dd\")>${x?string(\"LLLL LLL|d MMMM|d MMM|EEEE EEE\")};</#list>\n<#assign t = d?string(\"EEEE, d MMMM yyyy G HH:mm\")>${t?datetime(\"EEEE, d MMMM yyyy G HH:mm\")?iso_utc} <#assign t = s?string(\"d MMM yyyy h:mm a\")>${t?datetime(\"d MMM yyyy h:mm a\")?iso_utc} <#assign t = s?string(\"LLLL yyyy\")>${t?date(\"LLLL yyyy\")?iso_utc} ${d?string.full?datetime.full?iso_utc}\n"
+ },
+ {
+  "name": "dates-zh_TW",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"zh_TW\"><#setting time_zone=\"Europe/Paris\"><#assign d = '2026-01-15T13:05:09.123Z'?datetime.xs><#assign s = '2026-07-04T06:05:09Z'?datetime.xs><#assign b = '-0001-12-31T00:00:00Z'?datetime.xs>\n${d}|${s}|${d?string.short}|${d?string.long}|${d?string.full}|${s?string.short_full}|${s?string.long_medium}\n${d?date}|${d?date?string.short}|${d?date?string.long}|${d?date?string.full}\n${d?time}|${s?time?string.short}|${s?time?string.long}|${s?time?string.full}\n<#list [d, s, b] as x>${x?string(\"G GGGG yyyy|M MMM MMMM|L LLL LLLL|EEE EEEE|d hh HH a|D w W F Y u|z zzzz Z\")}\n</#list><#list 1..12 as m><#assign x = (\"2026-\" + (m?string(\"00\")) + \"-03\")?date(\"yyyy-MM-dd\")>${x?string(\"LLLL LLL|d MMMM|d MMM|EEEE EEE\")};</#list>\n<#assign t = d?string(\"EEEE, d MMMM yyyy G HH:mm\")>${t?datetime(\"EEEE, d MMMM yyyy G HH:mm\")?iso_utc} <#assign t = s?string(\"d MMM yyyy h:mm a\")>${t?datetime(\"d MMM yyyy h:mm a\")?iso_utc} <#assign t = s?string(\"LLLL yyyy\")>${t?date(\"LLLL yyyy\")?iso_utc} ${d?string.full?datetime.full?iso_utc}\n"
+ },
+ {
+  "name": "dates-en_US",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"en_US\"><#setting time_zone=\"Europe/Paris\"><#assign d = '2026-01-15T13:05:09.123Z'?datetime.xs><#assign s = '2026-07-04T06:05:09Z'?datetime.xs><#assign b = '-0001-12-31T00:00:00Z'?datetime.xs>\n${d}|${s}|${d?string.short}|${d?string.long}|${d?string.full}|${s?string.short_full}|${s?string.long_medium}\n${d?date}|${d?date?string.short}|${d?date?string.long}|${d?date?string.full}\n${d?time}|${s?time?string.short}|${s?time?string.long}|${s?time?string.full}\n<#list [d, s, b] as x>${x?string(\"G GGGG yyyy|M MMM MMMM|L LLL LLLL|EEE EEEE|d hh HH a|D w W F Y u|z zzzz Z\")}\n</#list><#list 1..12 as m><#assign x = (\"2026-\" + (m?string(\"00\")) + \"-03\")?date(\"yyyy-MM-dd\")>${x?string(\"LLLL LLL|d MMMM|d MMM|EEEE EEE\")};</#list>\n<#assign t = d?string(\"EEEE, d MMMM yyyy G HH:mm\")>${t?datetime(\"EEEE, d MMMM yyyy G HH:mm\")?iso_utc} <#assign t = s?string(\"d MMM yyyy h:mm a\")>${t?datetime(\"d MMM yyyy h:mm a\")?iso_utc} <#assign t = s?string(\"LLLL yyyy\")>${t?date(\"LLLL yyyy\")?iso_utc} ${d?string.full?datetime.full?iso_utc}\n"
+ },
+ {
+  "name": "dates-en_AU",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"en_AU\"><#setting time_zone=\"Europe/Paris\"><#assign d = '2026-01-15T13:05:09.123Z'?datetime.xs><#assign s = '2026-07-04T06:05:09Z'?datetime.xs><#assign b = '-0001-12-31T00:00:00Z'?datetime.xs>\n${d}|${s}|${d?string.short}|${d?string.long}|${d?string.full}|${s?string.short_full}|${s?string.long_medium}\n${d?date}|${d?date?string.short}|${d?date?string.long}|${d?date?string.full}\n${d?time}|${s?time?string.short}|${s?time?string.long}|${s?time?string.full}\n<#list [d, s, b] as x>${x?string(\"G GGGG yyyy|M MMM MMMM|L LLL LLLL|EEE EEEE|d hh HH a|D w W F Y u|z zzzz Z\")}\n</#list><#list 1..12 as m><#assign x = (\"2026-\" + (m?string(\"00\")) + \"-03\")?date(\"yyyy-MM-dd\")>${x?string(\"LLLL LLL|d MMMM|d MMM|EEEE EEE\")};</#list>\n<#assign t = d?string(\"EEEE, d MMMM yyyy G HH:mm\")>${t?datetime(\"EEEE, d MMMM yyyy G HH:mm\")?iso_utc} <#assign t = s?string(\"d MMM yyyy h:mm a\")>${t?datetime(\"d MMM yyyy h:mm a\")?iso_utc} <#assign t = s?string(\"LLLL yyyy\")>${t?date(\"LLLL yyyy\")?iso_utc} ${d?string.full?datetime.full?iso_utc}\n"
+ },
+ {
+  "name": "dates-fr_FR",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"fr_FR\"><#setting time_zone=\"Europe/Paris\"><#assign d = '2026-01-15T13:05:09.123Z'?datetime.xs><#assign s = '2026-07-04T06:05:09Z'?datetime.xs><#assign b = '-0001-12-31T00:00:00Z'?datetime.xs>\n${d}|${s}|${d?string.short}|${d?string.long}|${d?string.full}|${s?string.short_full}|${s?string.long_medium}\n${d?date}|${d?date?string.short}|${d?date?string.long}|${d?date?string.full}\n${d?time}|${s?time?string.short}|${s?time?string.long}|${s?time?string.full}\n<#list [d, s, b] as x>${x?string(\"G GGGG yyyy|M MMM MMMM|L LLL LLLL|EEE EEEE|d hh HH a|D w W F Y u|z zzzz Z\")}\n</#list><#list 1..12 as m><#assign x = (\"2026-\" + (m?string(\"00\")) + \"-03\")?date(\"yyyy-MM-dd\")>${x?string(\"LLLL LLL|d MMMM|d MMM|EEEE EEE\")};</#list>\n<#assign t = d?string(\"EEEE, d MMMM yyyy G HH:mm\")>${t?datetime(\"EEEE, d MMMM yyyy G HH:mm\")?iso_utc} <#assign t = s?string(\"d MMM yyyy h:mm a\")>${t?datetime(\"d MMM yyyy h:mm a\")?iso_utc} <#assign t = s?string(\"LLLL yyyy\")>${t?date(\"LLLL yyyy\")?iso_utc} ${d?string.full?datetime.full?iso_utc}\n"
+ },
+ {
+  "name": "dates-de_DE",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"de_DE\"><#setting time_zone=\"Europe/Paris\"><#assign d = '2026-01-15T13:05:09.123Z'?datetime.xs><#assign s = '2026-07-04T06:05:09Z'?datetime.xs><#assign b = '-0001-12-31T00:00:00Z'?datetime.xs>\n${d}|${s}|${d?string.short}|${d?string.long}|${d?string.full}|${s?string.short_full}|${s?string.long_medium}\n${d?date}|${d?date?string.short}|${d?date?string.long}|${d?date?string.full}\n${d?time}|${s?time?string.short}|${s?time?string.long}|${s?time?string.full}\n<#list [d, s, b] as x>${x?string(\"G GGGG yyyy|M MMM MMMM|L LLL LLLL|EEE EEEE|d hh HH a|D w W F Y u|z zzzz Z\")}\n</#list><#list 1..12 as m><#assign x = (\"2026-\" + (m?string(\"00\")) + \"-03\")?date(\"yyyy-MM-dd\")>${x?string(\"LLLL LLL|d MMMM|d MMM|EEEE EEE\")};</#list>\n<#assign t = d?string(\"EEEE, d MMMM yyyy G HH:mm\")>${t?datetime(\"EEEE, d MMMM yyyy G HH:mm\")?iso_utc} <#assign t = s?string(\"d MMM yyyy h:mm a\")>${t?datetime(\"d MMM yyyy h:mm a\")?iso_utc} <#assign t = s?string(\"LLLL yyyy\")>${t?date(\"LLLL yyyy\")?iso_utc} ${d?string.full?datetime.full?iso_utc}\n"
+ },
+ {
+  "name": "dates-es_ES",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"es_ES\"><#setting time_zone=\"Europe/Paris\"><#assign d = '2026-01-15T13:05:09.123Z'?datetime.xs><#assign s = '2026-07-04T06:05:09Z'?datetime.xs><#assign b = '-0001-12-31T00:00:00Z'?datetime.xs>\n${d}|${s}|${d?string.short}|${d?string.long}|${d?string.full}|${s?string.short_full}|${s?string.long_medium}\n${d?date}|${d?date?string.short}|${d?date?string.long}|${d?date?string.full}\n${d?time}|${s?time?string.short}|${s?time?string.long}|${s?time?string.full}\n<#list [d, s, b] as x>${x?string(\"G GGGG yyyy|M MMM MMMM|L LLL LLLL|EEE EEEE|d hh HH a|D w W F Y u|z zzzz Z\")}\n</#list><#list 1..12 as m><#assign x = (\"2026-\" + (m?string(\"00\")) + \"-03\")?date(\"yyyy-MM-dd\")>${x?string(\"LLLL LLL|d MMMM|d MMM|EEEE EEE\")};</#list>\n<#assign t = d?string(\"EEEE, d MMMM yyyy G HH:mm\")>${t?datetime(\"EEEE, d MMMM yyyy G HH:mm\")?iso_utc} <#assign t = s?string(\"d MMM yyyy h:mm a\")>${t?datetime(\"d MMM yyyy h:mm a\")?iso_utc} <#assign t = s?string(\"LLLL yyyy\")>${t?date(\"LLLL yyyy\")?iso_utc} ${d?string.full?datetime.full?iso_utc}\n"
+ },
+ {
+  "name": "dates-tr_TR",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"tr_TR\"><#setting time_zone=\"Europe/Paris\"><#assign d = '2026-01-15T13:05:09.123Z'?datetime.xs><#assign s = '2026-07-04T06:05:09Z'?datetime.xs><#assign b = '-0001-12-31T00:00:00Z'?datetime.xs>\n${d}|${s}|${d?string.short}|${d?string.long}|${d?string.full}|${s?string.short_full}|${s?string.long_medium}\n${d?date}|${d?date?string.short}|${d?date?string.long}|${d?date?string.full}\n${d?time}|${s?time?string.short}|${s?time?string.long}|${s?time?string.full}\n<#list [d, s, b] as x>${x?string(\"G GGGG yyyy|M MMM MMMM|L LLL LLLL|EEE EEEE|d hh HH a|D w W F Y u|z zzzz Z\")}\n</#list><#list 1..12 as m><#assign x = (\"2026-\" + (m?string(\"00\")) + \"-03\")?date(\"yyyy-MM-dd\")>${x?string(\"LLLL LLL|d MMMM|d MMM|EEEE EEE\")};</#list>\n<#assign t = d?string(\"EEEE, d MMMM yyyy G HH:mm\")>${t?datetime(\"EEEE, d MMMM yyyy G HH:mm\")?iso_utc} <#assign t = s?string(\"d MMM yyyy h:mm a\")>${t?datetime(\"d MMM yyyy h:mm a\")?iso_utc} <#assign t = s?string(\"LLLL yyyy\")>${t?date(\"LLLL yyyy\")?iso_utc} ${d?string.full?datetime.full?iso_utc}\n"
+ },
+ {
+  "name": "dates-hu_HU",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"hu_HU\"><#setting time_zone=\"Europe/Paris\"><#assign d = '2026-01-15T13:05:09.123Z'?datetime.xs><#assign s = '2026-07-04T06:05:09Z'?datetime.xs><#assign b = '-0001-12-31T00:00:00Z'?datetime.xs>\n${d}|${s}|${d?string.short}|${d?string.long}|${d?string.full}|${s?string.short_full}|${s?string.long_medium}\n${d?date}|${d?date?string.short}|${d?date?string.long}|${d?date?string.full}\n${d?time}|${s?time?string.short}|${s?time?string.long}|${s?time?string.full}\n<#list [d, s, b] as x>${x?string(\"G GGGG yyyy|M MMM MMMM|L LLL LLLL|EEE EEEE|d hh HH a|D w W F Y u|z zzzz Z\")}\n</#list><#list 1..12 as m><#assign x = (\"2026-\" + (m?string(\"00\")) + \"-03\")?date(\"yyyy-MM-dd\")>${x?string(\"LLLL LLL|d MMMM|d MMM|EEEE EEE\")};</#list>\n<#assign t = d?string(\"EEEE, d MMMM yyyy G HH:mm\")>${t?datetime(\"EEEE, d MMMM yyyy G HH:mm\")?iso_utc} <#assign t = s?string(\"d MMM yyyy h:mm a\")>${t?datetime(\"d MMM yyyy h:mm a\")?iso_utc} <#assign t = s?string(\"LLLL yyyy\")>${t?date(\"LLLL yyyy\")?iso_utc} ${d?string.full?datetime.full?iso_utc}\n"
+ },
+ {
+  "name": "dates-de_CH",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"de_CH\"><#setting time_zone=\"Europe/Paris\"><#assign d = '2026-01-15T13:05:09.123Z'?datetime.xs><#assign s = '2026-07-04T06:05:09Z'?datetime.xs><#assign b = '-0001-12-31T00:00:00Z'?datetime.xs>\n${d}|${s}|${d?string.short}|${d?string.long}|${d?string.full}|${s?string.short_full}|${s?string.long_medium}\n${d?date}|${d?date?string.short}|${d?date?string.long}|${d?date?string.full}\n${d?time}|${s?time?string.short}|${s?time?string.long}|${s?time?string.full}\n<#list [d, s, b] as x>${x?string(\"G GGGG yyyy|M MMM MMMM|L LLL LLLL|EEE EEEE|d hh HH a|D w W F Y u|z zzzz Z\")}\n</#list><#list 1..12 as m><#assign x = (\"2026-\" + (m?string(\"00\")) + \"-03\")?date(\"yyyy-MM-dd\")>${x?string(\"LLLL LLL|d MMMM|d MMM|EEEE EEE\")};</#list>\n<#assign t = d?string(\"EEEE, d MMMM yyyy G HH:mm\")>${t?datetime(\"EEEE, d MMMM yyyy G HH:mm\")?iso_utc} <#assign t = s?string(\"d MMM yyyy h:mm a\")>${t?datetime(\"d MMM yyyy h:mm a\")?iso_utc} <#assign t = s?string(\"LLLL yyyy\")>${t?date(\"LLLL yyyy\")?iso_utc} ${d?string.full?datetime.full?iso_utc}\n"
+ },
+ {
+  "name": "dates-ar_SA",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"ar_SA\"><#setting time_zone=\"Europe/Paris\"><#assign d = '2026-01-15T13:05:09.123Z'?datetime.xs><#assign s = '2026-07-04T06:05:09Z'?datetime.xs><#assign b = '-0001-12-31T00:00:00Z'?datetime.xs>\n${d}|${s}|${d?string.short}|${d?string.long}|${d?string.full}|${s?string.short_full}|${s?string.long_medium}\n${d?date}|${d?date?string.short}|${d?date?string.long}|${d?date?string.full}\n${d?time}|${s?time?string.short}|${s?time?string.long}|${s?time?string.full}\n<#list [d, s, b] as x>${x?string(\"G GGGG yyyy|M MMM MMMM|L LLL LLLL|EEE EEEE|d hh HH a|D w W F Y u|z zzzz Z\")}\n</#list><#list 1..12 as m><#assign x = (\"2026-\" + (m?string(\"00\")) + \"-03\")?date(\"yyyy-MM-dd\")>${x?string(\"LLLL LLL|d MMMM|d MMM|EEEE EEE\")};</#list>\n<#assign t = d?string(\"EEEE, d MMMM yyyy G HH:mm\")>${t?datetime(\"EEEE, d MMMM yyyy G HH:mm\")?iso_utc} <#assign t = s?string(\"d MMM yyyy h:mm a\")>${t?datetime(\"d MMM yyyy h:mm a\")?iso_utc} <#assign t = s?string(\"LLLL yyyy\")>${t?date(\"LLLL yyyy\")?iso_utc} ${d?string.full?datetime.full?iso_utc}\n"
+ },
+ {
+  "name": "dates-nb_NO",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"nb_NO\"><#setting time_zone=\"Europe/Paris\"><#assign d = '2026-01-15T13:05:09.123Z'?datetime.xs><#assign s = '2026-07-04T06:05:09Z'?datetime.xs><#assign b = '-0001-12-31T00:00:00Z'?datetime.xs>\n${d}|${s}|${d?string.short}|${d?string.long}|${d?string.full}|${s?string.short_full}|${s?string.long_medium}\n${d?date}|${d?date?string.short}|${d?date?string.long}|${d?date?string.full}\n${d?time}|${s?time?string.short}|${s?time?string.long}|${s?time?string.full}\n<#list [d, s, b] as x>${x?string(\"G GGGG yyyy|M MMM MMMM|L LLL LLLL|EEE EEEE|d hh HH a|D w W F Y u|z zzzz Z\")}\n</#list><#list 1..12 as m><#assign x = (\"2026-\" + (m?string(\"00\")) + \"-03\")?date(\"yyyy-MM-dd\")>${x?string(\"LLLL LLL|d MMMM|d MMM|EEEE EEE\")};</#list>\n<#assign t = d?string(\"EEEE, d MMMM yyyy G HH:mm\")>${t?datetime(\"EEEE, d MMMM yyyy G HH:mm\")?iso_utc} <#assign t = s?string(\"d MMM yyyy h:mm a\")>${t?datetime(\"d MMM yyyy h:mm a\")?iso_utc} <#assign t = s?string(\"LLLL yyyy\")>${t?date(\"LLLL yyyy\")?iso_utc} ${d?string.full?datetime.full?iso_utc}\n"
+ },
+ {
+  "name": "dateformat-java-hu",
+  "template": "t.ftl",
+  "source": "<#setting time_zone=\"GMT\"><#setting locale=\"hu_hu\"><#setting datetime_format=\"long_long\">${\"2002-11-15T14:54:13Z\"?datetime.xs} ${\"2002-11-15T14:54:13Z\"?datetime.xs?string.full_full}"
+ },
+ {
+  "name": "dates-numeric-in-he",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"he_IL\">${\"2020-01-02 13:04\"?datetime(\"yyyy-MM-dd HH:mm\")?string(\"dd.MM.yyyy HH:mm\")}"
+ },
+ {
+  "name": "dates-text-in-he",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"he_IL\">${\"2020-01-02\"?date(\"yyyy-MM-dd\")?string(\"d MMMM yyyy\")}"
+ },
+ {
+  "name": "dates-style-in-th-TH",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"th_TH\">${\"2020-01-02\"?date(\"yyyy-MM-dd\")?string.medium}"
+ },
+ {
+  "name": "dates-style-in-th",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"th\">${\"2020-01-02\"?date(\"yyyy-MM-dd\")?string.medium}"
+ },
+ {
+  "name": "dates-numeric-in-de",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"de_DE\">${\"2020-01-02 13:04\"?datetime(\"yyyy-MM-dd HH:mm\")?string(\"dd.MM.yyyy HH:mm\")}"
+ },
+ {
+  "name": "dates-text-in-de",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"de_DE\">${\"2020-01-02\"?date(\"yyyy-MM-dd\")?string(\"d MMMM yyyy\")}"
+ },
+ {
+  "name": "dates-style-in-de",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"de_DE\">${\"2020-01-02\"?date(\"yyyy-MM-dd\")?string.medium}"
+ },
+ {
+  "name": "dates-numeric-in-ar",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"ar\">${\"2020-01-02\"?date(\"yyyy-MM-dd\")?string(\"yyyy\")}"
+ },
+ {
+  "name": "dates-text-in-fr",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"fr_FR\">${\"2020-01-02\"?date(\"yyyy-MM-dd\")?string(\"EEEE d MMMM yyyy\")}"
+ },
+ {
+  "name": "case-conversion",
+  "template": "t.ftl",
+  "source": "<#setting locale=\"en\">[${\"istanbul I\\x0130 \\x0131i\"?upper_case}|${\"ISTANBUL I\\x0307 I\\x0130 \\x0131i\"?lower_case}|${\"\\x0130I\"?c_lower_case}|${\"i\\x0307 j\\x0307\"?upper_case}|${\"I\\x0300 J\\x0301 \\x012E\\x0303 \\x00CC\\x00CD\\x0128 I\"?lower_case}]\n<#setting locale=\"tr\">[${\"istanbul I\\x0130 \\x0131i\"?upper_case}|${\"ISTANBUL I\\x0307 I\\x0130 \\x0131i\"?lower_case}|${\"\\x0130I\"?c_lower_case}|${\"i\\x0307 j\\x0307\"?upper_case}|${\"I\\x0300 J\\x0301 \\x012E\\x0303 \\x00CC\\x00CD\\x0128 I\"?lower_case}]\n<#setting locale=\"tr_TR\">[${\"istanbul I\\x0130 \\x0131i\"?upper_case}|${\"ISTANBUL I\\x0307 I\\x0130 \\x0131i\"?lower_case}|${\"\\x0130I\"?c_lower_case}|${\"i\\x0307 j\\x0307\"?upper_case}|${\"I\\x0300 J\\x0301 \\x012E\\x0303 \\x00CC\\x00CD\\x0128 I\"?lower_case}]\n<#setting locale=\"az\">[${\"istanbul I\\x0130 \\x0131i\"?upper_case}|${\"ISTANBUL I\\x0307 I\\x0130 \\x0131i\"?lower_case}|${\"\\x0130I\"?c_lower_case}|${\"i\\x0307 j\\x0307\"?upper_case}|${\"I\\x0300 J\\x0301 \\x012E\\x0303 \\x00CC\\x00CD\\x0128 I\"?lower_case}]\n<#setting locale=\"lt\">[${\"istanbul I\\x0130 \\x0131i\"?upper_case}|${\"ISTANBUL I\\x0307 I\\x0130 \\x0131i\"?lower_case}|${\"\\x0130I\"?c_lower_case}|${\"i\\x0307 j\\x0307\"?upper_case}|${\"I\\x0300 J\\x0301 \\x012E\\x0303 \\x00CC\\x00CD\\x0128 I\"?lower_case}]\n<#setting locale=\"lt_LT\">[${\"istanbul I\\x0130 \\x0131i\"?upper_case}|${\"ISTANBUL I\\x0307 I\\x0130 \\x0131i\"?lower_case}|${\"\\x0130I\"?c_lower_case}|${\"i\\x0307 j\\x0307\"?upper_case}|${\"I\\x0300 J\\x0301 \\x012E\\x0303 \\x00CC\\x00CD\\x0128 I\"?lower_case}]\n<#setting locale=\"de\">[${\"istanbul I\\x0130 \\x0131i\"?upper_case}|${\"ISTANBUL I\\x0307 I\\x0130 \\x0131i\"?lower_case}|${\"\\x0130I\"?c_lower_case}|${\"i\\x0307 j\\x0307\"?upper_case}|${\"I\\x0300 J\\x0301 \\x012E\\x0303 \\x00CC\\x00CD\\x0128 I\"?lower_case}]\n"
+ },
+ {
+  "name": "url-no-charset",
+  "template": "t.ftl",
+  "source": "${'a b'?url}"
+ },
+ {
+  "name": "url-safe-without-charset",
+  "template": "t.ftl",
+  "source": "${'abc'?url} ${'a/b'?url_path}"
+ },
+ {
+  "name": "url-explicit-charsets",
+  "template": "t.ftl",
+  "source": "${s?url('UTF-8')}\n${s?url_path('UTF-8')}\n${s?url('utf-8')}\n${s?url_path('utf-8')}\n${s?url('ISO-8859-1')}\n${s?url_path('ISO-8859-1')}\n${s?url('iso-8859-1')}\n${s?url_path('iso-8859-1')}\n${s?url('latin1')}\n${s?url_path('latin1')}\n${s?url('US-ASCII')}\n${s?url_path('US-ASCII')}\n${s?url('UTF-16')}\n${s?url_path('UTF-16')}\n${s?url('UTF-16BE')}\n${s?url_path('UTF-16BE')}\n${s?url('UTF-16LE')}\n${s?url_path('UTF-16LE')}\n${s?url('UTF-32')}\n${s?url_path('UTF-32')}\n${s?url('windows-1251')}\n${s?url_path('windows-1251')}\n${s?url('Cp1252')}\n${s?url_path('Cp1252')}\n${s?url('ISO-8859-2')}\n${s?url_path('ISO-8859-2')}\n${s?url('ISO-8859-15')}\n${s?url_path('ISO-8859-15')}\n${s?url('KOI8-R')}\n${s?url_path('KOI8-R')}\n${s?url('Shift_JIS')}\n${s?url_path('Shift_JIS')}\n${s?url('GB18030')}\n${s?url_path('GB18030')}\n",
+  "model": {
+   "s": "a/báb?c/x;y=1 ~!*'()_-. ő€яあ😀"
+  }
+ },
+ {
+  "name": "url-legacy-cjk-charsets",
+  "template": "t.ftl",
+  "source": "${s?url('EUC-JP')}\n${s?url('Big5')}",
+  "model": {
+   "s": "a/báb?c/x;y=1 ~!*'()_-. ő€яあ😀"
+  }
+ },
+ {
+  "name": "url-setting",
+  "template": "t.ftl",
+  "source": "<#setting url_escaping_charset='ISO-8859-1'>${.url_escaping_charset} ${'\\x00E1 \\x0151'?url} <#setting url_escaping_charset='UTF-8'>${'\\x00E1'?url} ${'\\x00E1'?url('UTF-16')}"
+ },
+ {
+  "name": "url-output-encoding",
+  "template": "t.ftl",
+  "source": "<#setting output_encoding='ISO-8859-1'>${.output_encoding} ${.url_escaping_charset!'-'} ${'\\x00E1'?url} <#setting url_escaping_charset='UTF-8'>${'\\x00E1'?url}"
+ },
+ {
+  "name": "url-configuration-charset",
+  "template": "t.ftl",
+  "source": "${'\\x00E1 x'?url} ${.url_escaping_charset}",
+  "settings": {
+   "url_escaping_charset": "UTF-8"
+  }
+ },
+ {
+  "name": "url-lazy",
+  "template": "t.ftl",
+  "source": "<#assign u = '\\x00E1'?url><#setting url_escaping_charset='UTF-8'>${u} <#setting url_escaping_charset='ISO-8859-1'>${u}"
+ },
+ {
+  "name": "url-camel-case",
+  "template": "t.ftl",
+  "source": "${'a/\\x00E1'?urlPath('UTF-8')}"
+ },
+ {
+  "name": "err-url-unknown-charset",
+  "template": "t.ftl",
+  "source": "${'\\x00E1'?url('no-such-charset')}"
+ },
+ {
+  "name": "err-url-unknown-setting-charset",
+  "template": "t.ftl",
+  "source": "<#setting url_escaping_charset='no-such-charset'>${'\\x00E1'?url}"
+ },
+ {
+  "name": "err-url-arg-count",
+  "template": "t.ftl",
+  "source": "${'\\x00E1'?url('UTF-8', 'x')}"
+ },
+ {
+  "name": "err-url-path-arg-count",
+  "template": "t.ftl",
+  "source": "${'\\x00E1'?url_path()}"
+ },
+ {
+  "name": "url-in-html",
+  "template": "t.ftl",
+  "source": "<#ftl output_format='HTML'><#setting url_escaping_charset='UTF-8'>${'<a&>'?url}"
+ },
+ {
+  "name": "upstream-number-format",
+  "template": "t.ftl",
+  "source": "<#macro assertEquals expected actual>[${actual}|${expected}]\n</#macro><#setting number_format = \",##0.##\">\n<#setting locale = \"fr_FR\">\n${1}\n${1?c}\n${1234567.886}\n${1234567.886?c}\n<#setting number_format = \"0.00\">\n${1}\n${1?c}\n${1234567.886}\n${1234567.886?c}\n${int?c}\n<#setting number_format = \"computer\">\n${100000.5}\n<#setting number_format = \"c\">\n${100000.5}\n<#setting number_format = \",000.##\">\n${100000.5}\n<#setting number_format = \"c\">\n<@assertEquals expected=\"1\" actual=double?string />\n<@assertEquals expected=\"1.000000000000001\" actual=double2?string />\n<@assertEquals expected=(iciIntValue gte 2003032)?then(\"1E-16\", \"0.0000000000000001\") actual=double3?string />\n<@assertEquals expected=(iciIntValue gte 2003032)?then(\"-1E-16\", \"-0.0000000000000001\") actual=double4?string />\n<@assertEquals expected=\"1\" actual=bigDecimal?string />\n<@assertEquals expected=(iciIntValue gte 2003032)?then(\"1E-16\", \"0.0000000000000001\") actual=bigDecimal2?string />\n<#if iciIntValue gte 2003032>\n  <@assertEquals expected=\"Infinity\" actual=\"INF\"?number?string />\n  <@assertEquals expected=\"Infinity\" actual=\"INF\"?number?float?string />\n  <@assertEquals expected=\"-Infinity\" actual=\"-INF\"?number?string />\n  <@assertEquals expected=\"-Infinity\" actual=\"-INF\"?number?float?string />\n  <@assertEquals expected=\"NaN\" actual=\"NaN\"?number?string />\n  <@assertEquals expected=\"NaN\" actual=\"NaN\"?number?float?string />\n<#elseif iciIntValue == 2003031>\n  <@assertEquals expected=\"INF\" actual=\"INF\"?number?string />\n  <@assertEquals expected=\"INF\" actual=\"INF\"?number?float?string />\n  <@assertEquals expected=\"-INF\" actual=\"-INF\"?number?string />\n  <@assertEquals expected=\"-INF\" actual=\"-INF\"?number?float?string />\n  <@assertEquals expected=\"NaN\" actual=\"NaN\"?number?string />\n  <@assertEquals expected=\"NaN\" actual=\"NaN\"?number?float?string />\n<#else>\n  <@assertEquals expected=\"\\x221E\" actual=\"INF\"?number?string />\n  <@assertEquals expected=\"-\\x221E\" actual=\"-INF\"?number?string />\n  <@assertEquals expected=\"\\xFFFD\" actual=\"NaN\"?number?string />\n</#if>",
+  "model": {
+   "iciIntValue": 2003000,
+   "int": 1,
+   "double": 1.0,
+   "double2": 1.000000000000001,
+   "double3": 1e-16,
+   "double4": -1e-16,
+   "bigDecimal": 1,
+   "bigDecimal2": 1e-16
+  }
+ }
+]

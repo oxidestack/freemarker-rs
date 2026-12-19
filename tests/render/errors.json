@@ -1,0 +1,1684 @@
+[
+ {
+  "name": "undef_interp",
+  "template": "t.ftl",
+  "source": "${nope}",
+  "model": {
+   "s": "str",
+   "n": 5,
+   "b": true,
+   "l": [
+    1,
+    2
+   ],
+   "h": {
+    "x": 1,
+    "y": {
+     "z": null
+    }
+   },
+   "nul": null,
+   "user": {
+    "name": "N"
+   },
+   "msg": {
+    "$method": {
+     "*": "m"
+    }
+   }
+  }
+ },
+ {
+  "name": "undef_dot",
+  "template": "t.ftl",
+  "source": "${h.nope}",
+  "model": {
+   "s": "str",
+   "n": 5,
+   "b": true,
+   "l": [
+    1,
+    2
+   ],
+   "h": {
+    "x": 1,
+    "y": {
+     "z": null
+    }
+   },
+   "nul": null,
+   "user": {
+    "name": "N"
+   },
+   "msg": {
+    "$method": {
+     "*": "m"
+    }
+   }
+  }
+ },
+ {
+  "name": "undef_dot_chain",
+  "template": "t.ftl",
+  "source": "${nope.x}",
+  "model": {
+   "s": "str",
+   "n": 5,
+   "b": true,
+   "l": [
+    1,
+    2
+   ],
+   "h": {
+    "x": 1,
+    "y": {
+     "z": null
+    }
+   },
+   "nul": null,
+   "user": {
+    "name": "N"
+   },
+   "msg": {
+    "$method": {
+     "*": "m"
+    }
+   }
+  }
+ },
+ {
+  "name": "undef_dyn",
+  "template": "t.ftl",
+  "source": "${h['q']}",
+  "model": {
+   "s": "str",
+   "n": 5,
+   "b": true,
+   "l": [
+    1,
+    2
+   ],
+   "h": {
+    "x": 1,
+    "y": {
+     "z": null
+    }
+   },
+   "nul": null,
+   "user": {
+    "name": "N"
+   },
+   "msg": {
+    "$method": {
+     "*": "m"
+    }
+   }
+  }
+ },
+ {
+  "name": "undef_if",
+  "template": "t.ftl",
+  "source": "<#if nope>x</#if>",
+  "model": {
+   "s": "str",
+   "n": 5,
+   "b": true,
+   "l": [
+    1,
+    2
+   ],
+   "h": {
+    "x": 1,
+    "y": {
+     "z": null
+    }
+   },
+   "nul": null,
+   "user": {
+    "name": "N"
+   },
+   "msg": {
+    "$method": {
+     "*": "m"
+    }
+   }
+  }
+ },
+ {
+  "name": "undef_size_dot",
+  "template": "t.ftl",
+  "source": "${l.size}",
+  "model": {
+   "s": "str",
+   "n": 5,
+   "b": true,
+   "l": [
+    1,
+    2
+   ],
+   "h": {
+    "x": 1,
+    "y": {
+     "z": null
+    }
+   },
+   "nul": null,
+   "user": {
+    "name": "N"
+   },
+   "msg": {
+    "$method": {
+     "*": "m"
+    }
+   }
+  }
+ },
+ {
+  "name": "undef_dollar",
+  "template": "t.ftl",
+  "source": "${$x}",
+  "model": {
+   "s": "str",
+   "n": 5,
+   "b": true,
+   "l": [
+    1,
+    2
+   ],
+   "h": {
+    "x": 1,
+    "y": {
+     "z": null
+    }
+   },
+   "nul": null,
+   "user": {
+    "name": "N"
+   },
+   "msg": {
+    "$method": {
+     "*": "m"
+    }
+   }
+  }
+ },
+ {
+  "name": "nonbool_if",
+  "template": "t.ftl",
+  "source": "<#if s>x</#if>",
+  "model": {
+   "s": "str",
+   "n": 5,
+   "b": true,
+   "l": [
+    1,
+    2
+   ],
+   "h": {
+    "x": 1,
+    "y": {
+     "z": null
+    }
+   },
+   "nul": null,
+   "user": {
+    "name": "N"
+   },
+   "msg": {
+    "$method": {
+     "*": "m"
+    }
+   }
+  }
+ },
+ {
+  "name": "nonbool_elseif",
+  "template": "t.ftl",
+  "source": "<#if false>a<#elseif n>b</#if>",
+  "model": {
+   "s": "str",
+   "n": 5,
+   "b": true,
+   "l": [
+    1,
+    2
+   ],
+   "h": {
+    "x": 1,
+    "y": {
+     "z": null
+    }
+   },
+   "nul": null,
+   "user": {
+    "name": "N"
+   },
+   "msg": {
+    "$method": {
+     "*": "m"
+    }
+   }
+  }
+ },
+ {
+  "name": "nonbool_and",
+  "template": "t.ftl",
+  "source": "${(b && s)?c}",
+  "model": {
+   "s": "str",
+   "n": 5,
+   "b": true,
+   "l": [
+    1,
+    2
+   ],
+   "h": {
+    "x": 1,
+    "y": {
+     "z": null
+    }
+   },
+   "nul": null,
+   "user": {
+    "name": "N"
+   },
+   "msg": {
+    "$method": {
+     "*": "m"
+    }
+   }
+  }
+ },
+ {
+  "name": "nonbool_not",
+  "template": "t.ftl",
+  "source": "${(!s)?c}",
+  "model": {
+   "s": "str",
+   "n": 5,
+   "b": true,
+   "l": [
+    1,
+    2
+   ],
+   "h": {
+    "x": 1,
+    "y": {
+     "z": null
+    }
+   },
+   "nul": null,
+   "user": {
+    "name": "N"
+   },
+   "msg": {
+    "$method": {
+     "*": "m"
+    }
+   }
+  }
+ },
+ {
+  "name": "nonstr_seq",
+  "template": "t.ftl",
+  "source": "${l}",
+  "model": {
+   "s": "str",
+   "n": 5,
+   "b": true,
+   "l": [
+    1,
+    2
+   ],
+   "h": {
+    "x": 1,
+    "y": {
+     "z": null
+    }
+   },
+   "nul": null,
+   "user": {
+    "name": "N"
+   },
+   "msg": {
+    "$method": {
+     "*": "m"
+    }
+   }
+  }
+ },
+ {
+  "name": "nonstr_hash",
+  "template": "t.ftl",
+  "source": "${h}",
+  "model": {
+   "s": "str",
+   "n": 5,
+   "b": true,
+   "l": [
+    1,
+    2
+   ],
+   "h": {
+    "x": 1,
+    "y": {
+     "z": null
+    }
+   },
+   "nul": null,
+   "user": {
+    "name": "N"
+   },
+   "msg": {
+    "$method": {
+     "*": "m"
+    }
+   }
+  }
+ },
+ {
+  "name": "nonstr_in_attr",
+  "template": "t.ftl",
+  "source": "<a href=\"${h}\">",
+  "model": {
+   "s": "str",
+   "n": 5,
+   "b": true,
+   "l": [
+    1,
+    2
+   ],
+   "h": {
+    "x": 1,
+    "y": {
+     "z": null
+    }
+   },
+   "nul": null,
+   "user": {
+    "name": "N"
+   },
+   "msg": {
+    "$method": {
+     "*": "m"
+    }
+   }
+  }
+ },
+ {
+  "name": "noncoll_list",
+  "template": "t.ftl",
+  "source": "<#list s as x>${x}</#list>",
+  "model": {
+   "s": "str",
+   "n": 5,
+   "b": true,
+   "l": [
+    1,
+    2
+   ],
+   "h": {
+    "x": 1,
+    "y": {
+     "z": null
+    }
+   },
+   "nul": null,
+   "user": {
+    "name": "N"
+   },
+   "msg": {
+    "$method": {
+     "*": "m"
+    }
+   }
+  }
+ },
+ {
+  "name": "nonhash_dot",
+  "template": "t.ftl",
+  "source": "${s.x}",
+  "model": {
+   "s": "str",
+   "n": 5,
+   "b": true,
+   "l": [
+    1,
+    2
+   ],
+   "h": {
+    "x": 1,
+    "y": {
+     "z": null
+    }
+   },
+   "nul": null,
+   "user": {
+    "name": "N"
+   },
+   "msg": {
+    "$method": {
+     "*": "m"
+    }
+   }
+  }
+ },
+ {
+  "name": "nonnum_arith",
+  "template": "t.ftl",
+  "source": "${s - 1}",
+  "model": {
+   "s": "str",
+   "n": 5,
+   "b": true,
+   "l": [
+    1,
+    2
+   ],
+   "h": {
+    "x": 1,
+    "y": {
+     "z": null
+    }
+   },
+   "nul": null,
+   "user": {
+    "name": "N"
+   },
+   "msg": {
+    "$method": {
+     "*": "m"
+    }
+   }
+  }
+ },
+ {
+  "name": "nonnum_minus",
+  "template": "t.ftl",
+  "source": "${-s}",
+  "model": {
+   "s": "str",
+   "n": 5,
+   "b": true,
+   "l": [
+    1,
+    2
+   ],
+   "h": {
+    "x": 1,
+    "y": {
+     "z": null
+    }
+   },
+   "nul": null,
+   "user": {
+    "name": "N"
+   },
+   "msg": {
+    "$method": {
+     "*": "m"
+    }
+   }
+  }
+ },
+ {
+  "name": "cmp_types",
+  "template": "t.ftl",
+  "source": "${(s == 1)?c}",
+  "model": {
+   "s": "str",
+   "n": 5,
+   "b": true,
+   "l": [
+    1,
+    2
+   ],
+   "h": {
+    "x": 1,
+    "y": {
+     "z": null
+    }
+   },
+   "nul": null,
+   "user": {
+    "name": "N"
+   },
+   "msg": {
+    "$method": {
+     "*": "m"
+    }
+   }
+  }
+ },
+ {
+  "name": "cmp_string_lt",
+  "template": "t.ftl",
+  "source": "${(s < 'a')?c}",
+  "model": {
+   "s": "str",
+   "n": 5,
+   "b": true,
+   "l": [
+    1,
+    2
+   ],
+   "h": {
+    "x": 1,
+    "y": {
+     "z": null
+    }
+   },
+   "nul": null,
+   "user": {
+    "name": "N"
+   },
+   "msg": {
+    "$method": {
+     "*": "m"
+    }
+   }
+  }
+ },
+ {
+  "name": "nonmethod",
+  "template": "t.ftl",
+  "source": "${s()}",
+  "model": {
+   "s": "str",
+   "n": 5,
+   "b": true,
+   "l": [
+    1,
+    2
+   ],
+   "h": {
+    "x": 1,
+    "y": {
+     "z": null
+    }
+   },
+   "nul": null,
+   "user": {
+    "name": "N"
+   },
+   "msg": {
+    "$method": {
+     "*": "m"
+    }
+   }
+  }
+ },
+ {
+  "name": "nondirective",
+  "template": "t.ftl",
+  "source": "<@s/>",
+  "model": {
+   "s": "str",
+   "n": 5,
+   "b": true,
+   "l": [
+    1,
+    2
+   ],
+   "h": {
+    "x": 1,
+    "y": {
+     "z": null
+    }
+   },
+   "nul": null,
+   "user": {
+    "name": "N"
+   },
+   "msg": {
+    "$method": {
+     "*": "m"
+    }
+   }
+  }
+ },
+ {
+  "name": "macro_missing_param",
+  "template": "t.ftl",
+  "source": "<#macro m a>${a}</#macro><@m/>",
+  "model": {
+   "s": "str",
+   "n": 5,
+   "b": true,
+   "l": [
+    1,
+    2
+   ],
+   "h": {
+    "x": 1,
+    "y": {
+     "z": null
+    }
+   },
+   "nul": null,
+   "user": {
+    "name": "N"
+   },
+   "msg": {
+    "$method": {
+     "*": "m"
+    }
+   }
+  }
+ },
+ {
+  "name": "macro_unknown_param",
+  "template": "t.ftl",
+  "source": "<#macro m a>${a}</#macro><@m a=1 b=2/>",
+  "model": {
+   "s": "str",
+   "n": 5,
+   "b": true,
+   "l": [
+    1,
+    2
+   ],
+   "h": {
+    "x": 1,
+    "y": {
+     "z": null
+    }
+   },
+   "nul": null,
+   "user": {
+    "name": "N"
+   },
+   "msg": {
+    "$method": {
+     "*": "m"
+    }
+   }
+  }
+ },
+ {
+  "name": "macro_too_many",
+  "template": "t.ftl",
+  "source": "<#macro m a>${a}</#macro><@m 1 2/>",
+  "model": {
+   "s": "str",
+   "n": 5,
+   "b": true,
+   "l": [
+    1,
+    2
+   ],
+   "h": {
+    "x": 1,
+    "y": {
+     "z": null
+    }
+   },
+   "nul": null,
+   "user": {
+    "name": "N"
+   },
+   "msg": {
+    "$method": {
+     "*": "m"
+    }
+   }
+  }
+ },
+ {
+  "name": "macro_null_param",
+  "template": "t.ftl",
+  "source": "<#macro m a>${a}</#macro><@m a=nope/>",
+  "model": {
+   "s": "str",
+   "n": 5,
+   "b": true,
+   "l": [
+    1,
+    2
+   ],
+   "h": {
+    "x": 1,
+    "y": {
+     "z": null
+    }
+   },
+   "nul": null,
+   "user": {
+    "name": "N"
+   },
+   "msg": {
+    "$method": {
+     "*": "m"
+    }
+   }
+  }
+ },
+ {
+  "name": "in_macro",
+  "template": "t.ftl",
+  "source": "<#macro m>\n  ${nope}\n</#macro>\n<@m/>",
+  "model": {
+   "s": "str",
+   "n": 5,
+   "b": true,
+   "l": [
+    1,
+    2
+   ],
+   "h": {
+    "x": 1,
+    "y": {
+     "z": null
+    }
+   },
+   "nul": null,
+   "user": {
+    "name": "N"
+   },
+   "msg": {
+    "$method": {
+     "*": "m"
+    }
+   }
+  }
+ },
+ {
+  "name": "in_nested",
+  "template": "t.ftl",
+  "source": "<#macro m><#nested></#macro><@m>${nope}</@m>",
+  "model": {
+   "s": "str",
+   "n": 5,
+   "b": true,
+   "l": [
+    1,
+    2
+   ],
+   "h": {
+    "x": 1,
+    "y": {
+     "z": null
+    }
+   },
+   "nul": null,
+   "user": {
+    "name": "N"
+   },
+   "msg": {
+    "$method": {
+     "*": "m"
+    }
+   }
+  }
+ },
+ {
+  "name": "in_nested_deep",
+  "template": "t.ftl",
+  "source": "<#macro a><@b><#nested></@b></#macro><#macro b><#nested></#macro><@a>${nope}</@a>",
+  "model": {
+   "s": "str",
+   "n": 5,
+   "b": true,
+   "l": [
+    1,
+    2
+   ],
+   "h": {
+    "x": 1,
+    "y": {
+     "z": null
+    }
+   },
+   "nul": null,
+   "user": {
+    "name": "N"
+   },
+   "msg": {
+    "$method": {
+     "*": "m"
+    }
+   }
+  }
+ },
+ {
+  "name": "in_list",
+  "template": "t.ftl",
+  "source": "<#list l as i>${i}${nope}</#list>",
+  "model": {
+   "s": "str",
+   "n": 5,
+   "b": true,
+   "l": [
+    1,
+    2
+   ],
+   "h": {
+    "x": 1,
+    "y": {
+     "z": null
+    }
+   },
+   "nul": null,
+   "user": {
+    "name": "N"
+   },
+   "msg": {
+    "$method": {
+     "*": "m"
+    }
+   }
+  }
+ },
+ {
+  "name": "in_function",
+  "template": "t.ftl",
+  "source": "<#function f><#return nope></#function>${f()}",
+  "model": {
+   "s": "str",
+   "n": 5,
+   "b": true,
+   "l": [
+    1,
+    2
+   ],
+   "h": {
+    "x": 1,
+    "y": {
+     "z": null
+    }
+   },
+   "nul": null,
+   "user": {
+    "name": "N"
+   },
+   "msg": {
+    "$method": {
+     "*": "m"
+    }
+   }
+  }
+ },
+ {
+  "name": "size_on_string",
+  "template": "t.ftl",
+  "source": "${s?size}",
+  "model": {
+   "s": "str",
+   "n": 5,
+   "b": true,
+   "l": [
+    1,
+    2
+   ],
+   "h": {
+    "x": 1,
+    "y": {
+     "z": null
+    }
+   },
+   "nul": null,
+   "user": {
+    "name": "N"
+   },
+   "msg": {
+    "$method": {
+     "*": "m"
+    }
+   }
+  }
+ },
+ {
+  "name": "keys_on_seq",
+  "template": "t.ftl",
+  "source": "${l?keys?size}",
+  "model": {
+   "s": "str",
+   "n": 5,
+   "b": true,
+   "l": [
+    1,
+    2
+   ],
+   "h": {
+    "x": 1,
+    "y": {
+     "z": null
+    }
+   },
+   "nul": null,
+   "user": {
+    "name": "N"
+   },
+   "msg": {
+    "$method": {
+     "*": "m"
+    }
+   }
+  }
+ },
+ {
+  "name": "c_on_hash",
+  "template": "t.ftl",
+  "source": "${h?c}",
+  "model": {
+   "s": "str",
+   "n": 5,
+   "b": true,
+   "l": [
+    1,
+    2
+   ],
+   "h": {
+    "x": 1,
+    "y": {
+     "z": null
+    }
+   },
+   "nul": null,
+   "user": {
+    "name": "N"
+   },
+   "msg": {
+    "$method": {
+     "*": "m"
+    }
+   }
+  }
+ },
+ {
+  "name": "boolean_bad",
+  "template": "t.ftl",
+  "source": "${'yes'?boolean?c}",
+  "model": {
+   "s": "str",
+   "n": 5,
+   "b": true,
+   "l": [
+    1,
+    2
+   ],
+   "h": {
+    "x": 1,
+    "y": {
+     "z": null
+    }
+   },
+   "nul": null,
+   "user": {
+    "name": "N"
+   },
+   "msg": {
+    "$method": {
+     "*": "m"
+    }
+   }
+  }
+ },
+ {
+  "name": "split_args",
+  "template": "t.ftl",
+  "source": "${s?split()?size}",
+  "model": {
+   "s": "str",
+   "n": 5,
+   "b": true,
+   "l": [
+    1,
+    2
+   ],
+   "h": {
+    "x": 1,
+    "y": {
+     "z": null
+    }
+   },
+   "nul": null,
+   "user": {
+    "name": "N"
+   },
+   "msg": {
+    "$method": {
+     "*": "m"
+    }
+   }
+  }
+ },
+ {
+  "name": "join_type",
+  "template": "t.ftl",
+  "source": "${[h]?join(',')}",
+  "model": {
+   "s": "str",
+   "n": 5,
+   "b": true,
+   "l": [
+    1,
+    2
+   ],
+   "h": {
+    "x": 1,
+    "y": {
+     "z": null
+    }
+   },
+   "nul": null,
+   "user": {
+    "name": "N"
+   },
+   "msg": {
+    "$method": {
+     "*": "m"
+    }
+   }
+  }
+ },
+ {
+  "name": "sort_mixed",
+  "template": "t.ftl",
+  "source": "${[1,'a']?sort?size}",
+  "model": {
+   "s": "str",
+   "n": 5,
+   "b": true,
+   "l": [
+    1,
+    2
+   ],
+   "h": {
+    "x": 1,
+    "y": {
+     "z": null
+    }
+   },
+   "nul": null,
+   "user": {
+    "name": "N"
+   },
+   "msg": {
+    "$method": {
+     "*": "m"
+    }
+   }
+  }
+ },
+ {
+  "name": "sort_by_missing",
+  "template": "t.ftl",
+  "source": "${[{'a':1},{'b':2}]?sort_by('a')?size}",
+  "model": {
+   "s": "str",
+   "n": 5,
+   "b": true,
+   "l": [
+    1,
+    2
+   ],
+   "h": {
+    "x": 1,
+    "y": {
+     "z": null
+    }
+   },
+   "nul": null,
+   "user": {
+    "name": "N"
+   },
+   "msg": {
+    "$method": {
+     "*": "m"
+    }
+   }
+  }
+ },
+ {
+  "name": "plus_assign_missing",
+  "template": "t.ftl",
+  "source": "<#assign q += 1>",
+  "model": {
+   "s": "str",
+   "n": 5,
+   "b": true,
+   "l": [
+    1,
+    2
+   ],
+   "h": {
+    "x": 1,
+    "y": {
+     "z": null
+    }
+   },
+   "nul": null,
+   "user": {
+    "name": "N"
+   },
+   "msg": {
+    "$method": {
+     "*": "m"
+    }
+   }
+  }
+ },
+ {
+  "name": "bool_format",
+  "template": "t.ftl",
+  "source": "${b}",
+  "model": {
+   "s": "str",
+   "n": 5,
+   "b": true,
+   "l": [
+    1,
+    2
+   ],
+   "h": {
+    "x": 1,
+    "y": {
+     "z": null
+    }
+   },
+   "nul": null,
+   "user": {
+    "name": "N"
+   },
+   "msg": {
+    "$method": {
+     "*": "m"
+    }
+   }
+  }
+ },
+ {
+  "name": "bool_in_concat",
+  "template": "t.ftl",
+  "source": "${'x' + b}",
+  "model": {
+   "s": "str",
+   "n": 5,
+   "b": true,
+   "l": [
+    1,
+    2
+   ],
+   "h": {
+    "x": 1,
+    "y": {
+     "z": null
+    }
+   },
+   "nul": null,
+   "user": {
+    "name": "N"
+   },
+   "msg": {
+    "$method": {
+     "*": "m"
+    }
+   }
+  }
+ },
+ {
+  "name": "number_div_zero",
+  "template": "t.ftl",
+  "source": "${1/0}",
+  "model": {
+   "s": "str",
+   "n": 5,
+   "b": true,
+   "l": [
+    1,
+    2
+   ],
+   "h": {
+    "x": 1,
+    "y": {
+     "z": null
+    }
+   },
+   "nul": null,
+   "user": {
+    "name": "N"
+   },
+   "msg": {
+    "$method": {
+     "*": "m"
+    }
+   }
+  }
+ },
+ {
+  "name": "string_index_oob",
+  "template": "t.ftl",
+  "source": "${s[10]}",
+  "model": {
+   "s": "str",
+   "n": 5,
+   "b": true,
+   "l": [
+    1,
+    2
+   ],
+   "h": {
+    "x": 1,
+    "y": {
+     "z": null
+    }
+   },
+   "nul": null,
+   "user": {
+    "name": "N"
+   },
+   "msg": {
+    "$method": {
+     "*": "m"
+    }
+   }
+  }
+ },
+ {
+  "name": "stop",
+  "template": "t.ftl",
+  "source": "a<#stop 'stopped here'>b",
+  "model": {
+   "s": "str",
+   "n": 5,
+   "b": true,
+   "l": [
+    1,
+    2
+   ],
+   "h": {
+    "x": 1,
+    "y": {
+     "z": null
+    }
+   },
+   "nul": null,
+   "user": {
+    "name": "N"
+   },
+   "msg": {
+    "$method": {
+     "*": "m"
+    }
+   }
+  }
+ },
+ {
+  "name": "import_missing",
+  "template": "t.ftl",
+  "source": "<#import 'nope.ftl' as x>",
+  "model": {
+   "s": "str",
+   "n": 5,
+   "b": true,
+   "l": [
+    1,
+    2
+   ],
+   "h": {
+    "x": 1,
+    "y": {
+     "z": null
+    }
+   },
+   "nul": null,
+   "user": {
+    "name": "N"
+   },
+   "msg": {
+    "$method": {
+     "*": "m"
+    }
+   }
+  }
+ },
+ {
+  "name": "include_missing",
+  "template": "t.ftl",
+  "source": "<#include 'nope.ftl'>",
+  "model": {
+   "s": "str",
+   "n": 5,
+   "b": true,
+   "l": [
+    1,
+    2
+   ],
+   "h": {
+    "x": 1,
+    "y": {
+     "z": null
+    }
+   },
+   "nul": null,
+   "user": {
+    "name": "N"
+   },
+   "msg": {
+    "$method": {
+     "*": "m"
+    }
+   }
+  }
+ },
+ {
+  "name": "loopvar_bi",
+  "template": "t.ftl",
+  "source": "<#list l as i></#list>${l?first?index!''}",
+  "model": {
+   "s": "str",
+   "n": 5,
+   "b": true,
+   "l": [
+    1,
+    2
+   ],
+   "h": {
+    "x": 1,
+    "y": {
+     "z": null
+    }
+   },
+   "nul": null,
+   "user": {
+    "name": "N"
+   },
+   "msg": {
+    "$method": {
+     "*": "m"
+    }
+   }
+  }
+ },
+ {
+  "name": "deep_stack",
+  "template": "t.ftl",
+  "source": "<#macro m1><@m2/></#macro><#macro m2><@m3/></#macro><#macro m3><@m4/></#macro><#macro m4><@m5/></#macro><#macro m5><@m6/></#macro><#macro m6><@m7/></#macro><#macro m7><@m8/></#macro><#macro m8><@m9/></#macro><#macro m9><@m10/></#macro><#macro m10><@m11/></#macro><#macro m11>${nope}</#macro><@m1/>",
+  "model": {
+   "s": "str",
+   "n": 5,
+   "b": true,
+   "l": [
+    1,
+    2
+   ],
+   "h": {
+    "x": 1,
+    "y": {
+     "z": null
+    }
+   },
+   "nul": null,
+   "user": {
+    "name": "N"
+   },
+   "msg": {
+    "$method": {
+     "*": "m"
+    }
+   }
+  }
+ },
+ {
+  "name": "long_desc",
+  "template": "t.ftl",
+  "source": "${aVeryLongVariableNameThatExceedsTheFortyCharacterLimitForSure}",
+  "model": {
+   "s": "str",
+   "n": 5,
+   "b": true,
+   "l": [
+    1,
+    2
+   ],
+   "h": {
+    "x": 1,
+    "y": {
+     "z": null
+    }
+   },
+   "nul": null,
+   "user": {
+    "name": "N"
+   },
+   "msg": {
+    "$method": {
+     "*": "m"
+    }
+   }
+  }
+ },
+ {
+  "name": "default_param_missing",
+  "template": "t.ftl",
+  "source": "<#macro m a=nope>${a}</#macro><@m/>",
+  "model": {
+   "s": "str",
+   "n": 5,
+   "b": true,
+   "l": [
+    1,
+    2
+   ],
+   "h": {
+    "x": 1,
+    "y": {
+     "z": null
+    }
+   },
+   "nul": null,
+   "user": {
+    "name": "N"
+   },
+   "msg": {
+    "$method": {
+     "*": "m"
+    }
+   }
+  }
+ },
+ {
+  "name": "assign_null",
+  "template": "t.ftl",
+  "source": "<#assign x = nope>",
+  "model": {
+   "s": "str",
+   "n": 5,
+   "b": true,
+   "l": [
+    1,
+    2
+   ],
+   "h": {
+    "x": 1,
+    "y": {
+     "z": null
+    }
+   },
+   "nul": null,
+   "user": {
+    "name": "N"
+   },
+   "msg": {
+    "$method": {
+     "*": "m"
+    }
+   }
+  }
+ },
+ {
+  "name": "hash_value_null",
+  "template": "t.ftl",
+  "source": "${{'a': nope}?size}",
+  "model": {
+   "s": "str",
+   "n": 5,
+   "b": true,
+   "l": [
+    1,
+    2
+   ],
+   "h": {
+    "x": 1,
+    "y": {
+     "z": null
+    }
+   },
+   "nul": null,
+   "user": {
+    "name": "N"
+   },
+   "msg": {
+    "$method": {
+     "*": "m"
+    }
+   }
+  }
+ },
+ {
+  "name": "list_value_null",
+  "template": "t.ftl",
+  "source": "${[nope]?size}",
+  "model": {
+   "s": "str",
+   "n": 5,
+   "b": true,
+   "l": [
+    1,
+    2
+   ],
+   "h": {
+    "x": 1,
+    "y": {
+     "z": null
+    }
+   },
+   "nul": null,
+   "user": {
+    "name": "N"
+   },
+   "msg": {
+    "$method": {
+     "*": "m"
+    }
+   }
+  }
+ },
+ {
+  "name": "then_nonbool",
+  "template": "t.ftl",
+  "source": "${s?then(1,2)}",
+  "model": {
+   "s": "str",
+   "n": 5,
+   "b": true,
+   "l": [
+    1,
+    2
+   ],
+   "h": {
+    "x": 1,
+    "y": {
+     "z": null
+    }
+   },
+   "nul": null,
+   "user": {
+    "name": "N"
+   },
+   "msg": {
+    "$method": {
+     "*": "m"
+    }
+   }
+  }
+ },
+ {
+  "name": "method_nested_bean",
+  "template": "t.ftl",
+  "source": "${user.name.first}",
+  "model": {
+   "s": "str",
+   "n": 5,
+   "b": true,
+   "l": [
+    1,
+    2
+   ],
+   "h": {
+    "x": 1,
+    "y": {
+     "z": null
+    }
+   },
+   "nul": null,
+   "user": {
+    "name": "N"
+   },
+   "msg": {
+    "$method": {
+     "*": "m"
+    }
+   }
+  }
+ },
+ {
+  "name": "no_esc_seq",
+  "template": "t.ftl",
+  "source": "${l?no_esc}",
+  "model": {
+   "s": "str",
+   "n": 5,
+   "b": true,
+   "l": [
+    1,
+    2
+   ],
+   "h": {
+    "x": 1,
+    "y": {
+     "z": null
+    }
+   },
+   "nul": null,
+   "user": {
+    "name": "N"
+   },
+   "msg": {
+    "$method": {
+     "*": "m"
+    }
+   }
+  }
+ },
+ {
+  "name": "sep_outside",
+  "template": "t.ftl",
+  "source": "<#sep>x</#sep>",
+  "model": {
+   "s": "str",
+   "n": 5,
+   "b": true,
+   "l": [
+    1,
+    2
+   ],
+   "h": {
+    "x": 1,
+    "y": {
+     "z": null
+    }
+   },
+   "nul": null,
+   "user": {
+    "name": "N"
+   },
+   "msg": {
+    "$method": {
+     "*": "m"
+    }
+   }
+  }
+ }
+]

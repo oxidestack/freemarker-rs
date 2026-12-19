@@ -1,0 +1,3351 @@
+[
+ {
+  "name": "text",
+  "template": "t.ftl",
+  "source": "Hello",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ]
+  }
+ },
+ {
+  "name": "interp",
+  "template": "t.ftl",
+  "source": "${s}|${n}|${d}|${e}|${h.y}",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ]
+  }
+ },
+ {
+  "name": "interp_plain",
+  "template": "t.txt",
+  "source": "${s}|${n}",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ]
+  }
+ },
+ {
+  "name": "if",
+  "template": "t.ftl",
+  "source": "<#if b>yes<#elseif f>no<#else>else</#if>|<#if f>1<#elseif b>2</#if>|<#if !b>x<#else>y</#if>",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ]
+  }
+ },
+ {
+  "name": "list",
+  "template": "t.ftl",
+  "source": "<#list l as x>${x}<#sep>, </#list>|<#list sl as x>${x?index}:${x?counter}:${x?has_next?c};</#list>",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ]
+  }
+ },
+ {
+  "name": "list_items",
+  "template": "t.ftl",
+  "source": "<#list l><ul><#items as x><li>${x}</li></#items></ul><#else>empty</#list>|<#list el><#items as x>x</#items><#else>empty</#list>",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ]
+  }
+ },
+ {
+  "name": "list_hash",
+  "template": "t.ftl",
+  "source": "<#list h as k, v>${k}=${v!'null'};</#list>",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ]
+  }
+ },
+ {
+  "name": "list_legacy",
+  "template": "t.ftl",
+  "source": "<#list l as x>${x_index}${x_has_next?c}</#list>",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ]
+  }
+ },
+ {
+  "name": "list_break",
+  "template": "t.ftl",
+  "source": "<#list l as x><#if x == 2><#break></#if>${x}</#list>",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ]
+  }
+ },
+ {
+  "name": "assign",
+  "template": "t.ftl",
+  "source": "<#assign a = 1 b = 'x'>${a}${b}<#assign a += 2>${a}<#assign c>cap <b>${s}</b></#assign>${c}",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ]
+  }
+ },
+ {
+  "name": "macro",
+  "template": "t.ftl",
+  "source": "<#macro m a b='B' c...>[${a}${b}<#list c?keys as k>${k}=${c[k]}</#list>]</#macro><@m a='1'/><@m a='1' b='2' x='3'/>",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ]
+  }
+ },
+ {
+  "name": "macro_nested",
+  "template": "t.ftl",
+  "source": "<#macro m><#nested 1, 2><#nested 3, 4></#macro><@m; x, y>${x}${y} </@m>",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ]
+  }
+ },
+ {
+  "name": "macro_positional",
+  "template": "t.ftl",
+  "source": "<#macro m a b>${a}-${b}</#macro><@m 1 2/>",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ]
+  }
+ },
+ {
+  "name": "function",
+  "template": "t.ftl",
+  "source": "<#function f x><#return x * 2></#function>${f(21)}",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ]
+  }
+ },
+ {
+  "name": "switch",
+  "template": "t.ftl",
+  "source": "<#switch n><#case 1>one<#break><#case 1234567>big<#case 2>fall<#break><#default>def</#switch>|<#switch 'z'><#case 'a'>a<#default>d</#switch>",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ]
+  }
+ },
+ {
+  "name": "compress",
+  "template": "t.ftl",
+  "source": "<#compress>  a   b\n\n\n  c  </#compress>|",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ]
+  }
+ },
+ {
+  "name": "noparse",
+  "template": "t.ftl",
+  "source": "<#noparse>${x}<#if></#noparse>",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ]
+  }
+ },
+ {
+  "name": "outputformat",
+  "template": "t.ftl",
+  "source": "<#outputformat 'JavaScript'>${s}|${s?c}</#outputformat>|<#outputformat 'plainText'>${s}</#outputformat>",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ]
+  }
+ },
+ {
+  "name": "default",
+  "template": "t.ftl",
+  "source": "${nope!'d'}|${(h.q)!'d2'}|${nope!}|${(nope??)?c}|${(h.x??)?c}|${((nope.x)??)?c}",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ]
+  }
+ },
+ {
+  "name": "has_content",
+  "template": "t.ftl",
+  "source": "${e?has_content?c}${el?has_content?c}${eh?has_content?c}${l?has_content?c}${nope?has_content?c}${n?has_content?c}",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ]
+  }
+ },
+ {
+  "name": "builtins_str",
+  "template": "t.ftl",
+  "source": "${'abc'?upper_case}${'ABC'?lower_case}${'abc'?cap_first}${'  x  '?trim}|${'a,b,,c'?split(',')?join('|')}|${'abc'?starts_with('ab')?c}${'abc'?ends_with('x')?c}${'abc'?contains('b')?c}|${'abc'?length}|${'abcabc'?index_of('c')}${'abcabc'?last_index_of('c')}|${'aXbX'?replace('X','-')}|${'abc'?substring(1)}|${'x'?left_pad(3)}|${'x'?right_pad(3,'.')}|${'hello world'?capitalize}",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ]
+  }
+ },
+ {
+  "name": "builtins_seq",
+  "template": "t.ftl",
+  "source": "${l?size}|${sl?sort?join(',')}|<#list objs?sort_by('name') as o>${o.name}</#list>|<#list objs?sort_by('n') as o>${o.n}</#list>|${l?seq_contains(2)?c}${sl?seq_contains('z')?c}|${l?first}${l?last}|${l?reverse?join('')}|${sl?seq_index_of('a')}",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ]
+  }
+ },
+ {
+  "name": "builtins_hash",
+  "template": "t.ftl",
+  "source": "${h?keys?join(',')}|${h?size}",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ]
+  }
+ },
+ {
+  "name": "builtins_then",
+  "template": "t.ftl",
+  "source": "${b?then('Y','N')}${f?then('Y','N')}",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ]
+  }
+ },
+ {
+  "name": "builtins_c",
+  "template": "t.ftl",
+  "source": "${n?c}|${d?c}|${b?c}|${s?c}|${(1/3)?c}|${0.1?c}",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ]
+  }
+ },
+ {
+  "name": "builtins_string",
+  "template": "t.ftl",
+  "source": "${n?string}|${b?string('a','b')}|${f?string('a','b')}|${d?string('0.00')}|${n?string('0')}",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ]
+  }
+ },
+ {
+  "name": "builtins_num",
+  "template": "t.ftl",
+  "source": "${d?round}${d?floor}${d?ceiling}${d?int}|${(-d)?abs}|${3?lower_abc}${28?upper_abc}",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ]
+  }
+ },
+ {
+  "name": "boolean_bi",
+  "template": "t.ftl",
+  "source": "${'true'?boolean?c}${'false'?boolean?c}",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ]
+  }
+ },
+ {
+  "name": "no_esc",
+  "template": "t.ftl",
+  "source": "${'<b>'?no_esc}|${'<b>'?esc}|${('<i>'?no_esc + s)}",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ]
+  }
+ },
+ {
+  "name": "method",
+  "template": "t.ftl",
+  "source": "${msg('a')}|${msg('b', 1)}|${msg('zz')}",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ]
+  }
+ },
+ {
+  "name": "concat",
+  "template": "t.ftl",
+  "source": "${'a' + 1}|${1 + 'a'}|${(l + [4])?join(',')}|<#assign hh = h + {'w': 9}>${hh?keys?join(',')}|${hh.w}${hh.x}",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ]
+  }
+ },
+ {
+  "name": "arith",
+  "template": "t.ftl",
+  "source": "${1 + 2}|${7 - 10}|${3 * 4}|${10 / 4}|${10 % 3}|${-n}|${(2 + 3) * 4}",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ]
+  }
+ },
+ {
+  "name": "cmp",
+  "template": "t.ftl",
+  "source": "${(1 < 2)?c}${(2 <= 2)?c}${(3 > 4)?c}${('a' == 'a')?c}${('a' != 'b')?c}${(b == true)?c}${(1 == 1.0)?c}",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ]
+  }
+ },
+ {
+  "name": "range",
+  "template": "t.ftl",
+  "source": "<#list 1..3 as i>${i}</#list>|<#list 3..1 as i>${i}</#list>|<#list 0..<3 as i>${i}</#list>|${'abcdef'[1..3]}|${(l[1..])?join(',')}",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ]
+  }
+ },
+ {
+  "name": "dyn_key",
+  "template": "t.ftl",
+  "source": "${h['y']}|${l[0]}|${'abc'[1]}",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ]
+  }
+ },
+ {
+  "name": "string_interp",
+  "template": "t.ftl",
+  "source": "<#assign x = 'v'>${'a${x}b'}|${\"q${n}\"}",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ]
+  }
+ },
+ {
+  "name": "global_local",
+  "template": "t.ftl",
+  "source": "<#macro m><#local lv = 'L'><#global gv = 'G'>${lv}</#macro><@m/>${gv}${lv!'none'}",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ]
+  }
+ },
+ {
+  "name": "attempt",
+  "template": "t.ftl",
+  "source": "<#attempt>a${nope}b<#recover>recovered</#attempt>",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ]
+  }
+ },
+ {
+  "name": "trim",
+  "template": "t.ftl",
+  "source": "  <#t>\nline\n  <#lt>x\n",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ]
+  }
+ },
+ {
+  "name": "ws_strip",
+  "template": "t.ftl",
+  "source": "<#if true>\n  a\n</#if>\n<#list [1,2] as i>\n  ${i}\n</#list>\n",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ]
+  }
+ },
+ {
+  "name": "comment",
+  "template": "t.ftl",
+  "source": "a<#-- c -->b",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ]
+  }
+ },
+ {
+  "name": "ftl_header",
+  "template": "t.ftl",
+  "source": "<#ftl strip_whitespace=false>\n<#if true>\n x\n</#if>\n",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ]
+  }
+ },
+ {
+  "name": "exists_parens",
+  "template": "t.ftl",
+  "source": "${(h.z)!'zn'}|${(nope.a.b)!'deep'}",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ]
+  }
+ },
+ {
+  "name": "nested_macro_ns",
+  "template": "t.ftl",
+  "source": "<#macro outer><@inner/></#macro><#macro inner>in</#macro><@outer/>",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ]
+  }
+ },
+ {
+  "name": "num_format",
+  "template": "t.ftl",
+  "source": "${1}|${1.0}|${1.5}|${1000}|${0.0005}|${0.0015}|${-0.5}",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ]
+  }
+ },
+ {
+  "name": "seq_literal",
+  "template": "t.ftl",
+  "source": "${['a','b']?join('-')}|${{'k':'v'}.k}|${{'b':1,'a':2}?keys?join(',')}",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ]
+  }
+ },
+ {
+  "name": "item_cycle",
+  "template": "t.ftl",
+  "source": "<#list 1..4 as i>${i?item_cycle('a','b','c')}${i?item_parity}${i?is_first?c}${i?is_last?c} </#list>",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ]
+  }
+ },
+ {
+  "name": "keep",
+  "template": "t.ftl",
+  "source": "${'a.b.c'?keep_before('.')}|${'a.b.c'?keep_after('.')}|${'a.b.c'?keep_before_last('.')}|${'a.b.c'?keep_after_last('.')}|${'abc'?remove_beginning('a')}|${'abc'?ensure_ends_with('/')}",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ]
+  }
+ },
+ {
+  "name": "js_string",
+  "template": "t.ftl",
+  "source": "${'a\"b\\'c</d'?js_string}|${'a\"b\\'c'?json_string}",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ]
+  }
+ },
+ {
+  "name": "word_list",
+  "template": "t.ftl",
+  "source": "${'  a  b c '?word_list?size}",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ]
+  }
+ },
+ {
+  "name": "chunk",
+  "template": "t.ftl",
+  "source": "<#list [1,2,3,4,5]?chunk(2) as row><#list row as c>${c}</#list>;</#list>",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ]
+  }
+ },
+ {
+  "name": "js_enc",
+  "template": "t.txt",
+  "source": "${jsx?js_string}|${jsx?json_string}|${jsx?c}|${'a\"b</>\\n\\t'?c}|${'<'?js_string}|${'/x'?js_string}|${'>'?js_string}|${'->'?json_string}",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ],
+   "dd": 1e+20,
+   "ds": 1e-05,
+   "dh": 0.125,
+   "dl": 123456.0,
+   "bigd": 12345678901234567890,
+   "neg": -7,
+   "jsx": "a\"b'c</d>-->]]><!x\u0001 é<?"
+  }
+ },
+ {
+  "name": "html_plain",
+  "template": "t.txt",
+  "source": "${'<a href=\"x\">&\\'</a>'?html}|${'<&>\"\\''?xml}|${'<&>\"\\''?xhtml}|${'{\\\\}'?rtf}",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ],
+   "dd": 1e+20,
+   "ds": 1e-05,
+   "dh": 0.125,
+   "dl": 123456.0,
+   "bigd": 12345678901234567890,
+   "neg": -7
+  }
+ },
+ {
+  "name": "num_more",
+  "template": "t.ftl",
+  "source": "${dd}|${dd?c}|${ds}|${ds?c}|${dh?string('0.00')}|${dl}|${bigd}|${bigd?c}|${neg}|${(1.0005)?string('0.000')}|${(2.5)?string('0')}|${(3.5)?string('0')}|${0.1 + 0.2}|${(0.1 + 0.2)?c}|${1.10?c}|${100?string('#,##0.00')}|${1234.5?string('#')}|${0.5?string('#.##')}",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ],
+   "dd": 1e+20,
+   "ds": 1e-05,
+   "dh": 0.125,
+   "dl": 123456.0,
+   "bigd": 12345678901234567890,
+   "neg": -7
+  }
+ },
+ {
+  "name": "sort_punct",
+  "template": "t.ftl",
+  "source": "${['b-c','bc','b c','b_c','B','a','A','_x','1','~','é','e']?sort?join('|')}",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ],
+   "dd": 1e+20,
+   "ds": 1e-05,
+   "dh": 0.125,
+   "dl": 123456.0,
+   "bigd": 12345678901234567890,
+   "neg": -7
+  }
+ },
+ {
+  "name": "num_ops",
+  "template": "t.ftl",
+  "source": "${5 / 2}|${5 % 3}|${-5 % 3}|${1.5 * 2}|${7 / 7}|${(7/7)?c}|${2 * 0.1}|${10 - 0.5}|${n / 1000}|${(n / 3)?c}",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ],
+   "dd": 1e+20,
+   "ds": 1e-05,
+   "dh": 0.125,
+   "dl": 123456.0,
+   "bigd": 12345678901234567890,
+   "neg": -7
+  }
+ },
+ {
+  "name": "string_ops",
+  "template": "t.ftl",
+  "source": "${'Hello World'?uncap_first}|${'x'?ensure_starts_with('/')}|${'/x'?ensure_starts_with('/')}|${'abc'?remove_ending('c')}|${'a b'?split(' ')?size}|${'AbC'?replace('b','x','i')}|${'aaa'?replace('a','b','f')}|${'abc'?index_of('c', 1)}|${'x'?left_pad(4, 'ab')}|${'x'?right_pad(4, 'ab')}|${'  '?has_content?c}",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ],
+   "dd": 1e+20,
+   "ds": 1e-05,
+   "dh": 0.125,
+   "dl": 123456.0,
+   "bigd": 12345678901234567890,
+   "neg": -7
+  }
+ },
+ {
+  "name": "seq_ops",
+  "template": "t.ftl",
+  "source": "${[3,1,2]?sort?join(',')}|${['b','a']?sort?reverse?join(',')}|${[1,2,3]?seq_index_of(2)}|${[1,2,3]?seq_last_index_of(3)}|${[]?join(',', 'empty')}|${[1,2]?join(',', 'e', '.')}|${[1,2,3,4,5]?chunk(2, 0)?last?join(',')}|${['a','b']?first}",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ],
+   "dd": 1e+20,
+   "ds": 1e-05,
+   "dh": 0.125,
+   "dl": 123456.0,
+   "bigd": 12345678901234567890,
+   "neg": -7
+  }
+ },
+ {
+  "name": "loop_parity",
+  "template": "t.ftl",
+  "source": "<#list ['a','b','c'] as x>${x?item_parity_cap}${x?is_odd_item?c}${x?is_even_item?c}<#if x?is_last>.</#if></#list>",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ],
+   "dd": 1e+20,
+   "ds": 1e-05,
+   "dh": 0.125,
+   "dl": 123456.0,
+   "bigd": 12345678901234567890,
+   "neg": -7
+  }
+ },
+ {
+  "name": "hash_keys_lit",
+  "template": "t.ftl",
+  "source": "${{'z':1,'y':2,'x':3}?keys?join(',')}|${{'z':1,'y':2,'z':3}?values?join(',')}|<#list {'k':'v','k2':'v2'} as k, v>${k}=${v};</#list>",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ],
+   "dd": 1e+20,
+   "ds": 1e-05,
+   "dh": 0.125,
+   "dl": 123456.0,
+   "bigd": 12345678901234567890,
+   "neg": -7
+  }
+ },
+ {
+  "name": "nested_loop_vars",
+  "template": "t.ftl",
+  "source": "<#macro rep n><#list 1..n as i><#nested i, i*2></#list></#macro><@rep 3; a, b>${a}:${b} </@rep>",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ],
+   "dd": 1e+20,
+   "ds": 1e-05,
+   "dh": 0.125,
+   "dl": 123456.0,
+   "bigd": 12345678901234567890,
+   "neg": -7
+  }
+ },
+ {
+  "name": "callable_ns",
+  "template": "t.ftl",
+  "source": "<#macro m>M</#macro><#assign f = m><@f/>|${.namespace.m?is_macro?c}|${m?is_directive?c}",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ],
+   "dd": 1e+20,
+   "ds": 1e-05,
+   "dh": 0.125,
+   "dl": 123456.0,
+   "bigd": 12345678901234567890,
+   "neg": -7
+  }
+ },
+ {
+  "name": "interp_markup_html",
+  "template": "t.ftl",
+  "source": "<#assign x>${'<b>'}</#assign>${x}|${x?is_markup_output?c}|<#assign y = '<i>'?esc>${y}|${y?markup_string}",
+  "model": {
+   "s": "<a&'\">",
+   "n": 1234567,
+   "d": 1234.5678,
+   "b": true,
+   "f": false,
+   "e": "",
+   "l": [
+    1,
+    2,
+    3
+   ],
+   "sl": [
+    "b",
+    "a",
+    "C"
+   ],
+   "h": {
+    "x": 1,
+    "y": "two",
+    "z": null
+   },
+   "eh": {},
+   "el": [],
+   "nul": null,
+   "msg": {
+    "$method": {
+     "a": "Message A",
+     "b,1": "B with 1",
+     "*": "?"
+    }
+   },
+   "objs": [
+    {
+     "name": "Zed",
+     "n": 3
+    },
+    {
+     "name": "alpha",
+     "n": 1
+    },
+    {
+     "name": "Beta",
+     "n": 2
+    }
+   ],
+   "dd": 1e+20,
+   "ds": 1e-05,
+   "dh": 0.125,
+   "dl": 123456.0,
+   "bigd": 12345678901234567890,
+   "neg": -7
+  }
+ }
+]

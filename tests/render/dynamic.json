@@ -1,0 +1,613 @@
+[
+ {
+  "name": "new-html-escape",
+  "template": "t.ftl",
+  "source": "<#assign html = \"freemarker.template.utility.HtmlEscape\"?new()><@html><a href=\"x?y=1&z=2\">'q'</a></@html>|<#transform html><a href=\"x?y=1&z=2\">'q'</a></#transform>"
+ },
+ {
+  "name": "new-html-escape-txt",
+  "template": "t.txt",
+  "source": "<#assign html = \"freemarker.template.utility.HtmlEscape\"?new()><@html><a href=\"x?y=1&z=2\">'q'</a> ${'<&>'}</@html>"
+ },
+ {
+  "name": "new-html-escape-auto-escaped",
+  "template": "t.ftl",
+  "source": "<#assign html = \"freemarker.template.utility.HtmlEscape\"?new()><#assign v = '<b>'><@html>${v}</@html>"
+ },
+ {
+  "name": "new-xml-escape",
+  "template": "t.txt",
+  "source": "<#assign xml = \"freemarker.template.utility.XmlEscape\"?new()><@xml><a href=\"x?y=1&z=2\">'q'</a></@xml>"
+ },
+ {
+  "name": "new-normalize-newlines",
+  "template": "t.txt",
+  "source": "<#assign nl = \"freemarker.template.utility.NormalizeNewlines\"?new()><@nl>\n\na\r\nb\rc\n</@nl>|<@nl>x</@nl>|<@nl></@nl>|<@nl>\n</@nl>|"
+ },
+ {
+  "name": "new-normalize-newlines-first-line",
+  "template": "t.txt",
+  "source": "<#assign nl = \"freemarker.template.utility.NormalizeNewlines\"?new()><@nl>  \na\n\n\nb</@nl>|"
+ },
+ {
+  "name": "new-compress",
+  "template": "t.txt",
+  "source": "<#assign compress = \"freemarker.template.utility.StandardCompress\"?new()><@compress>\n  a   b\n\n  c \r\n d\re\t\tf  \n</@compress>|"
+ },
+ {
+  "name": "new-compress-single-line",
+  "template": "t.txt",
+  "source": "<#assign compress = \"freemarker.template.utility.StandardCompress\"?new()><@compress single_line=true>\n  a   b\n\n  c \r\n d\re  \n</@compress>|"
+ },
+ {
+  "name": "new-compress-single-line-false",
+  "template": "t.txt",
+  "source": "<#assign compress = \"freemarker.template.utility.StandardCompress\"?new()><@compress single_line=false>a \n b</@compress>|"
+ },
+ {
+  "name": "new-compress-buffer-size",
+  "template": "t.txt",
+  "source": "<#assign compress = \"freemarker.template.utility.StandardCompress\"?new()><@compress buffer_size=8> word word word word word word word word word word word word word word word word word word word word\n end  \n</@compress>|<@compress buffer_size=3>a b\nc</@compress>|"
+ },
+ {
+  "name": "new-compress-unicode-whitespace",
+  "template": "t.txt",
+  "source": "<#assign compress = \"freemarker.template.utility.StandardCompress\"?new()><@compress>a   b c\u001fd\u000bef</@compress>|"
+ },
+ {
+  "name": "new-compress-transform-directive",
+  "template": "t.txt",
+  "source": "<#assign compress = \"freemarker.template.utility.StandardCompress\"?new()><#transform compress>\n x  y \n</#transform>|<#transform compress single_line=true>\n x \n y \n</#transform>|"
+ },
+ {
+  "name": "new-compress-nested",
+  "template": "t.txt",
+  "source": "<#assign compress = \"freemarker.template.utility.StandardCompress\"?new()><#assign html = \"freemarker.template.utility.HtmlEscape\"?new()><@compress><@html>  <p   >a  \"b\"</p >  </@html>\n</@compress>|"
+ },
+ {
+  "name": "new-compress-empty",
+  "template": "t.txt",
+  "source": "<#assign compress = \"freemarker.template.utility.StandardCompress\"?new()>[<@compress/>][<@compress></@compress>][<@compress>   </@compress>]"
+ },
+ {
+  "name": "new-capture-output",
+  "template": "t.txt",
+  "source": "<#assign capture = \"freemarker.template.utility.CaptureOutput\"?new()><@capture var='x'>a${1+1}</@capture>[${x}]<#macro m><@capture local='y'>loc</@capture>[${y}]</#macro><@m/><@capture global='g'>glob</@capture>[${g}]"
+ },
+ {
+  "name": "new-capture-output-namespace",
+  "template": "t.txt",
+  "source": "<#assign capture = \"freemarker.template.utility.CaptureOutput\"?new()><@capture var='x' namespace=.namespace>ns</@capture>[${x}]"
+ },
+ {
+  "name": "new-builtins-on-transforms",
+  "template": "t.txt",
+  "source": "<#assign html = \"freemarker.template.utility.HtmlEscape\"?new()>${html?is_transform?c} ${html?is_directive?c} ${html?is_method?c} ${html?is_macro?c} ${'x'?is_transform?c}"
+ },
+ {
+  "name": "new-same-class-twice",
+  "template": "t.txt",
+  "source": "<#assign html = \"freemarker.template.utility.HtmlEscape\"?new()><#assign h2 = \"freemarker.template.utility.HtmlEscape\"?new()><@html><</@html><@h2>></@h2>"
+ },
+ {
+  "name": "new-function-reused",
+  "template": "t.txt",
+  "source": "<#assign c = \"freemarker.template.utility.HtmlEscape\"?new><#assign a = c()><#assign b = c()><@a>&</@a><@b>\"</@b>"
+ },
+ {
+  "name": "thw-scalar",
+  "template": "t.ftl",
+  "source": "<#assign utility = \"freemarker.test.templatesuite.models.TransformHashWrapper\"?new()><p>${utility}</p>"
+ },
+ {
+  "name": "thw-html-escape",
+  "template": "t.ftl",
+  "source": "<#assign utility = \"freemarker.test.templatesuite.models.TransformHashWrapper\"?new()><#transform utility.htmlEscape>\n<p>${utility}</p>\n</#transform>"
+ },
+ {
+  "name": "thw-compress",
+  "template": "t.ftl",
+  "source": "<#assign utility = \"freemarker.test.templatesuite.models.TransformHashWrapper\"?new()><#transform utility.compress>\n<p    >This tests the compress transformation</p >\n</#transform>\n<@utility.compress>\n<#transform utility.htmlEscape>\n<p    >This tests the compress transformation</p >\n</#transform>\n</@utility.compress>"
+ },
+ {
+  "name": "thw-nested-instantiated",
+  "template": "t.ftl",
+  "source": "<#assign utility = \"freemarker.test.templatesuite.models.TransformHashWrapper\"?new()><#assign html = \"freemarker.template.utility.HtmlEscape\"?new()><#transform html>\n<#transform utility.compress>\n<p    >This tests the compress transformation</p >\n</#transform>\n</#transform>"
+ },
+ {
+  "name": "thw-escape-method",
+  "template": "t.ftl",
+  "source": "<#assign utility = \"freemarker.test.templatesuite.models.TransformHashWrapper\"?new()><#transform utility.escape( \"xml\" )>\n<p>This isn't a valid XML string.</p>\n</#transform>\n<#transform utility.escape( \"html\" )>\n<p>This isn't a valid HTML string.</p>\n</#transform>"
+ },
+ {
+  "name": "thw-special-method",
+  "template": "t.ftl",
+  "source": "<#assign utility = \"freemarker.test.templatesuite.models.TransformHashWrapper\"?new()><#transform utility.special( \"This is a comment\" )>\nComment: *\n\nquotes: \"This isn't a test\".\namps: Fish & Chips.\ntags: <p>Fish &amp; Chips.</p>\n</#transform>\n<#transform utility.special( \"This is a second comment\", \"quote\" )>\nComment: *\n\nquotes: \"This isn't a test\".\namps: Fish & Chips.\ntags: <p>Fish &amp; Chips.</p>\n</#transform>\n<#transform utility.special( \"This is a third comment\", \"ampersand\", \"quote\" )>\nComment: *\n\nquotes: \"This isn't a test\".\namps: Fish & Chips.\ntags: <p>Fish &amp; Chips.</p>\n</#transform>\n<#transform utility.special( \"tag\", utility )>\nComment: *\n\nquotes: \"This isn't a test\".\namps: Fish & Chips.\ntags: <p>Fish &amp; Chips.</p>\n</#transform>\n"
+ },
+ {
+  "name": "thw-is-transform",
+  "template": "t.txt",
+  "source": "<#assign utility = \"freemarker.test.templatesuite.models.TransformHashWrapper\"?new()>${utility.htmlEscape?is_transform?c} ${utility.escape?is_method?c} ${utility?is_hash?c} ${utility?is_string?c}"
+ },
+ {
+  "name": "err-new-class-not-found",
+  "template": "t.ftl",
+  "source": "${\"no.such.Clazz\"?new()}"
+ },
+ {
+  "name": "err-new-class-not-found-assign",
+  "template": "t.ftl",
+  "source": "<#assign x = \"com.example.Foo\"?new>"
+ },
+ {
+  "name": "err-new-not-template-model",
+  "template": "t.ftl",
+  "source": "${\"java.lang.String\"?new()}"
+ },
+ {
+  "name": "err-new-arg-count",
+  "template": "t.ftl",
+  "source": "<#assign h = \"freemarker.template.utility.HtmlEscape\"?new(1)>"
+ },
+ {
+  "name": "err-new-arg-count-2",
+  "template": "t.ftl",
+  "source": "<#assign h = \"freemarker.template.utility.StandardCompress\"?new(\"a\", \"b\")>"
+ },
+ {
+  "name": "new-compress-int-arg",
+  "template": "t.txt",
+  "source": "<#assign c = \"freemarker.template.utility.StandardCompress\"?new(100)><@c> a  b </@c>|"
+ },
+ {
+  "name": "new-compress-fraction-arg",
+  "template": "t.txt",
+  "source": "<#assign c = \"freemarker.template.utility.StandardCompress\"?new(100.5)><@c> a  b </@c>|"
+ },
+ {
+  "name": "err-new-compress-string-arg",
+  "template": "t.ftl",
+  "source": "<#assign c = \"freemarker.template.utility.StandardCompress\"?new(\"x\")>"
+ },
+ {
+  "name": "err-new-compress-boolean-arg",
+  "template": "t.ftl",
+  "source": "<#assign c = \"freemarker.template.utility.StandardCompress\"?new(true)>"
+ },
+ {
+  "name": "err-new-compress-null-arg",
+  "template": "t.ftl",
+  "source": "<#assign c = \"freemarker.template.utility.StandardCompress\"?new(nosuch!)>"
+ },
+ {
+  "name": "err-new-capture-arg",
+  "template": "t.ftl",
+  "source": "<#assign c = \"freemarker.template.utility.CaptureOutput\"?new(1, 2)>"
+ },
+ {
+  "name": "err-new-not-string",
+  "template": "t.ftl",
+  "source": "${1?new()}"
+ },
+ {
+  "name": "err-new-utility-unknown",
+  "template": "t.ftl",
+  "source": "${\"freemarker.template.utility.NoSuchThing\"?new()}"
+ },
+ {
+  "name": "err-new-bean-model",
+  "template": "t.ftl",
+  "source": "${\"freemarker.ext.beans.StringModel\"?new()}"
+ },
+ {
+  "name": "err-compress-buffer-size",
+  "template": "t.ftl",
+  "source": "<#assign compress = \"freemarker.template.utility.StandardCompress\"?new()><@compress buffer_size='x'>a</@compress>"
+ },
+ {
+  "name": "err-compress-single-line",
+  "template": "t.ftl",
+  "source": "<#assign compress = \"freemarker.template.utility.StandardCompress\"?new()><@compress single_line='x'>a</@compress>"
+ },
+ {
+  "name": "err-transform-not-transform",
+  "template": "t.ftl",
+  "source": "<#assign x = 1><#transform x>a</#transform>"
+ },
+ {
+  "name": "err-transform-missing",
+  "template": "t.ftl",
+  "source": "<#transform nosuch>a</#transform>"
+ },
+ {
+  "name": "err-transform-string",
+  "template": "t.ftl",
+  "source": "<#transform 'abc'>a</#transform>"
+ },
+ {
+  "name": "transform-loop-vars",
+  "template": "t.ftl",
+  "source": "<#assign html = \"freemarker.template.utility.HtmlEscape\"?new()><@html; x>a</@html>"
+ },
+ {
+  "name": "transform-positional",
+  "template": "t.ftl",
+  "source": "<#assign html = \"freemarker.template.utility.HtmlEscape\"?new()><@html 1>a</@html>"
+ },
+ {
+  "name": "err-transform-in-interpolation",
+  "template": "t.ftl",
+  "source": "<#assign html = \"freemarker.template.utility.HtmlEscape\"?new()>${html}"
+ },
+ {
+  "name": "err-transform-body-error",
+  "template": "t.ftl",
+  "source": "<#assign html = \"freemarker.template.utility.HtmlEscape\"?new()><@html>a${nosuch}b</@html>"
+ },
+ {
+  "name": "err-capture-no-var",
+  "template": "t.ftl",
+  "source": "<#assign capture = \"freemarker.template.utility.CaptureOutput\"?new()><@capture>a</@capture>"
+ },
+ {
+  "name": "err-capture-two-params",
+  "template": "t.ftl",
+  "source": "<#assign capture = \"freemarker.template.utility.CaptureOutput\"?new()><@capture var='a' local='b'>a</@capture>"
+ },
+ {
+  "name": "err-capture-not-string",
+  "template": "t.ftl",
+  "source": "<#assign capture = \"freemarker.template.utility.CaptureOutput\"?new()><@capture var=1>a</@capture>"
+ },
+ {
+  "name": "err-capture-local-outside-macro",
+  "template": "t.ftl",
+  "source": "<#assign capture = \"freemarker.template.utility.CaptureOutput\"?new()><@capture local='a'>a</@capture>"
+ },
+ {
+  "name": "err-capture-namespace-local",
+  "template": "t.ftl",
+  "source": "<#assign capture = \"freemarker.template.utility.CaptureOutput\"?new()><@capture local='a' namespace=.namespace>a</@capture>"
+ },
+ {
+  "name": "err-capture-namespace-not-ns",
+  "template": "t.ftl",
+  "source": "<#assign capture = \"freemarker.template.utility.CaptureOutput\"?new()><@capture var='a' namespace=1>a</@capture>"
+ },
+ {
+  "name": "attempt-transform",
+  "template": "t.ftl",
+  "source": "<#assign html = \"freemarker.template.utility.HtmlEscape\"?new()><#attempt><@html>a<${nosuch}</@html><#recover>recovered</#attempt>"
+ },
+ {
+  "name": "interpret-suite",
+  "template": "t.txt",
+  "source": "<#global x=[\"a\", \"b\", \"c\"]>\n<#global templateSource = r\"<#foreach y in x>${y}</#foreach>\">\n<#transform templateSource?interpret>def</#transform>\n<#transform [templateSource]?interpret>def</#transform>\n<#transform [templateSource,\"id\"]?interpret>def</#transform>\n\n<#assign t = '<#macro m>M</#macro>'?interpret><@t /><@m/>"
+ },
+ {
+  "name": "interpret-nested",
+  "template": "t.txt",
+  "source": "<#assign v = 1><@r'(<@r\"${v}\"?interpret/>)'?interpret/>"
+ },
+ {
+  "name": "interpret-call",
+  "template": "t.ftl",
+  "source": "<#assign v = '<b>'><@r'${v}|'?interpret/><#outputformat 'plainText'><@r'${v}|'?interpret/></#outputformat><#noautoesc><@r'${v}|'?interpret/></#noautoesc>"
+ },
+ {
+  "name": "interpret-txt",
+  "template": "t.txt",
+  "source": "<#assign v = '<b>'><@r'${v}|'?interpret/>"
+ },
+ {
+  "name": "interpret-template-name",
+  "template": "t.txt",
+  "source": "<@r'${.template_name}|${.main_template_name}|${.current_template_name!\"-\"}|'?interpret/><#assign t = [r'${.template_name}', 'myid']?interpret><@t/>"
+ },
+ {
+  "name": "interpret-variables",
+  "template": "t.txt",
+  "source": "<#assign a = 1><@'<#assign a = a + 1><#global g = 2><#assign l = 3>'?interpret/>${a} ${g} ${l}"
+ },
+ {
+  "name": "interpret-in-macro",
+  "template": "t.txt",
+  "source": "<#macro m p><@r'${p}<#assign q = 5>${q}'?interpret/>[${q}]</#macro><@m p='x'/>"
+ },
+ {
+  "name": "err-interpret-local-in-macro",
+  "template": "t.txt",
+  "source": "<#macro m p><@r'<#local q = 5>'?interpret/></#macro><@m p='x'/>"
+ },
+ {
+  "name": "interpret-square-syntax",
+  "template": "t.txt",
+  "source": "[#ftl][#assign t = '[#if true]sq[/#if]<#if true>ang</#if>'?interpret][@t/]"
+ },
+ {
+  "name": "interpret-square-parent-angle-child",
+  "template": "t.txt",
+  "source": "[#ftl][@'<#if true>a</#if>'?interpret/]"
+ },
+ {
+  "name": "interpret-whitespace",
+  "template": "t.txt",
+  "source": "<@'\n  <#if true>\n    x\n  </#if>\n'?interpret/>|"
+ },
+ {
+  "name": "interpret-seq-number-id",
+  "template": "t.txt",
+  "source": "<#assign t = [r'${.template_name}', 2]?interpret><@t/>"
+ },
+ {
+  "name": "interpret-is-transform",
+  "template": "t.txt",
+  "source": "${'x'?interpret?is_transform?c} ${'x'?interpret?is_directive?c}"
+ },
+ {
+  "name": "interpret-include",
+  "template": "t.txt",
+  "source": "<#assign t = '<#include \"inc.ftl\">'?interpret><@t/>",
+  "dir": "tests/render/dynamic"
+ },
+ {
+  "name": "interpret-sequence-single",
+  "template": "t.txt",
+  "source": "<#assign t = [r'a${1}b']?interpret><@t/>"
+ },
+ {
+  "name": "interpret-not-a-tag",
+  "template": "t.ftl",
+  "source": "<@'<#if>'?interpret/>"
+ },
+ {
+  "name": "err-interpret-parse",
+  "template": "t.ftl",
+  "source": "<@'<#if x>'?interpret/>"
+ },
+ {
+  "name": "err-interpret-parse-named",
+  "template": "t.ftl",
+  "source": "<#assign t = ['\n\n  <#else>', 'nm']?interpret>"
+ },
+ {
+  "name": "err-interpret-parse-unclosed",
+  "template": "t.ftl",
+  "source": "<#assign t = 'a<#list x as y>'?interpret>"
+ },
+ {
+  "name": "err-interpret-runtime",
+  "template": "t.ftl",
+  "source": "<@r'${nosuch}'?interpret/>"
+ },
+ {
+  "name": "err-interpret-runtime-txt",
+  "template": "t.txt",
+  "source": "<@r'${nosuch}'?interpret/>"
+ },
+ {
+  "name": "err-interpret-runtime-assign",
+  "template": "t.ftl",
+  "source": "<#assign t = r'a\n  ${1 + \"x\" * 2}'?interpret><#transform t></#transform>"
+ },
+ {
+  "name": "err-interpret-runtime-named",
+  "template": "t.ftl",
+  "source": "<#assign t = [r'a\n${1 + nosuch}', 'named']?interpret><@t/>"
+ },
+ {
+  "name": "err-interpret-not-string",
+  "template": "t.ftl",
+  "source": "<#assign t = 1?interpret>"
+ },
+ {
+  "name": "err-interpret-hash",
+  "template": "t.ftl",
+  "source": "<#assign t = {}?interpret>"
+ },
+ {
+  "name": "err-interpret-empty-seq",
+  "template": "t.ftl",
+  "source": "<#assign t = []?interpret>"
+ },
+ {
+  "name": "err-interpret-as-string",
+  "template": "t.ftl",
+  "source": "${'x'?interpret}"
+ },
+ {
+  "name": "err-interpret-nested-runtime",
+  "template": "t.ftl",
+  "source": "<@r'<@r\"${nosuch}\"?interpret/>'?interpret/>"
+ },
+ {
+  "name": "string-builtins1-j-string",
+  "template": "t.txt",
+  "source": "[${'\\x1\\x1A\\x20\\x7F'?j_string}] [${'\\x1\\x1A'?js_string}] [${'\\x1\\x1A'?json_string}]"
+ },
+ {
+  "name": "eval-basic",
+  "template": "t.txt",
+  "source": "<#assign a = 'foo', b = 'bar', c = '(a+b)?upper_case'>${c?eval} ${'1 + 2'?eval} ${'[1, 2, 3]'?eval?size} ${'{\"k\": 1}'?eval.k} ${'true'?eval?c}"
+ },
+ {
+  "name": "eval-markup",
+  "template": "t.ftl",
+  "source": "<#assign v = '<b>'>${'v'?eval}|${'\"<i>\"'?eval}|${'\"<i>\"?no_esc'?eval}"
+ },
+ {
+  "name": "eval-in-macro-local",
+  "template": "t.txt",
+  "source": "<#macro m><#local x = 7>${'x * 2'?eval}</#macro><@m/>"
+ },
+ {
+  "name": "eval-whitespace",
+  "template": "t.txt",
+  "source": "${' 1 '?eval} ${'\n2\n'?eval}"
+ },
+ {
+  "name": "err-eval-parse",
+  "template": "t.ftl",
+  "source": "${'1 +'?eval}"
+ },
+ {
+  "name": "err-eval-parse-2",
+  "template": "t.ftl",
+  "source": "${'(1'?eval}"
+ },
+ {
+  "name": "err-eval-parse-multiline",
+  "template": "t.ftl",
+  "source": "${'1 +\n\n*'?eval}"
+ },
+ {
+  "name": "err-eval-lexer",
+  "template": "t.ftl",
+  "source": "${'1 # 2'?eval}"
+ },
+ {
+  "name": "err-eval-runtime",
+  "template": "t.ftl",
+  "source": "${'nosuch'?eval}"
+ },
+ {
+  "name": "err-eval-runtime-nested",
+  "template": "t.ftl",
+  "source": "${'1 + nosuch.x'?eval}"
+ },
+ {
+  "name": "err-eval-runtime-type",
+  "template": "t.ftl",
+  "source": "${'\"a\" * 2'?eval}"
+ },
+ {
+  "name": "eval-number",
+  "template": "t.ftl",
+  "source": "${1?eval}"
+ },
+ {
+  "name": "err-eval-trailing",
+  "template": "t.ftl",
+  "source": "${'1 2'?eval}"
+ },
+ {
+  "name": "eval-closing-paren",
+  "template": "t.ftl",
+  "source": "${'1) + (2'?eval}"
+ },
+ {
+  "name": "err-eval-directive",
+  "template": "t.ftl",
+  "source": "${'<#if true>'?eval}"
+ },
+ {
+  "name": "eval-json-values",
+  "template": "t.txt",
+  "source": "<#assign j = '{\"a\": 1, \"b\": [true, false, null, 1.5, -2e3, \"s\\\\u0041\\\\n\"], \"c\": {}}'?eval_json>${j.a} ${j.b[0]?c} ${j.b[1]?c} ${j.b[2]???c} ${j.b[3]} ${j.b[4]} ${j.b[5]}|${j.c?size} ${j?keys?join(',')}"
+ },
+ {
+  "name": "eval-json-numbers",
+  "template": "t.txt",
+  "source": "<#list ['0', '-0', '1', '-1', '2147483647', '2147483648', '9223372036854775807', '9223372036854775808', '1.0', '1e2', '1E-2', '0.1', '123456789012345678901234567890'] as s>${s?eval_json?c}|</#list>"
+ },
+ {
+  "name": "eval-json-whitespace-and-comments",
+  "template": "t.txt",
+  "source": "${' \\t\\n\\r[ 1 , 2 ] '?eval_json?size}"
+ },
+ {
+  "name": "eval-json-string-escapes",
+  "template": "t.txt",
+  "source": "${'\"\\\\\" \\\\\\\\ \\\\/ \\\\b \\\\f \\\\n \\\\r \\\\t \\\\u00e9\"'?eval_json?length}"
+ },
+ {
+  "name": "eval-json-is",
+  "template": "t.txt",
+  "source": "<#assign j = '[{}, [], \"s\", 1, true]'?eval_json>${j?is_sequence?c} ${j[0]?is_hash_ex?c} ${j[1]?is_sequence?c} ${j[2]?is_string?c} ${j[3]?is_number?c} ${j[4]?is_boolean?c}"
+ },
+ {
+  "name": "eval-json-key-order",
+  "template": "t.txt",
+  "source": "${'{\"z\": 1, \"a\": 2, \"m\": 3}'?eval_json?keys?join(',')}"
+ },
+ {
+  "name": "eval-json-duplicate-key",
+  "template": "t.txt",
+  "source": "${'{\"a\": 1, \"a\": 2}'?eval_json.a}"
+ },
+ {
+  "name": "err-eval-json-trailing",
+  "template": "t.ftl",
+  "source": "${'[1] x'?eval_json}"
+ },
+ {
+  "name": "err-eval-json-unclosed",
+  "template": "t.ftl",
+  "source": "${'[1, 2'?eval_json}"
+ },
+ {
+  "name": "err-eval-json-bad-token",
+  "template": "t.ftl",
+  "source": "${'{a: 1}'?eval_json}"
+ },
+ {
+  "name": "err-eval-json-trailing-comma",
+  "template": "t.ftl",
+  "source": "${'[1, ]'?eval_json}"
+ },
+ {
+  "name": "err-eval-json-bad-escape",
+  "template": "t.ftl",
+  "source": "${'\"\\\\x\"'?eval_json}"
+ },
+ {
+  "name": "err-eval-json-empty",
+  "template": "t.ftl",
+  "source": "${''?eval_json}"
+ },
+ {
+  "name": "err-eval-json-leading-zero",
+  "template": "t.ftl",
+  "source": "${'01'?eval_json}"
+ },
+ {
+  "name": "err-eval-json-control-char",
+  "template": "t.ftl",
+  "source": "${'\"a\\tb\"'?eval_json}"
+ },
+ {
+  "name": "err-eval-json-multiline",
+  "template": "t.ftl",
+  "source": "${'{\\n\"a\": 1,\\n\"b\" 2}'?eval_json}"
+ },
+ {
+  "name": "eval-json-number",
+  "template": "t.ftl",
+  "source": "${1?eval_json}"
+ },
+ {
+  "name": "err-eval-json-hash",
+  "template": "t.ftl",
+  "source": "${{}?eval_json}"
+ },
+ {
+  "name": "err-eval-hash",
+  "template": "t.ftl",
+  "source": "${{}?eval}"
+ },
+ {
+  "name": "err-eval-json-unclosed-string",
+  "template": "t.ftl",
+  "source": "${'\"abc'?eval_json}"
+ },
+ {
+  "name": "err-eval-json-bad-literal",
+  "template": "t.ftl",
+  "source": "${'tru'?eval_json}"
+ },
+ {
+  "name": "err-eval-json-bad-number",
+  "template": "t.ftl",
+  "source": "${'-'?eval_json}"
+ }
+]

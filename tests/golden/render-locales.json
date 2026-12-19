@@ -1,0 +1,593 @@
+{
+ "case-conversion": {
+  "output": "[ISTANBUL Iİ II|istanbul i̇ ii̇ ıi|i̇i|İ J̇|ì j́ į̃ ìíĩ i]\n[İSTANBUL Iİ Iİ|ıstanbul i ıi ıi|i̇i|İ̇ J̇|ı̀ j́ į̃ ìíĩ ı]\n[İSTANBUL Iİ Iİ|ıstanbul i ıi ıi|i̇i|İ̇ J̇|ı̀ j́ į̃ ìíĩ ı]\n[İSTANBUL Iİ Iİ|ıstanbul i ıi ıi|i̇i|İ̇ J̇|ı̀ j́ į̃ ìíĩ ı]\n[ISTANBUL Iİ II|istanbul i̇̇ ii̇ ıi|i̇i|I J|i̇̀ j̇́ į̇̃ i̇̀i̇́i̇̃ i]\n[ISTANBUL Iİ II|istanbul i̇̇ ii̇ ıi|i̇i|I J|i̇̀ j̇́ į̇̃ i̇̀i̇́i̇̃ i]\n[ISTANBUL Iİ II|istanbul i̇ ii̇ ıi|i̇i|İ J̇|ì j́ į̃ ìíĩ i]\n"
+ },
+ "currency-code-ar": {
+  "output": "€١٬٢٣٤٫٥٦ ؜-JPY ١٬٢٣٤٫٥٠ ٠٫٥٠ US$ CHF١ UK£١ CA$١ ¤١ R$١ CN¥١ R١ BHD١ R ₩ ١٬٢٣٤٫٥\n"
+ },
+ "currency-code-ar_SA": {
+  "output": "€١٬٢٣٤٫٥٦ ؜-JPY ١٬٢٣٤٫٥٠ ٠٫٥٠ US$ CHF١ UK£١ CA$١ ¤١ R$١ CN¥١ R١ BHD١ R ₩ ١٬٢٣٤٫٥\n"
+ },
+ "currency-code-az": {
+  "output": "€1.234,56 -JPY 1.234,50 0,50 US$ CHF1 £1 CA$1 ¤1 R$1 CN¥1 R1 BHD1 R ₩ 1.234,5\n"
+ },
+ "currency-code-ca": {
+  "output": "€1.234,56 -JPY 1.234,50 0,50 USD CHF1 £1 CAD1 XXX1 BRL1 CNY1 R1 BHD1 R ₩ 1.234,5\n"
+ },
+ "currency-code-cs": {
+  "output": "€1 234,56 -JPY 1 234,50 0,50 US$ CHF1 £1 CA$1 XXX1 R$1 CN¥1 R1 BHD1 R ₩ 1 234,5\n"
+ },
+ "currency-code-da": {
+  "output": "€1.234,56 -JPY 1.234,50 0,50 US$ CHF1 £1 CA$1 ¤1 R$1 CN¥1 R1 BHD1 R ₩ 1.234,5\n"
+ },
+ "currency-code-de": {
+  "output": "€1.234,56 -JPY 1.234,50 0,50 $ CHF1 £1 CA$1 XXX1 R$1 CN¥1 R1 BHD1 R ₩ 1.234,5\n"
+ },
+ "currency-code-de_CH": {
+  "output": "EUR1’234.56 -JPY 1’234.50 0.50 $ CHF1 £1 CA$1 XXX1 R$1 CN¥1 R1 BHD1 R ₩ 1’234.5\n"
+ },
+ "currency-code-de_DE": {
+  "output": "€1.234,56 -JPY 1.234,50 0,50 $ CHF1 £1 CA$1 XXX1 R$1 CN¥1 R1 BHD1 R ₩ 1.234,5\n"
+ },
+ "currency-code-el": {
+  "output": "€1.234,56 -JPY 1.234,50 0,50 $ CHF1 £1 CA$1 ¤1 R$1 CN¥1 R1 BHD1 R ₩ 1.234,5\n"
+ },
+ "currency-code-en": {
+  "output": "€1,234.56 -JPY 1,234.50 0.50 $ CHF1 £1 CA$1 ¤1 R$1 CN¥1 R1 BHD1 R ₩ 1,234.5\n"
+ },
+ "currency-code-en_AU": {
+  "output": "EUR1,234.56 -JPY 1,234.50 0.50 USD CHF1 GBP1 CAD1 ¤1 BRL1 CNY1 R1 BHD1 R KRW 1,234.5\n"
+ },
+ "currency-code-en_US": {
+  "output": "€1,234.56 -JPY 1,234.50 0.50 $ CHF1 £1 CA$1 ¤1 R$1 CN¥1 R1 BHD1 R ₩ 1,234.5\n"
+ },
+ "currency-code-es": {
+  "output": "€1.234,56 -JPY 1.234,50 0,50 US$ CHF1 GBP1 CAD1 ¤1 BRL1 CNY1 R1 BHD1 R KRW 1.234,5\n"
+ },
+ "currency-code-es_ES": {
+  "output": "€1.234,56 -JPY 1.234,50 0,50 US$ CHF1 GBP1 CAD1 ¤1 BRL1 CNY1 R1 BHD1 R KRW 1.234,5\n"
+ },
+ "currency-code-eu": {
+  "output": "€1.234,56 −JPY 1.234,50 0,50 US$ CHF1 £1 CA$1 ¤1 R$1 CN¥1 R1 BHD1 R ₩ 1.234,5\n"
+ },
+ "currency-code-fa": {
+  "output": "€۱٬۲۳۴٫۵۶ ‎−JPY ۱٬۲۳۴٫۵۰ ۰٫۵۰ $ CHF۱ £۱ $CA۱ ¤۱ R$۱ ¥CN۱ R۱ BHD۱ R ₩ ۱٬۲۳۴٫۵\n"
+ },
+ "currency-code-fi": {
+  "output": "€1 234,56 −JPY 1 234,50 0,50 $ CHF1 £1 CAD1 XXX1 BRL1 CNY1 R1 BHD1 R KRW 1 234,5\n"
+ },
+ "currency-code-fr": {
+  "output": "€1 234,56 -JPY 1 234,50 0,50 $US CHF1 £GB1 $CA1 ¤1 R$1 CNY1 R1 BHD1 R ₩ 1 234,5\n"
+ },
+ "currency-code-fr_FR": {
+  "output": "€1 234,56 -JPY 1 234,50 0,50 $US CHF1 £GB1 $CA1 ¤1 R$1 CNY1 R1 BHD1 R ₩ 1 234,5\n"
+ },
+ "currency-code-hr": {
+  "output": "€1.234,56 −JPY 1.234,50 0,50 USD CHF1 GBP1 CAD1 XXX1 BRL1 CNY1 R1 BHD1 R KRW 1.234,5\n"
+ },
+ "currency-code-hu": {
+  "output": "EUR1 234,56 -JPY 1 234,50 0,50 USD CHF1 GBP1 CAD1 ¤1 BRL1 CNY1 R1 BHD1 R KRW 1 234,5\n"
+ },
+ "currency-code-hu_HU": {
+  "output": "EUR1 234,56 -JPY 1 234,50 0,50 USD CHF1 GBP1 CAD1 ¤1 BRL1 CNY1 R1 BHD1 R KRW 1 234,5\n"
+ },
+ "currency-code-it": {
+  "output": "€1.234,56 -JPY 1.234,50 0,50 USD CHF1 £1 CA$1 ¤1 BRL1 CN¥1 R1 BHD1 R KRW 1.234,5\n"
+ },
+ "currency-code-ja": {
+  "output": "€1,234.56 -JPY 1,234.50 0.50 $ CHF1 £1 CA$1 XXX1 R$1 元1 R1 BHD1 R ₩ 1,234.5\n"
+ },
+ "currency-code-ka": {
+  "output": "€1 234,56 -JPY 1 234,50 0,50 US$ CHF1 £1 CA$1 ¤1 R$1 CNY1 R1 BHD1 R KRW 1 234,5\n"
+ },
+ "currency-code-kk": {
+  "output": "€1 234,56 -JPY 1 234,50 0,50 $ CHF1 £1 CA$1 ¤1 R$1 CN¥1 R1 BHD1 R ₩ 1 234,5\n"
+ },
+ "currency-code-ko": {
+  "output": "€1,234.56 -JPY 1,234.50 0.50 US$ CHF1 £1 CA$1 ¤1 R$1 CN¥1 R1 BHD1 R ₩ 1,234.5\n"
+ },
+ "currency-code-ky": {
+  "output": "€1 234,56 -JPY 1 234,50 0,50 USD CHF1 GBP1 CAD1 ¤1 BRL1 CN¥1 R1 BHD1 R KRW 1 234,5\n"
+ },
+ "currency-code-lt": {
+  "output": "€1 234,56 −JPY 1 234,50 0,50 USD CHF1 GBP1 CAD1 ¤1 BRL1 CNY1 R1 BHD1 R KRW 1 234,5\n"
+ },
+ "currency-code-lv": {
+  "output": "€1 234,56 -JPY 1 234,50 0,50 $ CHF1 £1 CA$1 ¤1 R$1 CN¥1 R1 BHD1 R ₩ 1 234,5\n"
+ },
+ "currency-code-nb_NO": {
+  "output": "€1 234,56 −JPY 1 234,50 0,50 USD CHF1 £1 CAD1 XXX1 BRL1 CNY1 R1 BHD1 R KRW 1 234,5\n"
+ },
+ "currency-code-nl": {
+  "output": "€1.234,56 -JPY 1.234,50 0,50 US$ CHF1 £1 C$1 XXX1 R$1 CN¥1 R1 BHD1 R ₩ 1.234,5\n"
+ },
+ "currency-code-no": {
+  "output": "€1 234,56 −JPY 1 234,50 0,50 USD CHF1 £1 CAD1 XXX1 BRL1 CNY1 R1 BHD1 R KRW 1 234,5\n"
+ },
+ "currency-code-pl": {
+  "output": "€1 234,56 -JPY 1 234,50 0,50 USD CHF1 GBP1 CAD1 ¤1 R$1 CNY1 R1 BHD1 R KRW 1 234,5\n"
+ },
+ "currency-code-pt": {
+  "output": "€1.234,56 -JPY 1.234,50 0,50 US$ CHF1 £1 CA$1 ¤1 R$1 CN¥1 R1 BHD1 R ₩ 1.234,5\n"
+ },
+ "currency-code-pt-BR": {
+  "output": "€1,234.56 -JPY 1,234.50 0.50 US$ CHF1 £1 CA$1 ¤1 R$1 CN¥1 R1 BHD1 R ₩ 1,234.5\n"
+ },
+ "currency-code-pt_BR": {
+  "output": "€1.234,56 -JPY 1.234,50 0,50 US$ CHF1 £1 CA$1 ¤1 R$1 CN¥1 R1 BHD1 R ₩ 1.234,5\n"
+ },
+ "currency-code-ro": {
+  "output": "EUR1.234,56 -JPY 1.234,50 0,50 USD CHF1 GBP1 CAD1 ¤1 BRL1 CNY1 R1 BHD1 R KRW 1.234,5\n"
+ },
+ "currency-code-ru": {
+  "output": "€1 234,56 -JPY 1 234,50 0,50 $ CHF1 £1 CA$1 XXXX1 R$1 CN¥1 R1 BHD1 R ₩ 1 234,5\n"
+ },
+ "currency-code-sk": {
+  "output": "€1 234,56 -JPY 1 234,50 0,50 USD CHF1 GBP1 CAD1 XXX1 BRL1 CNY1 R1 BHD1 R KRW 1 234,5\n"
+ },
+ "currency-code-sl": {
+  "output": "€1.234,56 −JPY 1.234,50 0,50 $ CHF1 GBP1 CAD1 ¤1 BRL1 CN¥1 R1 BHD1 R ₩ 1.234,5\n"
+ },
+ "currency-code-sv": {
+  "output": "€1 234,56 −JPY 1 234,50 0,50 US$ CHF1 GBP1 CA$1 ¤1 BR$1 CNY1 R1 BHD1 R KRW 1 234,5\n"
+ },
+ "currency-code-th": {
+  "output": "€1,234.56 -JPY 1,234.50 0.50 US$ CHF1 £1 CA$1 XXX1 R$1 CN¥1 R1 BHD1 R ₩ 1,234.5\n"
+ },
+ "currency-code-tr": {
+  "output": "€1.234,56 -JPY 1.234,50 0,50 $ CHF1 £1 CA$1 ¤1 R$1 CN¥1 R1 BHD1 R ₩ 1.234,5\n"
+ },
+ "currency-code-tr_TR": {
+  "output": "€1.234,56 -JPY 1.234,50 0,50 $ CHF1 £1 CA$1 ¤1 R$1 CN¥1 R1 BHD1 R ₩ 1.234,5\n"
+ },
+ "currency-code-uk": {
+  "output": "EUR1 234,56 -JPY 1 234,50 0,50 USD CHF1 GBP1 CAD1 ¤1 BRL1 CNY1 R1 BHD1 R KRW 1 234,5\n"
+ },
+ "currency-code-zh-CN": {
+  "output": "€1,234.56 -JPY 1,234.50 0.50 US$ CHF1 £1 CA$1 ¤1 R$1 CN¥1 R1 BHD1 R ₩ 1,234.5\n"
+ },
+ "currency-code-zh-TW": {
+  "output": "€1,234.56 -JPY 1,234.50 0.50 US$ CHF1 £1 CA$1 ¤1 R$1 CN¥1 R1 BHD1 R ₩ 1,234.5\n"
+ },
+ "currency-code-zh_CN": {
+  "output": "€1,234.56 -JPY 1,234.50 0.50 US$ CHF1 £1 CA$1 XXX1 R$1 ¥1 R1 BHD1 R ￦ 1,234.5\n"
+ },
+ "currency-code-zh_TW": {
+  "output": "€1,234.56 -JPY 1,234.50 0.50 US$ CHF1 £1 CA$1 XXX1 R$1 CN¥1 R1 BHD1 R ￦ 1,234.5\n"
+ },
+ "dateformat-java-hu": {
+  "output": "2002. november 15. 14:54:13 GMT 2002. november 15., péntek 14:54:13 greenwichi középidő, téli idő"
+ },
+ "dates-ar": {
+  "output": "١٥‏/٠١‏/٢٠٢٦، ٢:٠٥:٠٩ م|٠٤‏/٠٧‏/٢٠٢٦، ٨:٠٥:٠٩ ص|١٥‏/١‏/٢٠٢٦، ٢:٠٥ م|١٥ يناير ٢٠٢٦، ٢:٠٥:٠٩ م CET|الخميس، ١٥ يناير ٢٠٢٦، ٢:٠٥:٠٩ م توقيت وسط أوروبا الرسمي|٤‏/٧‏/٢٠٢٦، ٨:٠٥:٠٩ ص توقيت وسط أوروبا الصيفي|٤ يوليو ٢٠٢٦، ٨:٠٥:٠٩ ص\n١٥‏/٠١‏/٢٠٢٦|١٥‏/١‏/٢٠٢٦|١٥ يناير ٢٠٢٦|الخميس، ١٥ يناير ٢٠٢٦\n٢:٠٥:٠٩ م|٨:٠٥ ص|٨:٠٥:٠٩ ص CEST|٨:٠٥:٠٩ ص توقيت وسط أوروبا الصيفي\nم م ٢٠٢٦|١ يناير يناير|١ يناير يناير|الخميس الخميس|١٥ ٠٢ ١٤ م|١٥ ٣ ٣ ٣ ٢٠٢٦ ٤|CET توقيت وسط أوروبا الرسمي +0100\nم م ٢٠٢٦|٧ يوليو يوليو|٧ يوليو يوليو|السبت السبت|٤ ٠٨ ٠٨ ص|١٨٥ ٢٧ ١ ١ ٢٠٢٦ ٦|CEST توقيت وسط أوروبا الصيفي +0200\nم م ٠٠٠١|١ يناير يناير|١ يناير يناير|الأحد الأحد|٢ ٠١ ٠١ ص|٢ ٢ ٢ ١ ١ ٧|CET توقيت وسط أوروبا الرسمي +0100\nيناير يناير|٣ يناير|٣ يناير|السبت السبت;فبراير فبراير|٣ فبراير|٣ فبراير|الثلاثاء الثلاثاء;مارس مارس|٣ مارس|٣ مارس|الثلاثاء الثلاثاء;أبريل أبريل|٣ أبريل|٣ أبريل|الجمعة الجمعة;مايو مايو|٣ مايو|٣ مايو|الأحد الأحد;يونيو يونيو|٣ يونيو|٣ يونيو|الأربعاء الأربعاء;يوليو يوليو|٣ يوليو|٣ يوليو|الجمعة الجمعة;أغسطس أغسطس|٣ أغسطس|٣ أغسطس|الاثنين الاثنين;سبتمبر سبتمبر|٣ سبتمبر|٣ سبتمبر|الخميس الخميس;أكتوبر أكتوبر|٣ أكتوبر|٣ أكتوبر|السبت السبت;نوفمبر نوفمبر|٣ نوفمبر|٣ نوفمبر|الثلاثاء الثلاثاء;ديسمبر ديسمبر|٣ ديسمبر|٣ ديسمبر|الخميس الخميس;\n2026-01-15T13:05:00Z 2026-07-04T06:05:00Z 2026-06-30 2026-01-15T13:05:09Z\n"
+ },
+ "dates-ar_SA": {
+  "output": "١٥‏/٠١‏/٢٠٢٦، ٢:٠٥:٠٩ م|٠٤‏/٠٧‏/٢٠٢٦، ٨:٠٥:٠٩ ص|١٥‏/١‏/٢٠٢٦، ٢:٠٥ م|١٥ يناير ٢٠٢٦، ٢:٠٥:٠٩ م CET|الخميس، ١٥ يناير ٢٠٢٦، ٢:٠٥:٠٩ م توقيت وسط أوروبا الرسمي|٤‏/٧‏/٢٠٢٦، ٨:٠٥:٠٩ ص توقيت وسط أوروبا الصيفي|٤ يوليو ٢٠٢٦، ٨:٠٥:٠٩ ص\n١٥‏/٠١‏/٢٠٢٦|١٥‏/١‏/٢٠٢٦|١٥ يناير ٢٠٢٦|الخميس، ١٥ يناير ٢٠٢٦\n٢:٠٥:٠٩ م|٨:٠٥ ص|٨:٠٥:٠٩ ص CEST|٨:٠٥:٠٩ ص توقيت وسط أوروبا الصيفي\nم م ٢٠٢٦|١ يناير يناير|١ يناير يناير|الخميس الخميس|١٥ ٠٢ ١٤ م|١٥ ٣ ٣ ٣ ٢٠٢٦ ٤|CET توقيت وسط أوروبا الرسمي +0100\nم م ٢٠٢٦|٧ يوليو يوليو|٧ يوليو يوليو|السبت السبت|٤ ٠٨ ٠٨ ص|١٨٥ ٢٧ ١ ١ ٢٠٢٦ ٦|CEST توقيت وسط أوروبا الصيفي +0200\nم م ٠٠٠١|١ يناير يناير|١ يناير يناير|الأحد الأحد|٢ ٠١ ٠١ ص|٢ ٢ ٢ ١ ١ ٧|CET توقيت وسط أوروبا الرسمي +0100\nيناير يناير|٣ يناير|٣ يناير|السبت السبت;فبراير فبراير|٣ فبراير|٣ فبراير|الثلاثاء الثلاثاء;مارس مارس|٣ مارس|٣ مارس|الثلاثاء الثلاثاء;أبريل أبريل|٣ أبريل|٣ أبريل|الجمعة الجمعة;مايو مايو|٣ مايو|٣ مايو|الأحد الأحد;يونيو يونيو|٣ يونيو|٣ يونيو|الأربعاء الأربعاء;يوليو يوليو|٣ يوليو|٣ يوليو|الجمعة الجمعة;أغسطس أغسطس|٣ أغسطس|٣ أغسطس|الاثنين الاثنين;سبتمبر سبتمبر|٣ سبتمبر|٣ سبتمبر|الخميس الخميس;أكتوبر أكتوبر|٣ أكتوبر|٣ أكتوبر|السبت السبت;نوفمبر نوفمبر|٣ نوفمبر|٣ نوفمبر|الثلاثاء الثلاثاء;ديسمبر ديسمبر|٣ ديسمبر|٣ ديسمبر|الخميس الخميس;\n2026-01-15T13:05:00Z 2026-07-04T06:05:00Z 2026-06-30 2026-01-15T13:05:09Z\n"
+ },
+ "dates-az": {
+  "output": "15 yan 2026 14:05:09|4 iyl 2026 08:05:09|15.01.26 14:05|15 yanvar 2026 14:05:09 CET|15 yanvar 2026, cümə axşamı 14:05:09 Mərkəzi Avropa Standart Vaxtı|04.07.26 08:05:09 Mərkəzi Avropa Yay Vaxtı|4 iyul 2026 08:05:09\n15 yan 2026|15.01.26|15 yanvar 2026|15 yanvar 2026, cümə axşamı\n14:05:09|08:05|08:05:09 CEST|08:05:09 Mərkəzi Avropa Yay Vaxtı\ny.e. y.e. 2026|1 yan yanvar|1 yan yanvar|C.a. cümə axşamı|15 02 14 PM|15 3 3 3 2026 4|CET Mərkəzi Avropa Standart Vaxtı +0100\ny.e. y.e. 2026|7 iyl iyul|7 iyl iyul|Ş. şənbə|4 08 08 AM|185 27 1 1 2026 6|CEST Mərkəzi Avropa Yay Vaxtı +0200\ny.e. y.e. 0001|1 yan yanvar|1 yan yanvar|B. bazar|2 01 01 AM|2 2 2 1 1 7|CET Mərkəzi Avropa Standart Vaxtı +0100\nyanvar yan|3 yanvar|3 yan|şənbə Ş.;fevral fev|3 fevral|3 fev|çərşənbə axşamı Ç.a.;mart mar|3 mart|3 mar|çərşənbə axşamı Ç.a.;aprel apr|3 aprel|3 apr|cümə C.;may may|3 may|3 may|bazar B.;iyun iyn|3 iyun|3 iyn|çərşənbə Ç.;iyul iyl|3 iyul|3 iyl|cümə C.;avqust avq|3 avqust|3 avq|bazar ertəsi B.e.;sentyabr sen|3 sentyabr|3 sen|cümə axşamı C.a.;oktyabr okt|3 oktyabr|3 okt|şənbə Ş.;noyabr noy|3 noyabr|3 noy|çərşənbə axşamı Ç.a.;dekabr dek|3 dekabr|3 dek|cümə axşamı C.a.;\n2026-01-15T13:05:00Z 2026-07-04T06:05:00Z 2026-06-30 2026-01-15T13:05:09Z\n"
+ },
+ "dates-ca": {
+  "output": "15 de gen. 2026, 14:05:09|4 de jul. 2026, 8:05:09|15/1/26 14:05|15 de gener de 2026, 14:05:09 CET|dijous, 15 de gener de 2026, 14:05:09 (Hora estàndard del Centre d’Europa)|4/7/26 8:05:09 (Hora d’estiu del Centre d’Europa)|4 de juliol de 2026, 8:05:09\n15 de gen. 2026|15/1/26|15 de gener de 2026|dijous, 15 de gener de 2026\n14:05:09|8:05|8:05:09 CEST|8:05:09 (Hora d’estiu del Centre d’Europa)\ndC dC 2026|1 de gen. de gener|1 gen. gener|dj. dijous|15 02 14 p. m.|15 3 3 3 2026 4|CET Hora estàndard del Centre d’Europa +0100\ndC dC 2026|7 de jul. de juliol|7 jul. juliol|ds. dissabte|4 08 08 a. m.|185 27 1 1 2026 6|CEST Hora d’estiu del Centre d’Europa +0200\ndC dC 0001|1 de gen. de gener|1 gen. gener|dg. diumenge|2 01 01 a. m.|2 2 2 1 1 7|CET Hora estàndard del Centre d’Europa +0100\ngener gen.|3 de gener|3 de gen.|dissabte ds.;febrer febr.|3 de febrer|3 de febr.|dimarts dt.;març març|3 de març|3 de març|dimarts dt.;abril abr.|3 d’abril|3 d’abr.|divendres dv.;maig maig|3 de maig|3 de maig|diumenge dg.;juny juny|3 de juny|3 de juny|dimecres dc.;juliol jul.|3 de juliol|3 de jul.|divendres dv.;agost ag.|3 d’agost|3 d’ag.|dilluns dl.;setembre set.|3 de setembre|3 de set.|dijous dj.;octubre oct.|3 d’octubre|3 d’oct.|dissabte ds.;novembre nov.|3 de novembre|3 de nov.|dimarts dt.;desembre des.|3 de desembre|3 de des.|dijous dj.;\n2026-01-15T13:05:00Z 2026-07-04T06:05:00Z 2026-06-30 2026-01-15T13:05:09Z\n"
+ },
+ "dates-cs": {
+  "output": "15. 1. 2026 14:05:09|4. 7. 2026 8:05:09|15.01.26 14:05|15. ledna 2026 14:05:09 SEČ|čtvrtek 15. ledna 2026 14:05:09, středoevropský standardní čas|04.07.26 8:05:09, středoevropský letní čas|4. července 2026 8:05:09\n15. 1. 2026|15.01.26|15. ledna 2026|čtvrtek 15. ledna 2026\n14:05:09|8:05|8:05:09 SELČ|8:05:09, středoevropský letní čas\nn. l. n. l. 2026|1 led ledna|1 led leden|čt čtvrtek|15 02 14 odp.|15 3 3 3 2026 4|SEČ středoevropský standardní čas +0100\nn. l. n. l. 2026|7 čvc července|7 čvc červenec|so sobota|4 08 08 dop.|185 27 1 1 2026 6|SELČ středoevropský letní čas +0200\nn. l. n. l. 0001|1 led ledna|1 led leden|ne neděle|2 01 01 dop.|2 2 2 1 1 7|SEČ středoevropský standardní čas +0100\nleden led|3 ledna|3 led|sobota so;únor úno|3 února|3 úno|úterý út;březen bře|3 března|3 bře|úterý út;duben dub|3 dubna|3 dub|pátek pá;květen kvě|3 května|3 kvě|neděle ne;červen čvn|3 června|3 čvn|středa st;červenec čvc|3 července|3 čvc|pátek pá;srpen srp|3 srpna|3 srp|pondělí po;září zář|3 září|3 zář|čtvrtek čt;říjen říj|3 října|3 říj|sobota so;listopad lis|3 listopadu|3 lis|úterý út;prosinec pro|3 prosince|3 pro|čtvrtek čt;\n2026-01-15T13:05:00Z 2026-07-04T06:05:00Z 2026-06-30 2026-01-15T13:05:09Z\n"
+ },
+ "dates-da": {
+  "output": "15. jan. 2026 14.05.09|4. jul. 2026 08.05.09|15.01.2026 14.05|15. januar 2026 14.05.09 CET|torsdag den 15. januar 2026 14.05.09 Centraleuropæisk normaltid|04.07.2026 08.05.09 Centraleuropæisk sommertid|4. juli 2026 08.05.09\n15. jan. 2026|15.01.2026|15. januar 2026|torsdag den 15. januar 2026\n14.05.09|08.05|08.05.09 CEST|08.05.09 Centraleuropæisk sommertid\ne.Kr. e.Kr. 2026|1 jan. januar|1 jan. januar|tors. torsdag|15 02 14 PM|15 3 3 3 2026 4|CET Centraleuropæisk normaltid +0100\ne.Kr. e.Kr. 2026|7 jul. juli|7 jul. juli|lør. lørdag|4 08 08 AM|185 27 1 1 2026 6|CEST Centraleuropæisk sommertid +0200\ne.Kr. e.Kr. 0001|1 jan. januar|1 jan. januar|søn. søndag|2 01 01 AM|2 2 2 1 1 7|CET Centraleuropæisk normaltid +0100\njanuar jan.|3 januar|3 jan.|lørdag lør.;februar feb.|3 februar|3 feb.|tirsdag tirs.;marts mar.|3 marts|3 mar.|tirsdag tirs.;april apr.|3 april|3 apr.|fredag fre.;maj maj|3 maj|3 maj|søndag søn.;juni jun.|3 juni|3 jun.|onsdag ons.;juli jul.|3 juli|3 jul.|fredag fre.;august aug.|3 august|3 aug.|mandag man.;september sep.|3 september|3 sep.|torsdag tors.;oktober okt.|3 oktober|3 okt.|lørdag lør.;november nov.|3 november|3 nov.|tirsdag tirs.;december dec.|3 december|3 dec.|torsdag tors.;\n2026-01-15T13:05:00Z 2026-07-04T06:05:00Z 2026-06-30 2026-01-15T13:05:09Z\n"
+ },
+ "dates-de": {
+  "output": "15.01.2026, 14:05:09|04.07.2026, 08:05:09|15.01.26, 14:05|15. Januar 2026, 14:05:09 MEZ|Donnerstag, 15. Januar 2026, 14:05:09 Mitteleuropäische Normalzeit|04.07.26, 08:05:09 Mitteleuropäische Sommerzeit|4. Juli 2026, 08:05:09\n15.01.2026|15.01.26|15. Januar 2026|Donnerstag, 15. Januar 2026\n14:05:09|08:05|08:05:09 MESZ|08:05:09 Mitteleuropäische Sommerzeit\nn. Chr. n. Chr. 2026|1 Jan. Januar|1 Jan Januar|Do. Donnerstag|15 02 14 PM|15 3 3 3 2026 4|MEZ Mitteleuropäische Normalzeit +0100\nn. Chr. n. Chr. 2026|7 Juli Juli|7 Jul Juli|Sa. Samstag|4 08 08 AM|185 27 1 1 2026 6|MESZ Mitteleuropäische Sommerzeit +0200\nn. Chr. n. Chr. 0001|1 Jan. Januar|1 Jan Januar|So. Sonntag|2 01 01 AM|2 2 2 1 1 7|MEZ Mitteleuropäische Normalzeit +0100\nJanuar Jan|3 Januar|3 Jan.|Samstag Sa.;Februar Feb|3 Februar|3 Feb.|Dienstag Di.;März Mär|3 März|3 März|Dienstag Di.;April Apr|3 April|3 Apr.|Freitag Fr.;Mai Mai|3 Mai|3 Mai|Sonntag So.;Juni Jun|3 Juni|3 Juni|Mittwoch Mi.;Juli Jul|3 Juli|3 Juli|Freitag Fr.;August Aug|3 August|3 Aug.|Montag Mo.;September Sep|3 September|3 Sept.|Donnerstag Do.;Oktober Okt|3 Oktober|3 Okt.|Samstag Sa.;November Nov|3 November|3 Nov.|Dienstag Di.;Dezember Dez|3 Dezember|3 Dez.|Donnerstag Do.;\n2026-01-15T13:05:00Z 2026-07-04T06:05:00Z 2026-06-30 2026-01-15T13:05:09Z\n"
+ },
+ "dates-de_CH": {
+  "output": "15.01.2026, 14:05:09|04.07.2026, 08:05:09|15.01.26, 14:05|15. Januar 2026, 14:05:09 MEZ|Donnerstag, 15. Januar 2026, 14:05:09 Mitteleuropäische Normalzeit|04.07.26, 08:05:09 Mitteleuropäische Sommerzeit|4. Juli 2026, 08:05:09\n15.01.2026|15.01.26|15. Januar 2026|Donnerstag, 15. Januar 2026\n14:05:09|08:05|08:05:09 MESZ|08:05:09 Mitteleuropäische Sommerzeit\nn. Chr. n. Chr. 2026|1 Jan. Januar|1 Jan Januar|Do. Donnerstag|15 02 14 PM|15 3 3 3 2026 4|MEZ Mitteleuropäische Normalzeit +0100\nn. Chr. n. Chr. 2026|7 Juli Juli|7 Jul Juli|Sa. Samstag|4 08 08 AM|185 27 1 1 2026 6|MESZ Mitteleuropäische Sommerzeit +0200\nn. Chr. n. Chr. 0001|1 Jan. Januar|1 Jan Januar|So. Sonntag|2 01 01 AM|2 53 0 1 0 7|MEZ Mitteleuropäische Normalzeit +0100\nJanuar Jan|3 Januar|3 Jan.|Samstag Sa.;Februar Feb|3 Februar|3 Feb.|Dienstag Di.;März Mär|3 März|3 März|Dienstag Di.;April Apr|3 April|3 Apr.|Freitag Fr.;Mai Mai|3 Mai|3 Mai|Sonntag So.;Juni Jun|3 Juni|3 Juni|Mittwoch Mi.;Juli Jul|3 Juli|3 Juli|Freitag Fr.;August Aug|3 August|3 Aug.|Montag Mo.;September Sep|3 September|3 Sept.|Donnerstag Do.;Oktober Okt|3 Oktober|3 Okt.|Samstag Sa.;November Nov|3 November|3 Nov.|Dienstag Di.;Dezember Dez|3 Dezember|3 Dez.|Donnerstag Do.;\n2026-01-15T13:05:00Z 2026-07-04T06:05:00Z 2026-06-30 2026-01-15T13:05:09Z\n"
+ },
+ "dates-de_DE": {
+  "output": "15.01.2026, 14:05:09|04.07.2026, 08:05:09|15.01.26, 14:05|15. Januar 2026, 14:05:09 MEZ|Donnerstag, 15. Januar 2026, 14:05:09 Mitteleuropäische Normalzeit|04.07.26, 08:05:09 Mitteleuropäische Sommerzeit|4. Juli 2026, 08:05:09\n15.01.2026|15.01.26|15. Januar 2026|Donnerstag, 15. Januar 2026\n14:05:09|08:05|08:05:09 MESZ|08:05:09 Mitteleuropäische Sommerzeit\nn. Chr. n. Chr. 2026|1 Jan. Januar|1 Jan Januar|Do. Donnerstag|15 02 14 PM|15 3 3 3 2026 4|MEZ Mitteleuropäische Normalzeit +0100\nn. Chr. n. Chr. 2026|7 Juli Juli|7 Jul Juli|Sa. Samstag|4 08 08 AM|185 27 1 1 2026 6|MESZ Mitteleuropäische Sommerzeit +0200\nn. Chr. n. Chr. 0001|1 Jan. Januar|1 Jan Januar|So. Sonntag|2 01 01 AM|2 53 0 1 0 7|MEZ Mitteleuropäische Normalzeit +0100\nJanuar Jan|3 Januar|3 Jan.|Samstag Sa.;Februar Feb|3 Februar|3 Feb.|Dienstag Di.;März Mär|3 März|3 März|Dienstag Di.;April Apr|3 April|3 Apr.|Freitag Fr.;Mai Mai|3 Mai|3 Mai|Sonntag So.;Juni Jun|3 Juni|3 Juni|Mittwoch Mi.;Juli Jul|3 Juli|3 Juli|Freitag Fr.;August Aug|3 August|3 Aug.|Montag Mo.;September Sep|3 September|3 Sept.|Donnerstag Do.;Oktober Okt|3 Oktober|3 Okt.|Samstag Sa.;November Nov|3 November|3 Nov.|Dienstag Di.;Dezember Dez|3 Dezember|3 Dez.|Donnerstag Do.;\n2026-01-15T13:05:00Z 2026-07-04T06:05:00Z 2026-06-30 2026-01-15T13:05:09Z\n"
+ },
+ "dates-el": {
+  "output": "15 Ιαν 2026, 2:05:09 μ.μ.|4 Ιουλ 2026, 8:05:09 π.μ.|15/1/26, 2:05 μ.μ.|15 Ιανουαρίου 2026 - 2:05:09 μ.μ. CET|Πέμπτη 15 Ιανουαρίου 2026 - 2:05:09 μ.μ. Χειμερινή ώρα Κεντρικής Ευρώπης|4/7/26, 8:05:09 π.μ. Θερινή ώρα Κεντρικής Ευρώπης|4 Ιουλίου 2026, 8:05:09 π.μ.\n15 Ιαν 2026|15/1/26|15 Ιανουαρίου 2026|Πέμπτη 15 Ιανουαρίου 2026\n2:05:09 μ.μ.|8:05 π.μ.|8:05:09 π.μ. CEST|8:05:09 π.μ. Θερινή ώρα Κεντρικής Ευρώπης\nμ.Χ. μ.Χ. 2026|1 Ιαν Ιανουαρίου|1 Ιαν Ιανουάριος|Πέμ Πέμπτη|15 02 14 μ.μ.|15 3 3 3 2026 4|CET Χειμερινή ώρα Κεντρικής Ευρώπης +0100\nμ.Χ. μ.Χ. 2026|7 Ιουλ Ιουλίου|7 Ιούλ Ιούλιος|Σάβ Σάββατο|4 08 08 π.μ.|185 27 1 1 2026 6|CEST Θερινή ώρα Κεντρικής Ευρώπης +0200\nμ.Χ. μ.Χ. 0001|1 Ιαν Ιανουαρίου|1 Ιαν Ιανουάριος|Κυρ Κυριακή|2 01 01 π.μ.|2 2 2 1 1 7|CET Χειμερινή ώρα Κεντρικής Ευρώπης +0100\nΙανουάριος Ιαν|3 Ιανουαρίου|3 Ιαν|Σάββατο Σάβ;Φεβρουάριος Φεβ|3 Φεβρουαρίου|3 Φεβ|Τρίτη Τρί;Μάρτιος Μάρ|3 Μαρτίου|3 Μαρ|Τρίτη Τρί;Απρίλιος Απρ|3 Απριλίου|3 Απρ|Παρασκευή Παρ;Μάιος Μάι|3 Μαΐου|3 Μαΐ|Κυριακή Κυρ;Ιούνιος Ιούν|3 Ιουνίου|3 Ιουν|Τετάρτη Τετ;Ιούλιος Ιούλ|3 Ιουλίου|3 Ιουλ|Παρασκευή Παρ;Αύγουστος Αύγ|3 Αυγούστου|3 Αυγ|Δευτέρα Δευ;Σεπτέμβριος Σεπ|3 Σεπτεμβρίου|3 Σεπ|Πέμπτη Πέμ;Οκτώβριος Οκτ|3 Οκτωβρίου|3 Οκτ|Σάββατο Σάβ;Νοέμβριος Νοέ|3 Νοεμβρίου|3 Νοε|Τρίτη Τρί;Δεκέμβριος Δεκ|3 Δεκεμβρίου|3 Δεκ|Πέμπτη Πέμ;\n2026-01-15T13:05:00Z 2026-07-04T06:05:00Z 2026-06-30 2026-01-15T13:05:09Z\n"
+ },
+ "dates-en": {
+  "output": "Jan 15, 2026, 2:05:09 PM|Jul 4, 2026, 8:05:09 AM|1/15/26, 2:05 PM|January 15, 2026, 2:05:09 PM CET|Thursday, January 15, 2026, 2:05:09 PM Central European Standard Time|7/4/26, 8:05:09 AM Central European Summer Time|July 4, 2026, 8:05:09 AM\nJan 15, 2026|1/15/26|January 15, 2026|Thursday, January 15, 2026\n2:05:09 PM|8:05 AM|8:05:09 AM CEST|8:05:09 AM Central European Summer Time\nAD AD 2026|1 Jan January|1 Jan January|Thu Thursday|15 02 14 PM|15 3 3 3 2026 4|CET Central European Standard Time +0100\nAD AD 2026|7 Jul July|7 Jul July|Sat Saturday|4 08 08 AM|185 27 1 1 2026 6|CEST Central European Summer Time +0200\nAD AD 0001|1 Jan January|1 Jan January|Sun Sunday|2 01 01 AM|2 2 2 1 1 7|CET Central European Standard Time +0100\nJanuary Jan|3 January|3 Jan|Saturday Sat;February Feb|3 February|3 Feb|Tuesday Tue;March Mar|3 March|3 Mar|Tuesday Tue;April Apr|3 April|3 Apr|Friday Fri;May May|3 May|3 May|Sunday Sun;June Jun|3 June|3 Jun|Wednesday Wed;July Jul|3 July|3 Jul|Friday Fri;August Aug|3 August|3 Aug|Monday Mon;September Sep|3 September|3 Sep|Thursday Thu;October Oct|3 October|3 Oct|Saturday Sat;November Nov|3 November|3 Nov|Tuesday Tue;December Dec|3 December|3 Dec|Thursday Thu;\n2026-01-15T13:05:00Z 2026-07-04T06:05:00Z 2026-06-30 2026-01-15T13:05:09Z\n"
+ },
+ "dates-en_AU": {
+  "output": "15 Jan 2026, 2:05:09 pm|4 July 2026, 8:05:09 am|15/1/26, 2:05 pm|15 January 2026, 2:05:09 pm CET|Thursday, 15 January 2026, 2:05:09 pm Central European Standard Time|4/7/26, 8:05:09 am Central European Summer Time|4 July 2026, 8:05:09 am\n15 Jan 2026|15/1/26|15 January 2026|Thursday, 15 January 2026\n2:05:09 pm|8:05 am|8:05:09 am CEST|8:05:09 am Central European Summer Time\nAD AD 2026|1 Jan January|1 Jan January|Thu Thursday|15 02 14 pm|15 3 3 3 2026 4|CET Central European Standard Time +0100\nAD AD 2026|7 July July|7 Jul July|Sat Saturday|4 08 08 am|185 27 1 1 2026 6|CEST Central European Summer Time +0200\nAD AD 0001|1 Jan January|1 Jan January|Sun Sunday|2 01 01 am|2 1 1 1 1 7|CET Central European Standard Time +0100\nJanuary Jan|3 January|3 Jan|Saturday Sat;February Feb|3 February|3 Feb|Tuesday Tue;March Mar|3 March|3 Mar|Tuesday Tue;April Apr|3 April|3 Apr|Friday Fri;May May|3 May|3 May|Sunday Sun;June Jun|3 June|3 June|Wednesday Wed;July Jul|3 July|3 July|Friday Fri;August Aug|3 August|3 Aug|Monday Mon;September Sept|3 September|3 Sept|Thursday Thu;October Oct|3 October|3 Oct|Saturday Sat;November Nov|3 November|3 Nov|Tuesday Tue;December Dec|3 December|3 Dec|Thursday Thu;\n2026-01-15T13:05:00Z 2026-07-04T06:05:00Z 2026-06-30 2026-01-15T13:05:09Z\n"
+ },
+ "dates-en_US": {
+  "output": "Jan 15, 2026, 2:05:09 PM|Jul 4, 2026, 8:05:09 AM|1/15/26, 2:05 PM|January 15, 2026, 2:05:09 PM CET|Thursday, January 15, 2026, 2:05:09 PM Central European Standard Time|7/4/26, 8:05:09 AM Central European Summer Time|July 4, 2026, 8:05:09 AM\nJan 15, 2026|1/15/26|January 15, 2026|Thursday, January 15, 2026\n2:05:09 PM|8:05 AM|8:05:09 AM CEST|8:05:09 AM Central European Summer Time\nAD AD 2026|1 Jan January|1 Jan January|Thu Thursday|15 02 14 PM|15 3 3 3 2026 4|CET Central European Standard Time +0100\nAD AD 2026|7 Jul July|7 Jul July|Sat Saturday|4 08 08 AM|185 27 1 1 2026 6|CEST Central European Summer Time +0200\nAD AD 0001|1 Jan January|1 Jan January|Sun Sunday|2 01 01 AM|2 2 2 1 1 7|CET Central European Standard Time +0100\nJanuary Jan|3 January|3 Jan|Saturday Sat;February Feb|3 February|3 Feb|Tuesday Tue;March Mar|3 March|3 Mar|Tuesday Tue;April Apr|3 April|3 Apr|Friday Fri;May May|3 May|3 May|Sunday Sun;June Jun|3 June|3 Jun|Wednesday Wed;July Jul|3 July|3 Jul|Friday Fri;August Aug|3 August|3 Aug|Monday Mon;September Sep|3 September|3 Sep|Thursday Thu;October Oct|3 October|3 Oct|Saturday Sat;November Nov|3 November|3 Nov|Tuesday Tue;December Dec|3 December|3 Dec|Thursday Thu;\n2026-01-15T13:05:00Z 2026-07-04T06:05:00Z 2026-06-30 2026-01-15T13:05:09Z\n"
+ },
+ "dates-es": {
+  "output": "15 ene 2026, 14:05:09|4 jul 2026, 8:05:09|15/1/26, 14:05|15 de enero de 2026, 14:05:09 CET|jueves, 15 de enero de 2026, 14:05:09 (hora estándar de Europa central)|4/7/26, 8:05:09 (hora de verano de Europa central)|4 de julio de 2026, 8:05:09\n15 ene 2026|15/1/26|15 de enero de 2026|jueves, 15 de enero de 2026\n14:05:09|8:05|8:05:09 CEST|8:05:09 (hora de verano de Europa central)\nd. C. d. C. 2026|1 ene enero|1 ene enero|jue jueves|15 02 14 p. m.|15 3 3 3 2026 4|CET hora estándar de Europa central +0100\nd. C. d. C. 2026|7 jul julio|7 jul julio|sáb sábado|4 08 08 a. m.|185 27 1 1 2026 6|CEST hora de verano de Europa central +0200\nd. C. d. C. 0001|1 ene enero|1 ene enero|dom domingo|2 01 01 a. m.|2 2 2 1 1 7|CET hora estándar de Europa central +0100\nenero ene|3 enero|3 ene|sábado sáb;febrero feb|3 febrero|3 feb|martes mar;marzo mar|3 marzo|3 mar|martes mar;abril abr|3 abril|3 abr|viernes vie;mayo may|3 mayo|3 may|domingo dom;junio jun|3 junio|3 jun|miércoles mié;julio jul|3 julio|3 jul|viernes vie;agosto ago|3 agosto|3 ago|lunes lun;septiembre sept|3 septiembre|3 sept|jueves jue;octubre oct|3 octubre|3 oct|sábado sáb;noviembre nov|3 noviembre|3 nov|martes mar;diciembre dic|3 diciembre|3 dic|jueves jue;\n2026-01-15T13:05:00Z 2026-07-04T06:05:00Z 2026-06-30 2026-01-15T13:05:09Z\n"
+ },
+ "dates-es_ES": {
+  "output": "15 ene 2026, 14:05:09|4 jul 2026, 8:05:09|15/1/26, 14:05|15 de enero de 2026, 14:05:09 CET|jueves, 15 de enero de 2026, 14:05:09 (hora estándar de Europa central)|4/7/26, 8:05:09 (hora de verano de Europa central)|4 de julio de 2026, 8:05:09\n15 ene 2026|15/1/26|15 de enero de 2026|jueves, 15 de enero de 2026\n14:05:09|8:05|8:05:09 CEST|8:05:09 (hora de verano de Europa central)\nd. C. d. C. 2026|1 ene enero|1 ene enero|jue jueves|15 02 14 p. m.|15 3 3 3 2026 4|CET hora estándar de Europa central +0100\nd. C. d. C. 2026|7 jul julio|7 jul julio|sáb sábado|4 08 08 a. m.|185 27 1 1 2026 6|CEST hora de verano de Europa central +0200\nd. C. d. C. 0001|1 ene enero|1 ene enero|dom domingo|2 01 01 a. m.|2 53 0 1 0 7|CET hora estándar de Europa central +0100\nenero ene|3 enero|3 ene|sábado sáb;febrero feb|3 febrero|3 feb|martes mar;marzo mar|3 marzo|3 mar|martes mar;abril abr|3 abril|3 abr|viernes vie;mayo may|3 mayo|3 may|domingo dom;junio jun|3 junio|3 jun|miércoles mié;julio jul|3 julio|3 jul|viernes vie;agosto ago|3 agosto|3 ago|lunes lun;septiembre sept|3 septiembre|3 sept|jueves jue;octubre oct|3 octubre|3 oct|sábado sáb;noviembre nov|3 noviembre|3 nov|martes mar;diciembre dic|3 diciembre|3 dic|jueves jue;\n2026-01-15T13:05:00Z 2026-07-04T06:05:00Z 2026-06-30 2026-01-15T13:05:09Z\n"
+ },
+ "dates-eu": {
+  "output": "2026(e)ko urt. 15(a) 14:05:09|2026(e)ko uzt. 4(a) 08:05:09|26/1/15 14:05|2026(e)ko urtarrilaren 15(a) 14:05:09 (CET)|2026(e)ko urtarrilaren 15(a), osteguna 14:05:09 (Europako erdialdeko ordu estandarra)|26/7/4 08:05:09 (Europako erdialdeko udako ordua)|2026(e)ko uztailaren 4(a) 08:05:09\n2026(e)ko urt. 15(a)|26/1/15|2026(e)ko urtarrilaren 15(a)|2026(e)ko urtarrilaren 15(a), osteguna\n14:05:09|08:05|08:05:09 (CEST)|08:05:09 (Europako erdialdeko udako ordua)\nK.o. K.o. 2026|1 urt. urtarrila|1 urt. urtarrila|og. osteguna|15 02 14 PM|15 3 3 3 2026 4|CET Europako erdialdeko ordu estandarra +0100\nK.o. K.o. 2026|7 uzt. uztaila|7 uzt. uztaila|lr. larunbata|4 08 08 AM|185 27 1 1 2026 6|CEST Europako erdialdeko udako ordua +0200\nK.o. K.o. 0001|1 urt. urtarrila|1 urt. urtarrila|ig. igandea|2 01 01 AM|2 2 2 1 1 7|CET Europako erdialdeko ordu estandarra +0100\nurtarrila urt.|3 urtarrila|3 urt.|larunbata lr.;otsaila ots.|3 otsaila|3 ots.|asteartea ar.;martxoa mar.|3 martxoa|3 mar.|asteartea ar.;apirila api.|3 apirila|3 api.|ostirala or.;maiatza mai.|3 maiatza|3 mai.|igandea ig.;ekaina eka.|3 ekaina|3 eka.|asteazkena az.;uztaila uzt.|3 uztaila|3 uzt.|ostirala or.;abuztua abu.|3 abuztua|3 abu.|astelehena al.;iraila ira.|3 iraila|3 ira.|osteguna og.;urria urr.|3 urria|3 urr.|larunbata lr.;azaroa aza.|3 azaroa|3 aza.|asteartea ar.;abendua abe.|3 abendua|3 abe.|osteguna og.;\n2026-01-15T13:05:00Z 2026-07-04T06:05:00Z 2026-06-30 2026-01-15T13:05:09Z\n"
+ },
+ "dates-fa": {
+  "output": "۱۵ ژانویه ۲۰۲۶،‏ ۱۴:۰۵:۰۹|۴ ژوئیه ۲۰۲۶،‏ ۸:۰۵:۰۹|۲۰۲۶/۱/۱۵،‏ ۱۴:۰۵|۱۵ ژانویهٔ ۲۰۲۶، ساعت ۱۴:۰۵:۰۹ (CET)|پنجشنبه ۱۵ ژانویهٔ ۲۰۲۶، ساعت ۱۴:۰۵:۰۹ (وقت عادی مرکز اروپا)|۲۰۲۶/۷/۴،‏ ۸:۰۵:۰۹ (وقت تابستانی مرکز اروپا)|۴ ژوئیهٔ ۲۰۲۶،‏ ۸:۰۵:۰۹\n۱۵ ژانویه ۲۰۲۶|۲۰۲۶/۱/۱۵|۱۵ ژانویهٔ ۲۰۲۶|پنجشنبه ۱۵ ژانویهٔ ۲۰۲۶\n۱۴:۰۵:۰۹|۸:۰۵|۸:۰۵:۰۹ (CEST)|۸:۰۵:۰۹ (وقت تابستانی مرکز اروپا)\nم. م. ۲۰۲۶|۱ ژانویه ژانویهٔ|۱ ژانویه ژانویه|پنجشنبه پنجشنبه|۱۵ ۰۲ ۱۴ بعدازظهر|۱۵ ۳ ۳ ۳ ۲۰۲۶ ۴|CET وقت عادی مرکز اروپا +0100\nم. م. ۲۰۲۶|۷ ژوئیه ژوئیهٔ|۷ ژوئیه ژوئیه|شنبه شنبه|۴ ۰۸ ۰۸ قبل‌ازظهر|۱۸۵ ۲۷ ۱ ۱ ۲۰۲۶ ۶|CEST وقت تابستانی مرکز اروپا +0200\nم. م. ۰۰۰۱|۱ ژانویه ژانویهٔ|۱ ژانویه ژانویه|یکشنبه یکشنبه|۲ ۰۱ ۰۱ قبل‌ازظهر|۲ ۲ ۲ ۱ ۱ ۷|CET وقت عادی مرکز اروپا +0100\nژانویه ژانویه|۳ ژانویهٔ|۳ ژانویه|شنبه شنبه;فوریه فوریه|۳ فوریهٔ|۳ فوریه|سه‌شنبه سه‌شنبه;مارس مارس|۳ مارس|۳ مارس|سه‌شنبه سه‌شنبه;آوریل آوریل|۳ آوریل|۳ آوریل|جمعه جمعه;مه مه|۳ مهٔ|۳ مه|یکشنبه یکشنبه;ژوئن ژوئن|۳ ژوئن|۳ ژوئن|چهارشنبه چهارشنبه;ژوئیه ژوئیه|۳ ژوئیهٔ|۳ ژوئیه|جمعه جمعه;اوت اوت|۳ اوت|۳ اوت|دوشنبه دوشنبه;سپتامبر سپتامبر|۳ سپتامبر|۳ سپتامبر|پنجشنبه پنجشنبه;اکتبر اکتبر|۳ اکتبر|۳ اکتبر|شنبه شنبه;نوامبر نوامبر|۳ نوامبر|۳ نوامبر|سه‌شنبه سه‌شنبه;دسامبر دسامبر|۳ دسامبر|۳ دسامبر|پنجشنبه پنجشنبه;\n2026-01-15T13:05:00Z 2026-07-04T06:05:00Z 2026-06-30 2026-01-15T13:05:09Z\n"
+ },
+ "dates-fi": {
+  "output": "15.1.2026 14.05.09|4.7.2026 8.05.09|15.1.2026 14.05|15. tammikuuta 2026 14.05.09 CET|torstaina 15. tammikuuta 2026 14.05.09 Keski-Euroopan normaaliaika|4.7.2026 8.05.09 Keski-Euroopan kesäaika|4. heinäkuuta 2026 8.05.09\n15.1.2026|15.1.2026|15. tammikuuta 2026|torstaina 15. tammikuuta 2026\n14.05.09|8.05|8.05.09 CEST|8.05.09 Keski-Euroopan kesäaika\njKr. jKr. 2026|1 tammik. tammikuuta|1 tammi tammikuu|to torstaina|15 02 14 ip.|15 3 3 3 2026 4|CET Keski-Euroopan normaaliaika +0100\njKr. jKr. 2026|7 heinäk. heinäkuuta|7 heinä heinäkuu|la lauantaina|4 08 08 ap.|185 27 1 1 2026 6|CEST Keski-Euroopan kesäaika +0200\njKr. jKr. 0001|1 tammik. tammikuuta|1 tammi tammikuu|su sunnuntaina|2 01 01 ap.|2 2 2 1 1 7|CET Keski-Euroopan normaaliaika +0100\ntammikuu tammi|3 tammikuuta|3 tammik.|lauantaina la;helmikuu helmi|3 helmikuuta|3 helmik.|tiistaina ti;maaliskuu maalis|3 maaliskuuta|3 maalisk.|tiistaina ti;huhtikuu huhti|3 huhtikuuta|3 huhtik.|perjantaina pe;toukokuu touko|3 toukokuuta|3 toukok.|sunnuntaina su;kesäkuu kesä|3 kesäkuuta|3 kesäk.|keskiviikkona ke;heinäkuu heinä|3 heinäkuuta|3 heinäk.|perjantaina pe;elokuu elo|3 elokuuta|3 elok.|maanantaina ma;syyskuu syys|3 syyskuuta|3 syysk.|torstaina to;lokakuu loka|3 lokakuuta|3 lokak.|lauantaina la;marraskuu marras|3 marraskuuta|3 marrask.|tiistaina ti;joulukuu joulu|3 joulukuuta|3 jouluk.|torstaina to;\n2026-01-15T13:05:00Z 2026-07-04T06:05:00Z 2026-06-30 2026-01-15T13:05:09Z\n"
+ },
+ "dates-fr": {
+  "output": "15 janv. 2026, 14:05:09|4 juil. 2026, 08:05:09|15/01/2026 14:05|15 janvier 2026, 14:05:09 CET|jeudi 15 janvier 2026, 14:05:09 heure normale d’Europe centrale|04/07/2026 08:05:09 heure d’été d’Europe centrale|4 juillet 2026, 08:05:09\n15 janv. 2026|15/01/2026|15 janvier 2026|jeudi 15 janvier 2026\n14:05:09|08:05|08:05:09 CEST|08:05:09 heure d’été d’Europe centrale\nap. J.-C. ap. J.-C. 2026|1 janv. janvier|1 janv. janvier|jeu. jeudi|15 02 14 PM|15 3 3 3 2026 4|CET heure normale d’Europe centrale +0100\nap. J.-C. ap. J.-C. 2026|7 juil. juillet|7 juil. juillet|sam. samedi|4 08 08 AM|185 27 1 1 2026 6|CEST heure d’été d’Europe centrale +0200\nap. J.-C. ap. J.-C. 0001|1 janv. janvier|1 janv. janvier|dim. dimanche|2 01 01 AM|2 2 2 1 1 7|CET heure normale d’Europe centrale +0100\njanvier janv.|3 janvier|3 janv.|samedi sam.;février févr.|3 février|3 févr.|mardi mar.;mars mars|3 mars|3 mars|mardi mar.;avril avr.|3 avril|3 avr.|vendredi ven.;mai mai|3 mai|3 mai|dimanche dim.;juin juin|3 juin|3 juin|mercredi mer.;juillet juil.|3 juillet|3 juil.|vendredi ven.;août août|3 août|3 août|lundi lun.;septembre sept.|3 septembre|3 sept.|jeudi jeu.;octobre oct.|3 octobre|3 oct.|samedi sam.;novembre nov.|3 novembre|3 nov.|mardi mar.;décembre déc.|3 décembre|3 déc.|jeudi jeu.;\n2026-01-15T13:05:00Z 2026-07-04T06:05:00Z 2026-06-30 2026-01-15T13:05:09Z\n"
+ },
+ "dates-fr_FR": {
+  "output": "15 janv. 2026, 14:05:09|4 juil. 2026, 08:05:09|15/01/2026 14:05|15 janvier 2026, 14:05:09 CET|jeudi 15 janvier 2026, 14:05:09 heure normale d’Europe centrale|04/07/2026 08:05:09 heure d’été d’Europe centrale|4 juillet 2026, 08:05:09\n15 janv. 2026|15/01/2026|15 janvier 2026|jeudi 15 janvier 2026\n14:05:09|08:05|08:05:09 CEST|08:05:09 heure d’été d’Europe centrale\nap. J.-C. ap. J.-C. 2026|1 janv. janvier|1 janv. janvier|jeu. jeudi|15 02 14 PM|15 3 3 3 2026 4|CET heure normale d’Europe centrale +0100\nap. J.-C. ap. J.-C. 2026|7 juil. juillet|7 juil. juillet|sam. samedi|4 08 08 AM|185 27 1 1 2026 6|CEST heure d’été d’Europe centrale +0200\nap. J.-C. ap. J.-C. 0001|1 janv. janvier|1 janv. janvier|dim. dimanche|2 01 01 AM|2 53 0 1 0 7|CET heure normale d’Europe centrale +0100\njanvier janv.|3 janvier|3 janv.|samedi sam.;février févr.|3 février|3 févr.|mardi mar.;mars mars|3 mars|3 mars|mardi mar.;avril avr.|3 avril|3 avr.|vendredi ven.;mai mai|3 mai|3 mai|dimanche dim.;juin juin|3 juin|3 juin|mercredi mer.;juillet juil.|3 juillet|3 juil.|vendredi ven.;août août|3 août|3 août|lundi lun.;septembre sept.|3 septembre|3 sept.|jeudi jeu.;octobre oct.|3 octobre|3 oct.|samedi sam.;novembre nov.|3 novembre|3 nov.|mardi mar.;décembre déc.|3 décembre|3 déc.|jeudi jeu.;\n2026-01-15T13:05:00Z 2026-07-04T06:05:00Z 2026-06-30 2026-01-15T13:05:09Z\n"
+ },
+ "dates-hr": {
+  "output": "15. sij 2026. 14:05:09|4. srp 2026. 08:05:09|15. 01. 2026. 14:05|15. siječnja 2026. 14:05:09 CET|četvrtak, 15. siječnja 2026. 14:05:09 (srednjoeuropsko standardno vrijeme)|04. 07. 2026. 08:05:09 (srednjoeuropsko ljetno vrijeme)|4. srpnja 2026. 08:05:09\n15. sij 2026.|15. 01. 2026.|15. siječnja 2026.|četvrtak, 15. siječnja 2026.\n14:05:09|08:05|08:05:09 CEST|08:05:09 (srednjoeuropsko ljetno vrijeme)\npo. Kr. po. Kr. 2026|1 sij siječnja|1 sij siječanj|čet četvrtak|15 02 14 PM|15 3 3 3 2026 4|CET srednjoeuropsko standardno vrijeme +0100\npo. Kr. po. Kr. 2026|7 srp srpnja|7 srp srpanj|sub subota|4 08 08 AM|185 27 1 1 2026 6|CEST srednjoeuropsko ljetno vrijeme +0200\npo. Kr. po. Kr. 0001|1 sij siječnja|1 sij siječanj|ned nedjelja|2 01 01 AM|2 2 2 1 1 7|CET srednjoeuropsko standardno vrijeme +0100\nsiječanj sij|3 siječnja|3 sij|subota sub;veljača velj|3 veljače|3 velj|utorak uto;ožujak ožu|3 ožujka|3 ožu|utorak uto;travanj tra|3 travnja|3 tra|petak pet;svibanj svi|3 svibnja|3 svi|nedjelja ned;lipanj lip|3 lipnja|3 lip|srijeda sri;srpanj srp|3 srpnja|3 srp|petak pet;kolovoz kol|3 kolovoza|3 kol|ponedjeljak pon;rujan ruj|3 rujna|3 ruj|četvrtak čet;listopad lis|3 listopada|3 lis|subota sub;studeni stu|3 studenoga|3 stu|utorak uto;prosinac pro|3 prosinca|3 pro|četvrtak čet;\n2026-01-15T13:05:00Z 2026-07-04T06:05:00Z 2026-06-30 2026-01-15T13:05:09Z\n"
+ },
+ "dates-hu": {
+  "output": "2026. jan. 15. 14:05:09|2026. júl. 4. 8:05:09|2026. 01. 15. 14:05|2026. január 15. 14:05:09 CET|2026. január 15., csütörtök 14:05:09 közép-európai téli idő|2026. 07. 04. 8:05:09 közép-európai nyári idő|2026. július 4. 8:05:09\n2026. jan. 15.|2026. 01. 15.|2026. január 15.|2026. január 15., csütörtök\n14:05:09|8:05|8:05:09 CEST|8:05:09 közép-európai nyári idő\ni. sz. i. sz. 2026|1 jan. január|1 jan. január|Cs csütörtök|15 02 14 du.|15 3 3 3 2026 4|CET közép-európai téli idő +0100\ni. sz. i. sz. 2026|7 júl. július|7 júl. július|Szo szombat|4 08 08 de.|185 27 1 1 2026 6|CEST közép-európai nyári idő +0200\ni. sz. i. sz. 0001|1 jan. január|1 jan. január|V vasárnap|2 01 01 de.|2 2 2 1 1 7|CET közép-európai téli idő +0100\njanuár jan.|3 január|3 jan.|szombat Szo;február febr.|3 február|3 febr.|kedd K;március márc.|3 március|3 márc.|kedd K;április ápr.|3 április|3 ápr.|péntek P;május máj.|3 május|3 máj.|vasárnap V;június jún.|3 június|3 jún.|szerda Sze;július júl.|3 július|3 júl.|péntek P;augusztus aug.|3 augusztus|3 aug.|hétfő H;szeptember szept.|3 szeptember|3 szept.|csütörtök Cs;október okt.|3 október|3 okt.|szombat Szo;november nov.|3 november|3 nov.|kedd K;december dec.|3 december|3 dec.|csütörtök Cs;\n2026-01-15T13:05:00Z 2026-07-04T06:05:00Z 2026-06-30 2026-01-15T13:05:09Z\n"
+ },
+ "dates-hu_HU": {
+  "output": "2026. jan. 15. 14:05:09|2026. júl. 4. 8:05:09|2026. 01. 15. 14:05|2026. január 15. 14:05:09 CET|2026. január 15., csütörtök 14:05:09 közép-európai téli idő|2026. 07. 04. 8:05:09 közép-európai nyári idő|2026. július 4. 8:05:09\n2026. jan. 15.|2026. 01. 15.|2026. január 15.|2026. január 15., csütörtök\n14:05:09|8:05|8:05:09 CEST|8:05:09 közép-európai nyári idő\ni. sz. i. sz. 2026|1 jan. január|1 jan. január|Cs csütörtök|15 02 14 du.|15 3 3 3 2026 4|CET közép-európai téli idő +0100\ni. sz. i. sz. 2026|7 júl. július|7 júl. július|Szo szombat|4 08 08 de.|185 27 1 1 2026 6|CEST közép-európai nyári idő +0200\ni. sz. i. sz. 0001|1 jan. január|1 jan. január|V vasárnap|2 01 01 de.|2 53 0 1 0 7|CET közép-európai téli idő +0100\njanuár jan.|3 január|3 jan.|szombat Szo;február febr.|3 február|3 febr.|kedd K;március márc.|3 március|3 márc.|kedd K;április ápr.|3 április|3 ápr.|péntek P;május máj.|3 május|3 máj.|vasárnap V;június jún.|3 június|3 jún.|szerda Sze;július júl.|3 július|3 júl.|péntek P;augusztus aug.|3 augusztus|3 aug.|hétfő H;szeptember szept.|3 szeptember|3 szept.|csütörtök Cs;október okt.|3 október|3 okt.|szombat Szo;november nov.|3 november|3 nov.|kedd K;december dec.|3 december|3 dec.|csütörtök Cs;\n2026-01-15T13:05:00Z 2026-07-04T06:05:00Z 2026-06-30 2026-01-15T13:05:09Z\n"
+ },
+ "dates-it": {
+  "output": "15 gen 2026, 14:05:09|4 lug 2026, 08:05:09|15/01/26, 14:05|15 gennaio 2026 14:05:09 CET|giovedì 15 gennaio 2026 14:05:09 Ora standard dell’Europa centrale|04/07/26, 08:05:09 Ora legale dell’Europa centrale|4 luglio 2026, 08:05:09\n15 gen 2026|15/01/26|15 gennaio 2026|giovedì 15 gennaio 2026\n14:05:09|08:05|08:05:09 CEST|08:05:09 Ora legale dell’Europa centrale\nd.C. d.C. 2026|1 gen gennaio|1 gen gennaio|gio giovedì|15 02 14 PM|15 3 3 3 2026 4|CET Ora standard dell’Europa centrale +0100\nd.C. d.C. 2026|7 lug luglio|7 lug luglio|sab sabato|4 08 08 AM|185 27 1 1 2026 6|CEST Ora legale dell’Europa centrale +0200\nd.C. d.C. 0001|1 gen gennaio|1 gen gennaio|dom domenica|2 01 01 AM|2 2 2 1 1 7|CET Ora standard dell’Europa centrale +0100\ngennaio gen|3 gennaio|3 gen|sabato sab;febbraio feb|3 febbraio|3 feb|martedì mar;marzo mar|3 marzo|3 mar|martedì mar;aprile apr|3 aprile|3 apr|venerdì ven;maggio mag|3 maggio|3 mag|domenica dom;giugno giu|3 giugno|3 giu|mercoledì mer;luglio lug|3 luglio|3 lug|venerdì ven;agosto ago|3 agosto|3 ago|lunedì lun;settembre set|3 settembre|3 set|giovedì gio;ottobre ott|3 ottobre|3 ott|sabato sab;novembre nov|3 novembre|3 nov|martedì mar;dicembre dic|3 dicembre|3 dic|giovedì gio;\n2026-01-15T13:05:00Z 2026-07-04T06:05:00Z 2026-06-30 2026-01-15T13:05:09Z\n"
+ },
+ "dates-ja": {
+  "output": "2026/01/15 14:05:09|2026/07/04 8:05:09|2026/01/15 14:05|2026年1月15日 14:05:09 CET|2026年1月15日木曜日 14時05分09秒 中央ヨーロッパ標準時|2026/07/04 8時05分09秒 中央ヨーロッパ夏時間|2026年7月4日 8:05:09\n2026/01/15|2026/01/15|2026年1月15日|2026年1月15日木曜日\n14:05:09|8:05|8:05:09 CEST|8時05分09秒 中央ヨーロッパ夏時間\n西暦 西暦 2026|1 1月 1月|1 1月 1月|木 木曜日|15 02 14 午後|15 3 3 3 2026 4|CET 中央ヨーロッパ標準時 +0100\n西暦 西暦 2026|7 7月 7月|7 7月 7月|土 土曜日|4 08 08 午前|185 27 1 1 2026 6|CEST 中央ヨーロッパ夏時間 +0200\n西暦 西暦 0001|1 1月 1月|1 1月 1月|日 日曜日|2 01 01 午前|2 2 2 1 1 7|CET 中央ヨーロッパ標準時 +0100\n1月 1月|3 1月|3 1月|土曜日 土;2月 2月|3 2月|3 2月|火曜日 火;3月 3月|3 3月|3 3月|火曜日 火;4月 4月|3 4月|3 4月|金曜日 金;5月 5月|3 5月|3 5月|日曜日 日;6月 6月|3 6月|3 6月|水曜日 水;7月 7月|3 7月|3 7月|金曜日 金;8月 8月|3 8月|3 8月|月曜日 月;9月 9月|3 9月|3 9月|木曜日 木;10月 10月|3 10月|3 10月|土曜日 土;11月 11月|3 11月|3 11月|火曜日 火;12月 12月|3 12月|3 12月|木曜日 木;\n2026-01-15T13:05:00Z 2026-07-04T06:05:00Z 2026-06-30 2026-01-15T13:05:09Z\n"
+ },
+ "dates-ka": {
+  "output": "15 იან. 2026, 14:05:09|4 ივლ. 2026, 08:05:09|15.01.26, 14:05|15 იანვარი, 2026, 14:05:09 CET|ხუთშაბათი, 15 იანვარი, 2026, 14:05:09 ცენტრალური ევროპის სტანდარტული დრო|04.07.26, 08:05:09 ცენტრალური ევროპის ზაფხულის დრო|4 ივლისი, 2026, 08:05:09\n15 იან. 2026|15.01.26|15 იანვარი, 2026|ხუთშაბათი, 15 იანვარი, 2026\n14:05:09|08:05|08:05:09 CEST|08:05:09 ცენტრალური ევროპის ზაფხულის დრო\nახ. წ. ახ. წ. 2026|1 იან იანვარი|1 იან იანვარი|ხუთ ხუთშაბათი|15 02 14 PM|15 3 3 3 2026 4|CET ცენტრალური ევროპის სტანდარტული დრო +0100\nახ. წ. ახ. წ. 2026|7 ივლ ივლისი|7 ივლ ივლისი|შაბ შაბათი|4 08 08 AM|185 27 1 1 2026 6|CEST ცენტრალური ევროპის ზაფხულის დრო +0200\nახ. წ. ახ. წ. 0001|1 იან იანვარი|1 იან იანვარი|კვი კვირა|2 01 01 AM|2 2 2 1 1 7|CET ცენტრალური ევროპის სტანდარტული დრო +0100\nიანვარი იან|3 იანვარი|3 იან|შაბათი შაბ;თებერვალი თებ|3 თებერვალი|3 თებ|სამშაბათი სამ;მარტი მარ|3 მარტი|3 მარ|სამშაბათი სამ;აპრილი აპრ|3 აპრილი|3 აპრ|პარასკევი პარ;მაისი მაი|3 მაისი|3 მაი|კვირა კვი;ივნისი ივნ|3 ივნისი|3 ივნ|ოთხშაბათი ოთხ;ივლისი ივლ|3 ივლისი|3 ივლ|პარასკევი პარ;აგვისტო აგვ|3 აგვისტო|3 აგვ|ორშაბათი ორშ;სექტემბერი სექ|3 სექტემბერი|3 სექ|ხუთშაბათი ხუთ;ოქტომბერი ოქტ|3 ოქტომბერი|3 ოქტ|შაბათი შაბ;ნოემბერი ნოე|3 ნოემბერი|3 ნოე|სამშაბათი სამ;დეკემბერი დეკ|3 დეკემბერი|3 დეკ|ხუთშაბათი ხუთ;\n2026-01-15T13:05:00Z 2026-07-04T06:05:00Z 2026-06-30 2026-01-15T13:05:09Z\n"
+ },
+ "dates-kk": {
+  "output": "2026 ж. 15 қаң., 14:05:09|2026 ж. 04 шіл., 08:05:09|15.01.26, 14:05|2026 ж. 15 қаңтар, 14:05:09 CET|2026 ж. 15 қаңтар, бейсенбі, 14:05:09 Орталық Еуропа стандартты уақыты|04.07.26, 08:05:09 Орталық Еуропа жазғы уақыты|2026 ж. 4 шілде, 08:05:09\n2026 ж. 15 қаң.|15.01.26|2026 ж. 15 қаңтар|2026 ж. 15 қаңтар, бейсенбі\n14:05:09|08:05|08:05:09 CEST|08:05:09 Орталық Еуропа жазғы уақыты\nб.з. б.з. 2026|1 қаң. қаңтар|1 қаң. Қаңтар|бс бейсенбі|15 02 14 PM|15 3 3 3 2026 4|CET Орталық Еуропа стандартты уақыты +0100\nб.з. б.з. 2026|7 шіл. шілде|7 шіл. Шілде|сб сенбі|4 08 08 AM|185 27 1 1 2026 6|CEST Орталық Еуропа жазғы уақыты +0200\nб.з. б.з. 0001|1 қаң. қаңтар|1 қаң. Қаңтар|жс жексенбі|2 01 01 AM|2 2 2 1 1 7|CET Орталық Еуропа стандартты уақыты +0100\nҚаңтар қаң.|3 қаңтар|3 қаң.|сенбі сб;Ақпан ақп.|3 ақпан|3 ақп.|сейсенбі сс;Наурыз нау.|3 наурыз|3 нау.|сейсенбі сс;Сәуір сәу.|3 сәуір|3 сәу.|жұма жм;Мамыр мам.|3 мамыр|3 мам.|жексенбі жс;Маусым мау.|3 маусым|3 мау.|сәрсенбі ср;Шілде шіл.|3 шілде|3 шіл.|жұма жм;Тамыз там.|3 тамыз|3 там.|дүйсенбі дс;Қыркүйек қыр.|3 қыркүйек|3 қыр.|бейсенбі бс;Қазан қаз.|3 қазан|3 қаз.|сенбі сб;Қараша қар.|3 қараша|3 қар.|сейсенбі сс;Желтоқсан жел.|3 желтоқсан|3 жел.|бейсенбі бс;\n2026-01-15T13:05:00Z 2026-07-04T06:05:00Z 2026-06-30 2026-01-15T13:05:09Z\n"
+ },
+ "dates-ko": {
+  "output": "2026. 1. 15. 오후 2:05:09|2026. 7. 4. 오전 8:05:09|26. 1. 15. 오후 2:05|2026년 1월 15일 오후 2시 5분 9초 CET|2026년 1월 15일 목요일 오후 2시 5분 9초 중부유럽 표준시|26. 7. 4. 오전 8시 5분 9초 중부유럽 하계 표준시|2026년 7월 4일 오전 8:05:09\n2026. 1. 15.|26. 1. 15.|2026년 1월 15일|2026년 1월 15일 목요일\n오후 2:05:09|오전 8:05|오전 8시 5분 9초 CEST|오전 8시 5분 9초 중부유럽 하계 표준시\nAD AD 2026|1 1월 1월|1 1월 1월|목 목요일|15 02 14 오후|15 3 3 3 2026 4|CET 중부유럽 표준시 +0100\nAD AD 2026|7 7월 7월|7 7월 7월|토 토요일|4 08 08 오전|185 27 1 1 2026 6|CEST 중부유럽 하계 표준시 +0200\nAD AD 0001|1 1월 1월|1 1월 1월|일 일요일|2 01 01 오전|2 2 2 1 1 7|CET 중부유럽 표준시 +0100\n1월 1월|3 1월|3 1월|토요일 토;2월 2월|3 2월|3 2월|화요일 화;3월 3월|3 3월|3 3월|화요일 화;4월 4월|3 4월|3 4월|금요일 금;5월 5월|3 5월|3 5월|일요일 일;6월 6월|3 6월|3 6월|수요일 수;7월 7월|3 7월|3 7월|금요일 금;8월 8월|3 8월|3 8월|월요일 월;9월 9월|3 9월|3 9월|목요일 목;10월 10월|3 10월|3 10월|토요일 토;11월 11월|3 11월|3 11월|화요일 화;12월 12월|3 12월|3 12월|목요일 목;\n2026-01-15T13:05:00Z 2026-07-04T06:05:00Z 2026-06-30 2026-01-15T13:05:09Z\n"
+ },
+ "dates-ky": {
+  "output": "2026-ж., 15-янв. 14:05:09|2026-ж., 4-июл. 08:05:09|15/1/26 14:05|2026-ж., 15-январь 14:05:09 CET|2026-ж., 15-январь, бейшемби 14:05:09 Борбордук Европа кышкы убакыты|4/7/26 08:05:09 Борбордук Европа жайкы убактысы|2026-ж., 4-июль 08:05:09\n2026-ж., 15-янв.|15/1/26|2026-ж., 15-январь|2026-ж., 15-январь, бейшемби\n14:05:09|08:05|08:05:09 CEST|08:05:09 Борбордук Европа жайкы убактысы\nб.з. б.з. 2026|1 янв. январь|1 Янв Январь|бейш. бейшемби|15 02 14 түштөн кийинки|15 3 3 3 2026 4|CET Борбордук Европа кышкы убакыты +0100\nб.з. б.з. 2026|7 июл. июль|7 Июл Июль|ишм. ишемби|4 08 08 таңкы|185 27 1 1 2026 6|CEST Борбордук Европа жайкы убактысы +0200\nб.з. б.з. 0001|1 янв. январь|1 Янв Январь|жек. жекшемби|2 01 01 таңкы|2 2 2 1 1 7|CET Борбордук Европа кышкы убакыты +0100\nЯнварь Янв|3 январь|3 янв.|ишемби ишм.;Февраль Фев|3 февраль|3 фев.|шейшемби шейш.;Март Мар|3 март|3 мар.|шейшемби шейш.;Апрель Апр|3 апрель|3 апр.|жума жума;Май Май|3 май|3 май|жекшемби жек.;Июнь Июн|3 июнь|3 июн.|шаршемби шарш.;Июль Июл|3 июль|3 июл.|жума жума;Август Авг|3 август|3 авг.|дүйшөмбү дүй.;Сентябрь Сен|3 сентябрь|3 сен.|бейшемби бейш.;Октябрь Окт|3 октябрь|3 окт.|ишемби ишм.;Ноябрь Ноя|3 ноябрь|3 ноя.|шейшемби шейш.;Декабрь Дек|3 декабрь|3 дек.|бейшемби бейш.;\n2026-01-15T13:05:00Z 2026-07-04T06:05:00Z 2026-06-30 2026-01-15T13:05:09Z\n"
+ },
+ "dates-lt": {
+  "output": "2026-01-15 14:05:09|2026-07-04 08:05:09|2026-01-15 14:05|2026 m. sausio 15 d. 14:05:09 CET|2026 m. sausio 15 d., ketvirtadienis 14:05:09 Vidurio Europos žiemos laikas|2026-07-04 08:05:09 Vidurio Europos vasaros laikas|2026 m. liepos 4 d. 08:05:09\n2026-01-15|2026-01-15|2026 m. sausio 15 d.|2026 m. sausio 15 d., ketvirtadienis\n14:05:09|08:05|08:05:09 CEST|08:05:09 Vidurio Europos vasaros laikas\npo Kr. po Kr. 2026|1 saus. sausio|1 saus. sausis|kt ketvirtadienis|15 02 14 popiet|15 3 3 3 2026 4|CET Vidurio Europos žiemos laikas +0100\npo Kr. po Kr. 2026|7 liep. liepos|7 liep. liepa|št šeštadienis|4 08 08 priešpiet|185 27 1 1 2026 6|CEST Vidurio Europos vasaros laikas +0200\npo Kr. po Kr. 0001|1 saus. sausio|1 saus. sausis|sk sekmadienis|2 01 01 priešpiet|2 2 2 1 1 7|CET Vidurio Europos žiemos laikas +0100\nsausis saus.|3 sausio|3 saus.|šeštadienis št;vasaris vas.|3 vasario|3 vas.|antradienis an;kovas kov.|3 kovo|3 kov.|antradienis an;balandis bal.|3 balandžio|3 bal.|penktadienis pn;gegužė geg.|3 gegužės|3 geg.|sekmadienis sk;birželis birž.|3 birželio|3 birž.|trečiadienis tr;liepa liep.|3 liepos|3 liep.|penktadienis pn;rugpjūtis rugp.|3 rugpjūčio|3 rugp.|pirmadienis pr;rugsėjis rugs.|3 rugsėjo|3 rugs.|ketvirtadienis kt;spalis spal.|3 spalio|3 spal.|šeštadienis št;lapkritis lapkr.|3 lapkričio|3 lapkr.|antradienis an;gruodis gruod.|3 gruodžio|3 gruod.|ketvirtadienis kt;\n2026-01-15T13:05:00Z 2026-07-04T06:05:00Z 2026-06-30 2026-01-15T13:05:09Z\n"
+ },
+ "dates-lv": {
+  "output": "2026. gada 15. janv. 14:05:09|2026. gada 4. jūl. 08:05:09|15.01.26 14:05|2026. gada 15. janvāris 14:05:09 CET|ceturtdiena, 2026. gada 15. janvāris 14:05:09 Centrāleiropas ziemas laiks|04.07.26 08:05:09 Centrāleiropas vasaras laiks|2026. gada 4. jūlijs 08:05:09\n2026. gada 15. janv.|15.01.26|2026. gada 15. janvāris|ceturtdiena, 2026. gada 15. janvāris\n14:05:09|08:05|08:05:09 CEST|08:05:09 Centrāleiropas vasaras laiks\nm.ē. m.ē. 2026|1 janv. janvāris|1 janv. janvāris|ceturtd. ceturtdiena|15 02 14 pēcpusdienā|15 3 3 3 2026 4|CET Centrāleiropas ziemas laiks +0100\nm.ē. m.ē. 2026|7 jūl. jūlijs|7 jūl. jūlijs|sestd. sestdiena|4 08 08 priekšpusdienā|185 27 1 1 2026 6|CEST Centrāleiropas vasaras laiks +0200\nm.ē. m.ē. 0001|1 janv. janvāris|1 janv. janvāris|svētd. svētdiena|2 01 01 priekšpusdienā|2 2 2 1 1 7|CET Centrāleiropas ziemas laiks +0100\njanvāris janv.|3 janvāris|3 janv.|sestdiena sestd.;februāris febr.|3 februāris|3 febr.|otrdiena otrd.;marts marts|3 marts|3 marts|otrdiena otrd.;aprīlis apr.|3 aprīlis|3 apr.|piektdiena piektd.;maijs maijs|3 maijs|3 maijs|svētdiena svētd.;jūnijs jūn.|3 jūnijs|3 jūn.|trešdiena trešd.;jūlijs jūl.|3 jūlijs|3 jūl.|piektdiena piektd.;augusts aug.|3 augusts|3 aug.|pirmdiena pirmd.;septembris sept.|3 septembris|3 sept.|ceturtdiena ceturtd.;oktobris okt.|3 oktobris|3 okt.|sestdiena sestd.;novembris nov.|3 novembris|3 nov.|otrdiena otrd.;decembris dec.|3 decembris|3 dec.|ceturtdiena ceturtd.;\n2026-01-15T13:05:00Z 2026-07-04T06:05:00Z 2026-06-30 2026-01-15T13:05:09Z\n"
+ },
+ "dates-nb_NO": {
+  "output": "15. jan. 2026, 14:05:09|4. juli 2026, 08:05:09|15.01.2026, 14:05|15. januar 2026, 14:05:09 CET|torsdag 15. januar 2026, 14:05:09 sentraleuropeisk normaltid|04.07.2026, 08:05:09 sentraleuropeisk sommertid|4. juli 2026, 08:05:09\n15. jan. 2026|15.01.2026|15. januar 2026|torsdag 15. januar 2026\n14:05:09|08:05|08:05:09 CEST|08:05:09 sentraleuropeisk sommertid\ne.Kr. e.Kr. 2026|1 jan. januar|1 jan januar|tor. torsdag|15 02 14 p.m.|15 3 3 3 2026 4|CET sentraleuropeisk normaltid +0100\ne.Kr. e.Kr. 2026|7 juli juli|7 jul juli|lør. lørdag|4 08 08 a.m.|185 27 1 1 2026 6|CEST sentraleuropeisk sommertid +0200\ne.Kr. e.Kr. 0001|1 jan. januar|1 jan januar|søn. søndag|2 01 01 a.m.|2 53 0 1 0 7|CET sentraleuropeisk normaltid +0100\njanuar jan|3 januar|3 jan.|lørdag lør.;februar feb|3 februar|3 feb.|tirsdag tir.;mars mar|3 mars|3 mars|tirsdag tir.;april apr|3 april|3 apr.|fredag fre.;mai mai|3 mai|3 mai|søndag søn.;juni jun|3 juni|3 juni|onsdag ons.;juli jul|3 juli|3 juli|fredag fre.;august aug|3 august|3 aug.|mandag man.;september sep|3 september|3 sep.|torsdag tor.;oktober okt|3 oktober|3 okt.|lørdag lør.;november nov|3 november|3 nov.|tirsdag tir.;desember des|3 desember|3 des.|torsdag tor.;\n2026-01-15T13:05:00Z 2026-07-04T06:05:00Z 2026-06-30 2026-01-15T13:05:09Z\n"
+ },
+ "dates-nl": {
+  "output": "15 jan 2026 14:05:09|4 jul 2026 08:05:09|15-01-2026 14:05|15 januari 2026 14:05:09 CET|donderdag 15 januari 2026 14:05:09 Midden-Europese standaardtijd|04-07-2026 08:05:09 Midden-Europese zomertijd|4 juli 2026 08:05:09\n15 jan 2026|15-01-2026|15 januari 2026|donderdag 15 januari 2026\n14:05:09|08:05|08:05:09 CEST|08:05:09 Midden-Europese zomertijd\nn.Chr. n.Chr. 2026|1 jan januari|1 jan januari|do donderdag|15 02 14 p.m.|15 3 3 3 2026 4|CET Midden-Europese standaardtijd +0100\nn.Chr. n.Chr. 2026|7 jul juli|7 jul juli|za zaterdag|4 08 08 a.m.|185 27 1 1 2026 6|CEST Midden-Europese zomertijd +0200\nn.Chr. n.Chr. 0001|1 jan januari|1 jan januari|zo zondag|2 01 01 a.m.|2 2 2 1 1 7|CET Midden-Europese standaardtijd +0100\njanuari jan|3 januari|3 jan|zaterdag za;februari feb|3 februari|3 feb|dinsdag di;maart mrt|3 maart|3 mrt|dinsdag di;april apr|3 april|3 apr|vrijdag vr;mei mei|3 mei|3 mei|zondag zo;juni jun|3 juni|3 jun|woensdag wo;juli jul|3 juli|3 jul|vrijdag vr;augustus aug|3 augustus|3 aug|maandag ma;september sep|3 september|3 sep|donderdag do;oktober okt|3 oktober|3 okt|zaterdag za;november nov|3 november|3 nov|dinsdag di;december dec|3 december|3 dec|donderdag do;\n2026-01-15T13:05:00Z 2026-07-04T06:05:00Z 2026-06-30 2026-01-15T13:05:09Z\n"
+ },
+ "dates-no": {
+  "output": "15. jan. 2026, 14:05:09|4. juli 2026, 08:05:09|15.01.2026, 14:05|15. januar 2026, 14:05:09 CET|torsdag 15. januar 2026, 14:05:09 sentraleuropeisk normaltid|04.07.2026, 08:05:09 sentraleuropeisk sommertid|4. juli 2026, 08:05:09\n15. jan. 2026|15.01.2026|15. januar 2026|torsdag 15. januar 2026\n14:05:09|08:05|08:05:09 CEST|08:05:09 sentraleuropeisk sommertid\ne.Kr. e.Kr. 2026|1 jan. januar|1 jan januar|tor. torsdag|15 02 14 p.m.|15 3 3 3 2026 4|CET sentraleuropeisk normaltid +0100\ne.Kr. e.Kr. 2026|7 juli juli|7 jul juli|lør. lørdag|4 08 08 a.m.|185 27 1 1 2026 6|CEST sentraleuropeisk sommertid +0200\ne.Kr. e.Kr. 0001|1 jan. januar|1 jan januar|søn. søndag|2 01 01 a.m.|2 2 2 1 1 7|CET sentraleuropeisk normaltid +0100\njanuar jan|3 januar|3 jan.|lørdag lør.;februar feb|3 februar|3 feb.|tirsdag tir.;mars mar|3 mars|3 mars|tirsdag tir.;april apr|3 april|3 apr.|fredag fre.;mai mai|3 mai|3 mai|søndag søn.;juni jun|3 juni|3 juni|onsdag ons.;juli jul|3 juli|3 juli|fredag fre.;august aug|3 august|3 aug.|mandag man.;september sep|3 september|3 sep.|torsdag tor.;oktober okt|3 oktober|3 okt.|lørdag lør.;november nov|3 november|3 nov.|tirsdag tir.;desember des|3 desember|3 des.|torsdag tor.;\n2026-01-15T13:05:00Z 2026-07-04T06:05:00Z 2026-06-30 2026-01-15T13:05:09Z\n"
+ },
+ "dates-numeric-in-ar": {
+  "output": "٢٠٢٠"
+ },
+ "dates-numeric-in-de": {
+  "output": "02.01.2020 13:04"
+ },
+ "dates-numeric-in-he": {
+  "output": "02.01.2020 13:04"
+ },
+ "dates-pl": {
+  "output": "15 sty 2026, 14:05:09|4 lip 2026, 08:05:09|15.01.2026, 14:05|15 stycznia 2026 14:05:09 CET|czwartek, 15 stycznia 2026 14:05:09 czas środkowoeuropejski standardowy|4.07.2026, 08:05:09 czas środkowoeuropejski letni|4 lipca 2026, 08:05:09\n15 sty 2026|15.01.2026|15 stycznia 2026|czwartek, 15 stycznia 2026\n14:05:09|08:05|08:05:09 CEST|08:05:09 czas środkowoeuropejski letni\nn.e. n.e. 2026|1 sty stycznia|1 sty styczeń|czw. czwartek|15 02 14 PM|15 3 3 3 2026 4|CET czas środkowoeuropejski standardowy +0100\nn.e. n.e. 2026|7 lip lipca|7 lip lipiec|sob. sobota|4 08 08 AM|185 27 1 1 2026 6|CEST czas środkowoeuropejski letni +0200\nn.e. n.e. 0001|1 sty stycznia|1 sty styczeń|niedz. niedziela|2 01 01 AM|2 2 2 1 1 7|CET czas środkowoeuropejski standardowy +0100\nstyczeń sty|3 stycznia|3 sty|sobota sob.;luty lut|3 lutego|3 lut|wtorek wt.;marzec mar|3 marca|3 mar|wtorek wt.;kwiecień kwi|3 kwietnia|3 kwi|piątek pt.;maj maj|3 maja|3 maj|niedziela niedz.;czerwiec cze|3 czerwca|3 cze|środa śr.;lipiec lip|3 lipca|3 lip|piątek pt.;sierpień sie|3 sierpnia|3 sie|poniedziałek pon.;wrzesień wrz|3 września|3 wrz|czwartek czw.;październik paź|3 października|3 paź|sobota sob.;listopad lis|3 listopada|3 lis|wtorek wt.;grudzień gru|3 grudnia|3 gru|czwartek czw.;\n2026-01-15T13:05:00Z 2026-07-04T06:05:00Z 2026-06-30 2026-01-15T13:05:09Z\n"
+ },
+ "dates-pt": {
+  "output": "15 de jan. de 2026 14:05:09|4 de jul. de 2026 08:05:09|15/01/2026 14:05|15 de janeiro de 2026 14:05:09 CET|quinta-feira, 15 de janeiro de 2026 14:05:09 Horário Padrão da Europa Central|04/07/2026 08:05:09 Horário de Verão da Europa Central|4 de julho de 2026 08:05:09\n15 de jan. de 2026|15/01/2026|15 de janeiro de 2026|quinta-feira, 15 de janeiro de 2026\n14:05:09|08:05|08:05:09 CEST|08:05:09 Horário de Verão da Europa Central\nd.C. d.C. 2026|1 jan. janeiro|1 jan. janeiro|qui. quinta-feira|15 02 14 PM|15 3 3 3 2026 4|CET Horário Padrão da Europa Central +0100\nd.C. d.C. 2026|7 jul. julho|7 jul. julho|sáb. sábado|4 08 08 AM|185 27 1 1 2026 6|CEST Horário de Verão da Europa Central +0200\nd.C. d.C. 0001|1 jan. janeiro|1 jan. janeiro|dom. domingo|2 01 01 AM|2 2 2 1 1 7|CET Horário Padrão da Europa Central +0100\njaneiro jan.|3 janeiro|3 jan.|sábado sáb.;fevereiro fev.|3 fevereiro|3 fev.|terça-feira ter.;março mar.|3 março|3 mar.|terça-feira ter.;abril abr.|3 abril|3 abr.|sexta-feira sex.;maio mai.|3 maio|3 mai.|domingo dom.;junho jun.|3 junho|3 jun.|quarta-feira qua.;julho jul.|3 julho|3 jul.|sexta-feira sex.;agosto ago.|3 agosto|3 ago.|segunda-feira seg.;setembro set.|3 setembro|3 set.|quinta-feira qui.;outubro out.|3 outubro|3 out.|sábado sáb.;novembro nov.|3 novembro|3 nov.|terça-feira ter.;dezembro dez.|3 dezembro|3 dez.|quinta-feira qui.;\n2026-01-15T13:05:00Z 2026-07-04T06:05:00Z 2026-06-30 2026-01-15T13:05:09Z\n"
+ },
+ "dates-pt-BR": {
+  "output": "2026 Jan 15 14:05:09|2026 Jul 4 08:05:09|2026-01-15 14:05|2026 Jan 15 14:05:09 CET|2026 Jan 15, Thu 14:05:09 Central European Time|2026-07-04 08:05:09 Central European Summer Time|2026 Jul 4 08:05:09\n2026 Jan 15|2026-01-15|2026 Jan 15|2026 Jan 15, Thu\n14:05:09|08:05|08:05:09 CEST|08:05:09 Central European Summer Time\nCE CE 2026|1 Jan Jan|1 Jan Jan|Thu Thu|15 02 14 PM|15 3 3 3 2026 4|CET Central European Time +0100\nCE CE 2026|7 Jul Jul|7 Jul Jul|Sat Sat|4 08 08 AM|185 27 1 1 2026 6|CEST Central European Summer Time +0200\nCE CE 0001|1 Jan Jan|1 Jan Jan|Sun Sun|2 01 01 AM|2 2 2 1 1 7|CET Central European Time +0100\nJan Jan|3 Jan|3 Jan|Sat Sat;Feb Feb|3 Feb|3 Feb|Tue Tue;Mar Mar|3 Mar|3 Mar|Tue Tue;Apr Apr|3 Apr|3 Apr|Fri Fri;May May|3 May|3 May|Sun Sun;Jun Jun|3 Jun|3 Jun|Wed Wed;Jul Jul|3 Jul|3 Jul|Fri Fri;Aug Aug|3 Aug|3 Aug|Mon Mon;Sep Sep|3 Sep|3 Sep|Thu Thu;Oct Oct|3 Oct|3 Oct|Sat Sat;Nov Nov|3 Nov|3 Nov|Tue Tue;Dec Dec|3 Dec|3 Dec|Thu Thu;\n2026-01-15T13:05:00Z 2026-07-04T06:05:00Z 2026-06-30 2026-01-15T13:05:09Z\n"
+ },
+ "dates-pt_BR": {
+  "output": "15 de jan. de 2026 14:05:09|4 de jul. de 2026 08:05:09|15/01/2026 14:05|15 de janeiro de 2026 14:05:09 CET|quinta-feira, 15 de janeiro de 2026 14:05:09 Horário Padrão da Europa Central|04/07/2026 08:05:09 Horário de Verão da Europa Central|4 de julho de 2026 08:05:09\n15 de jan. de 2026|15/01/2026|15 de janeiro de 2026|quinta-feira, 15 de janeiro de 2026\n14:05:09|08:05|08:05:09 CEST|08:05:09 Horário de Verão da Europa Central\nd.C. d.C. 2026|1 jan. janeiro|1 jan. janeiro|qui. quinta-feira|15 02 14 PM|15 3 3 3 2026 4|CET Horário Padrão da Europa Central +0100\nd.C. d.C. 2026|7 jul. julho|7 jul. julho|sáb. sábado|4 08 08 AM|185 27 1 1 2026 6|CEST Horário de Verão da Europa Central +0200\nd.C. d.C. 0001|1 jan. janeiro|1 jan. janeiro|dom. domingo|2 01 01 AM|2 2 2 1 1 7|CET Horário Padrão da Europa Central +0100\njaneiro jan.|3 janeiro|3 jan.|sábado sáb.;fevereiro fev.|3 fevereiro|3 fev.|terça-feira ter.;março mar.|3 março|3 mar.|terça-feira ter.;abril abr.|3 abril|3 abr.|sexta-feira sex.;maio mai.|3 maio|3 mai.|domingo dom.;junho jun.|3 junho|3 jun.|quarta-feira qua.;julho jul.|3 julho|3 jul.|sexta-feira sex.;agosto ago.|3 agosto|3 ago.|segunda-feira seg.;setembro set.|3 setembro|3 set.|quinta-feira qui.;outubro out.|3 outubro|3 out.|sábado sáb.;novembro nov.|3 novembro|3 nov.|terça-feira ter.;dezembro dez.|3 dezembro|3 dez.|quinta-feira qui.;\n2026-01-15T13:05:00Z 2026-07-04T06:05:00Z 2026-06-30 2026-01-15T13:05:09Z\n"
+ },
+ "dates-ro": {
+  "output": "15 ian. 2026, 14:05:09|4 iul. 2026, 08:05:09|15.01.2026, 14:05|15 ianuarie 2026, 14:05:09 CET|joi, 15 ianuarie 2026, 14:05:09 Ora standard a Europei Centrale|04.07.2026, 08:05:09 Ora de vară a Europei Centrale|4 iulie 2026, 08:05:09\n15 ian. 2026|15.01.2026|15 ianuarie 2026|joi, 15 ianuarie 2026\n14:05:09|08:05|08:05:09 CEST|08:05:09 Ora de vară a Europei Centrale\nd.Hr. d.Hr. 2026|1 ian. ianuarie|1 ian. ianuarie|joi joi|15 02 14 p.m.|15 3 3 3 2026 4|CET Ora standard a Europei Centrale +0100\nd.Hr. d.Hr. 2026|7 iul. iulie|7 iul. iulie|sâm. sâmbătă|4 08 08 a.m.|185 27 1 1 2026 6|CEST Ora de vară a Europei Centrale +0200\nd.Hr. d.Hr. 0001|1 ian. ianuarie|1 ian. ianuarie|dum. duminică|2 01 01 a.m.|2 2 2 1 1 7|CET Ora standard a Europei Centrale +0100\nianuarie ian.|3 ianuarie|3 ian.|sâmbătă sâm.;februarie feb.|3 februarie|3 feb.|marți mar.;martie mar.|3 martie|3 mar.|marți mar.;aprilie apr.|3 aprilie|3 apr.|vineri vin.;mai mai|3 mai|3 mai|duminică dum.;iunie iun.|3 iunie|3 iun.|miercuri mie.;iulie iul.|3 iulie|3 iul.|vineri vin.;august aug.|3 august|3 aug.|luni lun.;septembrie sept.|3 septembrie|3 sept.|joi joi;octombrie oct.|3 octombrie|3 oct.|sâmbătă sâm.;noiembrie nov.|3 noiembrie|3 nov.|marți mar.;decembrie dec.|3 decembrie|3 dec.|joi joi;\n2026-01-15T13:05:00Z 2026-07-04T06:05:00Z 2026-06-30 2026-01-15T13:05:09Z\n"
+ },
+ "dates-ru": {
+  "output": "15 янв. 2026 г., 14:05:09|4 июл. 2026 г., 08:05:09|15.01.2026, 14:05|15 января 2026 г., 14:05:09 CET|четверг, 15 января 2026 г., 14:05:09 Центральная Европа, стандартное время|04.07.2026, 08:05:09 Центральная Европа, летнее время|4 июля 2026 г., 08:05:09\n15 янв. 2026 г.|15.01.2026|15 января 2026 г.|четверг, 15 января 2026 г.\n14:05:09|08:05|08:05:09 CEST|08:05:09 Центральная Европа, летнее время\nн. э. н. э. 2026|1 янв. января|1 янв. январь|чт четверг|15 02 14 PM|15 3 3 3 2026 4|CET Центральная Европа, стандартное время +0100\nн. э. н. э. 2026|7 июл. июля|7 июль июль|сб суббота|4 08 08 AM|185 27 1 1 2026 6|CEST Центральная Европа, летнее время +0200\nн. э. н. э. 0001|1 янв. января|1 янв. январь|вс воскресенье|2 01 01 AM|2 2 2 1 1 7|CET Центральная Европа, стандартное время +0100\nянварь янв.|3 января|3 янв.|суббота сб;февраль февр.|3 февраля|3 февр.|вторник вт;март март|3 марта|3 мар.|вторник вт;апрель апр.|3 апреля|3 апр.|пятница пт;май май|3 мая|3 мая|воскресенье вс;июнь июнь|3 июня|3 июн.|среда ср;июль июль|3 июля|3 июл.|пятница пт;август авг.|3 августа|3 авг.|понедельник пн;сентябрь сент.|3 сентября|3 сент.|четверг чт;октябрь окт.|3 октября|3 окт.|суббота сб;ноябрь нояб.|3 ноября|3 нояб.|вторник вт;декабрь дек.|3 декабря|3 дек.|четверг чт;\n2026-01-15T13:05:00Z 2026-07-04T06:05:00Z 2026-06-30 2026-01-15T13:05:09Z\n"
+ },
+ "dates-sk": {
+  "output": "15. 1. 2026, 14:05:09|4. 7. 2026, 8:05:09|15. 1. 2026 14:05|15. januára 2026, 14:05:09 SEČ|štvrtok 15. januára 2026, 14:05:09 stredoeurópsky štandardný čas|4. 7. 2026 8:05:09 stredoeurópsky letný čas|4. júla 2026, 8:05:09\n15. 1. 2026|15. 1. 2026|15. januára 2026|štvrtok 15. januára 2026\n14:05:09|8:05|8:05:09 SELČ|8:05:09 stredoeurópsky letný čas\npo Kr. po Kr. 2026|1 jan januára|1 jan január|št štvrtok|15 02 14 PM|15 3 3 3 2026 4|SEČ stredoeurópsky štandardný čas +0100\npo Kr. po Kr. 2026|7 júl júla|7 júl júl|so sobota|4 08 08 AM|185 27 1 1 2026 6|SELČ stredoeurópsky letný čas +0200\npo Kr. po Kr. 0001|1 jan januára|1 jan január|ne nedeľa|2 01 01 AM|2 2 2 1 1 7|SEČ stredoeurópsky štandardný čas +0100\njanuár jan|3 januára|3 jan|sobota so;február feb|3 februára|3 feb|utorok ut;marec mar|3 marca|3 mar|utorok ut;apríl apr|3 apríla|3 apr|piatok pi;máj máj|3 mája|3 máj|nedeľa ne;jún jún|3 júna|3 jún|streda st;júl júl|3 júla|3 júl|piatok pi;august aug|3 augusta|3 aug|pondelok po;september sep|3 septembra|3 sep|štvrtok št;október okt|3 októbra|3 okt|sobota so;november nov|3 novembra|3 nov|utorok ut;december dec|3 decembra|3 dec|štvrtok št;\n2026-01-15T13:05:00Z 2026-07-04T06:05:00Z 2026-06-30 2026-01-15T13:05:09Z\n"
+ },
+ "dates-sl": {
+  "output": "15. jan. 2026, 14:05:09|4. jul. 2026, 08:05:09|15. 01. 26, 14:05|15. januar 2026 14:05:09 CET|četrtek, 15. januar 2026 14:05:09 Srednjeevropski standardni čas|4. 07. 26, 08:05:09 Srednjeevropski poletni čas|4. julij 2026, 08:05:09\n15. jan. 2026|15. 01. 26|15. januar 2026|četrtek, 15. januar 2026\n14:05:09|08:05|08:05:09 CEST|08:05:09 Srednjeevropski poletni čas\npo Kr. po Kr. 2026|1 jan. januar|1 jan. januar|čet. četrtek|15 02 14 pop.|15 3 3 3 2026 4|CET Srednjeevropski standardni čas +0100\npo Kr. po Kr. 2026|7 jul. julij|7 jul. julij|sob. sobota|4 08 08 dop.|185 27 1 1 2026 6|CEST Srednjeevropski poletni čas +0200\npo Kr. po Kr. 0001|1 jan. januar|1 jan. januar|ned. nedelja|2 01 01 dop.|2 2 2 1 1 7|CET Srednjeevropski standardni čas +0100\njanuar jan.|3 januar|3 jan.|sobota sob.;februar feb.|3 februar|3 feb.|torek tor.;marec mar.|3 marec|3 mar.|torek tor.;april apr.|3 april|3 apr.|petek pet.;maj maj|3 maj|3 maj|nedelja ned.;junij jun.|3 junij|3 jun.|sreda sre.;julij jul.|3 julij|3 jul.|petek pet.;avgust avg.|3 avgust|3 avg.|ponedeljek pon.;september sep.|3 september|3 sep.|četrtek čet.;oktober okt.|3 oktober|3 okt.|sobota sob.;november nov.|3 november|3 nov.|torek tor.;december dec.|3 december|3 dec.|četrtek čet.;\n2026-01-15T13:05:00Z 2026-07-04T06:05:00Z 2026-06-30 2026-01-15T13:05:09Z\n"
+ },
+ "dates-style-in-de": {
+  "output": "02.01.2020"
+ },
+ "dates-style-in-th": {
+  "output": "2 ม.ค. 2020"
+ },
+ "dates-style-in-th-TH": {
+  "output": "2 ม.ค. 2020"
+ },
+ "dates-sv": {
+  "output": "15 jan. 2026 14:05:09|4 juli 2026 08:05:09|2026-01-15 14:05|15 januari 2026 14:05:09 CET|torsdag 15 januari 2026 14:05:09 centraleuropeisk normaltid|2026-07-04 08:05:09 centraleuropeisk sommartid|4 juli 2026 08:05:09\n15 jan. 2026|2026-01-15|15 januari 2026|torsdag 15 januari 2026\n14:05:09|08:05|08:05:09 CEST|08:05:09 centraleuropeisk sommartid\ne.Kr. e.Kr. 2026|1 jan. januari|1 jan. januari|tors torsdag|15 02 14 em|15 3 3 3 2026 4|CET centraleuropeisk normaltid +0100\ne.Kr. e.Kr. 2026|7 juli juli|7 juli juli|lör lördag|4 08 08 fm|185 27 1 1 2026 6|CEST centraleuropeisk sommartid +0200\ne.Kr. e.Kr. 0001|1 jan. januari|1 jan. januari|sön söndag|2 01 01 fm|2 2 2 1 1 7|CET centraleuropeisk normaltid +0100\njanuari jan.|3 januari|3 jan.|lördag lör;februari feb.|3 februari|3 feb.|tisdag tis;mars mars|3 mars|3 mars|tisdag tis;april apr.|3 april|3 apr.|fredag fre;maj maj|3 maj|3 maj|söndag sön;juni juni|3 juni|3 juni|onsdag ons;juli juli|3 juli|3 juli|fredag fre;augusti aug.|3 augusti|3 aug.|måndag mån;september sep.|3 september|3 sep.|torsdag tors;oktober okt.|3 oktober|3 okt.|lördag lör;november nov.|3 november|3 nov.|tisdag tis;december dec.|3 december|3 dec.|torsdag tors;\n2026-01-15T13:05:00Z 2026-07-04T06:05:00Z 2026-06-30 2026-01-15T13:05:09Z\n"
+ },
+ "dates-text-in-de": {
+  "output": "2 Januar 2020"
+ },
+ "dates-text-in-fr": {
+  "output": "jeudi 2 janvier 2020"
+ },
+ "dates-text-in-he": {
+  "output": "2 ינואר 2020"
+ },
+ "dates-th": {
+  "output": "15 ม.ค. 2026 14:05:09|4 ก.ค. 2026 08:05:09|15/1/26 14:05|15 มกราคม ค.ศ. 2026 14 นาฬิกา 05 นาที 09 วินาที CET|วันพฤหัสบดีที่ 15 มกราคม ค.ศ. 2026 14 นาฬิกา 05 นาที 09 วินาที เวลามาตรฐานยุโรปกลาง|4/7/26 8 นาฬิกา 05 นาที 09 วินาที เวลาฤดูร้อนยุโรปกลาง|4 กรกฎาคม ค.ศ. 2026 08:05:09\n15 ม.ค. 2026|15/1/26|15 มกราคม ค.ศ. 2026|วันพฤหัสบดีที่ 15 มกราคม ค.ศ. 2026\n14:05:09|08:05|8 นาฬิกา 05 นาที 09 วินาที CEST|8 นาฬิกา 05 นาที 09 วินาที เวลาฤดูร้อนยุโรปกลาง\nค.ศ. ค.ศ. 2026|1 ม.ค. มกราคม|1 ม.ค. มกราคม|พฤ. วันพฤหัสบดี|15 02 14 หลังเที่ยง|15 3 3 3 2026 4|CET เวลามาตรฐานยุโรปกลาง +0100\nค.ศ. ค.ศ. 2026|7 ก.ค. กรกฎาคม|7 ก.ค. กรกฎาคม|ส. วันเสาร์|4 08 08 ก่อนเที่ยง|185 27 1 1 2026 6|CEST เวลาฤดูร้อนยุโรปกลาง +0200\nค.ศ. ค.ศ. 0001|1 ม.ค. มกราคม|1 ม.ค. มกราคม|อา. วันอาทิตย์|2 01 01 ก่อนเที่ยง|2 2 2 1 1 7|CET เวลามาตรฐานยุโรปกลาง +0100\nมกราคม ม.ค.|3 มกราคม|3 ม.ค.|วันเสาร์ ส.;กุมภาพันธ์ ก.พ.|3 กุมภาพันธ์|3 ก.พ.|วันอังคาร อ.;มีนาคม มี.ค.|3 มีนาคม|3 มี.ค.|วันอังคาร อ.;เมษายน เม.ย.|3 เมษายน|3 เม.ย.|วันศุกร์ ศ.;พฤษภาคม พ.ค.|3 พฤษภาคม|3 พ.ค.|วันอาทิตย์ อา.;มิถุนายน มิ.ย.|3 มิถุนายน|3 มิ.ย.|วันพุธ พ.;กรกฎาคม ก.ค.|3 กรกฎาคม|3 ก.ค.|วันศุกร์ ศ.;สิงหาคม ส.ค.|3 สิงหาคม|3 ส.ค.|วันจันทร์ จ.;กันยายน ก.ย.|3 กันยายน|3 ก.ย.|วันพฤหัสบดี พฤ.;ตุลาคม ต.ค.|3 ตุลาคม|3 ต.ค.|วันเสาร์ ส.;พฤศจิกายน พ.ย.|3 พฤศจิกายน|3 พ.ย.|วันอังคาร อ.;ธันวาคม ธ.ค.|3 ธันวาคม|3 ธ.ค.|วันพฤหัสบดี พฤ.;\n2026-01-15T13:05:00Z 2026-07-04T06:05:00Z 2026-06-30 2026-01-15T13:05:09Z\n"
+ },
+ "dates-tr": {
+  "output": "15 Oca 2026 14:05:09|4 Tem 2026 08:05:09|15.01.2026 14:05|15 Ocak 2026 14:05:09 CET|15 Ocak 2026 Perşembe 14:05:09 Orta Avrupa Standart Saati|4.07.2026 08:05:09 Orta Avrupa Yaz Saati|4 Temmuz 2026 08:05:09\n15 Oca 2026|15.01.2026|15 Ocak 2026|15 Ocak 2026 Perşembe\n14:05:09|08:05|08:05:09 CEST|08:05:09 Orta Avrupa Yaz Saati\nMS MS 2026|1 Oca Ocak|1 Oca Ocak|Per Perşembe|15 02 14 ÖS|15 3 3 3 2026 4|CET Orta Avrupa Standart Saati +0100\nMS MS 2026|7 Tem Temmuz|7 Tem Temmuz|Cmt Cumartesi|4 08 08 ÖÖ|185 27 1 1 2026 6|CEST Orta Avrupa Yaz Saati +0200\nMS MS 0001|1 Oca Ocak|1 Oca Ocak|Paz Pazar|2 01 01 ÖÖ|2 2 2 1 1 7|CET Orta Avrupa Standart Saati +0100\nOcak Oca|3 Ocak|3 Oca|Cumartesi Cmt;Şubat Şub|3 Şubat|3 Şub|Salı Sal;Mart Mar|3 Mart|3 Mar|Salı Sal;Nisan Nis|3 Nisan|3 Nis|Cuma Cum;Mayıs May|3 Mayıs|3 May|Pazar Paz;Haziran Haz|3 Haziran|3 Haz|Çarşamba Çar;Temmuz Tem|3 Temmuz|3 Tem|Cuma Cum;Ağustos Ağu|3 Ağustos|3 Ağu|Pazartesi Pzt;Eylül Eyl|3 Eylül|3 Eyl|Perşembe Per;Ekim Eki|3 Ekim|3 Eki|Cumartesi Cmt;Kasım Kas|3 Kasım|3 Kas|Salı Sal;Aralık Ara|3 Aralık|3 Ara|Perşembe Per;\n2026-01-15T13:05:00Z 2026-07-04T06:05:00Z 2026-06-30 2026-01-15T13:05:09Z\n"
+ },
+ "dates-tr_TR": {
+  "output": "15 Oca 2026 14:05:09|4 Tem 2026 08:05:09|15.01.2026 14:05|15 Ocak 2026 14:05:09 CET|15 Ocak 2026 Perşembe 14:05:09 Orta Avrupa Standart Saati|4.07.2026 08:05:09 Orta Avrupa Yaz Saati|4 Temmuz 2026 08:05:09\n15 Oca 2026|15.01.2026|15 Ocak 2026|15 Ocak 2026 Perşembe\n14:05:09|08:05|08:05:09 CEST|08:05:09 Orta Avrupa Yaz Saati\nMS MS 2026|1 Oca Ocak|1 Oca Ocak|Per Perşembe|15 02 14 ÖS|15 3 3 3 2026 4|CET Orta Avrupa Standart Saati +0100\nMS MS 2026|7 Tem Temmuz|7 Tem Temmuz|Cmt Cumartesi|4 08 08 ÖÖ|185 27 1 1 2026 6|CEST Orta Avrupa Yaz Saati +0200\nMS MS 0001|1 Oca Ocak|1 Oca Ocak|Paz Pazar|2 01 01 ÖÖ|2 1 1 1 1 7|CET Orta Avrupa Standart Saati +0100\nOcak Oca|3 Ocak|3 Oca|Cumartesi Cmt;Şubat Şub|3 Şubat|3 Şub|Salı Sal;Mart Mar|3 Mart|3 Mar|Salı Sal;Nisan Nis|3 Nisan|3 Nis|Cuma Cum;Mayıs May|3 Mayıs|3 May|Pazar Paz;Haziran Haz|3 Haziran|3 Haz|Çarşamba Çar;Temmuz Tem|3 Temmuz|3 Tem|Cuma Cum;Ağustos Ağu|3 Ağustos|3 Ağu|Pazartesi Pzt;Eylül Eyl|3 Eylül|3 Eyl|Perşembe Per;Ekim Eki|3 Ekim|3 Eki|Cumartesi Cmt;Kasım Kas|3 Kasım|3 Kas|Salı Sal;Aralık Ara|3 Aralık|3 Ara|Perşembe Per;\n2026-01-15T13:05:00Z 2026-07-04T06:05:00Z 2026-06-30 2026-01-15T13:05:09Z\n"
+ },
+ "dates-uk": {
+  "output": "15 січ. 2026 р., 14:05:09|4 лип. 2026 р., 08:05:09|15.01.26, 14:05|15 січня 2026 р., 14:05:09 CET|четвер, 15 січня 2026 р., 14:05:09 за центральноєвропейським стандартним часом|04.07.26, 08:05:09 за центральноєвропейським літнім часом|4 липня 2026 р., 08:05:09\n15 січ. 2026 р.|15.01.26|15 січня 2026 р.|четвер, 15 січня 2026 р.\n14:05:09|08:05|08:05:09 CEST|08:05:09 за центральноєвропейським літнім часом\nн. е. н. е. 2026|1 січ. січня|1 січ січень|чт четвер|15 02 14 пп|15 3 3 3 2026 4|CET за центральноєвропейським стандартним часом +0100\nн. е. н. е. 2026|7 лип. липня|7 лип липень|сб субота|4 08 08 дп|185 27 1 1 2026 6|CEST за центральноєвропейським літнім часом +0200\nн. е. н. е. 0001|1 січ. січня|1 січ січень|нд неділя|2 01 01 дп|2 2 2 1 1 7|CET за центральноєвропейським стандартним часом +0100\nсічень січ|3 січня|3 січ.|субота сб;лютий лют|3 лютого|3 лют.|вівторок вт;березень бер|3 березня|3 бер.|вівторок вт;квітень кві|3 квітня|3 квіт.|пʼятниця пт;травень тра|3 травня|3 трав.|неділя нд;червень чер|3 червня|3 черв.|середа ср;липень лип|3 липня|3 лип.|пʼятниця пт;серпень сер|3 серпня|3 серп.|понеділок пн;вересень вер|3 вересня|3 вер.|четвер чт;жовтень жов|3 жовтня|3 жовт.|субота сб;листопад лис|3 листопада|3 лист.|вівторок вт;грудень гру|3 грудня|3 груд.|четвер чт;\n2026-01-15T13:05:00Z 2026-07-04T06:05:00Z 2026-06-30 2026-01-15T13:05:09Z\n"
+ },
+ "dates-zh-CN": {
+  "output": "2026 Jan 15 14:05:09|2026 Jul 4 08:05:09|2026-01-15 14:05|2026 Jan 15 14:05:09 CET|2026 Jan 15, Thu 14:05:09 Central European Time|2026-07-04 08:05:09 Central European Summer Time|2026 Jul 4 08:05:09\n2026 Jan 15|2026-01-15|2026 Jan 15|2026 Jan 15, Thu\n14:05:09|08:05|08:05:09 CEST|08:05:09 Central European Summer Time\nCE CE 2026|1 Jan Jan|1 Jan Jan|Thu Thu|15 02 14 PM|15 3 3 3 2026 4|CET Central European Time +0100\nCE CE 2026|7 Jul Jul|7 Jul Jul|Sat Sat|4 08 08 AM|185 27 1 1 2026 6|CEST Central European Summer Time +0200\nCE CE 0001|1 Jan Jan|1 Jan Jan|Sun Sun|2 01 01 AM|2 2 2 1 1 7|CET Central European Time +0100\nJan Jan|3 Jan|3 Jan|Sat Sat;Feb Feb|3 Feb|3 Feb|Tue Tue;Mar Mar|3 Mar|3 Mar|Tue Tue;Apr Apr|3 Apr|3 Apr|Fri Fri;May May|3 May|3 May|Sun Sun;Jun Jun|3 Jun|3 Jun|Wed Wed;Jul Jul|3 Jul|3 Jul|Fri Fri;Aug Aug|3 Aug|3 Aug|Mon Mon;Sep Sep|3 Sep|3 Sep|Thu Thu;Oct Oct|3 Oct|3 Oct|Sat Sat;Nov Nov|3 Nov|3 Nov|Tue Tue;Dec Dec|3 Dec|3 Dec|Thu Thu;\n2026-01-15T13:05:00Z 2026-07-04T06:05:00Z 2026-06-30 2026-01-15T13:05:09Z\n"
+ },
+ "dates-zh-TW": {
+  "output": "2026 Jan 15 14:05:09|2026 Jul 4 08:05:09|2026-01-15 14:05|2026 Jan 15 14:05:09 CET|2026 Jan 15, Thu 14:05:09 Central European Time|2026-07-04 08:05:09 Central European Summer Time|2026 Jul 4 08:05:09\n2026 Jan 15|2026-01-15|2026 Jan 15|2026 Jan 15, Thu\n14:05:09|08:05|08:05:09 CEST|08:05:09 Central European Summer Time\nCE CE 2026|1 Jan Jan|1 Jan Jan|Thu Thu|15 02 14 PM|15 3 3 3 2026 4|CET Central European Time +0100\nCE CE 2026|7 Jul Jul|7 Jul Jul|Sat Sat|4 08 08 AM|185 27 1 1 2026 6|CEST Central European Summer Time +0200\nCE CE 0001|1 Jan Jan|1 Jan Jan|Sun Sun|2 01 01 AM|2 2 2 1 1 7|CET Central European Time +0100\nJan Jan|3 Jan|3 Jan|Sat Sat;Feb Feb|3 Feb|3 Feb|Tue Tue;Mar Mar|3 Mar|3 Mar|Tue Tue;Apr Apr|3 Apr|3 Apr|Fri Fri;May May|3 May|3 May|Sun Sun;Jun Jun|3 Jun|3 Jun|Wed Wed;Jul Jul|3 Jul|3 Jul|Fri Fri;Aug Aug|3 Aug|3 Aug|Mon Mon;Sep Sep|3 Sep|3 Sep|Thu Thu;Oct Oct|3 Oct|3 Oct|Sat Sat;Nov Nov|3 Nov|3 Nov|Tue Tue;Dec Dec|3 Dec|3 Dec|Thu Thu;\n2026-01-15T13:05:00Z 2026-07-04T06:05:00Z 2026-06-30 2026-01-15T13:05:09Z\n"
+ },
+ "dates-zh_CN": {
+  "output": "2026年1月15日 14:05:09|2026年7月4日 08:05:09|2026/1/15 14:05|2026年1月15日 CET 14:05:09|2026年1月15日星期四 中欧标准时间 14:05:09|2026/7/4 中欧夏令时间 08:05:09|2026年7月4日 08:05:09\n2026年1月15日|2026/1/15|2026年1月15日|2026年1月15日星期四\n14:05:09|08:05|CEST 08:05:09|中欧夏令时间 08:05:09\n公元 公元 2026|1 1月 一月|1 1月 一月|周四 星期四|15 02 14 下午|15 3 3 3 2026 4|CET 中欧标准时间 +0100\n公元 公元 2026|7 7月 七月|7 7月 七月|周六 星期六|4 08 08 上午|185 27 1 1 2026 6|CEST 中欧夏令时间 +0200\n公元 公元 0001|1 1月 一月|1 1月 一月|周日 星期日|2 01 01 上午|2 1 1 1 1 7|CET 中欧标准时间 +0100\n一月 1月|3 一月|3 1月|星期六 周六;二月 2月|3 二月|3 2月|星期二 周二;三月 3月|3 三月|3 3月|星期二 周二;四月 4月|3 四月|3 4月|星期五 周五;五月 5月|3 五月|3 5月|星期日 周日;六月 6月|3 六月|3 6月|星期三 周三;七月 7月|3 七月|3 7月|星期五 周五;八月 8月|3 八月|3 8月|星期一 周一;九月 9月|3 九月|3 9月|星期四 周四;十月 10月|3 十月|3 10月|星期六 周六;十一月 11月|3 十一月|3 11月|星期二 周二;十二月 12月|3 十二月|3 12月|星期四 周四;\n2026-01-15T13:05:00Z 2026-07-04T06:05:00Z 2026-06-30 2026-01-15T13:05:09Z\n"
+ },
+ "dates-zh_TW": {
+  "output": "2026年1月15日 下午2:05:09|2026年7月4日 上午8:05:09|2026/1/15 下午2:05|2026年1月15日 下午2:05:09 [CET]|2026年1月15日 星期四 下午2:05:09 [中歐標準時間]|2026/7/4 上午8:05:09 [中歐夏令時間]|2026年7月4日 上午8:05:09\n2026年1月15日|2026/1/15|2026年1月15日|2026年1月15日 星期四\n下午2:05:09|上午8:05|上午8:05:09 [CEST]|上午8:05:09 [中歐夏令時間]\n西元 西元 2026|1 1月 1月|1 1月 1月|週四 星期四|15 02 14 下午|15 3 3 3 2026 4|CET 中歐標準時間 +0100\n西元 西元 2026|7 7月 7月|7 7月 7月|週六 星期六|4 08 08 上午|185 27 1 1 2026 6|CEST 中歐夏令時間 +0200\n西元 西元 0001|1 1月 1月|1 1月 1月|週日 星期日|2 01 01 上午|2 2 2 1 1 7|CET 中歐標準時間 +0100\n1月 1月|3 1月|3 1月|星期六 週六;2月 2月|3 2月|3 2月|星期二 週二;3月 3月|3 3月|3 3月|星期二 週二;4月 4月|3 4月|3 4月|星期五 週五;5月 5月|3 5月|3 5月|星期日 週日;6月 6月|3 6月|3 6月|星期三 週三;7月 7月|3 7月|3 7月|星期五 週五;8月 8月|3 8月|3 8月|星期一 週一;9月 9月|3 9月|3 9月|星期四 週四;10月 10月|3 10月|3 10月|星期六 週六;11月 11月|3 11月|3 11月|星期二 週二;12月 12月|3 12月|3 12月|星期四 週四;\n2026-01-15T13:05:00Z 2026-07-04T06:05:00Z 2026-06-30 2026-01-15T13:05:09Z\n"
+ },
+ "err-bad-multiplier": {
+  "error": "freemarker.core._TemplateModelException: Failed to get number format object for the \"0;; multiplier=x\" number format string: \"x\" is an invalid value for the \"multiplier\" parameter: Malformed integer.\nThe blamed expression:\n==> 1?string  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${1?string(\"0;; multiplier=x\")}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-bad-pattern-default-string": {
+  "error": "freemarker.core._TemplateModelException: Failed to get number format object for the current number format string, \"0.0.0\": Multiple decimal separators in pattern \"0.0.0\"\nThe blamed expression:\n==> 1?string  [in template \"t.ftl\" at line 1, column 35]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${1?string(\"0\")}  [in template \"t.ftl\" at line 1, column 33]\n----"
+ },
+ "err-bad-pattern-join": {
+  "error": "freemarker.core._TemplateModelException: \"?join\" failed at index 0 with this error:\n\n---begin-message---\nFailed to get number format object for the current number format string, \"0.0.0\": Multiple decimal separators in pattern \"0.0.0\"\n---end-message---\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${[1, 2]?join(\", \")}  [in template \"t.ftl\" at line 1, column 33]\n----"
+ },
+ "err-bad-pattern-setting": {
+  "error": "freemarker.core._MiscTemplateException: Failed to get number format object for the current number format string, \"0.0.0\": Multiple decimal separators in pattern \"0.0.0\"\nThe blamed expression:\n==> 1  [in template \"t.ftl\" at line 1, column 35]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${1}  [in template \"t.ftl\" at line 1, column 33]\n----"
+ },
+ "err-bad-pattern-string": {
+  "error": "freemarker.core._TemplateModelException: Failed to get number format object for the \"#,##0.0.0\" number format string: Multiple decimal separators in pattern \"#,##0.0.0\"\nThe blamed expression:\n==> 1?string  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${1?string(\"#,##0.0.0\")}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-bad-pattern-string-key": {
+  "error": "freemarker.core._TemplateModelException: Failed to get number format object for the \"0.0.0\" number format string: Multiple decimal separators in pattern \"0.0.0\"\nThe blamed expression:\n==> 1?string  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${1?string[\"0.0.0\"]}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-bad-rounding-mode": {
+  "error": "freemarker.core._TemplateModelException: Failed to get number format object for the \"0;; roundingMode=near\" number format string: \"near\" is an invalid value for the \"roundingMode\" parameter: Should be one of: up, down, ceiling, floor, halfDown, halfEven, unnecessary\nThe blamed expression:\n==> 1?string  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${1?string(\"0;; roundingMode=near\")}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-currency-code-setting": {
+  "error": "freemarker.core._MiscTemplateException: Failed to get number format object for the current number format string, \"0;; currencyCode=ABC\": \"ABC\" is an invalid value for the \"currencyCode\" parameter: Not a known ISO 4217 code.\nThe blamed expression:\n==> 1  [in template \"t.ftl\" at line 1, column 50]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${1}  [in template \"t.ftl\" at line 1, column 48]\n----"
+ },
+ "err-lower-case-currency-code": {
+  "error": "freemarker.core._TemplateModelException: Failed to get number format object for the \"0;; currencyCode=eur\" number format string: \"eur\" is an invalid value for the \"currencyCode\" parameter: Not a known ISO 4217 code.\nThe blamed expression:\n==> 1?string  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${1?string(\"0;; currencyCode=eur\")}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-missing-equals": {
+  "error": "freemarker.core._TemplateModelException: Failed to get number format object for the \"0;; roundingMode\" number format string: Expected a(n) \"=\" at position 16 (0-based), but reached the end of the input.\nThe blamed expression:\n==> 1?string  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${1?string(\"0;; roundingMode\")}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-rounding-unnecessary": {
+  "error": "freemarker.core._TemplateModelException: Failed to format number\nThe blamed expression:\n==> 1.5  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${1.5?string(\"0;; roundingMode=unnece...  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-two-char-separator": {
+  "error": "freemarker.core._TemplateModelException: Failed to get number format object for the \"0;; decimalSeparator=ab\" number format string: \"ab\" is an invalid value for the \"decimalSeparator\" parameter: Must contain exactly 1 character.\nThe blamed expression:\n==> 1?string  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${1?string(\"0;; decimalSeparator=ab\")}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-unclosed-quote": {
+  "error": "freemarker.core._TemplateModelException: Failed to get number format object for the \"0;; nan='x\" number format string: The ' quotation wasn't closed when the end of the source was reached.\nThe blamed expression:\n==> 1?string  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${1?string(\"0;; nan='x\")}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-unknown-currency-code": {
+  "error": "freemarker.core._TemplateModelException: Failed to get number format object for the \"0;; currencyCode=EURO\" number format string: \"EURO\" is an invalid value for the \"currencyCode\" parameter: Not a known ISO 4217 code.\nThe blamed expression:\n==> 1?string  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${1?string(\"0;; currencyCode=EURO\")}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-unknown-parameter": {
+  "error": "freemarker.core._TemplateModelException: Failed to get number format object for the \"0;; foo=1\" number format string: Unsupported parameter name, \"foo\". The supported names are: currencyCode, decimalSeparator, exponentSeparator, groupingSeparator, infinity, minusSign, monetaryDecimalSeparator, multipier, multiplier, nan, perMill, percent, roundingMode, zeroDigit\nThe blamed expression:\n==> 1?string  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${1?string(\"0;; foo=1\")}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-url-arg-count": {
+  "error": "freemarker.core._TemplateModelException: ?url(...) expects 1 argument but has received 2.\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"á\"?url(\"UTF-8\", \"x\")}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-url-path-arg-count": {
+  "error": "freemarker.core._TemplateModelException: ?url_path(...) expects 1 argument but has received none.\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"á\"?url_path()}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-url-unknown-charset": {
+  "error": "freemarker.core._TemplateModelException: Failed to execute URL encoding.\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"á\"?url(\"no-such-charset\")}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-url-unknown-setting-charset": {
+  "error": "freemarker.core._TemplateModelException: Failed to execute URL encoding.\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"á\"?url}  [in template \"t.ftl\" at line 1, column 50]\n----"
+ },
+ "integer-is-a-pattern": {
+  "output": "integer12 integer3"
+ },
+ "locale-forms": {
+  "output": "[de|de|1.234,5]\n[de_DE|de|1.234,5]\n[de_DE|de|1.234,5]\n[de_DE|de|1.234,5]\n[de|de|1.234,5]\n[de_POSIX|de|1.234,5]\n[de_DE|de|1.234,5]\n[de_AT|de|1 234,5]\n[es_ES_Traditional|es|1.234,5]\n[||1,234.5]\n[x|x|1,234.5]\n[he_IL|he|1,234.5]\n[no_NO_NY|no|1 234,5]\n"
+ },
+ "locale-from-configuration": {
+  "output": "de_CH 1’234.5 de_CH true"
+ },
+ "numbers-ar": {
+  "output": "ar ar\n١٬٢٣٤٬٥٦٧ ؜-١٬٢٣٤٬٥٦٧٫٨٩١ ٠٫٥ ١٬٢٣٤٬٥٦٧ ؜-٩٬٨٧٦٫٥٤٣ ٩٬٠٠٧٬١٩٩٬٢٥٤٬٧٤٠٬٩٩٣ ١٢٣٬٤٥٦٬٧٨٩٬٠١٢٬٣٤٥٬٦٧٨٬٩٠١٬٢٣٤٬٥٦٧٬٨٩٠ ١٬٢٣٤٬٥٦٧٫٨٩٢\n؜-‏١٬٢٣٤٬٥٦٧٫٨٩ ¤ ٢٦٪؜ ؜-٢٦٪؜ ١٢\n١٬٢٣٤٬٥٦٧٫٨٩ ؜-١٫٢٣٤اس٣ ١٢٣اس؜-٦\n٣ ؜-١_٢٣٤|٥\n١٢٣٤٥٠٫٠ ~١\n١٢٣٤٫٥٦٨ ؜-٠٫٥ ؜-٩٨٧٦٫٥٤٣٢١\nليس رقم ∞ ؜-∞ NaN 1234567.891\n؜-١٢٣٤٫٥٠ ١٬٢٣٤٬٥٦٧٫٨٩\n٥٠٪؜ ‏١٫٥٠ ¤ 1234.5\nTITLE I I İ I title i i̇ i̇ j́ I\n"
+ },
+ "numbers-ar_SA": {
+  "output": "ar_SA ar\n١٬٢٣٤٬٥٦٧ ؜-١٬٢٣٤٬٥٦٧٫٨٩١ ٠٫٥ ١٬٢٣٤٬٥٦٧ ؜-٩٬٨٧٦٫٥٤٣ ٩٬٠٠٧٬١٩٩٬٢٥٤٬٧٤٠٬٩٩٣ ١٢٣٬٤٥٦٬٧٨٩٬٠١٢٬٣٤٥٬٦٧٨٬٩٠١٬٢٣٤٬٥٦٧٬٨٩٠ ١٬٢٣٤٬٥٦٧٫٨٩٢\n؜-‏١٬٢٣٤٬٥٦٧٫٨٩ ر.س.‏ ٢٦٪؜ ؜-٢٦٪؜ ١٢\n١٬٢٣٤٬٥٦٧٫٨٩ ؜-١٫٢٣٤اس٣ ١٢٣اس؜-٦\n٣ ؜-١_٢٣٤|٥\n١٢٣٤٥٠٫٠ ~١\n١٢٣٤٫٥٦٨ ؜-٠٫٥ ؜-٩٨٧٦٫٥٤٣٢١\nليس رقم ∞ ؜-∞ NaN 1234567.891\n؜-١٢٣٤٫٥٠ ١٬٢٣٤٬٥٦٧٫٨٩\n٥٠٪؜ ‏١٫٥٠ ر.س.‏ 1234.5\nTITLE I I İ I title i i̇ i̇ j́ I\n"
+ },
+ "numbers-az": {
+  "output": "az az\n1.234.567 -1.234.567,891 0,5 1.234.567 -9.876,543 9.007.199.254.740.993 123.456.789.012.345.678.901.234.567.890 1.234.567,892\n-1.234.567,89 ¤ 26% -26% 12\n1.234.567,89 -1,234E3 123E-6\n3 -1_234|5\n123450,0 ~1\n1234,568 -0,5 -9876,54321\nNaN ∞ -∞ NaN 1234567.891\n-1234,50 1.234.567,89\n50% 1,50 ¤ 1234.5\nTİTLE İ I İ I tıtle ı i i j́ I\n"
+ },
+ "numbers-ca": {
+  "output": "ca ca\n1.234.567 -1.234.567,891 0,5 1.234.567 -9.876,543 9.007.199.254.740.993 123.456.789.012.345.678.901.234.567.890 1.234.567,892\n-1.234.567,89 ¤ 26 % -26 % 12\n1.234.567,89 -1,234E3 123E-6\n3 -1_234|5\n123450,0 ~1\n1234,568 -0,5 -9876,54321\nNaN ∞ -∞ NaN 1234567.891\n-1234,50 1.234.567,89\n50 % 1,50 ¤ 1234.5\nTITLE I I İ I title i i̇ i̇ j́ I\n"
+ },
+ "numbers-cs": {
+  "output": "cs cs\n1 234 567 -1 234 567,891 0,5 1 234 567 -9 876,543 9 007 199 254 740 993 123 456 789 012 345 678 901 234 567 890 1 234 567,892\n-1 234 567,89 ¤ 26 % -26 % 12\n1 234 567,89 -1,234E3 123E-6\n3 -1_234|5\n123450,0 ~1\n1234,568 -0,5 -9876,54321\nNaN ∞ -∞ NaN 1234567.891\n-1234,50 1 234 567,89\n50 % 1,50 ¤ 1234.5\nTITLE I I İ I title i i̇ i̇ j́ I\n"
+ },
+ "numbers-da": {
+  "output": "da da\n1.234.567 -1.234.567,891 0,5 1.234.567 -9.876,543 9.007.199.254.740.993 123.456.789.012.345.678.901.234.567.890 1.234.567,892\n-1.234.567,89 ¤ 26 % -26 % 12\n1.234.567,89 -1,234E3 123E-6\n3 -1_234|5\n123450,0 ~1\n1234,568 -0,5 -9876,54321\nNaN ∞ -∞ NaN 1234567.891\n-1234,50 1.234.567,89\n50 % 1,50 ¤ 1234.5\nTITLE I I İ I title i i̇ i̇ j́ I\n"
+ },
+ "numbers-de": {
+  "output": "de de\n1.234.567 -1.234.567,891 0,5 1.234.567 -9.876,543 9.007.199.254.740.993 123.456.789.012.345.678.901.234.567.890 1.234.567,892\n-1.234.567,89 ¤ 26 % -26 % 12\n1.234.567,89 -1,234E3 123E-6\n3 -1_234|5\n123450,0 ~1\n1234,568 -0,5 -9876,54321\nNaN ∞ -∞ NaN 1234567.891\n-1234,50 1.234.567,89\n50 % 1,50 ¤ 1234.5\nTITLE I I İ I title i i̇ i̇ j́ I\n"
+ },
+ "numbers-de_CH": {
+  "output": "de_CH de\n1’234’567 -1’234’567.891 0.5 1’234’567 -9’876.543 9’007’199’254’740’993 123’456’789’012’345’678’901’234’567’890 1’234’567.892\nCHF-1’234’567.89 26% -26% 12\n1’234’567.89 -1.234E3 123E-6\n3 -1_234|5\n123450.0 ~1\n1234.568 -0.5 -9876.54321\nNaN ∞ -∞ NaN 1234567.891\n-1234.50 1’234’567.89\n50% CHF 1.50 1234.5\nTITLE I I İ I title i i̇ i̇ j́ I\n"
+ },
+ "numbers-de_DE": {
+  "output": "de_DE de\n1.234.567 -1.234.567,891 0,5 1.234.567 -9.876,543 9.007.199.254.740.993 123.456.789.012.345.678.901.234.567.890 1.234.567,892\n-1.234.567,89 € 26 % -26 % 12\n1.234.567,89 -1,234E3 123E-6\n3 -1_234|5\n123450,0 ~1\n1234,568 -0,5 -9876,54321\nNaN ∞ -∞ NaN 1234567.891\n-1234,50 1.234.567,89\n50 % 1,50 € 1234.5\nTITLE I I İ I title i i̇ i̇ j́ I\n"
+ },
+ "numbers-el": {
+  "output": "el el\n1.234.567 -1.234.567,891 0,5 1.234.567 -9.876,543 9.007.199.254.740.993 123.456.789.012.345.678.901.234.567.890 1.234.567,892\n-1.234.567,89 ¤ 26% -26% 12\n1.234.567,89 -1,234e3 123e-6\n3 -1_234|5\n123450,0 ~1\n1234,568 -0,5 -9876,54321\nNaN ∞ -∞ NaN 1234567.891\n-1234,50 1.234.567,89\n50% 1,50 ¤ 1234.5\nTITLE I I İ I title i i̇ i̇ j́ I\n"
+ },
+ "numbers-en": {
+  "output": "en en\n1,234,567 -1,234,567.891 0.5 1,234,567 -9,876.543 9,007,199,254,740,993 123,456,789,012,345,678,901,234,567,890 1,234,567.892\n-¤1,234,567.89 26% -26% 12\n1,234,567.89 -1.234E3 123E-6\n3 -1_234|5\n123450.0 ~1\n1234.568 -0.5 -9876.54321\nNaN ∞ -∞ NaN 1234567.891\n-1234.50 1,234,567.89\n50% ¤1.50 1234.5\nTITLE I I İ I title i i̇ i̇ j́ I\n"
+ },
+ "numbers-en_AU": {
+  "output": "en_AU en\n1,234,567 -1,234,567.891 0.5 1,234,567 -9,876.543 9,007,199,254,740,993 123,456,789,012,345,678,901,234,567,890 1,234,567.892\n-$1,234,567.89 26% -26% 12\n1,234,567.89 -1.234e3 123e-6\n3 -1_234|5\n123450.0 ~1\n1234.568 -0.5 -9876.54321\nNaN ∞ -∞ NaN 1234567.891\n-1234.50 1,234,567.89\n50% $1.50 1234.5\nTITLE I I İ I title i i̇ i̇ j́ I\n"
+ },
+ "numbers-en_US": {
+  "output": "en_US en\n1,234,567 -1,234,567.891 0.5 1,234,567 -9,876.543 9,007,199,254,740,993 123,456,789,012,345,678,901,234,567,890 1,234,567.892\n-$1,234,567.89 26% -26% 12\n1,234,567.89 -1.234E3 123E-6\n3 -1_234|5\n123450.0 ~1\n1234.568 -0.5 -9876.54321\nNaN ∞ -∞ NaN 1234567.891\n-1234.50 1,234,567.89\n50% $1.50 1234.5\nTITLE I I İ I title i i̇ i̇ j́ I\n"
+ },
+ "numbers-es": {
+  "output": "es es\n1.234.567 -1.234.567,891 0,5 1.234.567 -9.876,543 9.007.199.254.740.993 123.456.789.012.345.678.901.234.567.890 1.234.567,892\n-1.234.567,89 ¤ 26 % -26 % 12\n1.234.567,89 -1,234E3 123E-6\n3 -1_234|5\n123450,0 ~1\n1234,568 -0,5 -9876,54321\nNaN ∞ -∞ NaN 1234567.891\n-1234,50 1.234.567,89\n50 % 1,50 ¤ 1234.5\nTITLE I I İ I title i i̇ i̇ j́ I\n"
+ },
+ "numbers-es_ES": {
+  "output": "es_ES es\n1.234.567 -1.234.567,891 0,5 1.234.567 -9.876,543 9.007.199.254.740.993 123.456.789.012.345.678.901.234.567.890 1.234.567,892\n-1.234.567,89 € 26 % -26 % 12\n1.234.567,89 -1,234E3 123E-6\n3 -1_234|5\n123450,0 ~1\n1234,568 -0,5 -9876,54321\nNaN ∞ -∞ NaN 1234567.891\n-1234,50 1.234.567,89\n50 % 1,50 € 1234.5\nTITLE I I İ I title i i̇ i̇ j́ I\n"
+ },
+ "numbers-eu": {
+  "output": "eu eu\n1.234.567 −1.234.567,891 0,5 1.234.567 −9.876,543 9.007.199.254.740.993 123.456.789.012.345.678.901.234.567.890 1.234.567,892\n−1.234.567,89 ¤ % 26 −% 26 12\n1.234.567,89 −1,234E3 123E−6\n3 −1_234|5\n123450,0 ~1\n1234,568 −0,5 −9876,54321\nNaN ∞ −∞ NaN 1234567.891\n−1234,50 1.234.567,89\n% 50 1,50 ¤ 1234.5\nTITLE I I İ I title i i̇ i̇ j́ I\n"
+ },
+ "numbers-fa": {
+  "output": "fa fa\n۱٬۲۳۴٬۵۶۷ ‎−۱٬۲۳۴٬۵۶۷٫۸۹۱ ۰٫۵ ۱٬۲۳۴٬۵۶۷ ‎−۹٬۸۷۶٫۵۴۳ ۹٬۰۰۷٬۱۹۹٬۲۵۴٬۷۴۰٬۹۹۳ ۱۲۳٬۴۵۶٬۷۸۹٬۰۱۲٬۳۴۵٬۶۷۸٬۹۰۱٬۲۳۴٬۵۶۷٬۸۹۰ ۱٬۲۳۴٬۵۶۷٫۸۹۲\n‎−‎¤۱٬۲۳۴٬۵۶۷٫۸۹ ۲۶٪ ‎−۲۶٪ ۱۲\n۱٬۲۳۴٬۵۶۷٫۸۹ ‎−۱٫۲۳۴×۱۰^۳ ۱۲۳×۱۰^‎−۶\n۳ ‎−۱_۲۳۴|۵\n۱۲۳۴۵۰٫۰ ~۱\n۱۲۳۴٫۵۶۸ ‎−۰٫۵ ‎−۹۸۷۶٫۵۴۳۲۱\nناعدد ∞ ‎−∞ NaN 1234567.891\n‎−۱۲۳۴٫۵۰ ۱٬۲۳۴٬۵۶۷٫۸۹\n۵۰٪ ‎¤۱٫۵۰ 1234.5\nTITLE I I İ I title i i̇ i̇ j́ I\n"
+ },
+ "numbers-fi": {
+  "output": "fi fi\n1 234 567 −1 234 567,891 0,5 1 234 567 −9 876,543 9 007 199 254 740 993 123 456 789 012 345 678 901 234 567 890 1 234 567,892\n−1 234 567,89 ¤ 26 % −26 % 12\n1 234 567,89 −1,234E3 123E−6\n3 −1_234|5\n123450,0 ~1\n1234,568 −0,5 −9876,54321\nepäluku ∞ −∞ NaN 1234567.891\n−1234,50 1 234 567,89\n50 % 1,50 ¤ 1234.5\nTITLE I I İ I title i i̇ i̇ j́ I\n"
+ },
+ "numbers-fr": {
+  "output": "fr fr\n1 234 567 -1 234 567,891 0,5 1 234 567 -9 876,543 9 007 199 254 740 993 123 456 789 012 345 678 901 234 567 890 1 234 567,892\n-1 234 567,89 ¤ 26 % -26 % 12\n1 234 567,89 -1,234E3 123E-6\n3 -1_234|5\n123450,0 ~1\n1234,568 -0,5 -9876,54321\nNaN ∞ -∞ NaN 1234567.891\n-1234,50 1 234 567,89\n50 % 1,50 ¤ 1234.5\nTITLE I I İ I title i i̇ i̇ j́ I\n"
+ },
+ "numbers-fr_FR": {
+  "output": "fr_FR fr\n1 234 567 -1 234 567,891 0,5 1 234 567 -9 876,543 9 007 199 254 740 993 123 456 789 012 345 678 901 234 567 890 1 234 567,892\n-1 234 567,89 € 26 % -26 % 12\n1 234 567,89 -1,234E3 123E-6\n3 -1_234|5\n123450,0 ~1\n1234,568 -0,5 -9876,54321\nNaN ∞ -∞ NaN 1234567.891\n-1234,50 1 234 567,89\n50 % 1,50 € 1234.5\nTITLE I I İ I title i i̇ i̇ j́ I\n"
+ },
+ "numbers-hr": {
+  "output": "hr hr\n1.234.567 −1.234.567,891 0,5 1.234.567 −9.876,543 9.007.199.254.740.993 123.456.789.012.345.678.901.234.567.890 1.234.567,892\n−1.234.567,89 ¤ 26 % −26 % 12\n1.234.567,89 −1,234E3 123E−6\n3 −1_234|5\n123450,0 ~1\n1234,568 −0,5 −9876,54321\nNaN ∞ −∞ NaN 1234567.891\n−1234,50 1.234.567,89\n50 % 1,50 ¤ 1234.5\nTITLE I I İ I title i i̇ i̇ j́ I\n"
+ },
+ "numbers-hu": {
+  "output": "hu hu\n1 234 567 -1 234 567,891 0,5 1 234 567 -9 876,543 9 007 199 254 740 993 123 456 789 012 345 678 901 234 567 890 1 234 567,892\n-1 234 567,89 ¤ 26% -26% 12\n1 234 567,89 -1,234E3 123E-6\n3 -1_234|5\n123450,0 ~1\n1234,568 -0,5 -9876,54321\nNaN ∞ -∞ NaN 1234567.891\n-1234,50 1 234 567,89\n50% 1,50 ¤ 1234.5\nTITLE I I İ I title i i̇ i̇ j́ I\n"
+ },
+ "numbers-hu_HU": {
+  "output": "hu_HU hu\n1 234 567 -1 234 567,891 0,5 1 234 567 -9 876,543 9 007 199 254 740 993 123 456 789 012 345 678 901 234 567 890 1 234 567,892\n-1 234 567,89 Ft 26% -26% 12\n1 234 567,89 -1,234E3 123E-6\n3 -1_234|5\n123450,0 ~1\n1234,568 -0,5 -9876,54321\nNaN ∞ -∞ NaN 1234567.891\n-1234,50 1 234 567,89\n50% 1,50 Ft 1234.5\nTITLE I I İ I title i i̇ i̇ j́ I\n"
+ },
+ "numbers-it": {
+  "output": "it it\n1.234.567 -1.234.567,891 0,5 1.234.567 -9.876,543 9.007.199.254.740.993 123.456.789.012.345.678.901.234.567.890 1.234.567,892\n-1.234.567,89 ¤ 26% -26% 12\n1.234.567,89 -1,234E3 123E-6\n3 -1_234|5\n123450,0 ~1\n1234,568 -0,5 -9876,54321\nNaN ∞ -∞ NaN 1234567.891\n-1234,50 1.234.567,89\n50% 1,50 ¤ 1234.5\nTITLE I I İ I title i i̇ i̇ j́ I\n"
+ },
+ "numbers-ja": {
+  "output": "ja ja\n1,234,567 -1,234,567.891 0.5 1,234,567 -9,876.543 9,007,199,254,740,993 123,456,789,012,345,678,901,234,567,890 1,234,567.892\n-¤1,234,567.89 26% -26% 12\n1,234,567.89 -1.234E3 123E-6\n3 -1_234|5\n123450.0 ~1\n1234.568 -0.5 -9876.54321\nNaN ∞ -∞ NaN 1234567.891\n-1234.50 1,234,567.89\n50% ¤1.50 1234.5\nTITLE I I İ I title i i̇ i̇ j́ I\n"
+ },
+ "numbers-ka": {
+  "output": "ka ka\n1 234 567 -1 234 567,891 0,5 1 234 567 -9 876,543 9 007 199 254 740 993 123 456 789 012 345 678 901 234 567 890 1 234 567,892\n-1 234 567,89 ¤ 26% -26% 12\n1 234 567,89 -1,234E3 123E-6\n3 -1_234|5\n123450,0 ~1\n1234,568 -0,5 -9876,54321\nარ არის რიცხვი ∞ -∞ NaN 1234567.891\n-1234,50 1 234 567,89\n50% 1,50 ¤ 1234.5\nTITLE I I İ I title i i̇ i̇ j́ I\n"
+ },
+ "numbers-kk": {
+  "output": "kk kk\n1 234 567 -1 234 567,891 0,5 1 234 567 -9 876,543 9 007 199 254 740 993 123 456 789 012 345 678 901 234 567 890 1 234 567,892\n-1 234 567,89 ¤ 26% -26% 12\n1 234 567,89 -1,234E3 123E-6\n3 -1_234|5\n123450,0 ~1\n1234,568 -0,5 -9876,54321\nсан емес ∞ -∞ NaN 1234567.891\n-1234,50 1 234 567,89\n50% 1,50 ¤ 1234.5\nTITLE I I İ I title i i̇ i̇ j́ I\n"
+ },
+ "numbers-ko": {
+  "output": "ko ko\n1,234,567 -1,234,567.891 0.5 1,234,567 -9,876.543 9,007,199,254,740,993 123,456,789,012,345,678,901,234,567,890 1,234,567.892\n-¤1,234,567.89 26% -26% 12\n1,234,567.89 -1.234E3 123E-6\n3 -1_234|5\n123450.0 ~1\n1234.568 -0.5 -9876.54321\nNaN ∞ -∞ NaN 1234567.891\n-1234.50 1,234,567.89\n50% ¤1.50 1234.5\nTITLE I I İ I title i i̇ i̇ j́ I\n"
+ },
+ "numbers-ky": {
+  "output": "ky ky\n1 234 567 -1 234 567,891 0,5 1 234 567 -9 876,543 9 007 199 254 740 993 123 456 789 012 345 678 901 234 567 890 1 234 567,892\n-1 234 567,89 ¤ 26% -26% 12\n1 234 567,89 -1,234E3 123E-6\n3 -1_234|5\n123450,0 ~1\n1234,568 -0,5 -9876,54321\nсан эмес ∞ -∞ NaN 1234567.891\n-1234,50 1 234 567,89\n50% 1,50 ¤ 1234.5\nTITLE I I İ I title i i̇ i̇ j́ I\n"
+ },
+ "numbers-lt": {
+  "output": "lt lt\n1 234 567 −1 234 567,891 0,5 1 234 567 −9 876,543 9 007 199 254 740 993 123 456 789 012 345 678 901 234 567 890 1 234 567,892\n−1 234 567,89 ¤ 26 % −26 % 12\n1 234 567,89 −1,234×10^3 123×10^−6\n3 −1_234|5\n123450,0 ~1\n1234,568 −0,5 −9876,54321\nNaN ∞ −∞ NaN 1234567.891\n−1234,50 1 234 567,89\n50 % 1,50 ¤ 1234.5\nTITLE I I İ I title i i̇̇ i̇ j̇́ I\n"
+ },
+ "numbers-lv": {
+  "output": "lv lv\n1 234 567 -1 234 567,891 0,5 1 234 567 -9 876,543 9 007 199 254 740 993 123 456 789 012 345 678 901 234 567 890 1 234 567,892\n-1 234 567,89 ¤ 26% -26% 12\n1 234 567,89 -1,234E3 123E-6\n3 -1_234|5\n123450,0 ~1\n1234,568 -0,5 -9876,54321\nNS ∞ -∞ NaN 1234567.891\n-1234,50 1 234 567,89\n50% 1,50 ¤ 1234.5\nTITLE I I İ I title i i̇ i̇ j́ I\n"
+ },
+ "numbers-nb_NO": {
+  "output": "nb_NO nb\n1 234 567 −1 234 567,891 0,5 1 234 567 −9 876,543 9 007 199 254 740 993 123 456 789 012 345 678 901 234 567 890 1 234 567,892\nkr −1 234 567,89 26 % −26 % 12\n1 234 567,89 −1,234E3 123E−6\n3 −1_234|5\n123450,0 ~1\n1234,568 −0,5 −9876,54321\nNaN ∞ −∞ NaN 1234567.891\n−1234,50 1 234 567,89\n50 % kr 1,50 1234.5\nTITLE I I İ I title i i̇ i̇ j́ I\n"
+ },
+ "numbers-nl": {
+  "output": "nl nl\n1.234.567 -1.234.567,891 0,5 1.234.567 -9.876,543 9.007.199.254.740.993 123.456.789.012.345.678.901.234.567.890 1.234.567,892\n¤ -1.234.567,89 26% -26% 12\n1.234.567,89 -1,234E3 123E-6\n3 -1_234|5\n123450,0 ~1\n1234,568 -0,5 -9876,54321\nNaN ∞ -∞ NaN 1234567.891\n-1234,50 1.234.567,89\n50% ¤ 1,50 1234.5\nTITLE I I İ I title i i̇ i̇ j́ I\n"
+ },
+ "numbers-no": {
+  "output": "no no\n1 234 567 −1 234 567,891 0,5 1 234 567 −9 876,543 9 007 199 254 740 993 123 456 789 012 345 678 901 234 567 890 1 234 567,892\n¤ −1 234 567,89 26 % −26 % 12\n1 234 567,89 −1,234E3 123E−6\n3 −1_234|5\n123450,0 ~1\n1234,568 −0,5 −9876,54321\nNaN ∞ −∞ NaN 1234567.891\n−1234,50 1 234 567,89\n50 % ¤ 1,50 1234.5\nTITLE I I İ I title i i̇ i̇ j́ I\n"
+ },
+ "numbers-pl": {
+  "output": "pl pl\n1 234 567 -1 234 567,891 0,5 1 234 567 -9 876,543 9 007 199 254 740 993 123 456 789 012 345 678 901 234 567 890 1 234 567,892\n-1 234 567,89 ¤ 26% -26% 12\n1 234 567,89 -1,234E3 123E-6\n3 -1_234|5\n123450,0 ~1\n1234,568 -0,5 -9876,54321\nNaN ∞ -∞ NaN 1234567.891\n-1234,50 1 234 567,89\n50% 1,50 ¤ 1234.5\nTITLE I I İ I title i i̇ i̇ j́ I\n"
+ },
+ "numbers-pt": {
+  "output": "pt pt\n1.234.567 -1.234.567,891 0,5 1.234.567 -9.876,543 9.007.199.254.740.993 123.456.789.012.345.678.901.234.567.890 1.234.567,892\n-¤ 1.234.567,89 26% -26% 12\n1.234.567,89 -1,234E3 123E-6\n3 -1_234|5\n123450,0 ~1\n1234,568 -0,5 -9876,54321\nNaN ∞ -∞ NaN 1234567.891\n-1234,50 1.234.567,89\n50% ¤ 1,50 1234.5\nTITLE I I İ I title i i̇ i̇ j́ I\n"
+ },
+ "numbers-pt-BR": {
+  "output": "pt-br pt-br\n1,234,567 -1,234,567.891 0.5 1,234,567 -9,876.543 9,007,199,254,740,993 123,456,789,012,345,678,901,234,567,890 1,234,567.892\n-¤ 1,234,567.89 26% -26% 12\n1,234,567.89 -1.234E3 123E-6\n3 -1_234|5\n123450.0 ~1\n1234.568 -0.5 -9876.54321\nNaN ∞ -∞ NaN 1234567.891\n-1234.50 1,234,567.89\n50% ¤ 1.50 1234.5\nTITLE I I İ I title i i̇ i̇ j́ I\n"
+ },
+ "numbers-pt_BR": {
+  "output": "pt_BR pt\n1.234.567 -1.234.567,891 0,5 1.234.567 -9.876,543 9.007.199.254.740.993 123.456.789.012.345.678.901.234.567.890 1.234.567,892\n-R$ 1.234.567,89 26% -26% 12\n1.234.567,89 -1,234E3 123E-6\n3 -1_234|5\n123450,0 ~1\n1234,568 -0,5 -9876,54321\nNaN ∞ -∞ NaN 1234567.891\n-1234,50 1.234.567,89\n50% R$ 1,50 1234.5\nTITLE I I İ I title i i̇ i̇ j́ I\n"
+ },
+ "numbers-ro": {
+  "output": "ro ro\n1.234.567 -1.234.567,891 0,5 1.234.567 -9.876,543 9.007.199.254.740.993 123.456.789.012.345.678.901.234.567.890 1.234.567,892\n-1.234.567,89 ¤ 26 % -26 % 12\n1.234.567,89 -1,234E3 123E-6\n3 -1_234|5\n123450,0 ~1\n1234,568 -0,5 -9876,54321\nNaN ∞ -∞ NaN 1234567.891\n-1234,50 1.234.567,89\n50 % 1,50 ¤ 1234.5\nTITLE I I İ I title i i̇ i̇ j́ I\n"
+ },
+ "numbers-ru": {
+  "output": "ru ru\n1 234 567 -1 234 567,891 0,5 1 234 567 -9 876,543 9 007 199 254 740 993 123 456 789 012 345 678 901 234 567 890 1 234 567,892\n-1 234 567,89 ¤ 26 % -26 % 12\n1 234 567,89 -1,234E3 123E-6\n3 -1_234|5\n123450,0 ~1\n1234,568 -0,5 -9876,54321\nне число ∞ -∞ NaN 1234567.891\n-1234,50 1 234 567,89\n50 % 1,50 ¤ 1234.5\nTITLE I I İ I title i i̇ i̇ j́ I\n"
+ },
+ "numbers-sk": {
+  "output": "sk sk\n1 234 567 -1 234 567,891 0,5 1 234 567 -9 876,543 9 007 199 254 740 993 123 456 789 012 345 678 901 234 567 890 1 234 567,892\n-1 234 567,89 ¤ 26 % -26 % 12\n1 234 567,89 -1,234e3 123e-6\n3 -1_234|5\n123450,0 ~1\n1234,568 -0,5 -9876,54321\nNaN ∞ -∞ NaN 1234567.891\n-1234,50 1 234 567,89\n50 % 1,50 ¤ 1234.5\nTITLE I I İ I title i i̇ i̇ j́ I\n"
+ },
+ "numbers-sl": {
+  "output": "sl sl\n1.234.567 −1.234.567,891 0,5 1.234.567 −9.876,543 9.007.199.254.740.993 123.456.789.012.345.678.901.234.567.890 1.234.567,892\n−1.234.567,89 ¤ 26 % −26 % 12\n1.234.567,89 −1,234e3 123e−6\n3 −1_234|5\n123450,0 ~1\n1234,568 −0,5 −9876,54321\nNaN ∞ −∞ NaN 1234567.891\n−1234,50 1.234.567,89\n50 % 1,50 ¤ 1234.5\nTITLE I I İ I title i i̇ i̇ j́ I\n"
+ },
+ "numbers-sv": {
+  "output": "sv sv\n1 234 567 −1 234 567,891 0,5 1 234 567 −9 876,543 9 007 199 254 740 993 123 456 789 012 345 678 901 234 567 890 1 234 567,892\n−1 234 567,89 ¤ 26 % −26 % 12\n1 234 567,89 −1,234×10^3 123×10^−6\n3 −1_234|5\n123450,0 ~1\n1234,568 −0,5 −9876,54321\nNaN ∞ −∞ NaN 1234567.891\n−1234,50 1 234 567,89\n50 % 1,50 ¤ 1234.5\nTITLE I I İ I title i i̇ i̇ j́ I\n"
+ },
+ "numbers-th": {
+  "output": "th th\n1,234,567 -1,234,567.891 0.5 1,234,567 -9,876.543 9,007,199,254,740,993 123,456,789,012,345,678,901,234,567,890 1,234,567.892\n-¤1,234,567.89 26% -26% 12\n1,234,567.89 -1.234E3 123E-6\n3 -1_234|5\n123450.0 ~1\n1234.568 -0.5 -9876.54321\nNaN ∞ -∞ NaN 1234567.891\n-1234.50 1,234,567.89\n50% ¤1.50 1234.5\nTITLE I I İ I title i i̇ i̇ j́ I\n"
+ },
+ "numbers-tr": {
+  "output": "tr tr\n1.234.567 -1.234.567,891 0,5 1.234.567 -9.876,543 9.007.199.254.740.993 123.456.789.012.345.678.901.234.567.890 1.234.567,892\n-¤1.234.567,89 %26 -%26 12\n1.234.567,89 -1,234E3 123E-6\n3 -1_234|5\n123450,0 ~1\n1234,568 -0,5 -9876,54321\nNaN ∞ -∞ NaN 1234567.891\n-1234,50 1.234.567,89\n%50 ¤1,50 1234.5\nTİTLE İ I İ I tıtle ı i i j́ I\n"
+ },
+ "numbers-tr_TR": {
+  "output": "tr_TR tr\n1.234.567 -1.234.567,891 0,5 1.234.567 -9.876,543 9.007.199.254.740.993 123.456.789.012.345.678.901.234.567.890 1.234.567,892\n-₺1.234.567,89 %26 -%26 12\n1.234.567,89 -1,234E3 123E-6\n3 -1_234|5\n123450,0 ~1\n1234,568 -0,5 -9876,54321\nNaN ∞ -∞ NaN 1234567.891\n-1234,50 1.234.567,89\n%50 ₺1,50 1234.5\nTİTLE İ I İ I tıtle ı i i j́ I\n"
+ },
+ "numbers-uk": {
+  "output": "uk uk\n1 234 567 -1 234 567,891 0,5 1 234 567 -9 876,543 9 007 199 254 740 993 123 456 789 012 345 678 901 234 567 890 1 234 567,892\n-1 234 567,89 ¤ 26% -26% 12\n1 234 567,89 -1,234Е3 123Е-6\n3 -1_234|5\n123450,0 ~1\n1234,568 -0,5 -9876,54321\nNaN ∞ -∞ NaN 1234567.891\n-1234,50 1 234 567,89\n50% 1,50 ¤ 1234.5\nTITLE I I İ I title i i̇ i̇ j́ I\n"
+ },
+ "numbers-zh-CN": {
+  "output": "zh-cn zh-cn\n1,234,567 -1,234,567.891 0.5 1,234,567 -9,876.543 9,007,199,254,740,993 123,456,789,012,345,678,901,234,567,890 1,234,567.892\n-¤ 1,234,567.89 26% -26% 12\n1,234,567.89 -1.234E3 123E-6\n3 -1_234|5\n123450.0 ~1\n1234.568 -0.5 -9876.54321\nNaN ∞ -∞ NaN 1234567.891\n-1234.50 1,234,567.89\n50% ¤ 1.50 1234.5\nTITLE I I İ I title i i̇ i̇ j́ I\n"
+ },
+ "numbers-zh-TW": {
+  "output": "zh-tw zh-tw\n1,234,567 -1,234,567.891 0.5 1,234,567 -9,876.543 9,007,199,254,740,993 123,456,789,012,345,678,901,234,567,890 1,234,567.892\n-¤ 1,234,567.89 26% -26% 12\n1,234,567.89 -1.234E3 123E-6\n3 -1_234|5\n123450.0 ~1\n1234.568 -0.5 -9876.54321\nNaN ∞ -∞ NaN 1234567.891\n-1234.50 1,234,567.89\n50% ¤ 1.50 1234.5\nTITLE I I İ I title i i̇ i̇ j́ I\n"
+ },
+ "numbers-zh_CN": {
+  "output": "zh_CN zh\n1,234,567 -1,234,567.891 0.5 1,234,567 -9,876.543 9,007,199,254,740,993 123,456,789,012,345,678,901,234,567,890 1,234,567.892\n-¥1,234,567.89 26% -26% 12\n1,234,567.89 -1.234E3 123E-6\n3 -1_234|5\n123450.0 ~1\n1234.568 -0.5 -9876.54321\nNaN ∞ -∞ NaN 1234567.891\n-1234.50 1,234,567.89\n50% ¥1.50 1234.5\nTITLE I I İ I title i i̇ i̇ j́ I\n"
+ },
+ "numbers-zh_TW": {
+  "output": "zh_TW zh\n1,234,567 -1,234,567.891 0.5 1,234,567 -9,876.543 9,007,199,254,740,993 123,456,789,012,345,678,901,234,567,890 1,234,567.892\n-$1,234,567.89 26% -26% 12\n1,234,567.89 -1.234E3 123E-6\n3 -1_234|5\n123450.0 ~1\n1234.568 -0.5 -9876.54321\n非數值 ∞ -∞ NaN 1234567.891\n-1234.50 1,234,567.89\n50% $1.50 1234.5\nTITLE I I İ I title i i̇ i̇ j́ I\n"
+ },
+ "upstream-number-format": {
+  "output": "1\n1\n1 234 567,89\n1234567.886\n1,00\n1\n1234567,89\n1234567.886\n1\n100000.5\n100000.5\n100 000,5\n[1|1]\n[1.000000000000001|1.000000000000001]\n[0.0000000000000001|0.0000000000000001]\n[-0.0000000000000001|-0.0000000000000001]\n[1|1]\n[0.0000000000000001|0.0000000000000001]\n[∞|∞]\n[-∞|-∞]\n[NaN|�]\n"
+ },
+ "url-camel-case": {
+  "output": "a/%C3%A1"
+ },
+ "url-configuration-charset": {
+  "output": "%C3%A1%20x UTF-8"
+ },
+ "url-explicit-charsets": {
+  "output": "a%2Fb%C3%A1b%3Fc%2Fx%3By%3D1%20~!*&#39;()_-.%20%C5%91%E2%82%AC%D1%8F%E3%81%82%F0%9F%98%80\na/b%C3%A1b%3Fc/x%3By%3D1%20~!*&#39;()_-.%20%C5%91%E2%82%AC%D1%8F%E3%81%82%F0%9F%98%80\na%2Fb%C3%A1b%3Fc%2Fx%3By%3D1%20~!*&#39;()_-.%20%C5%91%E2%82%AC%D1%8F%E3%81%82%F0%9F%98%80\na/b%C3%A1b%3Fc/x%3By%3D1%20~!*&#39;()_-.%20%C5%91%E2%82%AC%D1%8F%E3%81%82%F0%9F%98%80\na%2Fb%E1b%3Fc%2Fx%3By%3D1%20~!*&#39;()_-.%20%3F%3F%3F%3F%3F\na/b%E1b%3Fc/x%3By%3D1%20~!*&#39;()_-.%20%3F%3F%3F%3F%3F\na%2Fb%E1b%3Fc%2Fx%3By%3D1%20~!*&#39;()_-.%20%3F%3F%3F%3F%3F\na/b%E1b%3Fc/x%3By%3D1%20~!*&#39;()_-.%20%3F%3F%3F%3F%3F\na%2Fb%E1b%3Fc%2Fx%3By%3D1%20~!*&#39;()_-.%20%3F%3F%3F%3F%3F\na/b%E1b%3Fc/x%3By%3D1%20~!*&#39;()_-.%20%3F%3F%3F%3F%3F\na%2Fb%3Fb%3Fc%2Fx%3By%3D1%20~!*&#39;()_-.%20%3F%3F%3F%3F%3F\na/b%3Fb%3Fc/x%3By%3D1%20~!*&#39;()_-.%20%3F%3F%3F%3F%3F\na%FE%FF%00%2Fb%FE%FF%00%E1b%FE%FF%00%3Fc%FE%FF%00%2Fx%FE%FF%00%3By%FE%FF%00%3D1%FE%FF%00%20~!*&#39;()_-.%FE%FF%00%20%01%51%20%AC%04%4F%30%42%D8%3D%DE%00\na/b%FE%FF%00%E1b%FE%FF%00%3Fc/x%FE%FF%00%3By%FE%FF%00%3D1%FE%FF%00%20~!*&#39;()_-.%FE%FF%00%20%01%51%20%AC%04%4F%30%42%D8%3D%DE%00\na%00%2Fb%00%E1b%00%3Fc%00%2Fx%00%3By%00%3D1%00%20~!*&#39;()_-.%00%20%01%51%20%AC%04%4F%30%42%D8%3D%DE%00\na/b%00%E1b%00%3Fc/x%00%3By%00%3D1%00%20~!*&#39;()_-.%00%20%01%51%20%AC%04%4F%30%42%D8%3D%DE%00\na%2F%00b%E1%00b%3F%00c%2F%00x%3B%00y%3D%001%20%00~!*&#39;()_-.%20%00%51%01%AC%20%4F%04%42%30%3D%D8%00%DE\na/b%E1%00b%3F%00c/x%3B%00y%3D%001%20%00~!*&#39;()_-.%20%00%51%01%AC%20%4F%04%42%30%3D%D8%00%DE\na%00%00%00%2Fb%00%00%00%E1b%00%00%00%3Fc%00%00%00%2Fx%00%00%00%3By%00%00%00%3D1%00%00%00%20~!*&#39;()_-.%00%00%00%20%00%00%01%51%00%00%20%AC%00%00%04%4F%00%00%30%42%00%01%F6%00\na/b%00%00%00%E1b%00%00%00%3Fc/x%00%00%00%3By%00%00%00%3D1%00%00%00%20~!*&#39;()_-.%00%00%00%20%00%00%01%51%00%00%20%AC%00%00%04%4F%00%00%30%42%00%01%F6%00\na%2Fb%3Fb%3Fc%2Fx%3By%3D1%20~!*&#39;()_-.%20%3F%88%FF%3F%3F\na/b%3Fb%3Fc/x%3By%3D1%20~!*&#39;()_-.%20%3F%88%FF%3F%3F\na%2Fb%E1b%3Fc%2Fx%3By%3D1%20~!*&#39;()_-.%20%3F%80%3F%3F%3F\na/b%E1b%3Fc/x%3By%3D1%20~!*&#39;()_-.%20%3F%80%3F%3F%3F\na%2Fb%E1b%3Fc%2Fx%3By%3D1%20~!*&#39;()_-.%20%F5%3F%3F%3F%3F\na/b%E1b%3Fc/x%3By%3D1%20~!*&#39;()_-.%20%F5%3F%3F%3F%3F\na%2Fb%E1b%3Fc%2Fx%3By%3D1%20~!*&#39;()_-.%20%3F%A4%3F%3F%3F\na/b%E1b%3Fc/x%3By%3D1%20~!*&#39;()_-.%20%3F%A4%3F%3F%3F\na%2Fb%3Fb%3Fc%2Fx%3By%3D1%20~!*&#39;()_-.%20%3F%3F%D1%3F%3F\na/b%3Fb%3Fc/x%3By%3D1%20~!*&#39;()_-.%20%3F%3F%D1%3F%3F\na%2Fb%3Fb%3Fc%2Fx%3By%3D1%20~!*&#39;()_-.%20%3F%3F%84%91%82%A0%3F\na/b%3Fb%3Fc/x%3By%3D1%20~!*&#39;()_-.%20%3F%3F%84%91%82%A0%3F\na%2Fb%A8%A2b%3Fc%2Fx%3By%3D1%20~!*&#39;()_-.%20%81%30%93%32%A2%E3%A7%F1%A4%A2%94%39%FC%36\na/b%A8%A2b%3Fc/x%3By%3D1%20~!*&#39;()_-.%20%81%30%93%32%A2%E3%A7%F1%A4%A2%94%39%FC%36\n"
+ },
+ "url-in-html": {
+  "output": "%3Ca%26%3E"
+ },
+ "url-lazy": {
+  "output": "%C3%A1 %C3%A1"
+ },
+ "url-legacy-cjk-charsets": {
+  "output": "a%2Fb%8F%AB%A1b%3Fc%2Fx%3By%3D1%20~!*&#39;()_-.%20%8F%AB%D6%3F%A7%F1%A4%A2%3F\na%2Fb%3Fb%3Fc%2Fx%3By%3D1%20~!*&#39;()_-.%20%3F%3F%C7%E8%C6%A6%3F"
+ },
+ "url-no-charset": {
+  "error": "freemarker.core._TemplateModelException: To do URL encoding, the framework that encloses FreeMarker must specify the \"output_encoding\" setting or the \"url_escaping_charset\" setting, so ask the programmers to set them. Or, as a last chance, you can set the url_encoding_charset setting in the template, e.g. <#setting url_escaping_charset='ISO-8859-1'>, or give the charset explicitly to the built-in, e.g. foo?url('ISO-8859-1').\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"a b\"?url}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "url-output-encoding": {
+  "output": "ISO-8859-1 - %E1 %C3%A1"
+ },
+ "url-safe-without-charset": {
+  "error": "freemarker.core._TemplateModelException: To do URL encoding, the framework that encloses FreeMarker must specify the \"output_encoding\" setting or the \"url_escaping_charset\" setting, so ask the programmers to set them. Or, as a last chance, you can set the url_encoding_charset setting in the template, e.g. <#setting url_escaping_charset='ISO-8859-1'>, or give the charset explicitly to the built-in, e.g. foo?url('ISO-8859-1').\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"abc\"?url}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "url-setting": {
+  "output": "ISO-8859-1 %E1%20%3F %C3%A1 %FE%FF%00%E1"
+ }
+}

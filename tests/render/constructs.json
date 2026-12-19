@@ -1,0 +1,3200 @@
+[
+ {
+  "name": "visit-string",
+  "template": "t.ftl",
+  "source": "<#visit x>",
+  "model": {
+   "x": "s"
+  }
+ },
+ {
+  "name": "visit-missing",
+  "template": "t.ftl",
+  "source": "<#visit x>"
+ },
+ {
+  "name": "visit-number-using",
+  "template": "t.ftl",
+  "source": "<#visit 1 using 'nope.ftl'>"
+ },
+ {
+  "name": "visit-sequence-using-number",
+  "template": "t.ftl",
+  "source": "<#visit x using 3>",
+  "model": {
+   "x": [
+    1
+   ]
+  }
+ },
+ {
+  "name": "visit-hash",
+  "template": "t.ftl",
+  "source": "<#visit x>",
+  "model": {
+   "x": {
+    "a": 1
+   }
+  }
+ },
+ {
+  "name": "visit-recovered",
+  "template": "t.ftl",
+  "source": "<#attempt><#visit x><#recover>${.error}</#attempt>",
+  "model": {
+   "x": 1
+  }
+ },
+ {
+  "name": "visit-expression",
+  "template": "t.ftl",
+  "source": "<#visit x?is_node?string('y','n')>",
+  "model": {
+   "x": 1
+  }
+ },
+ {
+  "name": "recurse-outside-visit",
+  "template": "t.ftl",
+  "source": "a<#recurse>b"
+ },
+ {
+  "name": "recurse-string",
+  "template": "t.ftl",
+  "source": "<#recurse x>",
+  "model": {
+   "x": "s"
+  }
+ },
+ {
+  "name": "recurse-missing",
+  "template": "t.ftl",
+  "source": "<#recurse x>"
+ },
+ {
+  "name": "recurse-using-number",
+  "template": "t.ftl",
+  "source": "<#recurse using 3>"
+ },
+ {
+  "name": "recurse-using-missing-lib",
+  "template": "t.ftl",
+  "source": "<#recurse using 'nope.ftl'>"
+ },
+ {
+  "name": "recurse-using-missing-lib-list",
+  "template": "t.ftl",
+  "source": "<#recurse using ['nope.ftl']>"
+ },
+ {
+  "name": "recurse-using-existing-lib",
+  "template": "t.ftl",
+  "source": "<#recurse using 'latin1.ftl'>",
+  "dir": "tests/render/constructs"
+ },
+ {
+  "name": "recurse-hash-using-number",
+  "template": "t.ftl",
+  "source": "<#recurse x using 3>",
+  "model": {
+   "x": {
+    "a": 1
+   }
+  }
+ },
+ {
+  "name": "fallback-outside-macro",
+  "template": "t.ftl",
+  "source": "a<#fallback>b"
+ },
+ {
+  "name": "fallback-in-macro",
+  "template": "t.ftl",
+  "source": "<#macro m>[<#fallback>]</#macro><@m/>"
+ },
+ {
+  "name": "fallback-in-uncalled-macro",
+  "template": "t.ftl",
+  "source": "<#macro m>[<#fallback>]</#macro>ok"
+ },
+ {
+  "name": "node-missing",
+  "template": "t.ftl",
+  "source": "${.node!'none'} ${.node???c}"
+ },
+ {
+  "name": "node-missing-error",
+  "template": "t.ftl",
+  "source": "${.node}"
+ },
+ {
+  "name": "include-default-utf8",
+  "template": "t.ftl",
+  "source": "<#include 'utf8.ftl'>",
+  "dir": "tests/render/constructs"
+ },
+ {
+  "name": "include-latin1-as-utf8",
+  "template": "t.ftl",
+  "source": "<#include 'latin1.ftl'>",
+  "dir": "tests/render/constructs"
+ },
+ {
+  "name": "include-latin1",
+  "template": "t.ftl",
+  "source": "<#include 'latin1.ftl' encoding='ISO-8859-1'>",
+  "model": {
+   "x": "y"
+  },
+  "dir": "tests/render/constructs"
+ },
+ {
+  "name": "include-latin1-alias",
+  "template": "t.ftl",
+  "source": "<#include 'latin1.ftl' encoding='latin1'>",
+  "dir": "tests/render/constructs"
+ },
+ {
+  "name": "include-cp1251",
+  "template": "t.ftl",
+  "source": "<#include 'cp1251.ftl' encoding='windows-1251'>",
+  "dir": "tests/render/constructs"
+ },
+ {
+  "name": "include-cp1251-lowercase",
+  "template": "t.ftl",
+  "source": "<#include 'cp1251.ftl' encoding='Cp1251'>",
+  "dir": "tests/render/constructs"
+ },
+ {
+  "name": "include-utf16",
+  "template": "t.ftl",
+  "source": "<#include 'utf16le.ftl' encoding='UTF-16'>",
+  "dir": "tests/render/constructs"
+ },
+ {
+  "name": "include-utf8-as-latin1",
+  "template": "t.ftl",
+  "source": "<#include 'utf8.ftl' encoding='ISO-8859-1'>",
+  "dir": "tests/render/constructs"
+ },
+ {
+  "name": "include-inherits-encoding",
+  "template": "t.ftl",
+  "source": "<#include 'nested-latin1.ftl' encoding='ISO-8859-1'>",
+  "dir": "tests/render/constructs"
+ },
+ {
+  "name": "include-declares-latin1",
+  "template": "t.ftl",
+  "source": "<#include 'declares-latin1.ftl'>",
+  "dir": "tests/render/constructs"
+ },
+ {
+  "name": "include-declares-latin1-read-as-latin1",
+  "template": "t.ftl",
+  "source": "<#include 'declares-latin1.ftl' encoding='ISO-8859-1'>",
+  "dir": "tests/render/constructs"
+ },
+ {
+  "name": "include-declares-utf8-read-as-latin1",
+  "template": "t.ftl",
+  "source": "<#include 'declares-utf8.ftl' encoding='ISO-8859-1'>",
+  "dir": "tests/render/constructs"
+ },
+ {
+  "name": "include-encoding-expression",
+  "template": "t.ftl",
+  "source": "<#assign e='ISO-8859'><#include 'latin1.ftl' encoding=e+'-1'>",
+  "dir": "tests/render/constructs"
+ },
+ {
+  "name": "include-unknown-encoding",
+  "template": "t.ftl",
+  "source": "<#include 'latin1.ftl' encoding='no-such-charset'>",
+  "dir": "tests/render/constructs"
+ },
+ {
+  "name": "include-encoding-number",
+  "template": "t.ftl",
+  "source": "<#include 'latin1.ftl' encoding=1>",
+  "dir": "tests/render/constructs"
+ },
+ {
+  "name": "include-encoding-and-parse",
+  "template": "t.ftl",
+  "source": "<#include 'latin1.ftl' encoding='ISO-8859-1' parse=false>",
+  "dir": "tests/render/constructs"
+ },
+ {
+  "name": "import-latin1-with-include",
+  "template": "t.ftl",
+  "source": "<#import 'nested-latin1.ftl' as n>[${n?is_hash?c}]",
+  "dir": "tests/render/constructs"
+ },
+ {
+  "name": "c-format-unset",
+  "template": "t.ftl",
+  "source": "<#assign inf = 'INF'?number ninf = '-INF'?number nan = 'NaN'?number>${1?c} ${(-1.5)?c} ${0.0000123?c} ${12345678.9?c} ${e20?c} ${em10?c} ${'1e20'?number?c} ${123456789012345678901234567890?c} ${i?c} ${l?c} ${d?c} ${dw?c} ${big?c} ${small?c} ${inf?c} ${ninf?c} ${nan?c} ${dbig?c} ${dsmall?c} ${dmid?c} ${neg0?c}\n${'a\"b\\'c</d>\\x0007\\x2028<!e]]>'?c} ${'x'?c} ${''?c} ${true?c} ${false?c} ${missing?cn}|${missing!?cn}\n<#setting number_format='c'>${1.5} ${inf} ${d} ${nan}\n<#setting number_format='computer'>${ninf} ${-2.50}\n<#setting boolean_format='c'>${true} ${false?string}",
+  "model": {
+   "i": 7,
+   "l": 12345678901,
+   "d": 0.1,
+   "dw": 3.0,
+   "big": 123456789012345678901234567890,
+   "small": 1.2345e-05,
+   "dbig": 1.5e+300,
+   "dsmall": 1.25e-05,
+   "dmid": 12345678.25,
+   "neg0": -0.0,
+   "e20": 1e+20,
+   "em10": 1e-10
+  }
+ },
+ {
+  "name": "c-format-legacy",
+  "template": "t.ftl",
+  "source": "<#setting c_format='legacy'><#assign inf = 'INF'?number ninf = '-INF'?number nan = 'NaN'?number>${1?c} ${(-1.5)?c} ${0.0000123?c} ${12345678.9?c} ${e20?c} ${em10?c} ${'1e20'?number?c} ${123456789012345678901234567890?c} ${i?c} ${l?c} ${d?c} ${dw?c} ${big?c} ${small?c} ${inf?c} ${ninf?c} ${nan?c} ${dbig?c} ${dsmall?c} ${dmid?c} ${neg0?c}\n${'a\"b\\'c</d>\\x0007\\x2028<!e]]>'?c} ${'x'?c} ${''?c} ${true?c} ${false?c} ${missing?cn}|${missing!?cn}\n<#setting number_format='c'>${1.5} ${inf} ${d} ${nan}\n<#setting number_format='computer'>${ninf} ${-2.50}\n<#setting boolean_format='c'>${true} ${false?string}",
+  "model": {
+   "i": 7,
+   "l": 12345678901,
+   "d": 0.1,
+   "dw": 3.0,
+   "big": 123456789012345678901234567890,
+   "small": 1.2345e-05,
+   "dbig": 1.5e+300,
+   "dsmall": 1.25e-05,
+   "dmid": 12345678.25,
+   "neg0": -0.0,
+   "e20": 1e+20,
+   "em10": 1e-10
+  }
+ },
+ {
+  "name": "c-format-javascript-or-json",
+  "template": "t.ftl",
+  "source": "<#setting c_format='JavaScript or JSON'><#assign inf = 'INF'?number ninf = '-INF'?number nan = 'NaN'?number>${1?c} ${(-1.5)?c} ${0.0000123?c} ${12345678.9?c} ${e20?c} ${em10?c} ${'1e20'?number?c} ${123456789012345678901234567890?c} ${i?c} ${l?c} ${d?c} ${dw?c} ${big?c} ${small?c} ${inf?c} ${ninf?c} ${nan?c} ${dbig?c} ${dsmall?c} ${dmid?c} ${neg0?c}\n${'a\"b\\'c</d>\\x0007\\x2028<!e]]>'?c} ${'x'?c} ${''?c} ${true?c} ${false?c} ${missing?cn}|${missing!?cn}\n<#setting number_format='c'>${1.5} ${inf} ${d} ${nan}\n<#setting number_format='computer'>${ninf} ${-2.50}\n<#setting boolean_format='c'>${true} ${false?string}",
+  "model": {
+   "i": 7,
+   "l": 12345678901,
+   "d": 0.1,
+   "dw": 3.0,
+   "big": 123456789012345678901234567890,
+   "small": 1.2345e-05,
+   "dbig": 1.5e+300,
+   "dsmall": 1.25e-05,
+   "dmid": 12345678.25,
+   "neg0": -0.0,
+   "e20": 1e+20,
+   "em10": 1e-10
+  }
+ },
+ {
+  "name": "c-format-json",
+  "template": "t.ftl",
+  "source": "<#setting c_format='JSON'><#assign inf = 'INF'?number ninf = '-INF'?number nan = 'NaN'?number>${1?c} ${(-1.5)?c} ${0.0000123?c} ${12345678.9?c} ${e20?c} ${em10?c} ${'1e20'?number?c} ${123456789012345678901234567890?c} ${i?c} ${l?c} ${d?c} ${dw?c} ${big?c} ${small?c} ${inf?c} ${ninf?c} ${nan?c} ${dbig?c} ${dsmall?c} ${dmid?c} ${neg0?c}\n${'a\"b\\'c</d>\\x0007\\x2028<!e]]>'?c} ${'x'?c} ${''?c} ${true?c} ${false?c} ${missing?cn}|${missing!?cn}\n<#setting number_format='c'>${1.5} ${inf} ${d} ${nan}\n<#setting number_format='computer'>${ninf} ${-2.50}\n<#setting boolean_format='c'>${true} ${false?string}",
+  "model": {
+   "i": 7,
+   "l": 12345678901,
+   "d": 0.1,
+   "dw": 3.0,
+   "big": 123456789012345678901234567890,
+   "small": 1.2345e-05,
+   "dbig": 1.5e+300,
+   "dsmall": 1.25e-05,
+   "dmid": 12345678.25,
+   "neg0": -0.0,
+   "e20": 1e+20,
+   "em10": 1e-10
+  }
+ },
+ {
+  "name": "c-format-javascript",
+  "template": "t.ftl",
+  "source": "<#setting c_format='JavaScript'><#assign inf = 'INF'?number ninf = '-INF'?number nan = 'NaN'?number>${1?c} ${(-1.5)?c} ${0.0000123?c} ${12345678.9?c} ${e20?c} ${em10?c} ${'1e20'?number?c} ${123456789012345678901234567890?c} ${i?c} ${l?c} ${d?c} ${dw?c} ${big?c} ${small?c} ${inf?c} ${ninf?c} ${nan?c} ${dbig?c} ${dsmall?c} ${dmid?c} ${neg0?c}\n${'a\"b\\'c</d>\\x0007\\x2028<!e]]>'?c} ${'x'?c} ${''?c} ${true?c} ${false?c} ${missing?cn}|${missing!?cn}\n<#setting number_format='c'>${1.5} ${inf} ${d} ${nan}\n<#setting number_format='computer'>${ninf} ${-2.50}\n<#setting boolean_format='c'>${true} ${false?string}",
+  "model": {
+   "i": 7,
+   "l": 12345678901,
+   "d": 0.1,
+   "dw": 3.0,
+   "big": 123456789012345678901234567890,
+   "small": 1.2345e-05,
+   "dbig": 1.5e+300,
+   "dsmall": 1.25e-05,
+   "dmid": 12345678.25,
+   "neg0": -0.0,
+   "e20": 1e+20,
+   "em10": 1e-10
+  }
+ },
+ {
+  "name": "c-format-java",
+  "template": "t.ftl",
+  "source": "<#setting c_format='Java'><#assign inf = 'INF'?number ninf = '-INF'?number nan = 'NaN'?number>${1?c} ${(-1.5)?c} ${0.0000123?c} ${12345678.9?c} ${e20?c} ${em10?c} ${'1e20'?number?c} ${123456789012345678901234567890?c} ${i?c} ${l?c} ${d?c} ${dw?c} ${big?c} ${small?c} ${inf?c} ${ninf?c} ${nan?c} ${dbig?c} ${dsmall?c} ${dmid?c} ${neg0?c}\n${'a\"b\\'c</d>\\x0007\\x2028<!e]]>'?c} ${'x'?c} ${''?c} ${true?c} ${false?c} ${missing?cn}|${missing!?cn}\n<#setting number_format='c'>${1.5} ${inf} ${d} ${nan}\n<#setting number_format='computer'>${ninf} ${-2.50}\n<#setting boolean_format='c'>${true} ${false?string}",
+  "model": {
+   "i": 7,
+   "l": 12345678901,
+   "d": 0.1,
+   "dw": 3.0,
+   "big": 123456789012345678901234567890,
+   "small": 1.2345e-05,
+   "dbig": 1.5e+300,
+   "dsmall": 1.25e-05,
+   "dmid": 12345678.25,
+   "neg0": -0.0,
+   "e20": 1e+20,
+   "em10": 1e-10
+  }
+ },
+ {
+  "name": "c-format-xs",
+  "template": "t.ftl",
+  "source": "<#setting c_format='XS'><#assign inf = 'INF'?number ninf = '-INF'?number nan = 'NaN'?number>${1?c} ${(-1.5)?c} ${0.0000123?c} ${12345678.9?c} ${e20?c} ${em10?c} ${'1e20'?number?c} ${123456789012345678901234567890?c} ${i?c} ${l?c} ${d?c} ${dw?c} ${big?c} ${small?c} ${inf?c} ${ninf?c} ${nan?c} ${dbig?c} ${dsmall?c} ${dmid?c} ${neg0?c}\n${'a\"b\\'c</d>\\x0007\\x2028<!e]]>'?c} ${'x'?c} ${''?c} ${true?c} ${false?c} ${missing?cn}|${missing!?cn}\n<#setting number_format='c'>${1.5} ${inf} ${d} ${nan}\n<#setting number_format='computer'>${ninf} ${-2.50}\n<#setting boolean_format='c'>${true} ${false?string}",
+  "model": {
+   "i": 7,
+   "l": 12345678901,
+   "d": 0.1,
+   "dw": 3.0,
+   "big": 123456789012345678901234567890,
+   "small": 1.2345e-05,
+   "dbig": 1.5e+300,
+   "dsmall": 1.25e-05,
+   "dmid": 12345678.25,
+   "neg0": -0.0,
+   "e20": 1e+20,
+   "em10": 1e-10
+  }
+ },
+ {
+  "name": "c-format-default",
+  "template": "t.ftl",
+  "source": "<#setting c_format='default'>${1?c}"
+ },
+ {
+  "name": "c-format-default-upper",
+  "template": "t.ftl",
+  "source": "<#setting c_format='DEFAULT'>${1?c}"
+ },
+ {
+  "name": "c-format-lowercase-json",
+  "template": "t.ftl",
+  "source": "<#setting c_format='json'>${1?c}"
+ },
+ {
+  "name": "c-format-custom",
+  "template": "t.ftl",
+  "source": "<#setting c_format='@nope'>${1?c}"
+ },
+ {
+  "name": "c-format-unknown",
+  "template": "t.ftl",
+  "source": "<#setting c_format='nope'>${1?c}"
+ },
+ {
+  "name": "c-format-camel-case",
+  "template": "t.ftl",
+  "source": "<#setting cFormat='XS'>${'<a>'?c} ${missing?cn}|"
+ },
+ {
+  "name": "c-format-switch-back",
+  "template": "t.ftl",
+  "source": "<#assign nan = 'NaN'?number><#setting c_format='Java'>${nan?c} <#setting number_format='c'>${nan} <#setting c_format='XS'>${nan?c} ${nan} <#setting c_format='legacy'>${nan?c} ${nan}"
+ },
+ {
+  "name": "c-format-in-macro-is-global",
+  "template": "t.ftl",
+  "source": "<#macro m><#setting c_format='JSON'></#macro><@m/>${'x'?c} ${'INF'?number?c}"
+ },
+ {
+  "name": "c-format-string-escapes",
+  "template": "t.ftl",
+  "source": "<#list ['JavaScript or JSON', 'JSON', 'JavaScript', 'Java', 'XS', 'legacy'] as f><#setting c_format=f>${f}: ${'\\x0000\\x001F\\x007F\\x00A0 \\\\ \\'q\\' \\\"q\\\" </ <? ]]> --> \\xD7FF'?c}\n</#list>"
+ },
+ {
+  "name": "c-format-non-string-target",
+  "template": "t.ftl",
+  "source": "<#setting c_format='JSON'>${[1]?c}"
+ },
+ {
+  "name": "cn-unset",
+  "template": "t.ftl",
+  "source": "${missing?cn} ${1?cn}"
+ },
+ {
+  "name": "filter-lambda",
+  "template": "t.ftl",
+  "source": "${xs?filter(x -> x?starts_with('b'))?join(',')}",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "filter-parenthesized",
+  "template": "t.ftl",
+  "source": "${ns?filter((n) -> n > 2)?join(',')}",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "filter-function",
+  "template": "t.ftl",
+  "source": "<#function big n><#return n gt 2></#function>${ns?filter(big)?join(',')}",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "filter-method",
+  "template": "t.ftl",
+  "source": "${xs?filter(m)?join(',')}",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ],
+   "m": {
+    "$method": {
+     "a": true,
+     "b": false,
+     "c": true,
+     "bb": false
+    }
+   }
+  }
+ },
+ {
+  "name": "filter-empty",
+  "template": "t.ftl",
+  "source": "[${empty?filter(x -> true)?join(',')}]",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "filter-list",
+  "template": "t.ftl",
+  "source": "<#list ns?filter(n -> n % 2 == 1) as n>${n}<#sep>,</#list>",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "filter-list-else",
+  "template": "t.ftl",
+  "source": "<#list ns?filter(n -> n > 9) as n>${n}<#else>none</#list>",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "filter-assign",
+  "template": "t.ftl",
+  "source": "<#assign odd = ns?filter(n -> n % 2 == 1)>${odd?size} ${odd[0]} ${odd?join(',')}",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "filter-index",
+  "template": "t.ftl",
+  "source": "${ns?filter(n -> n > 1)[1]}",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "filter-null-elements",
+  "template": "t.ftl",
+  "source": "${seqWithNull?filter(x -> x??)?join(',')} ${seqWithNull?filter(x -> !x??)?size}",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "filter-lambda-scope",
+  "template": "t.ftl",
+  "source": "<#assign x = 'outer'>${xs?filter(x -> x == 'a')?join(',')} ${x}",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "filter-chain",
+  "template": "t.ftl",
+  "source": "${ns?filter(n -> n > 1)?map(n -> n * 10)?filter(n -> n < 45)?join(',')}",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "filter-string-literal-seq",
+  "template": "t.ftl",
+  "source": "${['x', 'y', 'xz']?filter(s -> s?contains('x'))?join(',')}"
+ },
+ {
+  "name": "filter-range",
+  "template": "t.ftl",
+  "source": "${(1..10)?filter(n -> n % 3 == 0)?join(',')}"
+ },
+ {
+  "name": "filter-hash",
+  "template": "t.ftl",
+  "source": "${hash?filter(x -> true)?join(',')}",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "filter-number-target",
+  "template": "t.ftl",
+  "source": "${1?filter(it -> true)}"
+ },
+ {
+  "name": "filter-non-callable",
+  "template": "t.ftl",
+  "source": "${[]?filter(1)}"
+ },
+ {
+  "name": "filter-lambda-returns-number",
+  "template": "t.ftl",
+  "source": "${['x']?filter(it -> 1)}"
+ },
+ {
+  "name": "filter-function-no-params",
+  "template": "t.ftl",
+  "source": "<#function f></#function>${['x']?filter(f)}"
+ },
+ {
+  "name": "filter-function-three-params",
+  "template": "t.ftl",
+  "source": "<#function f x y z></#function>${['x']?filter(f)}"
+ },
+ {
+  "name": "filter-function-returns-nothing",
+  "template": "t.ftl",
+  "source": "<#function f x></#function>${['x']?filter(f)}"
+ },
+ {
+  "name": "filter-macro",
+  "template": "t.ftl",
+  "source": "<#macro m x></#macro>${['x']?filter(m)}"
+ },
+ {
+  "name": "filter-no-params",
+  "template": "t.ftl",
+  "source": "${[]?filter(() -> true)}"
+ },
+ {
+  "name": "filter-two-params",
+  "template": "t.ftl",
+  "source": "${[]?filter((i, j) -> true)}"
+ },
+ {
+  "name": "filter-no-args",
+  "template": "t.ftl",
+  "source": "${[]?filter()}"
+ },
+ {
+  "name": "filter-two-args",
+  "template": "t.ftl",
+  "source": "${[]?filter(x -> true, x -> true)}"
+ },
+ {
+  "name": "filter-lambda-outside-builtin",
+  "template": "t.ftl",
+  "source": "<#assign f = x -> x>"
+ },
+ {
+  "name": "filter-lambda-error",
+  "template": "t.ftl",
+  "source": "${ns?filter(n -> n?upper_case)?join(',')}",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "map-lambda",
+  "template": "t.ftl",
+  "source": "${xs?map(x -> x?upper_case)?join(',')}",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "map-function",
+  "template": "t.ftl",
+  "source": "<#function sq n><#return n * n></#function>${ns?map(sq)?join(',')}",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "map-method",
+  "template": "t.ftl",
+  "source": "${xs?map(m)?join(',')}",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ],
+   "m": {
+    "$method": {
+     "$echo": true
+    }
+   }
+  }
+ },
+ {
+  "name": "map-to-null",
+  "template": "t.ftl",
+  "source": "<#list xs?map(x -> missing) as y>[${y!'null'}]</#list>",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "map-to-null-join",
+  "template": "t.ftl",
+  "source": "${xs?map(x -> missing)?join(',')}",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "map-index",
+  "template": "t.ftl",
+  "source": "${ns?map(n -> n + 1)[2]} ${ns?map(n -> n + 1)?size}",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "map-numbers-format",
+  "template": "t.ftl",
+  "source": "${mixed?map(n -> n / 2)?join(' ')}",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "map-to-sequences",
+  "template": "t.ftl",
+  "source": "<#list ns?map(n -> [n, n])?first as x>${x}</#list>",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "map-error",
+  "template": "t.ftl",
+  "source": "${xs?map(x -> x + 1 - 1)?join(',')}",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "map-function-two-params",
+  "template": "t.ftl",
+  "source": "<#function f x y><#return x></#function>${['x']?map(f)?join(',')}"
+ },
+ {
+  "name": "map-number-target",
+  "template": "t.ftl",
+  "source": "${1?map(x -> x)}"
+ },
+ {
+  "name": "map-sequence-builtins",
+  "template": "t.ftl",
+  "source": "${ns?map(n -> n * 2)?reverse?join(',')} ${ns?map(n -> n)?sort?join(',')}",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "take-while",
+  "template": "t.ftl",
+  "source": "${ns?take_while(n -> n != 3)?join(',')}",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "take-while-camel",
+  "template": "t.ftl",
+  "source": "${ns?takeWhile(n -> n < 9)?join(',')}",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "take-while-none",
+  "template": "t.ftl",
+  "source": "[${ns?take_while(n -> n > 9)?join(',')}]",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "drop-while",
+  "template": "t.ftl",
+  "source": "${ns?drop_while(n -> n != 3)?join(',')}",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "drop-while-camel",
+  "template": "t.ftl",
+  "source": "[${ns?dropWhile(n -> n < 9)?join(',')}]",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "drop-while-all",
+  "template": "t.ftl",
+  "source": "${ns?drop_while(n -> n > 9)?join(',')}",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "take-drop-list",
+  "template": "t.ftl",
+  "source": "<#list xs?drop_while(x -> x == 'a') as x>${x}</#list> <#list xs?take_while(x -> x != 'c') as x>${x}</#list>",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "take-while-error",
+  "template": "t.ftl",
+  "source": "${ns?take_while(n -> 'x')?join(',')}",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "drop-while-string-target",
+  "template": "t.ftl",
+  "source": "${'abc'?drop_while(c -> true)}"
+ },
+ {
+  "name": "take-while-function",
+  "template": "t.ftl",
+  "source": "<#function f x><#return x?length lt 2></#function>${xs?take_while(f)?join(',')}",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "lazy-list-break",
+  "template": "t.ftl",
+  "source": "<#list ns?map(n -> (n == 3)?then(missing, n)) as n>${n}<#if n == 5><#break></#if></#list>",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "lazy-list-break-filter",
+  "template": "t.ftl",
+  "source": "<#list ns?filter(n -> (n == 3)?then(missing, true)) as n>${n}<#break></#list>",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "lazy-size-map-no-transform",
+  "template": "t.ftl",
+  "source": "${xs?map(x -> missing)?size}",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "lazy-size-filter-transforms",
+  "template": "t.ftl",
+  "source": "${xs?filter(x -> missing)?size}",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "lazy-size-limit",
+  "template": "t.ftl",
+  "source": "${(ns?filter(n -> (n == 5)?then(true, missing))?size > 0)?c}",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "lazy-size-limit-reversed",
+  "template": "t.ftl",
+  "source": "${(0 < ns?filter(n -> (n == 1)?then(true, missing))?size)?c}",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "lazy-size-no-limit",
+  "template": "t.ftl",
+  "source": "${(ns?filter(n -> (n == 1)?then(true, missing))?size > n)?c}",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ],
+   "n": 0
+  }
+ },
+ {
+  "name": "lazy-first-filter",
+  "template": "t.ftl",
+  "source": "${ns?filter(n -> (n < 4)?then(n > 4, true))?first} ${ns?map(n -> (n == 1)?then(n, missing))?first}",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "lazy-seq-contains-early",
+  "template": "t.ftl",
+  "source": "${ns?map(n -> (n > 5)?then(missing, n))?seq_contains(5)?c}",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "lazy-index",
+  "template": "t.ftl",
+  "source": "${ns?map(n -> (n > 5)?then(missing, n * 10))[1]} [${ns?filter(n -> n > 1)[9]!'none'}]",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "lazy-take-while-stops",
+  "template": "t.ftl",
+  "source": "${ns?take_while(n -> (n < 4)?then(true, false))?join(',')} ${ns?take_while(n -> n == 1)?map(n -> n * 2)?join(',')}",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "lazy-function-output",
+  "template": "t.ftl",
+  "source": "<#function f n>[f${n}]<#return n></#function><#list ns?map(f) as n>(${n})</#list>",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "lazy-has-next-filter",
+  "template": "t.ftl",
+  "source": "<#list ns?filter(n -> n != 4) as n>${n}<#sep>,</#sep></#list>",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "lazy-list-items",
+  "template": "t.ftl",
+  "source": "<#list ns?filter(n -> n > 2)>[<#items as n>${n}<#sep> </#items>]<#else>none</#list>",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "lazy-list-hash-vars",
+  "template": "t.ftl",
+  "source": "<#list ns?filter(n -> n > 2) as k, v>${k}</#list>",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "lazy-sequence",
+  "template": "t.ftl",
+  "source": "<#assign s = ns?filter(n -> n > 2)?sequence>${s?size} ${s[1]} ${s?is_sequence?c}",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "lazy-parenthesized",
+  "template": "t.ftl",
+  "source": "${(ns?filter(n -> n > 2))?join(',')} ${((ns?map(n -> n + 1)))?size}",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "eager-errors-unwrapped",
+  "template": "t.ftl",
+  "source": "<#assign x = xs?map(x -> missing)>",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "eager-of-lazy",
+  "template": "t.ftl",
+  "source": "<#assign x = ns?filter(n -> n?is_string)?map(n -> n)>",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "eager-type",
+  "template": "t.ftl",
+  "source": "${ns?filter(n -> true)?is_sequence?c} ${ns?filter(n -> true)?is_collection?c}",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "eager-hash-keys",
+  "template": "t.ftl",
+  "source": "<#assign k = hash?keys?filter(x -> true)>${k?join(',')}",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "lazy-hash-keys",
+  "template": "t.ftl",
+  "source": "${hash?keys?filter(x -> true)?join(',')} ${hash?values?map(x -> x * 2)?size}",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "lambda-null-hides-outer",
+  "template": "t.ftl",
+  "source": "<#assign x = 'outer'>${seqWithNull?map(x -> x!'n')?join(',')}",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "lambda-in-macro",
+  "template": "t.ftl",
+  "source": "<#macro m p><#list ns?filter(n -> n > p) as n>${n}</#list></#macro><@m p=3 />",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "lambda-escape",
+  "template": "t.ftl",
+  "source": "<#escape x as x?html>${['<a>', 'b']?filter(x -> x?length > 1)?join(',')}</#escape>"
+ },
+ {
+  "name": "min-max",
+  "template": "t.ftl",
+  "source": "${ns?min} ${ns?max} ${mixed?min} ${mixed?max}",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "min-max-strings",
+  "template": "t.ftl",
+  "source": "${xs?min}",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "min-max-empty",
+  "template": "t.ftl",
+  "source": "[${empty?min!'none'}] [${empty?max!'none'}]",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "min-max-empty-error",
+  "template": "t.ftl",
+  "source": "${empty?min}",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "min-max-nulls",
+  "template": "t.ftl",
+  "source": "${[missing!, 2, missing!, 1]?min} ${seqWithNull?filter(x -> x??)?max}",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "min-max-all-null",
+  "template": "t.ftl",
+  "source": "[${seqWithNull?map(x -> missing)?max!'none'}]",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "min-max-lambda-chain",
+  "template": "t.ftl",
+  "source": "${ns?filter(n -> n > 1)?min} ${ns?map(n -> -n)?max}",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "min-max-mixed-types",
+  "template": "t.ftl",
+  "source": "${[1, 'a']?max}"
+ },
+ {
+  "name": "min-max-number-target",
+  "template": "t.ftl",
+  "source": "${1?min}"
+ },
+ {
+  "name": "min-max-hash-target",
+  "template": "t.ftl",
+  "source": "${hash?max}",
+  "model": {
+   "xs": [
+    "a",
+    "b",
+    "c",
+    "bb"
+   ],
+   "ns": [
+    1,
+    5,
+    3,
+    2,
+    4
+   ],
+   "mixed": [
+    3,
+    1.5,
+    2
+   ],
+   "empty": [],
+   "hash": {
+    "a": 1,
+    "b": 2
+   },
+   "seqWithNull": [
+    "a",
+    null,
+    "b"
+   ]
+  }
+ },
+ {
+  "name": "min-max-range",
+  "template": "t.ftl",
+  "source": "${(3..7)?min} ${(3..7)?max}"
+ },
+ {
+  "name": "min-max-dates",
+  "template": "t.ftl",
+  "source": "${['2021'?date('yyyy'), '2020'?date('yyyy')]?min?string('yyyy')}"
+ },
+ {
+  "name": "min-max-booleans",
+  "template": "t.ftl",
+  "source": "${[true, false]?min}"
+ },
+ {
+  "name": "min-max-equal",
+  "template": "t.ftl",
+  "source": "${[2, 2.0]?min} ${[2.0, 2]?max}"
+ },
+ {
+  "name": "with-args-macro-named",
+  "template": "t.ftl",
+  "source": "<#macro m a b=2 others...>[a=${a} b=${b}<#list others as k, v> ${k}=${v}</#list>]</#macro><#macro p a b=2 others...>(a=${a} b=${b}<#list others as v> ${v}</#list>)</#macro><#function f a b=2 others...><#return 'a=${a} b=${b} n=${others?size}'></#function><@m?with_args({'a': 1, 'c': 3}) /> <@m?with_args({'b': 5}) a=1 />"
+ },
+ {
+  "name": "with-args-macro-named-override",
+  "template": "t.ftl",
+  "source": "<#macro m a b=2 others...>[a=${a} b=${b}<#list others as k, v> ${k}=${v}</#list>]</#macro><#macro p a b=2 others...>(a=${a} b=${b}<#list others as v> ${v}</#list>)</#macro><#function f a b=2 others...><#return 'a=${a} b=${b} n=${others?size}'></#function><@m?with_args({'a': 1, 'b': 5}) b=9 />"
+ },
+ {
+  "name": "with-args-last-macro-named",
+  "template": "t.ftl",
+  "source": "<#macro m a b=2 others...>[a=${a} b=${b}<#list others as k, v> ${k}=${v}</#list>]</#macro><#macro p a b=2 others...>(a=${a} b=${b}<#list others as v> ${v}</#list>)</#macro><#function f a b=2 others...><#return 'a=${a} b=${b} n=${others?size}'></#function><@m?with_args_last({'a': 1, 'c': 3}) d=4 /> <@m?with_args({'c': 3}) a=1 d=4 />"
+ },
+ {
+  "name": "with-args-macro-positional",
+  "template": "t.ftl",
+  "source": "<#macro m a b=2 others...>[a=${a} b=${b}<#list others as k, v> ${k}=${v}</#list>]</#macro><#macro p a b=2 others...>(a=${a} b=${b}<#list others as v> ${v}</#list>)</#macro><#function f a b=2 others...><#return 'a=${a} b=${b} n=${others?size}'></#function><@p?with_args([1, 2, 3]) /> <@p?with_args([1, 2]) 7 8 />"
+ },
+ {
+  "name": "with-args-last-macro-positional",
+  "template": "t.ftl",
+  "source": "<#macro m a b=2 others...>[a=${a} b=${b}<#list others as k, v> ${k}=${v}</#list>]</#macro><#macro p a b=2 others...>(a=${a} b=${b}<#list others as v> ${v}</#list>)</#macro><#function f a b=2 others...><#return 'a=${a} b=${b} n=${others?size}'></#function><@p?with_args_last([1, 2]) 7 8 /> <@p?with_args_last([3]) 7 />"
+ },
+ {
+  "name": "with-args-function",
+  "template": "t.ftl",
+  "source": "<#macro m a b=2 others...>[a=${a} b=${b}<#list others as k, v> ${k}=${v}</#list>]</#macro><#macro p a b=2 others...>(a=${a} b=${b}<#list others as v> ${v}</#list>)</#macro><#function f a b=2 others...><#return 'a=${a} b=${b} n=${others?size}'></#function>${f?with_args([1])()} ${f?with_args([1, 2, 3])(4, 5)} ${f?with_args_last([1])(9)}"
+ },
+ {
+  "name": "with-args-function-named",
+  "template": "t.ftl",
+  "source": "<#macro m a b=2 others...>[a=${a} b=${b}<#list others as k, v> ${k}=${v}</#list>]</#macro><#macro p a b=2 others...>(a=${a} b=${b}<#list others as v> ${v}</#list>)</#macro><#function f a b=2 others...><#return 'a=${a} b=${b} n=${others?size}'></#function>${f?with_args({'a': 1})()}"
+ },
+ {
+  "name": "with-args-method",
+  "template": "t.ftl",
+  "source": "${m?with_args(['x', 'y'])('z')} ${m?with_args_last(['x'])('z')}",
+  "model": {
+   "m": {
+    "$method": {
+     "$echo": true
+    }
+   }
+  }
+ },
+ {
+  "name": "with-args-method-named",
+  "template": "t.ftl",
+  "source": "${m?with_args({'a': 1})()}",
+  "model": {
+   "m": {
+    "$method": {
+     "$echo": true
+    }
+   }
+  }
+ },
+ {
+  "name": "with-args-args-var",
+  "template": "t.ftl",
+  "source": "<#macro d x y>${x}${y}</#macro><#macro w others...><@d?with_args(.args) /></#macro><@w x=1 y=2 />"
+ },
+ {
+  "name": "with-args-args-var-positional",
+  "template": "t.ftl",
+  "source": "<#macro d x y>${x}${y}</#macro><#macro w others...><@d?with_args(.args) /></#macro><@w 1 2 />"
+ },
+ {
+  "name": "with-args-args-var-function",
+  "template": "t.ftl",
+  "source": "<#function g a b><#return a + b></#function><#function w others...><#return g?with_args(.args)()></#function>${w(1, 2)}"
+ },
+ {
+  "name": "with-args-macro-call-positional-into-named",
+  "template": "t.ftl",
+  "source": "<#macro m a b=2 others...>[a=${a} b=${b}<#list others as k, v> ${k}=${v}</#list>]</#macro><#macro p a b=2 others...>(a=${a} b=${b}<#list others as v> ${v}</#list>)</#macro><#function f a b=2 others...><#return 'a=${a} b=${b} n=${others?size}'></#function><@m?with_args({'a': 1}) 5 />"
+ },
+ {
+  "name": "with-args-macro-positional-into-no-catch-all",
+  "template": "t.ftl",
+  "source": "<#macro q a>${a}</#macro><@q?with_args([1, 2]) />"
+ },
+ {
+  "name": "with-args-macro-unknown-named",
+  "template": "t.ftl",
+  "source": "<#macro q a>${a}</#macro><@q?with_args({'a': 1, 'z': 2}) />"
+ },
+ {
+  "name": "with-args-wrong-type-target",
+  "template": "t.ftl",
+  "source": "${'x'?with_args([1])}"
+ },
+ {
+  "name": "with-args-wrong-arg",
+  "template": "t.ftl",
+  "source": "<#macro m a b=2 others...>[a=${a} b=${b}<#list others as k, v> ${k}=${v}</#list>]</#macro><#macro p a b=2 others...>(a=${a} b=${b}<#list others as v> ${v}</#list>)</#macro><#function f a b=2 others...><#return 'a=${a} b=${b} n=${others?size}'></#function><@m?with_args(1) />"
+ },
+ {
+  "name": "with-args-no-arg",
+  "template": "t.ftl",
+  "source": "<#macro m a b=2 others...>[a=${a} b=${b}<#list others as k, v> ${k}=${v}</#list>]</#macro><#macro p a b=2 others...>(a=${a} b=${b}<#list others as v> ${v}</#list>)</#macro><#function f a b=2 others...><#return 'a=${a} b=${b} n=${others?size}'></#function><@m?with_args() />"
+ },
+ {
+  "name": "with-args-two-args",
+  "template": "t.ftl",
+  "source": "<#macro m a b=2 others...>[a=${a} b=${b}<#list others as k, v> ${k}=${v}</#list>]</#macro><#macro p a b=2 others...>(a=${a} b=${b}<#list others as v> ${v}</#list>)</#macro><#function f a b=2 others...><#return 'a=${a} b=${b} n=${others?size}'></#function><@m?with_args([1], [2]) />"
+ },
+ {
+  "name": "with-args-hash-non-string-keys",
+  "template": "t.ftl",
+  "source": "<#macro m a b=2 others...>[a=${a} b=${b}<#list others as k, v> ${k}=${v}</#list>]</#macro><#macro p a b=2 others...>(a=${a} b=${b}<#list others as v> ${v}</#list>)</#macro><#function f a b=2 others...><#return 'a=${a} b=${b} n=${others?size}'></#function><@m?with_args(h) />",
+  "model": {
+   "h": {
+    "a": 1
+   }
+  }
+ },
+ {
+  "name": "with-args-function-as-directive",
+  "template": "t.ftl",
+  "source": "<#macro m a b=2 others...>[a=${a} b=${b}<#list others as k, v> ${k}=${v}</#list>]</#macro><#macro p a b=2 others...>(a=${a} b=${b}<#list others as v> ${v}</#list>)</#macro><#function f a b=2 others...><#return 'a=${a} b=${b} n=${others?size}'></#function><@f?with_args([1]) />"
+ },
+ {
+  "name": "with-args-macro-as-function",
+  "template": "t.ftl",
+  "source": "<#macro m a b=2 others...>[a=${a} b=${b}<#list others as k, v> ${k}=${v}</#list>]</#macro><#macro p a b=2 others...>(a=${a} b=${b}<#list others as v> ${v}</#list>)</#macro><#function f a b=2 others...><#return 'a=${a} b=${b} n=${others?size}'></#function>${m?with_args([1])()}"
+ },
+ {
+  "name": "with-args-nested",
+  "template": "t.ftl",
+  "source": "<#macro n a>[${a}<#nested a * 2>]</#macro><@n?with_args({'a': 3}); x>${x}</@n>"
+ },
+ {
+  "name": "with-args-end-tag",
+  "template": "t.ftl",
+  "source": "<#macro n a>[${a}<#nested>]</#macro><@n?with_args({'a': 3})>b</@n?with_args>"
+ },
+ {
+  "name": "with-args-chained",
+  "template": "t.ftl",
+  "source": "<#macro m a b=2 others...>[a=${a} b=${b}<#list others as k, v> ${k}=${v}</#list>]</#macro><#macro p a b=2 others...>(a=${a} b=${b}<#list others as v> ${v}</#list>)</#macro><#function f a b=2 others...><#return 'a=${a} b=${b} n=${others?size}'></#function><@p?with_args([1])?with_args([2]) />"
+ },
+ {
+  "name": "with-args-is-method",
+  "template": "t.ftl",
+  "source": "<#macro m a b=2 others...>[a=${a} b=${b}<#list others as k, v> ${k}=${v}</#list>]</#macro><#macro p a b=2 others...>(a=${a} b=${b}<#list others as v> ${v}</#list>)</#macro><#function f a b=2 others...><#return 'a=${a} b=${b} n=${others?size}'></#function>${m?with_args([1])?is_method?c} ${m?with_args([1])?is_macro?c} ${m?with_args([1])?is_directive?c} ${f?with_args([1])?is_method?c}"
+ },
+ {
+  "name": "with-args-catch-all-collision",
+  "template": "t.ftl",
+  "source": "<#macro q a others...>${a}<#list others as k, v>${k}=${v}</#list></#macro><@q?with_args({'a': 1, 'b': 2}) b=3 />"
+ },
+ {
+  "name": "with-args-sequence-into-named-only",
+  "template": "t.ftl",
+  "source": "<#macro q a b>${a}${b}</#macro><@q?with_args([1]) b=2 />"
+ },
+ {
+  "name": "with-args-named-into-positional-call",
+  "template": "t.ftl",
+  "source": "<#function q a b><#return a + b></#function>${q?with_args({'a': 1})(2)}"
+ },
+ {
+  "name": "classic-null-interpolation",
+  "template": "t.ftl",
+  "source": "<#setting classic_compatible=true>[${x}] [${x.y.z}] [${x['k']}] [${h[x]!'d'}] [${'a' + x}] [${x + 'b'}]",
+  "model": {
+   "h": {
+    "": "empty-key"
+   }
+  }
+ },
+ {
+  "name": "classic-null-off",
+  "template": "t.ftl",
+  "source": "<#setting classic_compatible=false>${x}"
+ },
+ {
+  "name": "classic-comparisons",
+  "template": "t.ftl",
+  "source": "<#setting classic_compatible=true>${(x == '')?c} ${(x != 'a')?c} ${(n == s)?c} ${(n < s)?c} ${(t == st)?c} ${(n == x)?c} ${(n > x)?c}",
+  "model": {
+   "n": 1,
+   "s": "2",
+   "t": true,
+   "st": "true"
+  }
+ },
+ {
+  "name": "classic-conditions",
+  "template": "t.ftl",
+  "source": "<#setting classic_compatible=true><#if x>t<#else>f</#if> <#if ''>t<#else>f</#if> <#if 's'>t<#else>f</#if> <#if []>t<#else>f</#if> <#if [1]>t<#else>f</#if> <#if 0>t<#else>f</#if> <#if {}>t<#else>f</#if> ${x???c} ${(!x)?c} ${(x && true)?c}"
+ },
+ {
+  "name": "classic-booleans",
+  "template": "t.ftl",
+  "source": "<#setting classic_compatible=true>[${true}] [${false}] [${'' + false}] [${'' + true}] [${false?string}] [${b}]",
+  "model": {
+   "b": false
+  }
+ },
+ {
+  "name": "classic-mode2-booleans",
+  "template": "t.ftl",
+  "source": "<#setting classic_compatible=2>[${true}] [${false}] [${b}]",
+  "model": {
+   "b": false
+  }
+ },
+ {
+  "name": "classic-list",
+  "template": "t.ftl",
+  "source": "<#setting classic_compatible=true><#list x as i>${i}</#list>|<#list 's' as i>${i}</#list>|<#list 3 as i>${i}${i?has_next?c}</#list>|<#list 'a' as i>${i}<#break>z</#list>|<#list 'a'>[<#items as i>${i}</#items>]</#list>|<#list x as i>${i}<#else>empty</#list>"
+ },
+ {
+  "name": "classic-macro-params",
+  "template": "t.ftl",
+  "source": "<#setting classic_compatible=true><#assign b = 22><#macro m a b c>${a!'A'} ${b!'B'} ${c!'C'}</#macro><@m 1 x x/>|<@m a=1/>|<#function f p q><#return (p!'P') + (q!'Q')></#function>${f(1, x)}"
+ },
+ {
+  "name": "classic-macro-default-null",
+  "template": "t.ftl",
+  "source": "<#setting classic_compatible=true><#macro m a=x>[${a!'n'}]</#macro><@m/>"
+ },
+ {
+  "name": "classic-literals",
+  "template": "t.ftl",
+  "source": "<#setting classic_compatible=true><#assign l = [1, x, 2]>${l?size} <#list l as i>${i!'n'} </#list><#assign h = {'a': x, 'b': 2}>${h?size} ${h.a!'n'} ${h?keys?join(',')}"
+ },
+ {
+  "name": "classic-assignment",
+  "template": "t.ftl",
+  "source": "<#setting classic_compatible=true><#assign a = x>[${a}] ${a?is_string?c}<#assign n = 1><#assign n = n + x>[${n}]<#assign n += x>[${n}]<#assign y += 'q'>[${y}]"
+ },
+ {
+  "name": "classic-assignment-numeric",
+  "template": "t.ftl",
+  "source": "<#setting classic_compatible=true><#assign x -= 1>"
+ },
+ {
+  "name": "classic-assignment-increment",
+  "template": "t.ftl",
+  "source": "<#setting classic_compatible=true><#assign x++>"
+ },
+ {
+  "name": "classic-arithmetic",
+  "template": "t.ftl",
+  "source": "<#setting classic_compatible=true>${x - 1}"
+ },
+ {
+  "name": "classic-method-arg",
+  "template": "t.ftl",
+  "source": "<#setting classic_compatible=true>${'abc'?substring(x)}"
+ },
+ {
+  "name": "classic-root-based-include",
+  "template": "t.ftl",
+  "source": "<#setting classic_compatible=true><#include 'classic/outer.ftl'>",
+  "dir": "tests/render/constructs"
+ },
+ {
+  "name": "relative-include",
+  "template": "t.ftl",
+  "source": "<#include 'classic/outer.ftl'>",
+  "dir": "tests/render/constructs"
+ },
+ {
+  "name": "classic-escaped",
+  "template": "t.ftl",
+  "source": "<#setting classic_compatible=true><#assign s = '<b>'>[${x}] [${s}] [${x?no_esc}] [${'<' + x}]"
+ },
+ {
+  "name": "classic-hash-key-null",
+  "template": "t.ftl",
+  "source": "<#setting classic_compatible=true>${h[x]}",
+  "model": {
+   "h": {
+    "a": 1
+   }
+  }
+ },
+ {
+  "name": "classic-setting-yes",
+  "template": "t.ftl",
+  "source": "<#setting classic_compatible='yes'>[${x}]"
+ },
+ {
+  "name": "classic-setting-Y",
+  "template": "t.ftl",
+  "source": "<#setting classic_compatible='Y'>[${x}]"
+ },
+ {
+  "name": "classic-setting-f",
+  "template": "t.ftl",
+  "source": "<#setting classic_compatible='f'>[${x}]"
+ },
+ {
+  "name": "classic-setting-1",
+  "template": "t.ftl",
+  "source": "<#setting classic_compatible='1'>[${x}]"
+ },
+ {
+  "name": "classic-setting-plus2",
+  "template": "t.ftl",
+  "source": "<#setting classic_compatible='+2'>[${x}]"
+ },
+ {
+  "name": "classic-setting-0",
+  "template": "t.ftl",
+  "source": "<#setting classic_compatible='0'>[${x}]"
+ },
+ {
+  "name": "classic-setting-3",
+  "template": "t.ftl",
+  "source": "<#setting classic_compatible='3'>[${x}]"
+ },
+ {
+  "name": "classic-setting--1",
+  "template": "t.ftl",
+  "source": "<#setting classic_compatible='-1'>[${x}]"
+ },
+ {
+  "name": "classic-setting-maybe",
+  "template": "t.ftl",
+  "source": "<#setting classic_compatible='maybe'>[${x}]"
+ },
+ {
+  "name": "classic-setting-qtrueq",
+  "template": "t.ftl",
+  "source": "<#setting classic_compatible='\"true\"'>[${x}]"
+ },
+ {
+  "name": "localized-main",
+  "template": "localized.ftl",
+  "dir": "tests/render/constructs"
+ },
+ {
+  "name": "localized-include",
+  "template": "t.ftl",
+  "source": "<#include 'localized.ftl'>|<#setting locale='de_AT'><#include 'localized.ftl'>|<#setting locale='de_CH'><#include 'localized.ftl'>|<#setting locale='fr_FR'><#include 'localized.ftl'>|<#setting locale='en_GB'><#include 'localized.ftl'>",
+  "dir": "tests/render/constructs"
+ },
+ {
+  "name": "localized-import",
+  "template": "t.ftl",
+  "source": "<#import 'localized-lib.ftl' as a><@a.m/>|<#setting locale='de'><#import 'localized-lib.ftl' as b><@b.m/>",
+  "dir": "tests/render/constructs"
+ },
+ {
+  "name": "localized-names-and-error",
+  "template": "t.ftl",
+  "source": "<#setting locale='de_DE'><#include 'localized-err.ftl'>",
+  "dir": "tests/render/constructs"
+ },
+ {
+  "name": "localized-no-extension",
+  "template": "t.ftl",
+  "source": "<#include 'localized-noext'>",
+  "dir": "tests/render/constructs"
+ },
+ {
+  "name": "localized-missing",
+  "template": "t.ftl",
+  "source": "<#setting locale='de_DE'><#include 'localized-none.ftl'>",
+  "dir": "tests/render/constructs"
+ }
+]

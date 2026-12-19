@@ -1,0 +1,368 @@
+{
+ "attempt-transform": {
+  "output": "recovered"
+ },
+ "err-capture-local-outside-macro": {
+  "error": "java.io.IOException: Could not set variable a: Not executing macro body"
+ },
+ "err-capture-namespace-local": {
+  "error": "freemarker.template.TemplateModelException: Cannot specify namespace for a local assignment\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: @capture local=\"a\" namespace=(.namesp...  [in template \"t.ftl\" at line 1, column 70]\n----"
+ },
+ "err-capture-namespace-not-ns": {
+  "error": "freemarker.template.TemplateModelException: namespace parameter does not specify a namespace. It is a freemarker.template.SimpleNumber\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: @capture var=\"a\" namespace=1  [in template \"t.ftl\" at line 1, column 70]\n----"
+ },
+ "err-capture-no-var": {
+  "error": "freemarker.template.TemplateModelException: Must specify the name of the variable in which to capture the output with the 'var' or 'local' or 'global' parameter.\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: @capture  [in template \"t.ftl\" at line 1, column 70]\n----"
+ },
+ "err-capture-not-string": {
+  "error": "freemarker.template.TemplateModelException: 'var' or 'local' or 'global' parameter doesn't evaluate to a string\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: @capture var=1  [in template \"t.ftl\" at line 1, column 70]\n----"
+ },
+ "err-capture-two-params": {
+  "error": "freemarker.template.TemplateModelException: Second parameter can only be namespace\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: @capture var=\"a\" local=\"b\"  [in template \"t.ftl\" at line 1, column 70]\n----"
+ },
+ "err-compress-buffer-size": {
+  "error": "freemarker.template.TemplateModelException: Expecting numerical argument to buffer_size\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: @compress buffer_size=\"x\"  [in template \"t.ftl\" at line 1, column 74]\n----"
+ },
+ "err-compress-single-line": {
+  "error": "freemarker.template.TemplateModelException: Expecting boolean argument to single_line\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: @compress single_line=\"x\"  [in template \"t.ftl\" at line 1, column 74]\n----"
+ },
+ "err-eval-directive": {
+  "error": "freemarker.core._MiscTemplateException: Failed to \"?eval\" string with this error:\n\n---begin-message---\nSyntax error in ?eval-ed string in line 1, column 2:\nEncountered \"<\", but was expecting one of these patterns:\n    <STRING_LITERAL>\n    <RAW_STRING>\n    \"false\"\n    \"true\"\n    <INTEGER>\n    <DECIMAL>\n    \".\"\n    \"+\"\n    \"-\"\n    \"!\"\n    \"[\"\n    \"(\"\n    \"{\"\n    <ID>\n---end-message---\n\nThe failing expression:\n==> '<#if true>'?eval  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"\\l#if true\\g\"?eval}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-eval-hash": {
+  "error": "freemarker.core.NonStringException: For \"?eval\" left-hand operand: Expected a string or something automatically convertible to string (number, date or boolean), but this has evaluated to an extended_hash (wrapper: f.c.HashLiteral$SequenceHash):\n==> {}  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${{}?eval}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-eval-json-bad-escape": {
+  "error": "freemarker.core._MiscTemplateException: Failed to \"?eval_json\" string with this error:\n\n---begin-message---\nUnsupported escape: \\x\nError location: line 1, column 3:\n\"\\x\"\n  ^\n---end-message---\n\nThe failing expression:\n==> '\"\\\\x\"'?eval_json  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${'\"\\\\x\"'?eval_json}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-eval-json-bad-literal": {
+  "error": "freemarker.core._MiscTemplateException: Failed to \"?eval_json\" string with this error:\n\n---begin-message---\nInvalid JSON keyword: \"tru\". Should be one of: true, false, null. If it meant to be a string then it must be quoted.\nError location: line 1, column 1:\ntru\n^\n---end-message---\n\nThe failing expression:\n==> 'tru'?eval_json  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"tru\"?eval_json}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-eval-json-bad-number": {
+  "error": "freemarker.core._MiscTemplateException: Failed to \"?eval_json\" string with this error:\n\n---begin-message---\nExpected a digit after \"-\", but reached end-of-file.\nError location: line 1, column 1:\n-\n^\n---end-message---\n\nThe failing expression:\n==> '-'?eval_json  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"-\"?eval_json}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-eval-json-bad-token": {
+  "error": "freemarker.core._MiscTemplateException: Failed to \"?eval_json\" string with this error:\n\n---begin-message---\nInvalid JSON keyword: \"a\". Should be one of: true, false, null. If it meant to be a string then it must be quoted.\nError location: line 1, column 2:\n{a: 1}\n ^\n---end-message---\n\nThe failing expression:\n==> '{a: 1}'?eval_json  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"{a: 1}\"?eval_json}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-eval-json-control-char": {
+  "error": "freemarker.core._MiscTemplateException: Failed to \"?eval_json\" string with this error:\n\n---begin-message---\nJSON doesn't allow unescaped control characters in string literals, but found character with code (decimal): 9\nError location: line 1, column 3:\n\"a      b\"\n  ^\n---end-message---\n\nThe failing expression:\n==> '\"a\\tb\"'?eval_json  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${'\"a\\tb\"'?eval_json}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-eval-json-empty": {
+  "error": "freemarker.core._MiscTemplateException: Failed to \"?eval_json\" string with this error:\n\n---begin-message---\nEmpty JSON (contains no value)\nError location: At the end of text.\n---end-message---\n\nThe failing expression:\n==> ''?eval_json  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"\"?eval_json}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-eval-json-hash": {
+  "error": "freemarker.core.NonStringException: For \"?eval_json\" left-hand operand: Expected a string or something automatically convertible to string (number, date or boolean), but this has evaluated to an extended_hash (wrapper: f.c.HashLiteral$SequenceHash):\n==> {}  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${{}?eval_json}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-eval-json-leading-zero": {
+  "error": "freemarker.core._MiscTemplateException: Failed to \"?eval_json\" string with this error:\n\n---begin-message---\nJSON doesn't allow superfluous leading 0-s.\nError location: line 1, column 1:\n01\n^\n---end-message---\n\nThe failing expression:\n==> '01'?eval_json  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"01\"?eval_json}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-eval-json-multiline": {
+  "error": "freemarker.core._MiscTemplateException: Failed to \"?eval_json\" string with this error:\n\n---begin-message---\nExpected \":\" character, but found \"2\" instead.\nError location: line 3, column 5:\n\"b\" 2}\n    ^\n---end-message---\n\nThe failing expression:\n==> '{\\n\"a\": 1,\\n\"b\" 2}'?eval_json  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${'{\\n\"a\": 1,\\n\"b\" 2}'?eval_json}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-eval-json-trailing": {
+  "error": "freemarker.core._MiscTemplateException: Failed to \"?eval_json\" string with this error:\n\n---begin-message---\nEnd-of-file was expected but found further non-whitespace characters.\nError location: line 1, column 5:\n[1] x\n    ^\n---end-message---\n\nThe failing expression:\n==> '[1] x'?eval_json  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"[1] x\"?eval_json}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-eval-json-trailing-comma": {
+  "error": "freemarker.core._MiscTemplateException: Failed to \"?eval_json\" string with this error:\n\n---begin-message---\nExpected either the beginning of a (negative) number or the beginning of one of these: {...}, [...], \"...\", true, false, null. Found character \"]\" instead.\nError location: line 1, column 5:\n[1, ]\n    ^\n---end-message---\n\nThe failing expression:\n==> '[1, ]'?eval_json  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"[1, ]\"?eval_json}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-eval-json-unclosed": {
+  "error": "freemarker.core._MiscTemplateException: Failed to \"?eval_json\" string with this error:\n\n---begin-message---\nThis [...] was still unclosed when the end of the file was reached. (Look for a missing \"]\")\nError location: line 1, column 1:\n[1, 2\n^\n---end-message---\n\nThe failing expression:\n==> '[1, 2'?eval_json  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"[1, 2\"?eval_json}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-eval-json-unclosed-string": {
+  "error": "freemarker.core._MiscTemplateException: Failed to \"?eval_json\" string with this error:\n\n---begin-message---\nString literal was still unclosed when the end of the file was reached. (Look for missing or accidentally escaped closing quotation mark.)\nError location: line 1, column 1:\n\"abc\n^\n---end-message---\n\nThe failing expression:\n==> '\"abc'?eval_json  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${'\"abc'?eval_json}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-eval-lexer": {
+  "error": "freemarker.core._MiscTemplateException: Failed to \"?eval\" string with this error:\n\n---begin-message---\nSyntax error in ?eval-ed string in line 1, column 5:\nLexical error: encountered \" \" (32), after \"#\".\n---end-message---\n\nThe failing expression:\n==> '1 # 2'?eval  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"1 # 2\"?eval}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-eval-parse": {
+  "error": "freemarker.core._MiscTemplateException: Failed to \"?eval\" string with this error:\n\n---begin-message---\nSyntax error in ?eval-ed string in line 1, column 5:\nEncountered \")\", but was expecting one of these patterns:\n    <STRING_LITERAL>\n    <RAW_STRING>\n    \"false\"\n    \"true\"\n    <INTEGER>\n    <DECIMAL>\n    \".\"\n    \"+\"\n    \"-\"\n    \"!\"\n    \"[\"\n    \"(\"\n    \"{\"\n    <ID>\n---end-message---\n\nThe failing expression:\n==> '1 +'?eval  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"1 +\"?eval}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-eval-parse-2": {
+  "error": "freemarker.core._MiscTemplateException: Failed to \"?eval\" string with this error:\n\n---begin-message---\nSyntax error in ?eval-ed string in line 1, column 4:\nUnexpected end of file reached. You have an unclosed \"(\". Check if the FreeMarker end-tags are present, and aren't malformed. (Note that FreeMarker end-tags must have # or @ after the / character.)\n---end-message---\n\nThe failing expression:\n==> '(1'?eval  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"(1\"?eval}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-eval-parse-multiline": {
+  "error": "freemarker.core._MiscTemplateException: Failed to \"?eval\" string with this error:\n\n---begin-message---\nSyntax error in ?eval-ed string in line 3, column 1:\nEncountered \"*\", but was expecting one of these patterns:\n    <STRING_LITERAL>\n    <RAW_STRING>\n    \"false\"\n    \"true\"\n    <INTEGER>\n    <DECIMAL>\n    \".\"\n    \"+\"\n    \"-\"\n    \"!\"\n    \"[\"\n    \"(\"\n    \"{\"\n    <ID>\n---end-message---\n\nThe failing expression:\n==> '1 +\n    \n    *'?eval  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"1 +\\n\\n*\"?eval}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-eval-runtime": {
+  "error": "freemarker.core.InvalidReferenceException: The following has evaluated to null or missing:\n==> 'nosuch'?eval  [in template \"t.ftl\" at line 1, column 3]\n\n----\nTip: If the failing expression is known to legally refer to something that's sometimes null or missing, either specify a default value like myOptionalVar!myDefault, or use <#if myOptionalVar??>when-present<#else>when-missing</#if>. (These only cover the last step of the expression; to cover the whole expression, use parenthesis: (myOptionalVar.foo)!myDefault, (myOptionalVar.foo)??\n----\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"nosuch\"?eval}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-eval-runtime-nested": {
+  "error": "freemarker.core._MiscTemplateException: '1 + nosuch.x'?evalfreemarker.core.Environment@202b0582Failed to \"?eval\" string with this error:\n\n---begin-message---\nThe following has evaluated to null or missing:\n==> nosuch  [in ?eval-ed string at line 1, column 6]\n\n----\nTip: If the failing expression is known to legally refer to something that's sometimes null or missing, either specify a default value like myOptionalVar!myDefault, or use <#if myOptionalVar??>when-present<#else>when-missing</#if>. (These only cover the last step of the expression; to cover the whole expression, use parenthesis: (myOptionalVar.foo)!myDefault, (myOptionalVar.foo)??\n----\n---end-message---\n\nThe failing expression:\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"1 + nosuch.x\"?eval}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-eval-runtime-type": {
+  "error": "freemarker.core._MiscTemplateException: Failed to \"?eval\" string with this error:\n\n---begin-message---\nSyntax error in ?eval-ed string in line 1, column 2:\nFound string literal: \"a\". Expecting: number\n---end-message---\n\nThe failing expression:\n==> '\"a\" * 2'?eval  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${'\"a\" * 2'?eval}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-eval-trailing": {
+  "error": "freemarker.core._MiscTemplateException: Failed to \"?eval\" string with this error:\n\n---begin-message---\nSyntax error in ?eval-ed string in line 1, column 4:\nEncountered \"2\", but was expecting one of these patterns:\n    \".\"\n    \"..\"\n    <DOT_DOT_LESS>\n    \"..*\"\n    \"?\"\n    \"??\"\n    \"!\"\n    \"[\"\n    \"(\"\n    \")\"\n    <TERMINATING_EXCLAM>\n---end-message---\n\nThe failing expression:\n==> '1 2'?eval  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"1 2\"?eval}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-interpret-as-string": {
+  "error": "freemarker.core.NonStringOrTemplateOutputException: For \"${...}\" content: Expected a string or something automatically convertible to string (number, date or boolean), or \"template output\" , but this has evaluated to a transform (wrapper: f.c.Interpret$TemplateProcessorModel):\n==> 'x'?interpret  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"x\"?interpret}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-interpret-empty-seq": {
+  "error": "freemarker.core.InvalidReferenceException: The following has evaluated to null or missing:\n==> []  [in template \"t.ftl\" at line 1, column 14]\n\n----\nTip: It's the final [] step that caused this error, not those before it.\n----\nTip: If the failing expression is known to legally refer to something that's sometimes null or missing, either specify a default value like myOptionalVar!myDefault, or use <#if myOptionalVar??>when-present<#else>when-missing</#if>. (These only cover the last step of the expression; to cover the whole expression, use parenthesis: (myOptionalVar.foo)!myDefault, (myOptionalVar.foo)??\n----\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #assign t = []?interpret  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-interpret-hash": {
+  "error": "freemarker.core.UnexpectedTypeException: For \"?interpret\" left-hand operand: Expected a sequence or string, but this has evaluated to an extended_hash (wrapper: f.c.HashLiteral$SequenceHash):\n==> {}  [in template \"t.ftl\" at line 1, column 14]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #assign t = {}?interpret  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-interpret-local-in-macro": {
+  "error": "freemarker.core._MiscTemplateException: Template parsing with \"?interpret\" has failed with this error:\n\n---begin-message---\nSyntax error in template \"t.txt->anonymous_interpreted\" in line 1, column 1:\nLocal variable assigned outside a macro.\n---end-message---\n\nThe failed expression:\n==> r'<#local q = 5>'?interpret  [in template \"t.txt\" at line 1, column 15]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: @\"\\l#local q = 5\\g\"?interpret  [in template \"t.txt\" in macro \"m\" at line 1, column 13]\n\t- Reached through: @m p=\"x\"  [in template \"t.txt\" at line 1, column 53]\n----"
+ },
+ "err-interpret-nested-runtime": {
+  "error": "freemarker.core._TemplateModelException: Template created with \"?interpret\" has stopped with this error:\n\n---begin-message---\nTemplate created with \"?interpret\" has stopped with this error:\n\n---begin-message---\nThe following has evaluated to null or missing:\n==> nosuch  [in template \"t.ftl->anonymous_interpreted->anonymous_interpreted\" at line 1, column 3]\n\n----\nTip: If the failing expression is known to legally refer to something that's sometimes null or missing, either specify a default value like myOptionalVar!myDefault, or use <#if myOptionalVar??>when-present<#else>when-missing</#if>. (These only cover the last step of the expression; to cover the whole expression, use parenthesis: (myOptionalVar.foo)!myDefault, (myOptionalVar.foo)??\n----\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${nosuch}  [in template \"t.ftl->anonymous_interpreted->anonymous_interpreted\" at line 1, column 1]\n\t- Reached through: @\"$\\{nosuch}\"?interpret  [in template \"t.ftl->anonymous_interpreted\" at line 1, column 1]\n\t- Reached through: @'\\l@r\"$\\{nosuch}\"?interpret/\\g'?inte...  [in template \"t.ftl\" at line 1, column 1]\n----\n---end-message---\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: @\"$\\{nosuch}\"?interpret  [in template \"t.ftl->anonymous_interpreted\" at line 1, column 1]\n\t- Reached through: @'\\l@r\"$\\{nosuch}\"?interpret/\\g'?inte...  [in template \"t.ftl\" at line 1, column 1]\n----\n---end-message---\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: @'\\l@r\"$\\{nosuch}\"?interpret/\\g'?inte...  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-interpret-not-string": {
+  "error": "freemarker.core.UnexpectedTypeException: For \"?interpret\" left-hand operand: Expected a sequence or string, but this has evaluated to a number (wrapper: f.t.SimpleNumber):\n==> 1  [in template \"t.ftl\" at line 1, column 14]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #assign t = 1?interpret  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-interpret-parse": {
+  "error": "freemarker.core._MiscTemplateException: Template parsing with \"?interpret\" has failed with this error:\n\n---begin-message---\nSyntax error in template \"t.ftl->anonymous_interpreted\" in line 1, column 7:\nUnexpected end of file reached. You have an unclosed #if. Check if the FreeMarker end-tags are present, and aren't malformed. (Note that FreeMarker end-tags must have # or @ after the / character.)\n---end-message---\n\nThe failed expression:\n==> '<#if x>'?interpret  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: @\"\\l#if x\\g\"?interpret  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-interpret-parse-named": {
+  "error": "freemarker.core._MiscTemplateException: Template parsing with \"?interpret\" has failed with this error:\n\n---begin-message---\nSyntax error in template \"t.ftl->nm\" in line 3, column 3:\nEncountered \"<#else>\", but was expecting one of these patterns:\n    <EOF>\n    <ATTEMPT>\n    <IF>\n    <LIST>\n    <ITEMS>\n    <SEP>\n    <FOREACH>\n    <SWITCH>\n    <ASSIGN>\n    <GLOBALASSIGN>\n    <LOCALASSIGN>\n    <_INCLUDE>\n    <IMPORT>\n    <FUNCTION>\n    <MACRO>\n    <TRANSFORM>\n    <VISIT>\n    <STOP>\n    <RETURN>\n    <CALL>\n    <SETTING>\n    <OUTPUTFORMAT>\n    <AUTOESC>\n    <NOAUTOESC>\n    <COMPRESS>\n    <COMMENT>\n    <TERSE_COMMENT>\n    <NOPARSE>\n    <BREAK>\n    <CONTINUE>\n    <SIMPLE_RETURN>\n    <HALT>\n    <FLUSH>\n    <TRIM>\n    <LTRIM>\n    <RTRIM>\n    <NOTRIM>\n    <SIMPLE_NESTED>\n    <NESTED>\n    <SIMPLE_RECURSE>\n    <RECURSE>\n    <FALLBACK>\n    <ESCAPE>\n    <NOESCAPE>\n    <UNIFIED_CALL>\n    <STATIC_TEXT_WS>\n    <STATIC_TEXT_NON_WS>\n    <STATIC_TEXT_FALSE_ALARM>\n    \"${\"\n    \"#{\"\n    \"[=\"\n---end-message---\n\nThe failed expression:\n==> ['\n    \n      <#else>', 'nm']?interpret  [in template \"t.ftl\" at line 1, column 14]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #assign t = [\"\\n\\n  \\l#else\\g\", \"nm\"]...  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-interpret-parse-unclosed": {
+  "error": "freemarker.core._MiscTemplateException: Template parsing with \"?interpret\" has failed with this error:\n\n---begin-message---\nSyntax error in template \"t.ftl->anonymous_interpreted\" in line 1, column 15:\nUnexpected end of file reached. You have an unclosed #list. Check if the FreeMarker end-tags are present, and aren't malformed. (Note that FreeMarker end-tags must have # or @ after the / character.)\n---end-message---\n\nThe failed expression:\n==> 'a<#list x as y>'?interpret  [in template \"t.ftl\" at line 1, column 14]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #assign t = \"a\\l#list x as y\\g\"?inter...  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-interpret-runtime": {
+  "error": "freemarker.core._TemplateModelException: Template created with \"?interpret\" has stopped with this error:\n\n---begin-message---\nThe following has evaluated to null or missing:\n==> nosuch  [in template \"t.ftl->anonymous_interpreted\" at line 1, column 3]\n\n----\nTip: If the failing expression is known to legally refer to something that's sometimes null or missing, either specify a default value like myOptionalVar!myDefault, or use <#if myOptionalVar??>when-present<#else>when-missing</#if>. (These only cover the last step of the expression; to cover the whole expression, use parenthesis: (myOptionalVar.foo)!myDefault, (myOptionalVar.foo)??\n----\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${nosuch}  [in template \"t.ftl->anonymous_interpreted\" at line 1, column 1]\n\t- Reached through: @\"$\\{nosuch}\"?interpret  [in template \"t.ftl\" at line 1, column 1]\n----\n---end-message---\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: @\"$\\{nosuch}\"?interpret  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-interpret-runtime-assign": {
+  "error": "freemarker.core._MiscTemplateException: Template parsing with \"?interpret\" has failed with this error:\n\n---begin-message---\nSyntax error in template \"t.ftl->anonymous_interpreted\" in line 2, column 9:\nFound string literal: \"x\". Expecting: number\n---end-message---\n\nThe failed expression:\n==> r'a\n      ${1 + \"x\" * 2}'?interpret  [in template \"t.ftl\" at line 1, column 14]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #assign t = 'a\\n  $\\{1 + \"x\" * 2}'?in...  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-interpret-runtime-named": {
+  "error": "freemarker.core._TemplateModelException: Template created with \"?interpret\" has stopped with this error:\n\n---begin-message---\nThe following has evaluated to null or missing:\n==> nosuch  [in template \"t.ftl->named\" at line 2, column 7]\n\n----\nTip: If the failing expression is known to legally refer to something that's sometimes null or missing, either specify a default value like myOptionalVar!myDefault, or use <#if myOptionalVar??>when-present<#else>when-missing</#if>. (These only cover the last step of the expression; to cover the whole expression, use parenthesis: (myOptionalVar.foo)!myDefault, (myOptionalVar.foo)??\n----\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${1 + nosuch}  [in template \"t.ftl->named\" at line 2, column 1]\n\t- Reached through: @t  [in template \"t.ftl\" at line 2, column 36]\n----\n---end-message---\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: @t  [in template \"t.ftl\" at line 2, column 36]\n----"
+ },
+ "err-interpret-runtime-txt": {
+  "error": "freemarker.core._TemplateModelException: Template created with \"?interpret\" has stopped with this error:\n\n---begin-message---\nThe following has evaluated to null or missing:\n==> nosuch  [in template \"t.txt->anonymous_interpreted\" at line 1, column 3]\n\n----\nTip: If the failing expression is known to legally refer to something that's sometimes null or missing, either specify a default value like myOptionalVar!myDefault, or use <#if myOptionalVar??>when-present<#else>when-missing</#if>. (These only cover the last step of the expression; to cover the whole expression, use parenthesis: (myOptionalVar.foo)!myDefault, (myOptionalVar.foo)??\n----\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${nosuch}  [in template \"t.txt->anonymous_interpreted\" at line 1, column 1]\n\t- Reached through: @\"$\\{nosuch}\"?interpret  [in template \"t.txt\" at line 1, column 1]\n----\n---end-message---\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: @\"$\\{nosuch}\"?interpret  [in template \"t.txt\" at line 1, column 1]\n----"
+ },
+ "err-new-arg-count": {
+  "error": "freemarker.core._TemplateModelException: Java constructor \"freemarker.template.utility.HtmlEscape.freemarker.template.utility.HtmlEscape()\" takes 0 arguments, but 1 was given.\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #assign h = \"freemarker.template.util...  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-new-arg-count-2": {
+  "error": "freemarker.core._TemplateModelException: No compatible overloaded variation was found; wrong number of arguments.\nThe FTL type of the argument values were: string (wrapper: f.t.SimpleScalar), string (wrapper: f.t.SimpleScalar).\nThe matching overload was searched among these members:\n    freemarker.template.utility.StandardCompress.freemarker.template.utility.StandardCompress(),\n    freemarker.template.utility.StandardCompress.freemarker.template.utility.StandardCompress(int)\n\n----\nTip: You seem to use BeansWrapper with incompatibleImprovements set below 2.3.21. If you think this error is unfounded, enabling 2.3.21 fixes may helps. See version history for more.\n----\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #assign h = \"freemarker.template.util...  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-new-bean-model": {
+  "error": "freemarker.core._MiscTemplateException: Bean Models cannot be instantiated using the ?new built-in\nThe blamed expression:\n==> \"freemarker.ext.beans.StringModel\"?new  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"freemarker.ext.beans.StringModel\"?...  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-new-capture-arg": {
+  "error": "freemarker.core._TemplateModelException: Java constructor \"freemarker.template.utility.CaptureOutput.freemarker.template.utility.CaptureOutput()\" takes 0 arguments, but 2 was given.\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #assign c = \"freemarker.template.util...  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-new-class-not-found": {
+  "error": "freemarker.core._MiscTemplateException: No error description was specified for this error; low-level message: java.lang.ClassNotFoundException: no.such.Clazz\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"no.such.Clazz\"?new()}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-new-class-not-found-assign": {
+  "error": "freemarker.core._MiscTemplateException: No error description was specified for this error; low-level message: java.lang.ClassNotFoundException: com.example.Foo\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #assign x = \"com.example.Foo\"?new  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-new-compress-boolean-arg": {
+  "error": "freemarker.core._TemplateModelException: No compatible overloaded variation was found; can't convert (unwrap) the 1st argument to the desired Java type.\nThe FTL type of the argument values were: boolean (wrapper: f.t.TrueTemplateBooleanModel).\nThe matching overload was searched among these members:\n    freemarker.template.utility.StandardCompress.freemarker.template.utility.StandardCompress(),\n    freemarker.template.utility.StandardCompress.freemarker.template.utility.StandardCompress(int)\n\n----\nTip: You seem to use BeansWrapper with incompatibleImprovements set below 2.3.21. If you think this error is unfounded, enabling 2.3.21 fixes may helps. See version history for more.\n----\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #assign c = \"freemarker.template.util...  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-new-compress-null-arg": {
+  "error": "freemarker.core._TemplateModelException: No compatible overloaded variation was found; can't convert (unwrap) the 1st argument to the desired Java type.\nThe FTL type of the argument values were: sequence+extended_hash+string (wrapper: f.c.DefaultToExpression$EmptyStringAndSequenceAndHash).\nThe matching overload was searched among these members:\n    freemarker.template.utility.StandardCompress.freemarker.template.utility.StandardCompress(),\n    freemarker.template.utility.StandardCompress.freemarker.template.utility.StandardCompress(int)\n\n----\nTip: You seem to use BeansWrapper with incompatibleImprovements set below 2.3.21. If you think this error is unfounded, enabling 2.3.21 fixes may helps. See version history for more.\n----\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #assign c = \"freemarker.template.util...  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-new-compress-string-arg": {
+  "error": "freemarker.core._TemplateModelException: No compatible overloaded variation was found; can't convert (unwrap) the 1st argument to the desired Java type.\nThe FTL type of the argument values were: string (wrapper: f.t.SimpleScalar).\nThe matching overload was searched among these members:\n    freemarker.template.utility.StandardCompress.freemarker.template.utility.StandardCompress(),\n    freemarker.template.utility.StandardCompress.freemarker.template.utility.StandardCompress(int)\n\n----\nTip: You seem to use BeansWrapper with incompatibleImprovements set below 2.3.21. If you think this error is unfounded, enabling 2.3.21 fixes may helps. See version history for more.\n----\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #assign c = \"freemarker.template.util...  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-new-not-string": {
+  "error": "freemarker.core._MiscTemplateException: No error description was specified for this error; low-level message: java.lang.ClassNotFoundException: 1\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${1?new()}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-new-not-template-model": {
+  "error": "freemarker.core._MiscTemplateException: Class java.lang.String does not implement freemarker.template.TemplateModel\nThe blamed expression:\n==> \"java.lang.String\"?new  [in template \"t.ftl\" at line 1, column 3]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"java.lang.String\"?new()}  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-new-utility-unknown": {
+  "error": "freemarker.core._MiscTemplateException: No error description was specified for this error; low-level message: java.lang.ClassNotFoundException: freemarker.template.utility.NoSuchThing\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${\"freemarker.template.utility.NoSuch...  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-transform-body-error": {
+  "error": "freemarker.core.InvalidReferenceException: The following has evaluated to null or missing:\n==> nosuch  [in template \"t.ftl\" at line 1, column 74]\n\n----\nTip: If the failing expression is known to legally refer to something that's sometimes null or missing, either specify a default value like myOptionalVar!myDefault, or use <#if myOptionalVar??>when-present<#else>when-missing</#if>. (These only cover the last step of the expression; to cover the whole expression, use parenthesis: (myOptionalVar.foo)!myDefault, (myOptionalVar.foo)??\n----\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${nosuch}  [in template \"t.ftl\" at line 1, column 72]\n\t- Reached through: @html  [in template \"t.ftl\" at line 1, column 64]\n----"
+ },
+ "err-transform-in-interpolation": {
+  "error": "freemarker.core.NonStringOrTemplateOutputException: For \"${...}\" content: Expected a string or something automatically convertible to string (number, date or boolean), or \"template output\" , but this has evaluated to a transform (wrapper: f.t.utility.HtmlEscape):\n==> html  [in template \"t.ftl\" at line 1, column 66]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: ${html}  [in template \"t.ftl\" at line 1, column 64]\n----"
+ },
+ "err-transform-missing": {
+  "error": "freemarker.core.InvalidReferenceException: The following has evaluated to null or missing:\n==> nosuch  [in template \"t.ftl\" at line 1, column 13]\n\n----\nTip: If the failing expression is known to legally refer to something that's sometimes null or missing, either specify a default value like myOptionalVar!myDefault, or use <#if myOptionalVar??>when-present<#else>when-missing</#if>. (These only cover the last step of the expression; to cover the whole expression, use parenthesis: (myOptionalVar.foo)!myDefault, (myOptionalVar.foo)??\n----\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #transform nosuch  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "err-transform-not-transform": {
+  "error": "freemarker.core.UnexpectedTypeException: For \"#transform\" callee: Expected a transform, but this has evaluated to a number (wrapper: f.t.SimpleNumber):\n==> x  [in template \"t.ftl\" at line 1, column 28]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #transform x  [in template \"t.ftl\" at line 1, column 16]\n----"
+ },
+ "err-transform-string": {
+  "error": "freemarker.core.UnexpectedTypeException: For \"#transform\" callee: Expected a transform, but this has evaluated to a string (wrapper: f.t.SimpleScalar):\n==> 'abc'  [in template \"t.ftl\" at line 1, column 13]\n\n----\nFTL stack trace (\"~\" means nesting-related):\n\t- Failed at: #transform 'abc'  [in template \"t.ftl\" at line 1, column 1]\n----"
+ },
+ "eval-basic": {
+  "output": "FOOBAR 3 3 1 true"
+ },
+ "eval-closing-paren": {
+  "output": "3"
+ },
+ "eval-in-macro-local": {
+  "output": "14"
+ },
+ "eval-json-duplicate-key": {
+  "output": "2"
+ },
+ "eval-json-is": {
+  "output": "true true true true true true"
+ },
+ "eval-json-key-order": {
+  "output": "z,a,m"
+ },
+ "eval-json-number": {
+  "output": "1"
+ },
+ "eval-json-numbers": {
+  "output": "0|0|1|-1|2147483647|2147483648|9223372036854775807|9223372036854775808|1|100|0.01|0.1|123456789012345678901234567890|"
+ },
+ "eval-json-string-escapes": {
+  "output": "17"
+ },
+ "eval-json-values": {
+  "output": "1 true false false 1.5 -2,000 sA\n|0 a,b,c"
+ },
+ "eval-json-whitespace-and-comments": {
+  "output": "2"
+ },
+ "eval-markup": {
+  "output": "&lt;b&gt;|&lt;i&gt;|<i>"
+ },
+ "eval-number": {
+  "output": "1"
+ },
+ "eval-whitespace": {
+  "output": "1 2"
+ },
+ "interpret-call": {
+  "output": "&lt;b&gt;|<b>|&lt;b&gt;|"
+ },
+ "interpret-in-macro": {
+  "output": "x5[5]"
+ },
+ "interpret-include": {
+  "output": "included[inc.ftl]"
+ },
+ "interpret-is-transform": {
+  "output": "true true"
+ },
+ "interpret-nested": {
+  "output": "(1)"
+ },
+ "interpret-not-a-tag": {
+  "output": "<#if>"
+ },
+ "interpret-seq-number-id": {
+  "output": "t.txt->2"
+ },
+ "interpret-sequence-single": {
+  "output": "a1b"
+ },
+ "interpret-square-parent-angle-child": {
+  "output": "a"
+ },
+ "interpret-square-syntax": {
+  "output": "[#if true]sq[/#if]ang"
+ },
+ "interpret-suite": {
+  "output": "abcdef\nabcdef\nabcdef\n\nM"
+ },
+ "interpret-template-name": {
+  "output": "t.txt->anonymous_interpreted|t.txt|t.txt->anonymous_interpreted|t.txt->myid"
+ },
+ "interpret-txt": {
+  "output": "<b>|"
+ },
+ "interpret-variables": {
+  "output": "2 2 3"
+ },
+ "interpret-whitespace": {
+  "output": "\n      x\n|"
+ },
+ "new-builtins-on-transforms": {
+  "output": "true true false false false"
+ },
+ "new-capture-output": {
+  "output": "[a2][loc][glob]"
+ },
+ "new-capture-output-namespace": {
+  "output": "[ns]"
+ },
+ "new-compress": {
+  "output": "a b\nc\r\nd\re f|"
+ },
+ "new-compress-buffer-size": {
+  "output": "word word word word word word word word word word word word word word word word word word word word\nend|a b\nc|"
+ },
+ "new-compress-empty": {
+  "output": "[][][]"
+ },
+ "new-compress-fraction-arg": {
+  "output": "a b|"
+ },
+ "new-compress-int-arg": {
+  "output": "a b|"
+ },
+ "new-compress-nested": {
+  "output": "&lt;p &gt;a &quot;b&quot;&lt;/p &gt;|"
+ },
+ "new-compress-single-line": {
+  "output": "a b c d e|"
+ },
+ "new-compress-single-line-false": {
+  "output": "a\nb|"
+ },
+ "new-compress-transform-directive": {
+  "output": "x y|x y|"
+ },
+ "new-compress-unicode-whitespace": {
+  "output": "a   b c d ef|"
+ },
+ "new-function-reused": {
+  "output": "&amp;&quot;"
+ },
+ "new-html-escape": {
+  "output": "&lt;a href=&quot;x?y=1&amp;z=2&quot;&gt;'q'&lt;/a&gt;|&lt;a href=&quot;x?y=1&amp;z=2&quot;&gt;'q'&lt;/a&gt;"
+ },
+ "new-html-escape-auto-escaped": {
+  "output": "&amp;lt;b&amp;gt;"
+ },
+ "new-html-escape-txt": {
+  "output": "&lt;a href=&quot;x?y=1&amp;z=2&quot;&gt;'q'&lt;/a&gt; &lt;&amp;&gt;"
+ },
+ "new-normalize-newlines": {
+  "output": "a\nb\nc\n|x\n|||"
+ },
+ "new-normalize-newlines-first-line": {
+  "output": "a\n\n\nb\n|"
+ },
+ "new-same-class-twice": {
+  "output": "&lt;&gt;"
+ },
+ "new-xml-escape": {
+  "output": "&lt;a href=&quot;x?y=1&amp;z=2&quot;&gt;&apos;q&apos;&lt;/a&gt;"
+ },
+ "string-builtins1-j-string": {
+  "output": "[\\u0001\\u001a ] [\\x01\\x1A] [\\u0001\\u001A]"
+ },
+ "thw-compress": {
+  "output": "<p >This tests the compress transformation</p >&lt;p &gt;This tests the compress transformation&lt;/p &gt;"
+ },
+ "thw-escape-method": {
+  "output": "&lt;p&gt;This isn&apos;t a valid XML string.&lt;/p&gt;\n&lt;p&gt;This isn't a valid HTML string.&lt;/p&gt;\n"
+ },
+ "thw-html-escape": {
+  "output": "&lt;p&gt;Utility transformations&lt;/p&gt;\n"
+ },
+ "thw-is-transform": {
+  "output": "true true true true"
+ },
+ "thw-nested-instantiated": {
+  "output": "&lt;p &gt;This tests the compress transformation&lt;/p &gt;"
+ },
+ "thw-scalar": {
+  "output": "<p>Utility transformations</p>"
+ },
+ "thw-special-method": {
+  "output": "Comment: This is a comment\n\nquotes: \"This isn't a test\".\namps: Fish & Chips.\ntags: <p>Fish &amp; Chips.</p>\nComment: This is a second comment\n\nquotes: &quot;This isn&apos;t a test&quot;.\namps: Fish & Chips.\ntags: <p>Fish &amp; Chips.</p>\nComment: This is a third comment\n\nquotes: &quot;This isn&apos;t a test&quot;.\namps: Fish &amp; Chips.\ntags: <p>Fish &amp;amp; Chips.</p>\nComment: Utility transformations\n\nquotes: \"This isn't a test\".\namps: Fish & Chips.\ntags: &lt;p&gt;Fish &amp; Chips.&lt;/p&gt;\n"
+ },
+ "transform-loop-vars": {
+  "output": "a"
+ },
+ "transform-positional": {
+  "output": "a"
+ }
+}
